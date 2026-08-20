@@ -1,0 +1,2338 @@
+[
+  {
+    "id": "math-theory-percent-definition",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-definition",
+    "difficulty": "easy",
+    "question": "Ký hiệu % có nghĩa là gì?",
+    "answers": [
+      "Căn bậc hai",
+      "Phần trăm, tức là trên một trăm",
+      "Phần nghìn",
+      "Phép nhân"
+    ],
+    "correctAnswer": "Phần trăm, tức là trên một trăm",
+    "explanation": "1% = 1/100."
+  },
+  {
+    "id": "math-theory-percent-one-hundred",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-concept-100",
+    "difficulty": "easy",
+    "question": "100% của một đại lượng bằng bao nhiêu so với chính đại lượng đó?",
+    "answers": [
+      "Bằng 0",
+      "Bằng chính đại lượng đó",
+      "Bằng một nửa",
+      "Gấp đôi"
+    ],
+    "correctAnswer": "Bằng chính đại lượng đó",
+    "explanation": "100% = 100/100 = 1."
+  },
+  {
+    "id": "math-theory-percent-fifty",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-concept-50",
+    "difficulty": "easy",
+    "question": "50% tương đương với phân số nào?",
+    "answers": [
+      "1/2",
+      "1/4",
+      "1/5",
+      "2/5"
+    ],
+    "correctAnswer": "1/2",
+    "explanation": "50% = 50/100 = 1/2."
+  },
+  {
+    "id": "math-theory-percent-twenty-five",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-concept-25",
+    "difficulty": "easy",
+    "question": "25% tương đương với phân số tối giản nào?",
+    "answers": [
+      "1/3",
+      "3/4",
+      "1/4",
+      "1/2"
+    ],
+    "correctAnswer": "1/4",
+    "explanation": "25/100 rút gọn thành 1/4."
+  },
+  {
+    "id": "math-percent-of-10-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "hard",
+    "question": "10% của 100 bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "90",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "100 × 10/100 = 10."
+  },
+  {
+    "id": "math-percent-of-10-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "10% của 200 bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "30",
+      "180",
+      "10"
+    ],
+    "correctAnswer": "20",
+    "explanation": "200 × 10/100 = 20."
+  },
+  {
+    "id": "math-percent-of-10-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "10% của 300 bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "30",
+      "40",
+      "270"
+    ],
+    "correctAnswer": "30",
+    "explanation": "300 × 10/100 = 30."
+  },
+  {
+    "id": "math-percent-of-10-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "10% của 400 bằng bao nhiêu?",
+    "answers": [
+      "360",
+      "10",
+      "40",
+      "50"
+    ],
+    "correctAnswer": "40",
+    "explanation": "400 × 10/100 = 40."
+  },
+  {
+    "id": "math-percent-of-10-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "10% của 500 bằng bao nhiêu?",
+    "answers": [
+      "60",
+      "450",
+      "10",
+      "50"
+    ],
+    "correctAnswer": "50",
+    "explanation": "500 × 10/100 = 50."
+  },
+  {
+    "id": "math-percent-of-20-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "hard",
+    "question": "20% của 100 bằng bao nhiêu?",
+    "answers": [
+      "80",
+      "21",
+      "20",
+      "30"
+    ],
+    "correctAnswer": "20",
+    "explanation": "100 × 20/100 = 20."
+  },
+  {
+    "id": "math-percent-of-20-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "20% của 200 bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "40",
+      "50",
+      "160"
+    ],
+    "correctAnswer": "40",
+    "explanation": "200 × 20/100 = 40."
+  },
+  {
+    "id": "math-percent-of-20-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "20% của 300 bằng bao nhiêu?",
+    "answers": [
+      "60",
+      "70",
+      "240",
+      "20"
+    ],
+    "correctAnswer": "60",
+    "explanation": "300 × 20/100 = 60."
+  },
+  {
+    "id": "math-percent-of-20-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "20% của 400 bằng bao nhiêu?",
+    "answers": [
+      "90",
+      "320",
+      "20",
+      "80"
+    ],
+    "correctAnswer": "80",
+    "explanation": "400 × 20/100 = 80."
+  },
+  {
+    "id": "math-percent-of-20-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "20% của 500 bằng bao nhiêu?",
+    "answers": [
+      "400",
+      "20",
+      "100",
+      "110"
+    ],
+    "correctAnswer": "100",
+    "explanation": "500 × 20/100 = 100."
+  },
+  {
+    "id": "math-percent-of-25-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "hard",
+    "question": "25% của 100 bằng bao nhiêu?",
+    "answers": [
+      "35",
+      "75",
+      "26",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "explanation": "100 × 25/100 = 25."
+  },
+  {
+    "id": "math-percent-of-25-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "25% của 200 bằng bao nhiêu?",
+    "answers": [
+      "50",
+      "60",
+      "150",
+      "25"
+    ],
+    "correctAnswer": "50",
+    "explanation": "200 × 25/100 = 50."
+  },
+  {
+    "id": "math-percent-of-25-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "25% của 300 bằng bao nhiêu?",
+    "answers": [
+      "25",
+      "75",
+      "85",
+      "225"
+    ],
+    "correctAnswer": "75",
+    "explanation": "300 × 25/100 = 75."
+  },
+  {
+    "id": "math-percent-of-25-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "25% của 400 bằng bao nhiêu?",
+    "answers": [
+      "300",
+      "25",
+      "100",
+      "110"
+    ],
+    "correctAnswer": "100",
+    "explanation": "400 × 25/100 = 100."
+  },
+  {
+    "id": "math-percent-of-25-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "25% của 500 bằng bao nhiêu?",
+    "answers": [
+      "135",
+      "375",
+      "25",
+      "125"
+    ],
+    "correctAnswer": "125",
+    "explanation": "500 × 25/100 = 125."
+  },
+  {
+    "id": "math-percent-of-40-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "hard",
+    "question": "40% của 100 bằng bao nhiêu?",
+    "answers": [
+      "40",
+      "50",
+      "60",
+      "41"
+    ],
+    "correctAnswer": "40",
+    "explanation": "100 × 40/100 = 40."
+  },
+  {
+    "id": "math-percent-of-40-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "40% của 200 bằng bao nhiêu?",
+    "answers": [
+      "90",
+      "120",
+      "40",
+      "80"
+    ],
+    "correctAnswer": "80",
+    "explanation": "200 × 40/100 = 80."
+  },
+  {
+    "id": "math-percent-of-40-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "40% của 300 bằng bao nhiêu?",
+    "answers": [
+      "180",
+      "40",
+      "120",
+      "130"
+    ],
+    "correctAnswer": "120",
+    "explanation": "300 × 40/100 = 120."
+  },
+  {
+    "id": "math-percent-of-40-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "40% của 400 bằng bao nhiêu?",
+    "answers": [
+      "40",
+      "160",
+      "170",
+      "240"
+    ],
+    "correctAnswer": "160",
+    "explanation": "400 × 40/100 = 160."
+  },
+  {
+    "id": "math-percent-of-40-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "40% của 500 bằng bao nhiêu?",
+    "answers": [
+      "200",
+      "210",
+      "300",
+      "40"
+    ],
+    "correctAnswer": "200",
+    "explanation": "500 × 40/100 = 200."
+  },
+  {
+    "id": "math-percent-of-50-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "hard",
+    "question": "50% của 100 bằng bao nhiêu?",
+    "answers": [
+      "60",
+      "51",
+      "49",
+      "50"
+    ],
+    "correctAnswer": "50",
+    "explanation": "100 × 50/100 = 50."
+  },
+  {
+    "id": "math-percent-of-50-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "50% của 200 bằng bao nhiêu?",
+    "answers": [
+      "100",
+      "110",
+      "50",
+      "101"
+    ],
+    "correctAnswer": "100",
+    "explanation": "200 × 50/100 = 100."
+  },
+  {
+    "id": "math-percent-of-50-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "50% của 300 bằng bao nhiêu?",
+    "answers": [
+      "151",
+      "150",
+      "160",
+      "50"
+    ],
+    "correctAnswer": "150",
+    "explanation": "300 × 50/100 = 150."
+  },
+  {
+    "id": "math-percent-of-50-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "50% của 400 bằng bao nhiêu?",
+    "answers": [
+      "50",
+      "201",
+      "200",
+      "210"
+    ],
+    "correctAnswer": "200",
+    "explanation": "400 × 50/100 = 200."
+  },
+  {
+    "id": "math-percent-of-50-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "50% của 500 bằng bao nhiêu?",
+    "answers": [
+      "260",
+      "50",
+      "251",
+      "250"
+    ],
+    "correctAnswer": "250",
+    "explanation": "500 × 50/100 = 250."
+  },
+  {
+    "id": "math-percent-of-75-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "hard",
+    "question": "75% của 100 bằng bao nhiêu?",
+    "answers": [
+      "75",
+      "85",
+      "25",
+      "76"
+    ],
+    "correctAnswer": "75",
+    "explanation": "100 × 75/100 = 75."
+  },
+  {
+    "id": "math-percent-of-75-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "75% của 200 bằng bao nhiêu?",
+    "answers": [
+      "160",
+      "50",
+      "75",
+      "150"
+    ],
+    "correctAnswer": "150",
+    "explanation": "200 × 75/100 = 150."
+  },
+  {
+    "id": "math-percent-of-75-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "75% của 300 bằng bao nhiêu?",
+    "answers": [
+      "75",
+      "226",
+      "225",
+      "235"
+    ],
+    "correctAnswer": "225",
+    "explanation": "300 × 75/100 = 225."
+  },
+  {
+    "id": "math-percent-of-75-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "medium",
+    "question": "75% của 400 bằng bao nhiêu?",
+    "answers": [
+      "75",
+      "300",
+      "310",
+      "100"
+    ],
+    "correctAnswer": "300",
+    "explanation": "400 × 75/100 = 300."
+  },
+  {
+    "id": "math-percent-of-75-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-of-number",
+    "difficulty": "easy",
+    "question": "75% của 500 bằng bao nhiêu?",
+    "answers": [
+      "375",
+      "385",
+      "125",
+      "75"
+    ],
+    "correctAnswer": "375",
+    "explanation": "500 × 75/100 = 375."
+  },
+  {
+    "id": "math-percent-rate-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-rate",
+    "difficulty": "hard",
+    "question": "25 chiếm bao nhiêu phần trăm của 100?",
+    "answers": [
+      "50%",
+      "75%",
+      "25%",
+      "20%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "25/100 × 100% = 25%."
+  },
+  {
+    "id": "math-percent-rate-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-rate",
+    "difficulty": "easy",
+    "question": "50 chiếm bao nhiêu phần trăm của 200?",
+    "answers": [
+      "75%",
+      "25%",
+      "20%",
+      "50%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "50/200 × 100% = 25%."
+  },
+  {
+    "id": "math-percent-rate-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-rate",
+    "difficulty": "medium",
+    "question": "75 chiếm bao nhiêu phần trăm của 300?",
+    "answers": [
+      "25%",
+      "20%",
+      "50%",
+      "75%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "75/300 × 100% = 25%."
+  },
+  {
+    "id": "math-percent-rate-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-rate",
+    "difficulty": "easy",
+    "question": "100 chiếm bao nhiêu phần trăm của 400?",
+    "answers": [
+      "20%",
+      "50%",
+      "75%",
+      "25%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "100/400 × 100% = 25%."
+  },
+  {
+    "id": "math-percent-rate-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-rate",
+    "difficulty": "medium",
+    "question": "125 chiếm bao nhiêu phần trăm của 500?",
+    "answers": [
+      "50%",
+      "75%",
+      "25%",
+      "20%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "125/500 × 100% = 25%."
+  },
+  {
+    "id": "math-percent-find-whole-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "hard",
+    "question": "50% của một số bằng 50. Số đó bằng bao nhiêu?",
+    "answers": [
+      "50",
+      "150",
+      "101",
+      "100"
+    ],
+    "correctAnswer": "100",
+    "explanation": "50 ÷ 50% = 100."
+  },
+  {
+    "id": "math-percent-find-whole-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "medium",
+    "question": "50% của một số bằng 100. Số đó bằng bao nhiêu?",
+    "answers": [
+      "200",
+      "100",
+      "250",
+      "300"
+    ],
+    "correctAnswer": "200",
+    "explanation": "100 ÷ 50% = 200."
+  },
+  {
+    "id": "math-percent-find-whole-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "easy",
+    "question": "50% của một số bằng 150. Số đó bằng bao nhiêu?",
+    "answers": [
+      "450",
+      "300",
+      "150",
+      "350"
+    ],
+    "correctAnswer": "300",
+    "explanation": "150 ÷ 50% = 300."
+  },
+  {
+    "id": "math-percent-find-whole-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "medium",
+    "question": "50% của một số bằng 200. Số đó bằng bao nhiêu?",
+    "answers": [
+      "450",
+      "600",
+      "400",
+      "200"
+    ],
+    "correctAnswer": "400",
+    "explanation": "200 ÷ 50% = 400."
+  },
+  {
+    "id": "math-percent-find-whole-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "easy",
+    "question": "50% của một số bằng 250. Số đó bằng bao nhiêu?",
+    "answers": [
+      "250",
+      "550",
+      "750",
+      "500"
+    ],
+    "correctAnswer": "500",
+    "explanation": "250 ÷ 50% = 500."
+  },
+  {
+    "id": "math-percent-find-whole-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "hard",
+    "question": "50% của một số bằng 300. Số đó bằng bao nhiêu?",
+    "answers": [
+      "600",
+      "300",
+      "650",
+      "900"
+    ],
+    "correctAnswer": "600",
+    "explanation": "300 ÷ 50% = 600."
+  },
+  {
+    "id": "math-percent-find-whole-700",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "easy",
+    "question": "50% của một số bằng 350. Số đó bằng bao nhiêu?",
+    "answers": [
+      "1050",
+      "700",
+      "350",
+      "750"
+    ],
+    "correctAnswer": "700",
+    "explanation": "350 ÷ 50% = 700."
+  },
+  {
+    "id": "math-percent-find-whole-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "medium",
+    "question": "50% của một số bằng 400. Số đó bằng bao nhiêu?",
+    "answers": [
+      "850",
+      "1200",
+      "800",
+      "400"
+    ],
+    "correctAnswer": "800",
+    "explanation": "400 ÷ 50% = 800."
+  },
+  {
+    "id": "math-percent-find-whole-900",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "easy",
+    "question": "50% của một số bằng 450. Số đó bằng bao nhiêu?",
+    "answers": [
+      "450",
+      "950",
+      "1350",
+      "900"
+    ],
+    "correctAnswer": "900",
+    "explanation": "450 ÷ 50% = 900."
+  },
+  {
+    "id": "math-percent-find-whole-1000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-find-original",
+    "difficulty": "medium",
+    "question": "50% của một số bằng 500. Số đó bằng bao nhiêu?",
+    "answers": [
+      "1500",
+      "1000",
+      "500",
+      "1050"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "500 ÷ 50% = 1000."
+  },
+  {
+    "id": "math-percent-discount-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "hard",
+    "question": "Một sản phẩm giá 100.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "81 đồng",
+      "80.000 đồng",
+      "20.000 đồng",
+      "120.000 đồng"
+    ],
+    "correctAnswer": "80.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 100 × 0,8 = 80 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "medium",
+    "question": "Một sản phẩm giá 200.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "40.000 đồng",
+      "220.000 đồng",
+      "160.000 đồng",
+      "180.000 đồng"
+    ],
+    "correctAnswer": "160.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 200 × 0,8 = 160 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "easy",
+    "question": "Một sản phẩm giá 300.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "280.000 đồng",
+      "60.000 đồng",
+      "320.000 đồng",
+      "240.000 đồng"
+    ],
+    "correctAnswer": "240.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 300 × 0,8 = 240 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "medium",
+    "question": "Một sản phẩm giá 400.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "320.000 đồng",
+      "380.000 đồng",
+      "80.000 đồng",
+      "420.000 đồng"
+    ],
+    "correctAnswer": "320.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 400 × 0,8 = 320 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "easy",
+    "question": "Một sản phẩm giá 500.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "520.000 đồng",
+      "400.000 đồng",
+      "480.000 đồng",
+      "100.000 đồng"
+    ],
+    "correctAnswer": "400.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 500 × 0,8 = 400 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "hard",
+    "question": "Một sản phẩm giá 600.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "120.000 đồng",
+      "620.000 đồng",
+      "480.000 đồng",
+      "580.000 đồng"
+    ],
+    "correctAnswer": "480.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 600 × 0,8 = 480 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-700",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "easy",
+    "question": "Một sản phẩm giá 700.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "680.000 đồng",
+      "140.000 đồng",
+      "720.000 đồng",
+      "560.000 đồng"
+    ],
+    "correctAnswer": "560.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 700 × 0,8 = 560 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "medium",
+    "question": "Một sản phẩm giá 800.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "640.000 đồng",
+      "780.000 đồng",
+      "160.000 đồng",
+      "820.000 đồng"
+    ],
+    "correctAnswer": "640.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 800 × 0,8 = 640 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-900",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "easy",
+    "question": "Một sản phẩm giá 900.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "920.000 đồng",
+      "720.000 đồng",
+      "880.000 đồng",
+      "180.000 đồng"
+    ],
+    "correctAnswer": "720.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 900 × 0,8 = 720 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-1000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount",
+    "difficulty": "medium",
+    "question": "Một sản phẩm giá 1000.000 đồng được giảm 20%. Giá sau giảm là bao nhiêu?",
+    "answers": [
+      "980.000 đồng",
+      "200.000 đồng",
+      "1020.000 đồng",
+      "800.000 đồng"
+    ],
+    "correctAnswer": "800.000 đồng",
+    "explanation": "Sau khi giảm 20%, khách trả 80% giá gốc: 1000 × 0,8 = 800 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "hard",
+    "question": "Một món hàng giá 200.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "25.000 đồng",
+      "50.000 đồng",
+      "150.000 đồng",
+      "100.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "Tiền giảm = 200 × 25% = 50 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "medium",
+    "question": "Một món hàng giá 300.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "75.000 đồng",
+      "225.000 đồng",
+      "150.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "75.000 đồng",
+    "explanation": "Tiền giảm = 300 × 25% = 75 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "easy",
+    "question": "Một món hàng giá 400.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "300.000 đồng",
+      "200.000 đồng",
+      "25.000 đồng",
+      "100.000 đồng"
+    ],
+    "correctAnswer": "100.000 đồng",
+    "explanation": "Tiền giảm = 400 × 25% = 100 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "medium",
+    "question": "Một món hàng giá 500.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "250.000 đồng",
+      "25.000 đồng",
+      "125.000 đồng",
+      "375.000 đồng"
+    ],
+    "correctAnswer": "125.000 đồng",
+    "explanation": "Tiền giảm = 500 × 25% = 125 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "easy",
+    "question": "Một món hàng giá 600.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "25.000 đồng",
+      "150.000 đồng",
+      "450.000 đồng",
+      "300.000 đồng"
+    ],
+    "correctAnswer": "150.000 đồng",
+    "explanation": "Tiền giảm = 600 × 25% = 150 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-700",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "hard",
+    "question": "Một món hàng giá 700.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "175.000 đồng",
+      "525.000 đồng",
+      "350.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "175.000 đồng",
+    "explanation": "Tiền giảm = 700 × 25% = 175 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "easy",
+    "question": "Một món hàng giá 800.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "600.000 đồng",
+      "400.000 đồng",
+      "25.000 đồng",
+      "200.000 đồng"
+    ],
+    "correctAnswer": "200.000 đồng",
+    "explanation": "Tiền giảm = 800 × 25% = 200 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-900",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "medium",
+    "question": "Một món hàng giá 900.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "450.000 đồng",
+      "25.000 đồng",
+      "225.000 đồng",
+      "675.000 đồng"
+    ],
+    "correctAnswer": "225.000 đồng",
+    "explanation": "Tiền giảm = 900 × 25% = 225 nghìn đồng."
+  },
+  {
+    "id": "math-percent-discount-amount-1000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-discount-amount",
+    "difficulty": "easy",
+    "question": "Một món hàng giá 1000.000 đồng giảm 25%. Khách được giảm bao nhiêu tiền?",
+    "answers": [
+      "500.000 đồng",
+      "25.000 đồng",
+      "250.000 đồng",
+      "750.000 đồng"
+    ],
+    "correctAnswer": "250.000 đồng",
+    "explanation": "Tiền giảm = 1000 × 25% = 250 nghìn đồng."
+  },
+  {
+    "id": "math-percent-increase-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-increase",
+    "difficulty": "medium",
+    "question": "Một sản phẩm giá 100.000 đồng tăng giá 10%. Giá mới là bao nhiêu?",
+    "answers": [
+      "110.00000000000001.000 đồng",
+      "110.000 đồng",
+      "10.000 đồng",
+      "90.000 đồng"
+    ],
+    "correctAnswer": "110.00000000000001.000 đồng",
+    "explanation": "Giá mới = 100 × 110% = 110.00000000000001 nghìn đồng."
+  },
+  {
+    "id": "math-percent-increase-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-increase",
+    "difficulty": "hard",
+    "question": "Một sản phẩm giá 200.000 đồng tăng giá 10%. Giá mới là bao nhiêu?",
+    "answers": [
+      "210.000 đồng",
+      "20.000 đồng",
+      "190.000 đồng",
+      "220.00000000000003.000 đồng"
+    ],
+    "correctAnswer": "220.00000000000003.000 đồng",
+    "explanation": "Giá mới = 200 × 110% = 220.00000000000003 nghìn đồng."
+  },
+  {
+    "id": "math-percent-increase-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-increase",
+    "difficulty": "medium",
+    "question": "Một sản phẩm giá 300.000 đồng tăng giá 10%. Giá mới là bao nhiêu?",
+    "answers": [
+      "30.000 đồng",
+      "290.000 đồng",
+      "330.000 đồng",
+      "310.000 đồng"
+    ],
+    "correctAnswer": "330.000 đồng",
+    "explanation": "Giá mới = 300 × 110% = 330 nghìn đồng."
+  },
+  {
+    "id": "math-percent-increase-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-increase",
+    "difficulty": "easy",
+    "question": "Một sản phẩm giá 400.000 đồng tăng giá 10%. Giá mới là bao nhiêu?",
+    "answers": [
+      "390.000 đồng",
+      "440.00000000000006.000 đồng",
+      "410.000 đồng",
+      "40.000 đồng"
+    ],
+    "correctAnswer": "440.00000000000006.000 đồng",
+    "explanation": "Giá mới = 400 × 110% = 440.00000000000006 nghìn đồng."
+  },
+  {
+    "id": "math-percent-increase-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-increase",
+    "difficulty": "medium",
+    "question": "Một sản phẩm giá 500.000 đồng tăng giá 10%. Giá mới là bao nhiêu?",
+    "answers": [
+      "550.000 đồng",
+      "510.000 đồng",
+      "50.000 đồng",
+      "490.000 đồng"
+    ],
+    "correctAnswer": "550.000 đồng",
+    "explanation": "Giá mới = 500 × 110% = 550 nghìn đồng."
+  },
+  {
+    "id": "math-percent-increase-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-increase",
+    "difficulty": "easy",
+    "question": "Một sản phẩm giá 600.000 đồng tăng giá 10%. Giá mới là bao nhiêu?",
+    "answers": [
+      "610.000 đồng",
+      "60.000 đồng",
+      "590.000 đồng",
+      "660.000 đồng"
+    ],
+    "correctAnswer": "660.000 đồng",
+    "explanation": "Giá mới = 600 × 110% = 660 nghìn đồng."
+  },
+  {
+    "id": "math-percent-increase-700",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-increase",
+    "difficulty": "hard",
+    "question": "Một sản phẩm giá 700.000 đồng tăng giá 10%. Giá mới là bao nhiêu?",
+    "answers": [
+      "70.000 đồng",
+      "690.000 đồng",
+      "770.0000000000001.000 đồng",
+      "710.000 đồng"
+    ],
+    "correctAnswer": "770.0000000000001.000 đồng",
+    "explanation": "Giá mới = 700 × 110% = 770.0000000000001 nghìn đồng."
+  },
+  {
+    "id": "math-percent-increase-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-increase",
+    "difficulty": "easy",
+    "question": "Một sản phẩm giá 800.000 đồng tăng giá 10%. Giá mới là bao nhiêu?",
+    "answers": [
+      "790.000 đồng",
+      "880.0000000000001.000 đồng",
+      "810.000 đồng",
+      "80.000 đồng"
+    ],
+    "correctAnswer": "880.0000000000001.000 đồng",
+    "explanation": "Giá mới = 800 × 110% = 880.0000000000001 nghìn đồng."
+  },
+  {
+    "id": "math-percent-population-1000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "medium",
+    "question": "Một khu vực có 1000 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "1010",
+      "100",
+      "900",
+      "1100"
+    ],
+    "correctAnswer": "1100",
+    "explanation": "Tăng 100 người, nên dân số mới là 1100."
+  },
+  {
+    "id": "math-percent-population-1500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "easy",
+    "question": "Một khu vực có 1500 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "150",
+      "1350",
+      "1650",
+      "1510"
+    ],
+    "correctAnswer": "1650",
+    "explanation": "Tăng 150 người, nên dân số mới là 1650."
+  },
+  {
+    "id": "math-percent-population-2000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "medium",
+    "question": "Một khu vực có 2000 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "200",
+      "1800",
+      "2200",
+      "2010"
+    ],
+    "correctAnswer": "2200",
+    "explanation": "Tăng 200 người, nên dân số mới là 2200."
+  },
+  {
+    "id": "math-percent-population-2500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "hard",
+    "question": "Một khu vực có 2500 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "2510",
+      "250",
+      "2250",
+      "2750"
+    ],
+    "correctAnswer": "2750",
+    "explanation": "Tăng 250 người, nên dân số mới là 2750."
+  },
+  {
+    "id": "math-percent-population-3000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "medium",
+    "question": "Một khu vực có 3000 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "2700",
+      "3300",
+      "3010",
+      "300"
+    ],
+    "correctAnswer": "3300",
+    "explanation": "Tăng 300 người, nên dân số mới là 3300."
+  },
+  {
+    "id": "math-percent-population-3500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "easy",
+    "question": "Một khu vực có 3500 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "3850",
+      "3510",
+      "350",
+      "3150"
+    ],
+    "correctAnswer": "3850",
+    "explanation": "Tăng 350 người, nên dân số mới là 3850."
+  },
+  {
+    "id": "math-percent-population-4000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "medium",
+    "question": "Một khu vực có 4000 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "4400",
+      "4010",
+      "400",
+      "3600"
+    ],
+    "correctAnswer": "4400",
+    "explanation": "Tăng 400 người, nên dân số mới là 4400."
+  },
+  {
+    "id": "math-percent-population-4500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "easy",
+    "question": "Một khu vực có 4500 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "4050",
+      "4950",
+      "4510",
+      "450"
+    ],
+    "correctAnswer": "4950",
+    "explanation": "Tăng 450 người, nên dân số mới là 4950."
+  },
+  {
+    "id": "math-percent-population-5000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-growth",
+    "difficulty": "hard",
+    "question": "Một khu vực có 5000 người. Dân số tăng 10%. Dân số mới là bao nhiêu?",
+    "answers": [
+      "5010",
+      "500",
+      "4500",
+      "5500"
+    ],
+    "correctAnswer": "5500",
+    "explanation": "Tăng 500 người, nên dân số mới là 5500."
+  },
+  {
+    "id": "math-percent-test-20",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-test-score",
+    "difficulty": "easy",
+    "question": "Một bài có 20 câu. Học sinh làm đúng 80%. Học sinh làm đúng bao nhiêu câu?",
+    "answers": [
+      "20",
+      "16",
+      "4",
+      "18"
+    ],
+    "correctAnswer": "16",
+    "explanation": "20 × 80% = 16 câu."
+  },
+  {
+    "id": "math-percent-test-40",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-test-score",
+    "difficulty": "medium",
+    "question": "Một bài có 40 câu. Học sinh làm đúng 80%. Học sinh làm đúng bao nhiêu câu?",
+    "answers": [
+      "8",
+      "34",
+      "40",
+      "32"
+    ],
+    "correctAnswer": "32",
+    "explanation": "40 × 80% = 32 câu."
+  },
+  {
+    "id": "math-percent-test-60",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-test-score",
+    "difficulty": "easy",
+    "question": "Một bài có 60 câu. Học sinh làm đúng 80%. Học sinh làm đúng bao nhiêu câu?",
+    "answers": [
+      "60",
+      "48",
+      "12",
+      "50"
+    ],
+    "correctAnswer": "48",
+    "explanation": "60 × 80% = 48 câu."
+  },
+  {
+    "id": "math-percent-test-80",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-test-score",
+    "difficulty": "medium",
+    "question": "Một bài có 80 câu. Học sinh làm đúng 80%. Học sinh làm đúng bao nhiêu câu?",
+    "answers": [
+      "16",
+      "66",
+      "80",
+      "64"
+    ],
+    "correctAnswer": "64",
+    "explanation": "80 × 80% = 64 câu."
+  },
+  {
+    "id": "math-percent-test-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-test-score",
+    "difficulty": "hard",
+    "question": "Một bài có 100 câu. Học sinh làm đúng 80%. Học sinh làm đúng bao nhiêu câu?",
+    "answers": [
+      "80",
+      "20",
+      "82",
+      "100"
+    ],
+    "correctAnswer": "80",
+    "explanation": "100 × 80% = 80 câu."
+  },
+  {
+    "id": "math-percent-wrong-rate-20",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-error-rate",
+    "difficulty": "medium",
+    "question": "Trong 20 câu hỏi, một học sinh sai 4 câu. Tỷ lệ câu sai là bao nhiêu?",
+    "answers": [
+      "10%",
+      "25%",
+      "80%",
+      "20%"
+    ],
+    "correctAnswer": "20%",
+    "explanation": "4/20 × 100% = 20%."
+  },
+  {
+    "id": "math-percent-wrong-rate-40",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-error-rate",
+    "difficulty": "easy",
+    "question": "Trong 40 câu hỏi, một học sinh sai 8 câu. Tỷ lệ câu sai là bao nhiêu?",
+    "answers": [
+      "80%",
+      "20%",
+      "10%",
+      "25%"
+    ],
+    "correctAnswer": "20%",
+    "explanation": "8/40 × 100% = 20%."
+  },
+  {
+    "id": "math-percent-wrong-rate-60",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-error-rate",
+    "difficulty": "medium",
+    "question": "Trong 60 câu hỏi, một học sinh sai 12 câu. Tỷ lệ câu sai là bao nhiêu?",
+    "answers": [
+      "10%",
+      "25%",
+      "80%",
+      "20%"
+    ],
+    "correctAnswer": "20%",
+    "explanation": "12/60 × 100% = 20%."
+  },
+  {
+    "id": "math-percent-wrong-rate-80",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-error-rate",
+    "difficulty": "easy",
+    "question": "Trong 80 câu hỏi, một học sinh sai 16 câu. Tỷ lệ câu sai là bao nhiêu?",
+    "answers": [
+      "80%",
+      "20%",
+      "10%",
+      "25%"
+    ],
+    "correctAnswer": "20%",
+    "explanation": "16/80 × 100% = 20%."
+  },
+  {
+    "id": "math-percent-wrong-rate-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-error-rate",
+    "difficulty": "hard",
+    "question": "Trong 100 câu hỏi, một học sinh sai 20 câu. Tỷ lệ câu sai là bao nhiêu?",
+    "answers": [
+      "25%",
+      "80%",
+      "20%",
+      "10%"
+    ],
+    "correctAnswer": "20%",
+    "explanation": "20/100 × 100% = 20%."
+  },
+  {
+    "id": "math-percent-profit-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "easy",
+    "question": "Một món hàng vốn 100.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "80.000 đồng",
+      "21 đồng",
+      "20.000 đồng",
+      "120.000 đồng"
+    ],
+    "correctAnswer": "20.000 đồng",
+    "explanation": "Tiền lãi = 100 × 20% = 20 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "medium",
+    "question": "Một món hàng vốn 200.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "20.000 đồng",
+      "40.000 đồng",
+      "240.000 đồng",
+      "160.000 đồng"
+    ],
+    "correctAnswer": "40.000 đồng",
+    "explanation": "Tiền lãi = 200 × 20% = 40 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "easy",
+    "question": "Một món hàng vốn 300.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "60.000 đồng",
+      "360.000 đồng",
+      "240.000 đồng",
+      "20.000 đồng"
+    ],
+    "correctAnswer": "60.000 đồng",
+    "explanation": "Tiền lãi = 300 × 20% = 60 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "medium",
+    "question": "Một món hàng vốn 400.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "480.000 đồng",
+      "320.000 đồng",
+      "20.000 đồng",
+      "80.000 đồng"
+    ],
+    "correctAnswer": "80.000 đồng",
+    "explanation": "Tiền lãi = 400 × 20% = 80 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "hard",
+    "question": "Một món hàng vốn 500.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "400.000 đồng",
+      "20.000 đồng",
+      "100.000 đồng",
+      "600.000 đồng"
+    ],
+    "correctAnswer": "100.000 đồng",
+    "explanation": "Tiền lãi = 500 × 20% = 100 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "medium",
+    "question": "Một món hàng vốn 600.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "20.000 đồng",
+      "120.000 đồng",
+      "720.000 đồng",
+      "480.000 đồng"
+    ],
+    "correctAnswer": "120.000 đồng",
+    "explanation": "Tiền lãi = 600 × 20% = 120 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-700",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "easy",
+    "question": "Một món hàng vốn 700.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "140.000 đồng",
+      "840.000 đồng",
+      "560.000 đồng",
+      "20.000 đồng"
+    ],
+    "correctAnswer": "140.000 đồng",
+    "explanation": "Tiền lãi = 700 × 20% = 140 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "medium",
+    "question": "Một món hàng vốn 800.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "960.000 đồng",
+      "640.000 đồng",
+      "20.000 đồng",
+      "160.000 đồng"
+    ],
+    "correctAnswer": "160.000 đồng",
+    "explanation": "Tiền lãi = 800 × 20% = 160 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-900",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "easy",
+    "question": "Một món hàng vốn 900.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "720.000 đồng",
+      "20.000 đồng",
+      "180.000 đồng",
+      "1080.000 đồng"
+    ],
+    "correctAnswer": "180.000 đồng",
+    "explanation": "Tiền lãi = 900 × 20% = 180 nghìn đồng."
+  },
+  {
+    "id": "math-percent-profit-1000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-profit",
+    "difficulty": "hard",
+    "question": "Một món hàng vốn 1000.000 đồng, bán lãi 20% so với vốn. Tiền lãi là bao nhiêu?",
+    "answers": [
+      "800.000 đồng",
+      "20.000 đồng",
+      "200.000 đồng",
+      "1200.000 đồng"
+    ],
+    "correctAnswer": "200.000 đồng",
+    "explanation": "Tiền lãi = 1000 × 20% = 200 nghìn đồng."
+  },
+  {
+    "id": "math-percent-selling-price-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-selling-price",
+    "difficulty": "easy",
+    "question": "Một sản phẩm có giá vốn 100.000 đồng. Nếu bán lãi 25% giá vốn thì giá bán là bao nhiêu?",
+    "answers": [
+      "125.000 đồng",
+      "25.000 đồng",
+      "75.000 đồng",
+      "126 đồng"
+    ],
+    "correctAnswer": "125.000 đồng",
+    "explanation": "Giá bán = 125% giá vốn = 125 nghìn đồng."
+  },
+  {
+    "id": "math-percent-selling-price-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-selling-price",
+    "difficulty": "medium",
+    "question": "Một sản phẩm có giá vốn 200.000 đồng. Nếu bán lãi 25% giá vốn thì giá bán là bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "225.000 đồng",
+      "150.000 đồng",
+      "250.000 đồng"
+    ],
+    "correctAnswer": "250.000 đồng",
+    "explanation": "Giá bán = 125% giá vốn = 250 nghìn đồng."
+  },
+  {
+    "id": "math-percent-selling-price-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-selling-price",
+    "difficulty": "easy",
+    "question": "Một sản phẩm có giá vốn 300.000 đồng. Nếu bán lãi 25% giá vốn thì giá bán là bao nhiêu?",
+    "answers": [
+      "325.000 đồng",
+      "225.000 đồng",
+      "375.000 đồng",
+      "75.000 đồng"
+    ],
+    "correctAnswer": "375.000 đồng",
+    "explanation": "Giá bán = 125% giá vốn = 375 nghìn đồng."
+  },
+  {
+    "id": "math-percent-selling-price-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-selling-price",
+    "difficulty": "medium",
+    "question": "Một sản phẩm có giá vốn 400.000 đồng. Nếu bán lãi 25% giá vốn thì giá bán là bao nhiêu?",
+    "answers": [
+      "300.000 đồng",
+      "500.000 đồng",
+      "100.000 đồng",
+      "425.000 đồng"
+    ],
+    "correctAnswer": "500.000 đồng",
+    "explanation": "Giá bán = 125% giá vốn = 500 nghìn đồng."
+  },
+  {
+    "id": "math-percent-selling-price-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-selling-price",
+    "difficulty": "hard",
+    "question": "Một sản phẩm có giá vốn 500.000 đồng. Nếu bán lãi 25% giá vốn thì giá bán là bao nhiêu?",
+    "answers": [
+      "625.000 đồng",
+      "125.000 đồng",
+      "525.000 đồng",
+      "375.000 đồng"
+    ],
+    "correctAnswer": "625.000 đồng",
+    "explanation": "Giá bán = 125% giá vốn = 625 nghìn đồng."
+  },
+  {
+    "id": "math-percent-selling-price-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-selling-price",
+    "difficulty": "medium",
+    "question": "Một sản phẩm có giá vốn 600.000 đồng. Nếu bán lãi 25% giá vốn thì giá bán là bao nhiêu?",
+    "answers": [
+      "150.000 đồng",
+      "625.000 đồng",
+      "450.000 đồng",
+      "750.000 đồng"
+    ],
+    "correctAnswer": "750.000 đồng",
+    "explanation": "Giá bán = 125% giá vốn = 750 nghìn đồng."
+  },
+  {
+    "id": "math-percent-selling-price-700",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-selling-price",
+    "difficulty": "easy",
+    "question": "Một sản phẩm có giá vốn 700.000 đồng. Nếu bán lãi 25% giá vốn thì giá bán là bao nhiêu?",
+    "answers": [
+      "725.000 đồng",
+      "525.000 đồng",
+      "875.000 đồng",
+      "175.000 đồng"
+    ],
+    "correctAnswer": "875.000 đồng",
+    "explanation": "Giá bán = 125% giá vốn = 875 nghìn đồng."
+  },
+  {
+    "id": "math-percent-selling-price-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-selling-price",
+    "difficulty": "medium",
+    "question": "Một sản phẩm có giá vốn 800.000 đồng. Nếu bán lãi 25% giá vốn thì giá bán là bao nhiêu?",
+    "answers": [
+      "600.000 đồng",
+      "1000.000 đồng",
+      "200.000 đồng",
+      "825.000 đồng"
+    ],
+    "correctAnswer": "1000.000 đồng",
+    "explanation": "Giá bán = 125% giá vốn = 1000 nghìn đồng."
+  },
+  {
+    "id": "math-percent-original-price-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-original-price",
+    "difficulty": "easy",
+    "question": "Sau khi giảm 20%, một sản phẩm còn 160.000 đồng. Giá ban đầu là bao nhiêu?",
+    "answers": [
+      "192.000 đồng",
+      "201 đồng",
+      "200.000 đồng",
+      "180.000 đồng"
+    ],
+    "correctAnswer": "200.000 đồng",
+    "explanation": "160 nghìn đồng bằng 80% giá gốc. Giá gốc = 160 ÷ 0,8 = 200 nghìn đồng."
+  },
+  {
+    "id": "math-percent-original-price-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-original-price",
+    "difficulty": "hard",
+    "question": "Sau khi giảm 20%, một sản phẩm còn 320.000 đồng. Giá ban đầu là bao nhiêu?",
+    "answers": [
+      "400.000 đồng",
+      "340.000 đồng",
+      "384.000 đồng",
+      "380.000 đồng"
+    ],
+    "correctAnswer": "400.000 đồng",
+    "explanation": "320 nghìn đồng bằng 80% giá gốc. Giá gốc = 320 ÷ 0,8 = 400 nghìn đồng."
+  },
+  {
+    "id": "math-percent-original-price-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-original-price",
+    "difficulty": "easy",
+    "question": "Sau khi giảm 20%, một sản phẩm còn 480.000 đồng. Giá ban đầu là bao nhiêu?",
+    "answers": [
+      "576.000 đồng",
+      "580.000 đồng",
+      "600.000 đồng",
+      "500.000 đồng"
+    ],
+    "correctAnswer": "600.000 đồng",
+    "explanation": "480 nghìn đồng bằng 80% giá gốc. Giá gốc = 480 ÷ 0,8 = 600 nghìn đồng."
+  },
+  {
+    "id": "math-percent-original-price-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-original-price",
+    "difficulty": "medium",
+    "question": "Sau khi giảm 20%, một sản phẩm còn 640.000 đồng. Giá ban đầu là bao nhiêu?",
+    "answers": [
+      "800.000 đồng",
+      "660.000 đồng",
+      "768.000 đồng",
+      "780.000 đồng"
+    ],
+    "correctAnswer": "800.000 đồng",
+    "explanation": "640 nghìn đồng bằng 80% giá gốc. Giá gốc = 640 ÷ 0,8 = 800 nghìn đồng."
+  },
+  {
+    "id": "math-percent-original-price-1000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-original-price",
+    "difficulty": "easy",
+    "question": "Sau khi giảm 20%, một sản phẩm còn 800.000 đồng. Giá ban đầu là bao nhiêu?",
+    "answers": [
+      "820.000 đồng",
+      "960.000 đồng",
+      "980.000 đồng",
+      "1000.000 đồng"
+    ],
+    "correctAnswer": "1000.000 đồng",
+    "explanation": "800 nghìn đồng bằng 80% giá gốc. Giá gốc = 800 ÷ 0,8 = 1000 nghìn đồng."
+  },
+  {
+    "id": "math-percent-group-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "medium",
+    "question": "Một nhóm có 100 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "41",
+      "40",
+      "60",
+      "50"
+    ],
+    "correctAnswer": "40",
+    "explanation": "100 × 40% = 40."
+  },
+  {
+    "id": "math-percent-group-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "hard",
+    "question": "Một nhóm có 200 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "90",
+      "40",
+      "80",
+      "120"
+    ],
+    "correctAnswer": "80",
+    "explanation": "200 × 40% = 80."
+  },
+  {
+    "id": "math-percent-group-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "medium",
+    "question": "Một nhóm có 300 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "180",
+      "130",
+      "40",
+      "120"
+    ],
+    "correctAnswer": "120",
+    "explanation": "300 × 40% = 120."
+  },
+  {
+    "id": "math-percent-group-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "easy",
+    "question": "Một nhóm có 400 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "160",
+      "240",
+      "170",
+      "40"
+    ],
+    "correctAnswer": "160",
+    "explanation": "400 × 40% = 160."
+  },
+  {
+    "id": "math-percent-group-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "medium",
+    "question": "Một nhóm có 500 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "40",
+      "200",
+      "300",
+      "210"
+    ],
+    "correctAnswer": "200",
+    "explanation": "500 × 40% = 200."
+  },
+  {
+    "id": "math-percent-group-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "easy",
+    "question": "Một nhóm có 600 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "250",
+      "40",
+      "240",
+      "360"
+    ],
+    "correctAnswer": "240",
+    "explanation": "600 × 40% = 240."
+  },
+  {
+    "id": "math-percent-group-700",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "hard",
+    "question": "Một nhóm có 700 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "420",
+      "290",
+      "40",
+      "280"
+    ],
+    "correctAnswer": "280",
+    "explanation": "700 × 40% = 280."
+  },
+  {
+    "id": "math-percent-group-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "easy",
+    "question": "Một nhóm có 800 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "320",
+      "480",
+      "330",
+      "40"
+    ],
+    "correctAnswer": "320",
+    "explanation": "800 × 40% = 320."
+  },
+  {
+    "id": "math-percent-group-900",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "medium",
+    "question": "Một nhóm có 900 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "40",
+      "360",
+      "540",
+      "370"
+    ],
+    "correctAnswer": "360",
+    "explanation": "900 × 40% = 360."
+  },
+  {
+    "id": "math-percent-group-1000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-group-composition",
+    "difficulty": "easy",
+    "question": "Một nhóm có 1000 người, trong đó 40% là nữ. Có bao nhiêu nữ?",
+    "answers": [
+      "600",
+      "410",
+      "40",
+      "400"
+    ],
+    "correctAnswer": "400",
+    "explanation": "1000 × 40% = 400."
+  },
+  {
+    "id": "math-percent-remaining-10",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-remaining",
+    "difficulty": "medium",
+    "question": "Một bình nước đã dùng 10% lượng nước. Còn lại bao nhiêu phần trăm?",
+    "answers": [
+      "90%",
+      "10%",
+      "80%",
+      "95%"
+    ],
+    "correctAnswer": "90%",
+    "explanation": "100% − 10% = 90%."
+  },
+  {
+    "id": "math-percent-remaining-20",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-remaining",
+    "difficulty": "hard",
+    "question": "Một bình nước đã dùng 20% lượng nước. Còn lại bao nhiêu phần trăm?",
+    "answers": [
+      "85%",
+      "80%",
+      "20%",
+      "70%"
+    ],
+    "correctAnswer": "80%",
+    "explanation": "100% − 20% = 80%."
+  },
+  {
+    "id": "math-percent-remaining-30",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-remaining",
+    "difficulty": "medium",
+    "question": "Một bình nước đã dùng 30% lượng nước. Còn lại bao nhiêu phần trăm?",
+    "answers": [
+      "60%",
+      "75%",
+      "70%",
+      "30%"
+    ],
+    "correctAnswer": "70%",
+    "explanation": "100% − 30% = 70%."
+  },
+  {
+    "id": "math-percent-remaining-40",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-remaining",
+    "difficulty": "easy",
+    "question": "Một bình nước đã dùng 40% lượng nước. Còn lại bao nhiêu phần trăm?",
+    "answers": [
+      "40%",
+      "50%",
+      "65%",
+      "60%"
+    ],
+    "correctAnswer": "60%",
+    "explanation": "100% − 40% = 60%."
+  },
+  {
+    "id": "math-percent-remaining-50",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-remaining",
+    "difficulty": "medium",
+    "question": "Một bình nước đã dùng 50% lượng nước. Còn lại bao nhiêu phần trăm?",
+    "answers": [
+      "50%",
+      "40%",
+      "55%",
+      "51 %"
+    ],
+    "correctAnswer": "50%",
+    "explanation": "100% − 50% = 50%."
+  },
+  {
+    "id": "math-percent-remaining-60",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-remaining",
+    "difficulty": "easy",
+    "question": "Một bình nước đã dùng 60% lượng nước. Còn lại bao nhiêu phần trăm?",
+    "answers": [
+      "45%",
+      "40%",
+      "60%",
+      "30%"
+    ],
+    "correctAnswer": "40%",
+    "explanation": "100% − 60% = 40%."
+  },
+  {
+    "id": "math-percent-remaining-70",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-remaining",
+    "difficulty": "hard",
+    "question": "Một bình nước đã dùng 70% lượng nước. Còn lại bao nhiêu phần trăm?",
+    "answers": [
+      "20%",
+      "35%",
+      "30%",
+      "70%"
+    ],
+    "correctAnswer": "30%",
+    "explanation": "100% − 70% = 30%."
+  },
+  {
+    "id": "math-percent-remaining-80",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-remaining",
+    "difficulty": "easy",
+    "question": "Một bình nước đã dùng 80% lượng nước. Còn lại bao nhiêu phần trăm?",
+    "answers": [
+      "80%",
+      "10%",
+      "25%",
+      "20%"
+    ],
+    "correctAnswer": "20%",
+    "explanation": "100% − 80% = 20%."
+  },
+  {
+    "id": "math-percent-up-down-100",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 100 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "96",
+      "100",
+      "80",
+      "120"
+    ],
+    "correctAnswer": "96",
+    "explanation": "100 × 1,2 × 0,8 = 96. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-200",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 200 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "200",
+      "160",
+      "240",
+      "192"
+    ],
+    "correctAnswer": "192",
+    "explanation": "200 × 1,2 × 0,8 = 192. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-300",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 300 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "240",
+      "360",
+      "288",
+      "300"
+    ],
+    "correctAnswer": "288",
+    "explanation": "300 × 1,2 × 0,8 = 288. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-400",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 400 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "480",
+      "384",
+      "400",
+      "320"
+    ],
+    "correctAnswer": "384",
+    "explanation": "400 × 1,2 × 0,8 = 384. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-500",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 500 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "480",
+      "500",
+      "400",
+      "600"
+    ],
+    "correctAnswer": "480",
+    "explanation": "500 × 1,2 × 0,8 = 480. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-600",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 600 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "600",
+      "480",
+      "720",
+      "576"
+    ],
+    "correctAnswer": "576",
+    "explanation": "600 × 1,2 × 0,8 = 576. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-700",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 700 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "560",
+      "840",
+      "672",
+      "700"
+    ],
+    "correctAnswer": "672",
+    "explanation": "700 × 1,2 × 0,8 = 672. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-800",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 800 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "960",
+      "768",
+      "800",
+      "640"
+    ],
+    "correctAnswer": "768",
+    "explanation": "800 × 1,2 × 0,8 = 768. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-900",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 900 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "864",
+      "900",
+      "720",
+      "1080"
+    ],
+    "correctAnswer": "864",
+    "explanation": "900 × 1,2 × 0,8 = 864. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  },
+  {
+    "id": "math-percent-up-down-1000",
+    "category": "math",
+    "topic": "percent",
+    "questionType": "percent-successive-change",
+    "difficulty": "hard",
+    "question": "Một giá trị 1000 tăng 20%, sau đó giảm 20% so với giá trị vừa tăng. Kết quả cuối cùng là bao nhiêu?",
+    "answers": [
+      "960",
+      "1000",
+      "800",
+      "1200"
+    ],
+    "correctAnswer": "960",
+    "explanation": "1000 × 1,2 × 0,8 = 960. Tăng 20% rồi giảm 20% không trở về giá trị ban đầu."
+  }
+]

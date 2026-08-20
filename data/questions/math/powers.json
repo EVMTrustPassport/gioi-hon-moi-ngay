@@ -1,0 +1,5842 @@
+[
+  {
+    "id": "math-theory-powers-zero-exponent",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent-rule",
+    "difficulty": "medium",
+    "question": "Với a khác 0, a⁰ bằng bao nhiêu?",
+    "answers": [
+      "-1",
+      "1",
+      "0",
+      "a"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Theo quy tắc lũy thừa, a⁰ = 1 với a ≠ 0."
+  },
+  {
+    "id": "math-theory-powers-one-exponent",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent-rule",
+    "difficulty": "easy",
+    "question": "Với mọi số a, a¹ bằng gì?",
+    "answers": [
+      "a²",
+      "a",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-theory-powers-product-same-base",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-rule",
+    "difficulty": "medium",
+    "question": "Khi nhân hai lũy thừa cùng cơ số, ta làm gì với số mũ?",
+    "answers": [
+      "Giữ nguyên số mũ đầu",
+      "Cộng các số mũ",
+      "Nhân các số mũ",
+      "Trừ các số mũ"
+    ],
+    "correctAnswer": "Cộng các số mũ",
+    "explanation": "aᵐ × aⁿ = aᵐ⁺ⁿ."
+  },
+  {
+    "id": "math-theory-powers-quotient-same-base",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-quotient-rule",
+    "difficulty": "medium",
+    "question": "Với a khác 0, khi chia hai lũy thừa cùng cơ số aᵐ/aⁿ, số mũ kết quả là gì?",
+    "answers": [
+      "m/n",
+      "m - n",
+      "m + n",
+      "mn"
+    ],
+    "correctAnswer": "m - n",
+    "explanation": "aᵐ/aⁿ = aᵐ⁻ⁿ với a ≠ 0."
+  },
+  {
+    "id": "math-theory-powers-square-root",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "square-root-definition",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của một số không âm a là gì?",
+    "answers": [
+      "Nghịch đảo của a",
+      "Số không âm có bình phương bằng a",
+      "Mọi số âm",
+      "Số có lập phương bằng a"
+    ],
+    "correctAnswer": "Số không âm có bình phương bằng a",
+    "explanation": "√a là số không âm x sao cho x² = a."
+  },
+  {
+    "id": "math-power-square-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "2² bằng bao nhiêu?",
+    "answers": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "2² = 2 × 2 = 4."
+  },
+  {
+    "id": "math-power-cube-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "2³ bằng bao nhiêu?",
+    "answers": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "2³ = 2 × 2 × 2 = 8."
+  },
+  {
+    "id": "math-power-square-root-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 4 bằng bao nhiêu?",
+    "answers": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Vì 2² = 4, nên √4 = 2."
+  },
+  {
+    "id": "math-power-multiply-same-base-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "2² × 2³ bằng 2 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "6",
+      "1",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "2⁵ ÷ 2² bằng 2 mũ bao nhiêu?",
+    "answers": [
+      "7",
+      "10",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(2²)³ bằng 2 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "2⁰ bằng bao nhiêu?",
+    "answers": [
+      "4",
+      "1",
+      "0",
+      "2"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "2¹ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 4?",
+    "answers": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "2 × 2 = 4."
+  },
+  {
+    "id": "math-power-find-exponent-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "2 mũ bao nhiêu bằng 8?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "2³ = 8."
+  },
+  {
+    "id": "math-power-compare-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 2 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "2¹",
+      "Hai biểu thức bằng nhau",
+      "2³",
+      "2²"
+    ],
+    "correctAnswer": "2³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "2 × 2 × 2 × 2 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "2³",
+      "2²",
+      "8⁴",
+      "2⁴"
+    ],
+    "correctAnswer": "2⁴",
+    "explanation": "2 được nhân với chính nó 4 lần nên bằng 2⁴."
+  },
+  {
+    "id": "math-power-root-square-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(2²) bằng bao nhiêu khi 2 là số dương?",
+    "answers": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Với 2 > 0, √(2²) = 2."
+  },
+  {
+    "id": "math-power-square-next-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 4 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "6",
+      "8",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "9",
+    "explanation": "4 = 2², nên số chính phương tiếp theo là 3² = 9."
+  },
+  {
+    "id": "math-power-ten-2",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 3 bằng bao nhiêu?",
+    "answers": [
+      "100",
+      "10000",
+      "1000",
+      "30"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "10^3 là số 1 theo sau bởi 3 chữ số 0."
+  },
+  {
+    "id": "math-power-square-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "3² bằng bao nhiêu?",
+    "answers": [
+      "6",
+      "12",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "explanation": "3² = 3 × 3 = 9."
+  },
+  {
+    "id": "math-power-cube-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "3³ bằng bao nhiêu?",
+    "answers": [
+      "28",
+      "27",
+      "9",
+      "30"
+    ],
+    "correctAnswer": "27",
+    "explanation": "3³ = 3 × 3 × 3 = 27."
+  },
+  {
+    "id": "math-power-square-root-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 9 bằng bao nhiêu?",
+    "answers": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Vì 3² = 9, nên √9 = 3."
+  },
+  {
+    "id": "math-power-multiply-same-base-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "3² × 3³ bằng 3 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "5",
+      "6",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "3⁵ ÷ 3² bằng 3 mũ bao nhiêu?",
+    "answers": [
+      "10",
+      "2",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(3²)³ bằng 3 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "6",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "3⁰ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "0",
+      "3",
+      "9"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "3¹ bằng bao nhiêu?",
+    "answers": [
+      "4",
+      "9",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 9?",
+    "answers": [
+      "4",
+      "2",
+      "6",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "3 × 3 = 9."
+  },
+  {
+    "id": "math-power-find-exponent-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "3 mũ bao nhiêu bằng 27?",
+    "answers": [
+      "5",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "3³ = 27."
+  },
+  {
+    "id": "math-power-compare-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 3 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "3²",
+      "3¹",
+      "Hai biểu thức bằng nhau",
+      "3³"
+    ],
+    "correctAnswer": "3³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "3 × 3 × 3 × 3 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "3²",
+      "12⁴",
+      "3⁴",
+      "3³"
+    ],
+    "correctAnswer": "3⁴",
+    "explanation": "3 được nhân với chính nó 4 lần nên bằng 3⁴."
+  },
+  {
+    "id": "math-power-root-square-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(3²) bằng bao nhiêu khi 3 là số dương?",
+    "answers": [
+      "6",
+      "1",
+      "3",
+      "9"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Với 3 > 0, √(3²) = 3."
+  },
+  {
+    "id": "math-power-square-next-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 9 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "10",
+      "12",
+      "27",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "explanation": "9 = 3², nên số chính phương tiếp theo là 4² = 16."
+  },
+  {
+    "id": "math-power-ten-3",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 4 bằng bao nhiêu?",
+    "answers": [
+      "40",
+      "1000",
+      "100000",
+      "10000"
+    ],
+    "correctAnswer": "10000",
+    "explanation": "10^4 là số 1 theo sau bởi 4 chữ số 0."
+  },
+  {
+    "id": "math-power-square-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "4² bằng bao nhiêu?",
+    "answers": [
+      "16",
+      "8",
+      "20",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "4² = 4 × 4 = 16."
+  },
+  {
+    "id": "math-power-cube-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "4³ bằng bao nhiêu?",
+    "answers": [
+      "16",
+      "68",
+      "64",
+      "12"
+    ],
+    "correctAnswer": "64",
+    "explanation": "4³ = 4 × 4 × 4 = 64."
+  },
+  {
+    "id": "math-power-square-root-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 16 bằng bao nhiêu?",
+    "answers": [
+      "5",
+      "3",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Vì 4² = 16, nên √16 = 4."
+  },
+  {
+    "id": "math-power-multiply-same-base-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "4² × 4³ bằng 4 mũ bao nhiêu?",
+    "answers": [
+      "1",
+      "9",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "4⁵ ÷ 4² bằng 4 mũ bao nhiêu?",
+    "answers": [
+      "2",
+      "3",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(4²)³ bằng 4 mũ bao nhiêu?",
+    "answers": [
+      "8",
+      "9",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "4⁰ bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "4",
+      "16",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "4¹ bằng bao nhiêu?",
+    "answers": [
+      "16",
+      "4",
+      "1",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 16?",
+    "answers": [
+      "4",
+      "5",
+      "3",
+      "8"
+    ],
+    "correctAnswer": "4",
+    "explanation": "4 × 4 = 16."
+  },
+  {
+    "id": "math-power-find-exponent-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "4 mũ bao nhiêu bằng 64?",
+    "answers": [
+      "4",
+      "5",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "4³ = 64."
+  },
+  {
+    "id": "math-power-compare-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 4 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "4³",
+      "4²",
+      "4¹",
+      "Hai biểu thức bằng nhau"
+    ],
+    "correctAnswer": "4³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "4 × 4 × 4 × 4 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "16⁴",
+      "4⁴",
+      "4³",
+      "4²"
+    ],
+    "correctAnswer": "4⁴",
+    "explanation": "4 được nhân với chính nó 4 lần nên bằng 4⁴."
+  },
+  {
+    "id": "math-power-root-square-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(4²) bằng bao nhiêu khi 4 là số dương?",
+    "answers": [
+      "1",
+      "4",
+      "16",
+      "8"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Với 4 > 0, √(4²) = 4."
+  },
+  {
+    "id": "math-power-square-next-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 16 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "25",
+      "17",
+      "20",
+      "64"
+    ],
+    "correctAnswer": "25",
+    "explanation": "16 = 4², nên số chính phương tiếp theo là 5² = 25."
+  },
+  {
+    "id": "math-power-ten-4",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 5 bằng bao nhiêu?",
+    "answers": [
+      "100000",
+      "50",
+      "10000",
+      "1000000"
+    ],
+    "correctAnswer": "100000",
+    "explanation": "10^5 là số 1 theo sau bởi 5 chữ số 0."
+  },
+  {
+    "id": "math-power-square-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "5² bằng bao nhiêu?",
+    "answers": [
+      "24",
+      "25",
+      "10",
+      "30"
+    ],
+    "correctAnswer": "25",
+    "explanation": "5² = 5 × 5 = 25."
+  },
+  {
+    "id": "math-power-cube-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "5³ bằng bao nhiêu?",
+    "answers": [
+      "15",
+      "25",
+      "130",
+      "125"
+    ],
+    "correctAnswer": "125",
+    "explanation": "5³ = 5 × 5 × 5 = 125."
+  },
+  {
+    "id": "math-power-square-root-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 25 bằng bao nhiêu?",
+    "answers": [
+      "4",
+      "10",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Vì 5² = 25, nên √25 = 5."
+  },
+  {
+    "id": "math-power-multiply-same-base-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "5² × 5³ bằng 5 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "1",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "5⁵ ÷ 5² bằng 5 mũ bao nhiêu?",
+    "answers": [
+      "3",
+      "7",
+      "10",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(5²)³ bằng 5 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "8",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "5⁰ bằng bao nhiêu?",
+    "answers": [
+      "5",
+      "25",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "5¹ bằng bao nhiêu?",
+    "answers": [
+      "5",
+      "1",
+      "6",
+      "25"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 25?",
+    "answers": [
+      "10",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "5 × 5 = 25."
+  },
+  {
+    "id": "math-power-find-exponent-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "5 mũ bao nhiêu bằng 125?",
+    "answers": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "5³ = 125."
+  },
+  {
+    "id": "math-power-compare-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 5 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "Hai biểu thức bằng nhau",
+      "5³",
+      "5²",
+      "5¹"
+    ],
+    "correctAnswer": "5³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "5 × 5 × 5 × 5 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "5⁴",
+      "5³",
+      "5²",
+      "20⁴"
+    ],
+    "correctAnswer": "5⁴",
+    "explanation": "5 được nhân với chính nó 4 lần nên bằng 5⁴."
+  },
+  {
+    "id": "math-power-root-square-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(5²) bằng bao nhiêu khi 5 là số dương?",
+    "answers": [
+      "5",
+      "25",
+      "10",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Với 5 > 0, √(5²) = 5."
+  },
+  {
+    "id": "math-power-square-next-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 25 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "125",
+      "36",
+      "26",
+      "30"
+    ],
+    "correctAnswer": "36",
+    "explanation": "25 = 5², nên số chính phương tiếp theo là 6² = 36."
+  },
+  {
+    "id": "math-power-ten-5",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 1 bằng bao nhiêu?",
+    "answers": [
+      "11",
+      "10",
+      "1",
+      "100"
+    ],
+    "correctAnswer": "10",
+    "explanation": "10^1 là số 1 theo sau bởi 1 chữ số 0."
+  },
+  {
+    "id": "math-power-square-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "6² bằng bao nhiêu?",
+    "answers": [
+      "42",
+      "35",
+      "36",
+      "12"
+    ],
+    "correctAnswer": "36",
+    "explanation": "6² = 6 × 6 = 36."
+  },
+  {
+    "id": "math-power-cube-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "6³ bằng bao nhiêu?",
+    "answers": [
+      "216",
+      "18",
+      "36",
+      "222"
+    ],
+    "correctAnswer": "216",
+    "explanation": "6³ = 6 × 6 × 6 = 216."
+  },
+  {
+    "id": "math-power-square-root-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 36 bằng bao nhiêu?",
+    "answers": [
+      "12",
+      "6",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Vì 6² = 36, nên √36 = 6."
+  },
+  {
+    "id": "math-power-multiply-same-base-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "6² × 6³ bằng 6 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "6",
+      "1",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "6⁵ ÷ 6² bằng 6 mũ bao nhiêu?",
+    "answers": [
+      "7",
+      "10",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(6²)³ bằng 6 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "6⁰ bằng bao nhiêu?",
+    "answers": [
+      "36",
+      "1",
+      "0",
+      "6"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "6¹ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "7",
+      "36",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 36?",
+    "answers": [
+      "5",
+      "12",
+      "6",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 × 6 = 36."
+  },
+  {
+    "id": "math-power-find-exponent-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "6 mũ bao nhiêu bằng 216?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "6³ = 216."
+  },
+  {
+    "id": "math-power-compare-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 6 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "6¹",
+      "Hai biểu thức bằng nhau",
+      "6³",
+      "6²"
+    ],
+    "correctAnswer": "6³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "6 × 6 × 6 × 6 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "6³",
+      "6²",
+      "24⁴",
+      "6⁴"
+    ],
+    "correctAnswer": "6⁴",
+    "explanation": "6 được nhân với chính nó 4 lần nên bằng 6⁴."
+  },
+  {
+    "id": "math-power-root-square-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(6²) bằng bao nhiêu khi 6 là số dương?",
+    "answers": [
+      "36",
+      "12",
+      "1",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Với 6 > 0, √(6²) = 6."
+  },
+  {
+    "id": "math-power-square-next-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 36 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "42",
+      "216",
+      "49",
+      "37"
+    ],
+    "correctAnswer": "49",
+    "explanation": "36 = 6², nên số chính phương tiếp theo là 7² = 49."
+  },
+  {
+    "id": "math-power-ten-6",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 2 bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "1000",
+      "100",
+      "20"
+    ],
+    "correctAnswer": "100",
+    "explanation": "10^2 là số 1 theo sau bởi 2 chữ số 0."
+  },
+  {
+    "id": "math-power-square-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "7² bằng bao nhiêu?",
+    "answers": [
+      "14",
+      "56",
+      "48",
+      "49"
+    ],
+    "correctAnswer": "49",
+    "explanation": "7² = 7 × 7 = 49."
+  },
+  {
+    "id": "math-power-cube-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "7³ bằng bao nhiêu?",
+    "answers": [
+      "350",
+      "343",
+      "21",
+      "49"
+    ],
+    "correctAnswer": "343",
+    "explanation": "7³ = 7 × 7 × 7 = 343."
+  },
+  {
+    "id": "math-power-square-root-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 49 bằng bao nhiêu?",
+    "answers": [
+      "7",
+      "8",
+      "6",
+      "14"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Vì 7² = 49, nên √49 = 7."
+  },
+  {
+    "id": "math-power-multiply-same-base-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "7² × 7³ bằng 7 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "5",
+      "6",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "7⁵ ÷ 7² bằng 7 mũ bao nhiêu?",
+    "answers": [
+      "10",
+      "2",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(7²)³ bằng 7 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "6",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "7⁰ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "0",
+      "7",
+      "49"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "7¹ bằng bao nhiêu?",
+    "answers": [
+      "8",
+      "49",
+      "7",
+      "1"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 49?",
+    "answers": [
+      "8",
+      "6",
+      "14",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "7 × 7 = 49."
+  },
+  {
+    "id": "math-power-find-exponent-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "7 mũ bao nhiêu bằng 343?",
+    "answers": [
+      "7",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "7³ = 343."
+  },
+  {
+    "id": "math-power-compare-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 7 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "7²",
+      "7¹",
+      "Hai biểu thức bằng nhau",
+      "7³"
+    ],
+    "correctAnswer": "7³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "7 × 7 × 7 × 7 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "7²",
+      "28⁴",
+      "7⁴",
+      "7³"
+    ],
+    "correctAnswer": "7⁴",
+    "explanation": "7 được nhân với chính nó 4 lần nên bằng 7⁴."
+  },
+  {
+    "id": "math-power-root-square-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(7²) bằng bao nhiêu khi 7 là số dương?",
+    "answers": [
+      "14",
+      "1",
+      "7",
+      "49"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Với 7 > 0, √(7²) = 7."
+  },
+  {
+    "id": "math-power-square-next-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 49 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "50",
+      "56",
+      "343",
+      "64"
+    ],
+    "correctAnswer": "64",
+    "explanation": "49 = 7², nên số chính phương tiếp theo là 8² = 64."
+  },
+  {
+    "id": "math-power-ten-7",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 3 bằng bao nhiêu?",
+    "answers": [
+      "30",
+      "100",
+      "10000",
+      "1000"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "10^3 là số 1 theo sau bởi 3 chữ số 0."
+  },
+  {
+    "id": "math-power-square-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "8² bằng bao nhiêu?",
+    "answers": [
+      "64",
+      "16",
+      "72",
+      "63"
+    ],
+    "correctAnswer": "64",
+    "explanation": "8² = 8 × 8 = 64."
+  },
+  {
+    "id": "math-power-cube-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "8³ bằng bao nhiêu?",
+    "answers": [
+      "64",
+      "520",
+      "512",
+      "24"
+    ],
+    "correctAnswer": "512",
+    "explanation": "8³ = 8 × 8 × 8 = 512."
+  },
+  {
+    "id": "math-power-square-root-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 64 bằng bao nhiêu?",
+    "answers": [
+      "9",
+      "7",
+      "16",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Vì 8² = 64, nên √64 = 8."
+  },
+  {
+    "id": "math-power-multiply-same-base-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "8² × 8³ bằng 8 mũ bao nhiêu?",
+    "answers": [
+      "1",
+      "9",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "8⁵ ÷ 8² bằng 8 mũ bao nhiêu?",
+    "answers": [
+      "2",
+      "3",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(8²)³ bằng 8 mũ bao nhiêu?",
+    "answers": [
+      "8",
+      "9",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "8⁰ bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "8",
+      "64",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "8¹ bằng bao nhiêu?",
+    "answers": [
+      "64",
+      "8",
+      "1",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 64?",
+    "answers": [
+      "8",
+      "9",
+      "7",
+      "16"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 × 8 = 64."
+  },
+  {
+    "id": "math-power-find-exponent-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "8 mũ bao nhiêu bằng 512?",
+    "answers": [
+      "4",
+      "8",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "8³ = 512."
+  },
+  {
+    "id": "math-power-compare-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 8 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "8³",
+      "8²",
+      "8¹",
+      "Hai biểu thức bằng nhau"
+    ],
+    "correctAnswer": "8³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "8 × 8 × 8 × 8 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "32⁴",
+      "8⁴",
+      "8³",
+      "8²"
+    ],
+    "correctAnswer": "8⁴",
+    "explanation": "8 được nhân với chính nó 4 lần nên bằng 8⁴."
+  },
+  {
+    "id": "math-power-root-square-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(8²) bằng bao nhiêu khi 8 là số dương?",
+    "answers": [
+      "1",
+      "8",
+      "64",
+      "16"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Với 8 > 0, √(8²) = 8."
+  },
+  {
+    "id": "math-power-square-next-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 64 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "81",
+      "65",
+      "72",
+      "512"
+    ],
+    "correctAnswer": "81",
+    "explanation": "64 = 8², nên số chính phương tiếp theo là 9² = 81."
+  },
+  {
+    "id": "math-power-ten-8",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 4 bằng bao nhiêu?",
+    "answers": [
+      "10000",
+      "40",
+      "1000",
+      "100000"
+    ],
+    "correctAnswer": "10000",
+    "explanation": "10^4 là số 1 theo sau bởi 4 chữ số 0."
+  },
+  {
+    "id": "math-power-square-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "9² bằng bao nhiêu?",
+    "answers": [
+      "80",
+      "81",
+      "18",
+      "90"
+    ],
+    "correctAnswer": "81",
+    "explanation": "9² = 9 × 9 = 81."
+  },
+  {
+    "id": "math-power-cube-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "9³ bằng bao nhiêu?",
+    "answers": [
+      "27",
+      "81",
+      "738",
+      "729"
+    ],
+    "correctAnswer": "729",
+    "explanation": "9³ = 9 × 9 × 9 = 729."
+  },
+  {
+    "id": "math-power-square-root-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 81 bằng bao nhiêu?",
+    "answers": [
+      "8",
+      "18",
+      "9",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Vì 9² = 81, nên √81 = 9."
+  },
+  {
+    "id": "math-power-multiply-same-base-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "9² × 9³ bằng 9 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "1",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "9⁵ ÷ 9² bằng 9 mũ bao nhiêu?",
+    "answers": [
+      "3",
+      "7",
+      "10",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(9²)³ bằng 9 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "8",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "9⁰ bằng bao nhiêu?",
+    "answers": [
+      "9",
+      "81",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "9¹ bằng bao nhiêu?",
+    "answers": [
+      "9",
+      "1",
+      "10",
+      "81"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 81?",
+    "answers": [
+      "18",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "9 × 9 = 81."
+  },
+  {
+    "id": "math-power-find-exponent-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "9 mũ bao nhiêu bằng 729?",
+    "answers": [
+      "2",
+      "4",
+      "9",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "9³ = 729."
+  },
+  {
+    "id": "math-power-compare-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 9 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "Hai biểu thức bằng nhau",
+      "9³",
+      "9²",
+      "9¹"
+    ],
+    "correctAnswer": "9³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "9 × 9 × 9 × 9 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "9⁴",
+      "9³",
+      "9²",
+      "36⁴"
+    ],
+    "correctAnswer": "9⁴",
+    "explanation": "9 được nhân với chính nó 4 lần nên bằng 9⁴."
+  },
+  {
+    "id": "math-power-root-square-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(9²) bằng bao nhiêu khi 9 là số dương?",
+    "answers": [
+      "9",
+      "81",
+      "18",
+      "1"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Với 9 > 0, √(9²) = 9."
+  },
+  {
+    "id": "math-power-square-next-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 81 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "729",
+      "100",
+      "82",
+      "90"
+    ],
+    "correctAnswer": "100",
+    "explanation": "81 = 9², nên số chính phương tiếp theo là 10² = 100."
+  },
+  {
+    "id": "math-power-ten-9",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 5 bằng bao nhiêu?",
+    "answers": [
+      "1000000",
+      "100000",
+      "50",
+      "10000"
+    ],
+    "correctAnswer": "100000",
+    "explanation": "10^5 là số 1 theo sau bởi 5 chữ số 0."
+  },
+  {
+    "id": "math-power-square-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "10² bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "110",
+      "99",
+      "100"
+    ],
+    "correctAnswer": "100",
+    "explanation": "10² = 10 × 10 = 100."
+  },
+  {
+    "id": "math-power-cube-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "10³ bằng bao nhiêu?",
+    "answers": [
+      "1010",
+      "1000",
+      "30",
+      "100"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "10³ = 10 × 10 × 10 = 1000."
+  },
+  {
+    "id": "math-power-square-root-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 100 bằng bao nhiêu?",
+    "answers": [
+      "9",
+      "20",
+      "10",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Vì 10² = 100, nên √100 = 10."
+  },
+  {
+    "id": "math-power-multiply-same-base-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "10² × 10³ bằng 10 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "5",
+      "6",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "10⁵ ÷ 10² bằng 10 mũ bao nhiêu?",
+    "answers": [
+      "3",
+      "7",
+      "10",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(10²)³ bằng 10 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "6",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "10⁰ bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "100",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "10¹ bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "1",
+      "11",
+      "100"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 100?",
+    "answers": [
+      "11",
+      "9",
+      "20",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "10 × 10 = 100."
+  },
+  {
+    "id": "math-power-find-exponent-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "10 mũ bao nhiêu bằng 1000?",
+    "answers": [
+      "10",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "10³ = 1000."
+  },
+  {
+    "id": "math-power-compare-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 10 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "10²",
+      "10¹",
+      "Hai biểu thức bằng nhau",
+      "10³"
+    ],
+    "correctAnswer": "10³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "10 × 10 × 10 × 10 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "10⁴",
+      "10³",
+      "10²",
+      "40⁴"
+    ],
+    "correctAnswer": "10⁴",
+    "explanation": "10 được nhân với chính nó 4 lần nên bằng 10⁴."
+  },
+  {
+    "id": "math-power-root-square-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(10²) bằng bao nhiêu khi 10 là số dương?",
+    "answers": [
+      "10",
+      "100",
+      "20",
+      "1"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Với 10 > 0, √(10²) = 10."
+  },
+  {
+    "id": "math-power-square-next-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 100 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "101",
+      "110",
+      "1000",
+      "121"
+    ],
+    "correctAnswer": "121",
+    "explanation": "100 = 10², nên số chính phương tiếp theo là 11² = 121."
+  },
+  {
+    "id": "math-power-ten-10",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 1 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "100",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "10^1 là số 1 theo sau bởi 1 chữ số 0."
+  },
+  {
+    "id": "math-power-square-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "11² bằng bao nhiêu?",
+    "answers": [
+      "132",
+      "120",
+      "121",
+      "22"
+    ],
+    "correctAnswer": "121",
+    "explanation": "11² = 11 × 11 = 121."
+  },
+  {
+    "id": "math-power-cube-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "11³ bằng bao nhiêu?",
+    "answers": [
+      "1331",
+      "33",
+      "121",
+      "1342"
+    ],
+    "correctAnswer": "1331",
+    "explanation": "11³ = 11 × 11 × 11 = 1331."
+  },
+  {
+    "id": "math-power-square-root-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 121 bằng bao nhiêu?",
+    "answers": [
+      "12",
+      "10",
+      "22",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Vì 11² = 121, nên √121 = 11."
+  },
+  {
+    "id": "math-power-multiply-same-base-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "11² × 11³ bằng 11 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "6",
+      "1",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "11⁵ ÷ 11² bằng 11 mũ bao nhiêu?",
+    "answers": [
+      "2",
+      "3",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(11²)³ bằng 11 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "11⁰ bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "11",
+      "121",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "11¹ bằng bao nhiêu?",
+    "answers": [
+      "121",
+      "11",
+      "1",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 121?",
+    "answers": [
+      "10",
+      "22",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "11 × 11 = 121."
+  },
+  {
+    "id": "math-power-find-exponent-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "11 mũ bao nhiêu bằng 1331?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "11"
+    ],
+    "correctAnswer": "3",
+    "explanation": "11³ = 1331."
+  },
+  {
+    "id": "math-power-compare-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 11 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "11¹",
+      "Hai biểu thức bằng nhau",
+      "11³",
+      "11²"
+    ],
+    "correctAnswer": "11³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "11 × 11 × 11 × 11 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "44⁴",
+      "11⁴",
+      "11³",
+      "11²"
+    ],
+    "correctAnswer": "11⁴",
+    "explanation": "11 được nhân với chính nó 4 lần nên bằng 11⁴."
+  },
+  {
+    "id": "math-power-root-square-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(11²) bằng bao nhiêu khi 11 là số dương?",
+    "answers": [
+      "1",
+      "11",
+      "121",
+      "22"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Với 11 > 0, √(11²) = 11."
+  },
+  {
+    "id": "math-power-square-next-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 121 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "132",
+      "1331",
+      "144",
+      "122"
+    ],
+    "correctAnswer": "144",
+    "explanation": "121 = 11², nên số chính phương tiếp theo là 12² = 144."
+  },
+  {
+    "id": "math-power-ten-11",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 2 bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "1000",
+      "100",
+      "20"
+    ],
+    "correctAnswer": "100",
+    "explanation": "10^2 là số 1 theo sau bởi 2 chữ số 0."
+  },
+  {
+    "id": "math-power-square-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "12² bằng bao nhiêu?",
+    "answers": [
+      "143",
+      "144",
+      "24",
+      "156"
+    ],
+    "correctAnswer": "144",
+    "explanation": "12² = 12 × 12 = 144."
+  },
+  {
+    "id": "math-power-cube-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "12³ bằng bao nhiêu?",
+    "answers": [
+      "36",
+      "144",
+      "1740",
+      "1728"
+    ],
+    "correctAnswer": "1728",
+    "explanation": "12³ = 12 × 12 × 12 = 1728."
+  },
+  {
+    "id": "math-power-square-root-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 144 bằng bao nhiêu?",
+    "answers": [
+      "12",
+      "13",
+      "11",
+      "24"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Vì 12² = 144, nên √144 = 12."
+  },
+  {
+    "id": "math-power-multiply-same-base-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "12² × 12³ bằng 12 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "1",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "12⁵ ÷ 12² bằng 12 mũ bao nhiêu?",
+    "answers": [
+      "10",
+      "2",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(12²)³ bằng 12 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "8",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "12⁰ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "0",
+      "12",
+      "144"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "12¹ bằng bao nhiêu?",
+    "answers": [
+      "13",
+      "144",
+      "12",
+      "1"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 144?",
+    "answers": [
+      "24",
+      "12",
+      "13",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "12 × 12 = 144."
+  },
+  {
+    "id": "math-power-find-exponent-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "12 mũ bao nhiêu bằng 1728?",
+    "answers": [
+      "2",
+      "4",
+      "12",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "12³ = 1728."
+  },
+  {
+    "id": "math-power-compare-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 12 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "Hai biểu thức bằng nhau",
+      "12³",
+      "12²",
+      "12¹"
+    ],
+    "correctAnswer": "12³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "12 × 12 × 12 × 12 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "12²",
+      "48⁴",
+      "12⁴",
+      "12³"
+    ],
+    "correctAnswer": "12⁴",
+    "explanation": "12 được nhân với chính nó 4 lần nên bằng 12⁴."
+  },
+  {
+    "id": "math-power-root-square-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(12²) bằng bao nhiêu khi 12 là số dương?",
+    "answers": [
+      "24",
+      "1",
+      "12",
+      "144"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Với 12 > 0, √(12²) = 12."
+  },
+  {
+    "id": "math-power-square-next-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 144 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "1728",
+      "169",
+      "145",
+      "156"
+    ],
+    "correctAnswer": "169",
+    "explanation": "144 = 12², nên số chính phương tiếp theo là 13² = 169."
+  },
+  {
+    "id": "math-power-ten-12",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 3 bằng bao nhiêu?",
+    "answers": [
+      "10000",
+      "1000",
+      "30",
+      "100"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "10^3 là số 1 theo sau bởi 3 chữ số 0."
+  },
+  {
+    "id": "math-power-square-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "13² bằng bao nhiêu?",
+    "answers": [
+      "169",
+      "26",
+      "182",
+      "168"
+    ],
+    "correctAnswer": "169",
+    "explanation": "13² = 13 × 13 = 169."
+  },
+  {
+    "id": "math-power-cube-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "13³ bằng bao nhiêu?",
+    "answers": [
+      "169",
+      "2210",
+      "2197",
+      "39"
+    ],
+    "correctAnswer": "2197",
+    "explanation": "13³ = 13 × 13 × 13 = 2197."
+  },
+  {
+    "id": "math-power-square-root-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 169 bằng bao nhiêu?",
+    "answers": [
+      "26",
+      "13",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Vì 13² = 169, nên √169 = 13."
+  },
+  {
+    "id": "math-power-multiply-same-base-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "13² × 13³ bằng 13 mũ bao nhiêu?",
+    "answers": [
+      "1",
+      "9",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "13⁵ ÷ 13² bằng 13 mũ bao nhiêu?",
+    "answers": [
+      "7",
+      "10",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(13²)³ bằng 13 mũ bao nhiêu?",
+    "answers": [
+      "8",
+      "9",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "13⁰ bằng bao nhiêu?",
+    "answers": [
+      "169",
+      "1",
+      "0",
+      "13"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "13¹ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "14",
+      "169",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 169?",
+    "answers": [
+      "13",
+      "14",
+      "12",
+      "26"
+    ],
+    "correctAnswer": "13",
+    "explanation": "13 × 13 = 169."
+  },
+  {
+    "id": "math-power-find-exponent-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "13 mũ bao nhiêu bằng 2197?",
+    "answers": [
+      "4",
+      "13",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "13³ = 2197."
+  },
+  {
+    "id": "math-power-compare-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 13 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "13³",
+      "13²",
+      "13¹",
+      "Hai biểu thức bằng nhau"
+    ],
+    "correctAnswer": "13³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "13 × 13 × 13 × 13 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "13³",
+      "13²",
+      "52⁴",
+      "13⁴"
+    ],
+    "correctAnswer": "13⁴",
+    "explanation": "13 được nhân với chính nó 4 lần nên bằng 13⁴."
+  },
+  {
+    "id": "math-power-root-square-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(13²) bằng bao nhiêu khi 13 là số dương?",
+    "answers": [
+      "169",
+      "26",
+      "1",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Với 13 > 0, √(13²) = 13."
+  },
+  {
+    "id": "math-power-square-next-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 169 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "196",
+      "170",
+      "182",
+      "2197"
+    ],
+    "correctAnswer": "196",
+    "explanation": "169 = 13², nên số chính phương tiếp theo là 14² = 196."
+  },
+  {
+    "id": "math-power-ten-13",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 4 bằng bao nhiêu?",
+    "answers": [
+      "10000",
+      "40",
+      "1000",
+      "100000"
+    ],
+    "correctAnswer": "10000",
+    "explanation": "10^4 là số 1 theo sau bởi 4 chữ số 0."
+  },
+  {
+    "id": "math-power-square-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "14² bằng bao nhiêu?",
+    "answers": [
+      "28",
+      "210",
+      "195",
+      "196"
+    ],
+    "correctAnswer": "196",
+    "explanation": "14² = 14 × 14 = 196."
+  },
+  {
+    "id": "math-power-cube-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "14³ bằng bao nhiêu?",
+    "answers": [
+      "2758",
+      "2744",
+      "42",
+      "196"
+    ],
+    "correctAnswer": "2744",
+    "explanation": "14³ = 14 × 14 × 14 = 2744."
+  },
+  {
+    "id": "math-power-square-root-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 196 bằng bao nhiêu?",
+    "answers": [
+      "13",
+      "28",
+      "14",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Vì 14² = 196, nên √196 = 14."
+  },
+  {
+    "id": "math-power-multiply-same-base-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "14² × 14³ bằng 14 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "5",
+      "6",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "14⁵ ÷ 14² bằng 14 mũ bao nhiêu?",
+    "answers": [
+      "3",
+      "7",
+      "10",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(14²)³ bằng 14 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "6",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "14⁰ bằng bao nhiêu?",
+    "answers": [
+      "14",
+      "196",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "14¹ bằng bao nhiêu?",
+    "answers": [
+      "14",
+      "1",
+      "15",
+      "196"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 196?",
+    "answers": [
+      "15",
+      "13",
+      "28",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "14 × 14 = 196."
+  },
+  {
+    "id": "math-power-find-exponent-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "14 mũ bao nhiêu bằng 2744?",
+    "answers": [
+      "14",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "14³ = 2744."
+  },
+  {
+    "id": "math-power-compare-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 14 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "14²",
+      "14¹",
+      "Hai biểu thức bằng nhau",
+      "14³"
+    ],
+    "correctAnswer": "14³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "14 × 14 × 14 × 14 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "14⁴",
+      "14³",
+      "14²",
+      "56⁴"
+    ],
+    "correctAnswer": "14⁴",
+    "explanation": "14 được nhân với chính nó 4 lần nên bằng 14⁴."
+  },
+  {
+    "id": "math-power-root-square-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(14²) bằng bao nhiêu khi 14 là số dương?",
+    "answers": [
+      "14",
+      "196",
+      "28",
+      "1"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Với 14 > 0, √(14²) = 14."
+  },
+  {
+    "id": "math-power-square-next-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 196 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "197",
+      "210",
+      "2744",
+      "225"
+    ],
+    "correctAnswer": "225",
+    "explanation": "196 = 14², nên số chính phương tiếp theo là 15² = 225."
+  },
+  {
+    "id": "math-power-ten-14",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 5 bằng bao nhiêu?",
+    "answers": [
+      "50",
+      "10000",
+      "1000000",
+      "100000"
+    ],
+    "correctAnswer": "100000",
+    "explanation": "10^5 là số 1 theo sau bởi 5 chữ số 0."
+  },
+  {
+    "id": "math-power-square-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "15² bằng bao nhiêu?",
+    "answers": [
+      "240",
+      "224",
+      "225",
+      "30"
+    ],
+    "correctAnswer": "225",
+    "explanation": "15² = 15 × 15 = 225."
+  },
+  {
+    "id": "math-power-cube-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "15³ bằng bao nhiêu?",
+    "answers": [
+      "3375",
+      "45",
+      "225",
+      "3390"
+    ],
+    "correctAnswer": "3375",
+    "explanation": "15³ = 15 × 15 × 15 = 3375."
+  },
+  {
+    "id": "math-power-square-root-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 225 bằng bao nhiêu?",
+    "answers": [
+      "16",
+      "14",
+      "30",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "Vì 15² = 225, nên √225 = 15."
+  },
+  {
+    "id": "math-power-multiply-same-base-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "15² × 15³ bằng 15 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "6",
+      "1",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "15⁵ ÷ 15² bằng 15 mũ bao nhiêu?",
+    "answers": [
+      "2",
+      "3",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(15²)³ bằng 15 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "15⁰ bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "15",
+      "225",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "15¹ bằng bao nhiêu?",
+    "answers": [
+      "225",
+      "15",
+      "1",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 225?",
+    "answers": [
+      "14",
+      "30",
+      "15",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "15 × 15 = 225."
+  },
+  {
+    "id": "math-power-find-exponent-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "15 mũ bao nhiêu bằng 3375?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "15"
+    ],
+    "correctAnswer": "3",
+    "explanation": "15³ = 3375."
+  },
+  {
+    "id": "math-power-compare-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 15 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "15¹",
+      "Hai biểu thức bằng nhau",
+      "15³",
+      "15²"
+    ],
+    "correctAnswer": "15³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "15 × 15 × 15 × 15 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "60⁴",
+      "15⁴",
+      "15³",
+      "15²"
+    ],
+    "correctAnswer": "15⁴",
+    "explanation": "15 được nhân với chính nó 4 lần nên bằng 15⁴."
+  },
+  {
+    "id": "math-power-root-square-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(15²) bằng bao nhiêu khi 15 là số dương?",
+    "answers": [
+      "1",
+      "15",
+      "225",
+      "30"
+    ],
+    "correctAnswer": "15",
+    "explanation": "Với 15 > 0, √(15²) = 15."
+  },
+  {
+    "id": "math-power-square-next-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 225 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "240",
+      "3375",
+      "256",
+      "226"
+    ],
+    "correctAnswer": "256",
+    "explanation": "225 = 15², nên số chính phương tiếp theo là 16² = 256."
+  },
+  {
+    "id": "math-power-ten-15",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 1 bằng bao nhiêu?",
+    "answers": [
+      "100",
+      "11",
+      "10",
+      "1"
+    ],
+    "correctAnswer": "10",
+    "explanation": "10^1 là số 1 theo sau bởi 1 chữ số 0."
+  },
+  {
+    "id": "math-power-square-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "16² bằng bao nhiêu?",
+    "answers": [
+      "255",
+      "256",
+      "32",
+      "272"
+    ],
+    "correctAnswer": "256",
+    "explanation": "16² = 16 × 16 = 256."
+  },
+  {
+    "id": "math-power-cube-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "16³ bằng bao nhiêu?",
+    "answers": [
+      "48",
+      "256",
+      "4112",
+      "4096"
+    ],
+    "correctAnswer": "4096",
+    "explanation": "16³ = 16 × 16 × 16 = 4096."
+  },
+  {
+    "id": "math-power-square-root-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 256 bằng bao nhiêu?",
+    "answers": [
+      "16",
+      "17",
+      "15",
+      "32"
+    ],
+    "correctAnswer": "16",
+    "explanation": "Vì 16² = 256, nên √256 = 16."
+  },
+  {
+    "id": "math-power-multiply-same-base-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "16² × 16³ bằng 16 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "1",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "16⁵ ÷ 16² bằng 16 mũ bao nhiêu?",
+    "answers": [
+      "10",
+      "2",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(16²)³ bằng 16 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "8",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "16⁰ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "0",
+      "16",
+      "256"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "16¹ bằng bao nhiêu?",
+    "answers": [
+      "17",
+      "256",
+      "16",
+      "1"
+    ],
+    "correctAnswer": "16",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 256?",
+    "answers": [
+      "32",
+      "16",
+      "17",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "16 × 16 = 256."
+  },
+  {
+    "id": "math-power-find-exponent-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "16 mũ bao nhiêu bằng 4096?",
+    "answers": [
+      "2",
+      "4",
+      "16",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "16³ = 4096."
+  },
+  {
+    "id": "math-power-compare-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 16 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "Hai biểu thức bằng nhau",
+      "16³",
+      "16²",
+      "16¹"
+    ],
+    "correctAnswer": "16³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "16 × 16 × 16 × 16 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "16²",
+      "64⁴",
+      "16⁴",
+      "16³"
+    ],
+    "correctAnswer": "16⁴",
+    "explanation": "16 được nhân với chính nó 4 lần nên bằng 16⁴."
+  },
+  {
+    "id": "math-power-root-square-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(16²) bằng bao nhiêu khi 16 là số dương?",
+    "answers": [
+      "32",
+      "1",
+      "16",
+      "256"
+    ],
+    "correctAnswer": "16",
+    "explanation": "Với 16 > 0, √(16²) = 16."
+  },
+  {
+    "id": "math-power-square-next-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 256 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "4096",
+      "289",
+      "257",
+      "272"
+    ],
+    "correctAnswer": "289",
+    "explanation": "256 = 16², nên số chính phương tiếp theo là 17² = 289."
+  },
+  {
+    "id": "math-power-ten-16",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 2 bằng bao nhiêu?",
+    "answers": [
+      "1000",
+      "100",
+      "20",
+      "10"
+    ],
+    "correctAnswer": "100",
+    "explanation": "10^2 là số 1 theo sau bởi 2 chữ số 0."
+  },
+  {
+    "id": "math-power-square-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "17² bằng bao nhiêu?",
+    "answers": [
+      "289",
+      "34",
+      "306",
+      "288"
+    ],
+    "correctAnswer": "289",
+    "explanation": "17² = 17 × 17 = 289."
+  },
+  {
+    "id": "math-power-cube-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "17³ bằng bao nhiêu?",
+    "answers": [
+      "289",
+      "4930",
+      "4913",
+      "51"
+    ],
+    "correctAnswer": "4913",
+    "explanation": "17³ = 17 × 17 × 17 = 4913."
+  },
+  {
+    "id": "math-power-square-root-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 289 bằng bao nhiêu?",
+    "answers": [
+      "34",
+      "17",
+      "18",
+      "16"
+    ],
+    "correctAnswer": "17",
+    "explanation": "Vì 17² = 289, nên √289 = 17."
+  },
+  {
+    "id": "math-power-multiply-same-base-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "17² × 17³ bằng 17 mũ bao nhiêu?",
+    "answers": [
+      "1",
+      "9",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "17⁵ ÷ 17² bằng 17 mũ bao nhiêu?",
+    "answers": [
+      "7",
+      "10",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(17²)³ bằng 17 mũ bao nhiêu?",
+    "answers": [
+      "8",
+      "9",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "17⁰ bằng bao nhiêu?",
+    "answers": [
+      "289",
+      "1",
+      "0",
+      "17"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "17¹ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "18",
+      "289",
+      "17"
+    ],
+    "correctAnswer": "17",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 289?",
+    "answers": [
+      "17",
+      "18",
+      "16",
+      "34"
+    ],
+    "correctAnswer": "17",
+    "explanation": "17 × 17 = 289."
+  },
+  {
+    "id": "math-power-find-exponent-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "17 mũ bao nhiêu bằng 4913?",
+    "answers": [
+      "4",
+      "17",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "17³ = 4913."
+  },
+  {
+    "id": "math-power-compare-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 17 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "17³",
+      "17²",
+      "17¹",
+      "Hai biểu thức bằng nhau"
+    ],
+    "correctAnswer": "17³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "17 × 17 × 17 × 17 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "17³",
+      "17²",
+      "68⁴",
+      "17⁴"
+    ],
+    "correctAnswer": "17⁴",
+    "explanation": "17 được nhân với chính nó 4 lần nên bằng 17⁴."
+  },
+  {
+    "id": "math-power-root-square-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(17²) bằng bao nhiêu khi 17 là số dương?",
+    "answers": [
+      "289",
+      "34",
+      "1",
+      "17"
+    ],
+    "correctAnswer": "17",
+    "explanation": "Với 17 > 0, √(17²) = 17."
+  },
+  {
+    "id": "math-power-square-next-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 289 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "324",
+      "290",
+      "306",
+      "4913"
+    ],
+    "correctAnswer": "324",
+    "explanation": "289 = 17², nên số chính phương tiếp theo là 18² = 324."
+  },
+  {
+    "id": "math-power-ten-17",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 3 bằng bao nhiêu?",
+    "answers": [
+      "1000",
+      "30",
+      "100",
+      "10000"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "10^3 là số 1 theo sau bởi 3 chữ số 0."
+  },
+  {
+    "id": "math-power-square-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "18² bằng bao nhiêu?",
+    "answers": [
+      "36",
+      "342",
+      "323",
+      "324"
+    ],
+    "correctAnswer": "324",
+    "explanation": "18² = 18 × 18 = 324."
+  },
+  {
+    "id": "math-power-cube-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "18³ bằng bao nhiêu?",
+    "answers": [
+      "5850",
+      "5832",
+      "54",
+      "324"
+    ],
+    "correctAnswer": "5832",
+    "explanation": "18³ = 18 × 18 × 18 = 5832."
+  },
+  {
+    "id": "math-power-square-root-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 324 bằng bao nhiêu?",
+    "answers": [
+      "17",
+      "36",
+      "18",
+      "19"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Vì 18² = 324, nên √324 = 18."
+  },
+  {
+    "id": "math-power-multiply-same-base-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "18² × 18³ bằng 18 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "5",
+      "6",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "18⁵ ÷ 18² bằng 18 mũ bao nhiêu?",
+    "answers": [
+      "3",
+      "7",
+      "10",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(18²)³ bằng 18 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "6",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "18⁰ bằng bao nhiêu?",
+    "answers": [
+      "18",
+      "324",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "18¹ bằng bao nhiêu?",
+    "answers": [
+      "18",
+      "1",
+      "19",
+      "324"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 324?",
+    "answers": [
+      "19",
+      "17",
+      "36",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "18 × 18 = 324."
+  },
+  {
+    "id": "math-power-find-exponent-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "18 mũ bao nhiêu bằng 5832?",
+    "answers": [
+      "18",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "18³ = 5832."
+  },
+  {
+    "id": "math-power-compare-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 18 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "18²",
+      "18¹",
+      "Hai biểu thức bằng nhau",
+      "18³"
+    ],
+    "correctAnswer": "18³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "18 × 18 × 18 × 18 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "18⁴",
+      "18³",
+      "18²",
+      "72⁴"
+    ],
+    "correctAnswer": "18⁴",
+    "explanation": "18 được nhân với chính nó 4 lần nên bằng 18⁴."
+  },
+  {
+    "id": "math-power-root-square-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(18²) bằng bao nhiêu khi 18 là số dương?",
+    "answers": [
+      "18",
+      "324",
+      "36",
+      "1"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Với 18 > 0, √(18²) = 18."
+  },
+  {
+    "id": "math-power-square-next-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 324 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "325",
+      "342",
+      "5832",
+      "361"
+    ],
+    "correctAnswer": "361",
+    "explanation": "324 = 18², nên số chính phương tiếp theo là 19² = 361."
+  },
+  {
+    "id": "math-power-ten-18",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 4 bằng bao nhiêu?",
+    "answers": [
+      "40",
+      "1000",
+      "100000",
+      "10000"
+    ],
+    "correctAnswer": "10000",
+    "explanation": "10^4 là số 1 theo sau bởi 4 chữ số 0."
+  },
+  {
+    "id": "math-power-square-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "19² bằng bao nhiêu?",
+    "answers": [
+      "380",
+      "360",
+      "361",
+      "38"
+    ],
+    "correctAnswer": "361",
+    "explanation": "19² = 19 × 19 = 361."
+  },
+  {
+    "id": "math-power-cube-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "19³ bằng bao nhiêu?",
+    "answers": [
+      "6859",
+      "57",
+      "361",
+      "6878"
+    ],
+    "correctAnswer": "6859",
+    "explanation": "19³ = 19 × 19 × 19 = 6859."
+  },
+  {
+    "id": "math-power-square-root-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 361 bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "18",
+      "38",
+      "19"
+    ],
+    "correctAnswer": "19",
+    "explanation": "Vì 19² = 361, nên √361 = 19."
+  },
+  {
+    "id": "math-power-multiply-same-base-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "19² × 19³ bằng 19 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "6",
+      "1",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "19⁵ ÷ 19² bằng 19 mũ bao nhiêu?",
+    "answers": [
+      "2",
+      "3",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(19²)³ bằng 19 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "19⁰ bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "19",
+      "361",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "19¹ bằng bao nhiêu?",
+    "answers": [
+      "361",
+      "19",
+      "1",
+      "20"
+    ],
+    "correctAnswer": "19",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 361?",
+    "answers": [
+      "18",
+      "38",
+      "19",
+      "20"
+    ],
+    "correctAnswer": "19",
+    "explanation": "19 × 19 = 361."
+  },
+  {
+    "id": "math-power-find-exponent-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "19 mũ bao nhiêu bằng 6859?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "19"
+    ],
+    "correctAnswer": "3",
+    "explanation": "19³ = 6859."
+  },
+  {
+    "id": "math-power-compare-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 19 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "19¹",
+      "Hai biểu thức bằng nhau",
+      "19³",
+      "19²"
+    ],
+    "correctAnswer": "19³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "19 × 19 × 19 × 19 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "76⁴",
+      "19⁴",
+      "19³",
+      "19²"
+    ],
+    "correctAnswer": "19⁴",
+    "explanation": "19 được nhân với chính nó 4 lần nên bằng 19⁴."
+  },
+  {
+    "id": "math-power-root-square-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(19²) bằng bao nhiêu khi 19 là số dương?",
+    "answers": [
+      "1",
+      "19",
+      "361",
+      "38"
+    ],
+    "correctAnswer": "19",
+    "explanation": "Với 19 > 0, √(19²) = 19."
+  },
+  {
+    "id": "math-power-square-next-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 361 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "380",
+      "6859",
+      "400",
+      "362"
+    ],
+    "correctAnswer": "400",
+    "explanation": "361 = 19², nên số chính phương tiếp theo là 20² = 400."
+  },
+  {
+    "id": "math-power-ten-19",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 5 bằng bao nhiêu?",
+    "answers": [
+      "10000",
+      "1000000",
+      "100000",
+      "50"
+    ],
+    "correctAnswer": "100000",
+    "explanation": "10^5 là số 1 theo sau bởi 5 chữ số 0."
+  },
+  {
+    "id": "math-power-square-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "20² bằng bao nhiêu?",
+    "answers": [
+      "420",
+      "399",
+      "400",
+      "40"
+    ],
+    "correctAnswer": "400",
+    "explanation": "20² = 20 × 20 = 400."
+  },
+  {
+    "id": "math-power-cube-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "20³ bằng bao nhiêu?",
+    "answers": [
+      "8000",
+      "60",
+      "400",
+      "8020"
+    ],
+    "correctAnswer": "8000",
+    "explanation": "20³ = 20 × 20 × 20 = 8000."
+  },
+  {
+    "id": "math-power-square-root-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 400 bằng bao nhiêu?",
+    "answers": [
+      "21",
+      "19",
+      "40",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Vì 20² = 400, nên √400 = 20."
+  },
+  {
+    "id": "math-power-multiply-same-base-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "20² × 20³ bằng 20 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "6",
+      "1",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "20⁵ ÷ 20² bằng 20 mũ bao nhiêu?",
+    "answers": [
+      "2",
+      "3",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(20²)³ bằng 20 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "20⁰ bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "20",
+      "400",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "20¹ bằng bao nhiêu?",
+    "answers": [
+      "400",
+      "20",
+      "1",
+      "21"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 400?",
+    "answers": [
+      "19",
+      "40",
+      "20",
+      "21"
+    ],
+    "correctAnswer": "20",
+    "explanation": "20 × 20 = 400."
+  },
+  {
+    "id": "math-power-find-exponent-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "20 mũ bao nhiêu bằng 8000?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "20"
+    ],
+    "correctAnswer": "3",
+    "explanation": "20³ = 8000."
+  },
+  {
+    "id": "math-power-compare-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 20 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "20¹",
+      "Hai biểu thức bằng nhau",
+      "20³",
+      "20²"
+    ],
+    "correctAnswer": "20³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "20 × 20 × 20 × 20 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "80⁴",
+      "20⁴",
+      "20³",
+      "20²"
+    ],
+    "correctAnswer": "20⁴",
+    "explanation": "20 được nhân với chính nó 4 lần nên bằng 20⁴."
+  },
+  {
+    "id": "math-power-root-square-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(20²) bằng bao nhiêu khi 20 là số dương?",
+    "answers": [
+      "1",
+      "20",
+      "400",
+      "40"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Với 20 > 0, √(20²) = 20."
+  },
+  {
+    "id": "math-power-square-next-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 400 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "420",
+      "8000",
+      "441",
+      "401"
+    ],
+    "correctAnswer": "441",
+    "explanation": "400 = 20², nên số chính phương tiếp theo là 21² = 441."
+  },
+  {
+    "id": "math-power-ten-20",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 1 bằng bao nhiêu?",
+    "answers": [
+      "100",
+      "11",
+      "10",
+      "1"
+    ],
+    "correctAnswer": "10",
+    "explanation": "10^1 là số 1 theo sau bởi 1 chữ số 0."
+  },
+  {
+    "id": "math-power-square-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "21² bằng bao nhiêu?",
+    "answers": [
+      "42",
+      "462",
+      "440",
+      "441"
+    ],
+    "correctAnswer": "441",
+    "explanation": "21² = 21 × 21 = 441."
+  },
+  {
+    "id": "math-power-cube-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "21³ bằng bao nhiêu?",
+    "answers": [
+      "9282",
+      "9261",
+      "63",
+      "441"
+    ],
+    "correctAnswer": "9261",
+    "explanation": "21³ = 21 × 21 × 21 = 9261."
+  },
+  {
+    "id": "math-power-square-root-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 441 bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "42",
+      "21",
+      "22"
+    ],
+    "correctAnswer": "21",
+    "explanation": "Vì 21² = 441, nên √441 = 21."
+  },
+  {
+    "id": "math-power-multiply-same-base-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "21² × 21³ bằng 21 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "5",
+      "6",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "21⁵ ÷ 21² bằng 21 mũ bao nhiêu?",
+    "answers": [
+      "3",
+      "7",
+      "10",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(21²)³ bằng 21 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "6",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "21⁰ bằng bao nhiêu?",
+    "answers": [
+      "21",
+      "441",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "21¹ bằng bao nhiêu?",
+    "answers": [
+      "21",
+      "1",
+      "22",
+      "441"
+    ],
+    "correctAnswer": "21",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 441?",
+    "answers": [
+      "22",
+      "20",
+      "42",
+      "21"
+    ],
+    "correctAnswer": "21",
+    "explanation": "21 × 21 = 441."
+  },
+  {
+    "id": "math-power-find-exponent-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "21 mũ bao nhiêu bằng 9261?",
+    "answers": [
+      "21",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "21³ = 9261."
+  },
+  {
+    "id": "math-power-compare-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 21 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "21²",
+      "21¹",
+      "Hai biểu thức bằng nhau",
+      "21³"
+    ],
+    "correctAnswer": "21³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "21 × 21 × 21 × 21 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "21⁴",
+      "21³",
+      "21²",
+      "84⁴"
+    ],
+    "correctAnswer": "21⁴",
+    "explanation": "21 được nhân với chính nó 4 lần nên bằng 21⁴."
+  },
+  {
+    "id": "math-power-root-square-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(21²) bằng bao nhiêu khi 21 là số dương?",
+    "answers": [
+      "21",
+      "441",
+      "42",
+      "1"
+    ],
+    "correctAnswer": "21",
+    "explanation": "Với 21 > 0, √(21²) = 21."
+  },
+  {
+    "id": "math-power-square-next-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 441 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "442",
+      "462",
+      "9261",
+      "484"
+    ],
+    "correctAnswer": "484",
+    "explanation": "441 = 21², nên số chính phương tiếp theo là 22² = 484."
+  },
+  {
+    "id": "math-power-ten-21",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 2 bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "10",
+      "1000",
+      "100"
+    ],
+    "correctAnswer": "100",
+    "explanation": "10^2 là số 1 theo sau bởi 2 chữ số 0."
+  },
+  {
+    "id": "math-power-square-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "22² bằng bao nhiêu?",
+    "answers": [
+      "484",
+      "44",
+      "506",
+      "483"
+    ],
+    "correctAnswer": "484",
+    "explanation": "22² = 22 × 22 = 484."
+  },
+  {
+    "id": "math-power-cube-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "22³ bằng bao nhiêu?",
+    "answers": [
+      "484",
+      "10670",
+      "10648",
+      "66"
+    ],
+    "correctAnswer": "10648",
+    "explanation": "22³ = 22 × 22 × 22 = 10648."
+  },
+  {
+    "id": "math-power-square-root-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 484 bằng bao nhiêu?",
+    "answers": [
+      "44",
+      "22",
+      "23",
+      "21"
+    ],
+    "correctAnswer": "22",
+    "explanation": "Vì 22² = 484, nên √484 = 22."
+  },
+  {
+    "id": "math-power-multiply-same-base-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "22² × 22³ bằng 22 mũ bao nhiêu?",
+    "answers": [
+      "1",
+      "9",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "22⁵ ÷ 22² bằng 22 mũ bao nhiêu?",
+    "answers": [
+      "7",
+      "10",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(22²)³ bằng 22 mũ bao nhiêu?",
+    "answers": [
+      "8",
+      "9",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "22⁰ bằng bao nhiêu?",
+    "answers": [
+      "484",
+      "1",
+      "0",
+      "22"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "22¹ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "23",
+      "484",
+      "22"
+    ],
+    "correctAnswer": "22",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 484?",
+    "answers": [
+      "22",
+      "23",
+      "21",
+      "44"
+    ],
+    "correctAnswer": "22",
+    "explanation": "22 × 22 = 484."
+  },
+  {
+    "id": "math-power-find-exponent-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "22 mũ bao nhiêu bằng 10648?",
+    "answers": [
+      "4",
+      "22",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "22³ = 10648."
+  },
+  {
+    "id": "math-power-compare-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 22 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "22³",
+      "22²",
+      "22¹",
+      "Hai biểu thức bằng nhau"
+    ],
+    "correctAnswer": "22³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "22 × 22 × 22 × 22 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "22³",
+      "22²",
+      "88⁴",
+      "22⁴"
+    ],
+    "correctAnswer": "22⁴",
+    "explanation": "22 được nhân với chính nó 4 lần nên bằng 22⁴."
+  },
+  {
+    "id": "math-power-root-square-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(22²) bằng bao nhiêu khi 22 là số dương?",
+    "answers": [
+      "484",
+      "44",
+      "1",
+      "22"
+    ],
+    "correctAnswer": "22",
+    "explanation": "Với 22 > 0, √(22²) = 22."
+  },
+  {
+    "id": "math-power-square-next-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 484 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "529",
+      "485",
+      "506",
+      "10648"
+    ],
+    "correctAnswer": "529",
+    "explanation": "484 = 22², nên số chính phương tiếp theo là 23² = 529."
+  },
+  {
+    "id": "math-power-ten-22",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 3 bằng bao nhiêu?",
+    "answers": [
+      "1000",
+      "30",
+      "100",
+      "10000"
+    ],
+    "correctAnswer": "1000",
+    "explanation": "10^3 là số 1 theo sau bởi 3 chữ số 0."
+  },
+  {
+    "id": "math-power-square-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "23² bằng bao nhiêu?",
+    "answers": [
+      "528",
+      "529",
+      "46",
+      "552"
+    ],
+    "correctAnswer": "529",
+    "explanation": "23² = 23 × 23 = 529."
+  },
+  {
+    "id": "math-power-cube-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "23³ bằng bao nhiêu?",
+    "answers": [
+      "69",
+      "529",
+      "12190",
+      "12167"
+    ],
+    "correctAnswer": "12167",
+    "explanation": "23³ = 23 × 23 × 23 = 12167."
+  },
+  {
+    "id": "math-power-square-root-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 529 bằng bao nhiêu?",
+    "answers": [
+      "23",
+      "24",
+      "22",
+      "46"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Vì 23² = 529, nên √529 = 23."
+  },
+  {
+    "id": "math-power-multiply-same-base-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "23² × 23³ bằng 23 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "1",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "23⁵ ÷ 23² bằng 23 mũ bao nhiêu?",
+    "answers": [
+      "10",
+      "2",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(23²)³ bằng 23 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "8",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "23⁰ bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "0",
+      "23",
+      "529"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "23¹ bằng bao nhiêu?",
+    "answers": [
+      "24",
+      "529",
+      "23",
+      "1"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 529?",
+    "answers": [
+      "46",
+      "23",
+      "24",
+      "22"
+    ],
+    "correctAnswer": "23",
+    "explanation": "23 × 23 = 529."
+  },
+  {
+    "id": "math-power-find-exponent-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "23 mũ bao nhiêu bằng 12167?",
+    "answers": [
+      "2",
+      "4",
+      "23",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "23³ = 12167."
+  },
+  {
+    "id": "math-power-compare-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 23 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "Hai biểu thức bằng nhau",
+      "23³",
+      "23²",
+      "23¹"
+    ],
+    "correctAnswer": "23³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "23 × 23 × 23 × 23 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "23²",
+      "92⁴",
+      "23⁴",
+      "23³"
+    ],
+    "correctAnswer": "23⁴",
+    "explanation": "23 được nhân với chính nó 4 lần nên bằng 23⁴."
+  },
+  {
+    "id": "math-power-root-square-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(23²) bằng bao nhiêu khi 23 là số dương?",
+    "answers": [
+      "46",
+      "1",
+      "23",
+      "529"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Với 23 > 0, √(23²) = 23."
+  },
+  {
+    "id": "math-power-square-next-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 529 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "12167",
+      "576",
+      "530",
+      "552"
+    ],
+    "correctAnswer": "576",
+    "explanation": "529 = 23², nên số chính phương tiếp theo là 24² = 576."
+  },
+  {
+    "id": "math-power-ten-23",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 4 bằng bao nhiêu?",
+    "answers": [
+      "100000",
+      "10000",
+      "40",
+      "1000"
+    ],
+    "correctAnswer": "10000",
+    "explanation": "10^4 là số 1 theo sau bởi 4 chữ số 0."
+  },
+  {
+    "id": "math-power-square-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "24² bằng bao nhiêu?",
+    "answers": [
+      "600",
+      "575",
+      "576",
+      "48"
+    ],
+    "correctAnswer": "576",
+    "explanation": "24² = 24 × 24 = 576."
+  },
+  {
+    "id": "math-power-cube-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "easy",
+    "question": "24³ bằng bao nhiêu?",
+    "answers": [
+      "13824",
+      "72",
+      "576",
+      "13848"
+    ],
+    "correctAnswer": "13824",
+    "explanation": "24³ = 24 × 24 × 24 = 13824."
+  },
+  {
+    "id": "math-power-square-root-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "medium",
+    "question": "Căn bậc hai số học của 576 bằng bao nhiêu?",
+    "answers": [
+      "25",
+      "23",
+      "48",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "explanation": "Vì 24² = 576, nên √576 = 24."
+  },
+  {
+    "id": "math-power-multiply-same-base-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "easy",
+    "question": "24² × 24³ bằng 24 mũ bao nhiêu?",
+    "answers": [
+      "5",
+      "6",
+      "1",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "medium",
+    "question": "24⁵ ÷ 24² bằng 24 mũ bao nhiêu?",
+    "answers": [
+      "2",
+      "3",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(24²)³ bằng 24 mũ bao nhiêu?",
+    "answers": [
+      "6",
+      "5",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "medium",
+    "question": "24⁰ bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "24",
+      "576",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "easy",
+    "question": "24¹ bằng bao nhiêu?",
+    "answers": [
+      "576",
+      "24",
+      "1",
+      "25"
+    ],
+    "correctAnswer": "24",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "medium",
+    "question": "Số dương nào có bình phương bằng 576?",
+    "answers": [
+      "23",
+      "48",
+      "24",
+      "25"
+    ],
+    "correctAnswer": "24",
+    "explanation": "24 × 24 = 576."
+  },
+  {
+    "id": "math-power-find-exponent-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "easy",
+    "question": "24 mũ bao nhiêu bằng 13824?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "24"
+    ],
+    "correctAnswer": "3",
+    "explanation": "24³ = 13824."
+  },
+  {
+    "id": "math-power-compare-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 24 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "24¹",
+      "Hai biểu thức bằng nhau",
+      "24³",
+      "24²"
+    ],
+    "correctAnswer": "24³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "easy",
+    "question": "24 × 24 × 24 × 24 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "96⁴",
+      "24⁴",
+      "24³",
+      "24²"
+    ],
+    "correctAnswer": "24⁴",
+    "explanation": "24 được nhân với chính nó 4 lần nên bằng 24⁴."
+  },
+  {
+    "id": "math-power-root-square-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "medium",
+    "question": "√(24²) bằng bao nhiêu khi 24 là số dương?",
+    "answers": [
+      "1",
+      "24",
+      "576",
+      "48"
+    ],
+    "correctAnswer": "24",
+    "explanation": "Với 24 > 0, √(24²) = 24."
+  },
+  {
+    "id": "math-power-square-next-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "easy",
+    "question": "Số chính phương liền sau 576 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "600",
+      "13824",
+      "625",
+      "577"
+    ],
+    "correctAnswer": "625",
+    "explanation": "576 = 24², nên số chính phương tiếp theo là 25² = 625."
+  },
+  {
+    "id": "math-power-ten-24",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "medium",
+    "question": "10 mũ 5 bằng bao nhiêu?",
+    "answers": [
+      "10000",
+      "1000000",
+      "100000",
+      "50"
+    ],
+    "correctAnswer": "100000",
+    "explanation": "10^5 là số 1 theo sau bởi 5 chữ số 0."
+  },
+  {
+    "id": "math-power-square-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square",
+    "difficulty": "hard",
+    "question": "25² bằng bao nhiêu?",
+    "answers": [
+      "50",
+      "650",
+      "624",
+      "625"
+    ],
+    "correctAnswer": "625",
+    "explanation": "25² = 25 × 25 = 625."
+  },
+  {
+    "id": "math-power-cube-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-cube",
+    "difficulty": "medium",
+    "question": "25³ bằng bao nhiêu?",
+    "answers": [
+      "15650",
+      "15625",
+      "75",
+      "625"
+    ],
+    "correctAnswer": "15625",
+    "explanation": "25³ = 25 × 25 × 25 = 15625."
+  },
+  {
+    "id": "math-power-square-root-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-square-root",
+    "difficulty": "easy",
+    "question": "Căn bậc hai số học của 625 bằng bao nhiêu?",
+    "answers": [
+      "24",
+      "50",
+      "25",
+      "26"
+    ],
+    "correctAnswer": "25",
+    "explanation": "Vì 25² = 625, nên √625 = 25."
+  },
+  {
+    "id": "math-power-multiply-same-base-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-multiply-same-base",
+    "difficulty": "medium",
+    "question": "25² × 25³ bằng 25 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "5",
+      "6",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Cùng cơ số, khi nhân ta cộng số mũ: 2 + 3 = 5."
+  },
+  {
+    "id": "math-power-divide-same-base-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-divide-same-base",
+    "difficulty": "easy",
+    "question": "25⁵ ÷ 25² bằng 25 mũ bao nhiêu?",
+    "answers": [
+      "3",
+      "7",
+      "10",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Cùng cơ số, khi chia ta trừ số mũ: 5 − 2 = 3."
+  },
+  {
+    "id": "math-power-power-of-power-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-power-of-power",
+    "difficulty": "hard",
+    "question": "(25²)³ bằng 25 mũ bao nhiêu?",
+    "answers": [
+      "9",
+      "6",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "(a²)³ = a^(2×3) = a⁶."
+  },
+  {
+    "id": "math-power-zero-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-zero-exponent",
+    "difficulty": "easy",
+    "question": "25⁰ bằng bao nhiêu?",
+    "answers": [
+      "25",
+      "625",
+      "1",
+      "0"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Mọi số khác 0 lũy thừa 0 đều bằng 1."
+  },
+  {
+    "id": "math-power-one-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-one-exponent",
+    "difficulty": "medium",
+    "question": "25¹ bằng bao nhiêu?",
+    "answers": [
+      "25",
+      "1",
+      "26",
+      "625"
+    ],
+    "correctAnswer": "25",
+    "explanation": "Một số mũ 1 bằng chính số đó."
+  },
+  {
+    "id": "math-power-find-base-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-base",
+    "difficulty": "easy",
+    "question": "Số dương nào có bình phương bằng 625?",
+    "answers": [
+      "26",
+      "24",
+      "50",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "explanation": "25 × 25 = 625."
+  },
+  {
+    "id": "math-power-find-exponent-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-find-exponent",
+    "difficulty": "medium",
+    "question": "25 mũ bao nhiêu bằng 15625?",
+    "answers": [
+      "25",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "25³ = 15625."
+  },
+  {
+    "id": "math-power-compare-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-compare",
+    "difficulty": "hard",
+    "question": "Với 25 > 1, biểu thức nào lớn hơn?",
+    "answers": [
+      "25²",
+      "25¹",
+      "Hai biểu thức bằng nhau",
+      "25³"
+    ],
+    "correctAnswer": "25³",
+    "explanation": "Với cơ số lớn hơn 1, số mũ lớn hơn cho giá trị lớn hơn."
+  },
+  {
+    "id": "math-power-product-form-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-product-form",
+    "difficulty": "medium",
+    "question": "25 × 25 × 25 × 25 được viết dưới dạng lũy thừa như thế nào?",
+    "answers": [
+      "25⁴",
+      "25³",
+      "25²",
+      "100⁴"
+    ],
+    "correctAnswer": "25⁴",
+    "explanation": "25 được nhân với chính nó 4 lần nên bằng 25⁴."
+  },
+  {
+    "id": "math-power-root-square-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-root-of-square",
+    "difficulty": "easy",
+    "question": "√(25²) bằng bao nhiêu khi 25 là số dương?",
+    "answers": [
+      "25",
+      "625",
+      "50",
+      "1"
+    ],
+    "correctAnswer": "25",
+    "explanation": "Với 25 > 0, √(25²) = 25."
+  },
+  {
+    "id": "math-power-square-next-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-next-square",
+    "difficulty": "medium",
+    "question": "Số chính phương liền sau 625 trong dãy 1², 2², 3²,... là số nào?",
+    "answers": [
+      "626",
+      "650",
+      "15625",
+      "676"
+    ],
+    "correctAnswer": "676",
+    "explanation": "625 = 25², nên số chính phương tiếp theo là 26² = 676."
+  },
+  {
+    "id": "math-power-ten-25",
+    "category": "math",
+    "topic": "powers",
+    "questionType": "powers-ten",
+    "difficulty": "easy",
+    "question": "10 mũ 1 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "100",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "10^1 là số 1 theo sau bởi 1 chữ số 0."
+  }
+]

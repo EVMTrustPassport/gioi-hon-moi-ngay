@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "science-b01-001",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Bộ phận nào truyền lực từ bàn đạp đến bánh sau trên phần lớn xe đạp truyền thống?",
+    "answers": [
+      "Xích",
+      "Yên xe",
+      "Tay lái",
+      "Phanh"
+    ],
+    "correctAnswer": "Xích",
+    "explanation": "Đáp án đúng: Xích. Khi người lái quay bàn đạp, đĩa trước kéo xích và xích truyền chuyển động tới líp ở bánh sau, làm bánh xe quay."
+  },
+  {
+    "id": "science-b01-002",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Bộ phận nào của xe đạp được sử dụng trực tiếp để thay đổi hướng di chuyển?",
+    "answers": [
+      "Bàn đạp",
+      "Líp",
+      "Tay lái",
+      "Xích"
+    ],
+    "correctAnswer": "Tay lái",
+    "explanation": "Đáp án đúng: Tay lái. Tay lái liên kết với bánh trước thông qua hệ thống cổ lái, cho phép người điều khiển thay đổi hướng của xe."
+  },
+  {
+    "id": "science-b01-003",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Khi đi xe đạp lên dốc, chuyển sang số nhẹ chủ yếu giúp điều gì?",
+    "answers": [
+      "Giảm lực cần tác dụng lên bàn đạp",
+      "Làm xe tự chạy",
+      "Loại bỏ hoàn toàn ma sát",
+      "Tăng đường kính bánh xe"
+    ],
+    "correctAnswer": "Giảm lực cần tác dụng lên bàn đạp",
+    "explanation": "Đáp án đúng: Giảm lực cần tác dụng lên bàn đạp. Tỷ số truyền nhẹ giúp người lái tạo mô-men xoắn lớn hơn tại bánh xe với lực đạp nhỏ hơn, đổi lại phải đạp nhiều vòng hơn."
+  },
+  {
+    "id": "science-b01-004",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Phanh đĩa trên xe tạo lực hãm bằng cách nào?",
+    "answers": [
+      "Khóa xích xe",
+      "Ép má phanh vào đĩa phanh",
+      "Đổi tỷ số truyền",
+      "Giảm áp suất lốp"
+    ],
+    "correctAnswer": "Ép má phanh vào đĩa phanh",
+    "explanation": "Đáp án đúng: Ép má phanh vào đĩa phanh. Ma sát giữa má phanh và đĩa làm giảm tốc độ quay của bánh xe, từ đó làm phương tiện giảm tốc."
+  },
+  {
+    "id": "science-b01-005",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Rãnh trên lốp xe có tác dụng quan trọng nào?",
+    "answers": [
+      "Làm động cơ mạnh hơn",
+      "Tạo nhiên liệu",
+      "Thay thế hệ thống phanh",
+      "Hỗ trợ bám đường và thoát nước"
+    ],
+    "correctAnswer": "Hỗ trợ bám đường và thoát nước",
+    "explanation": "Đáp án đúng: Hỗ trợ bám đường và thoát nước. Các rãnh lốp đặc biệt quan trọng trên đường ướt vì giúp dẫn nước ra khỏi vùng tiếp xúc giữa lốp và mặt đường."
+  },
+  {
+    "id": "science-b01-006",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Động cơ xe máy chạy xăng biến đổi chủ yếu dạng năng lượng nào thành cơ năng?",
+    "answers": [
+      "Năng lượng âm thanh",
+      "Năng lượng hóa học của nhiên liệu",
+      "Năng lượng ánh sáng",
+      "Năng lượng từ lốp"
+    ],
+    "correctAnswer": "Năng lượng hóa học của nhiên liệu",
+    "explanation": "Đáp án đúng: Năng lượng hóa học của nhiên liệu. Quá trình đốt cháy xăng giải phóng năng lượng, tạo áp suất tác dụng lên piston và cuối cùng sinh ra chuyển động quay."
+  },
+  {
+    "id": "science-b01-007",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Bugi trong động cơ xăng có nhiệm vụ chính nào?",
+    "answers": [
+      "Làm mát động cơ",
+      "Bơm dầu bôi trơn",
+      "Làm quay bánh xe",
+      "Tạo tia lửa đốt hỗn hợp nhiên liệu và không khí"
+    ],
+    "correctAnswer": "Tạo tia lửa đốt hỗn hợp nhiên liệu và không khí",
+    "explanation": "Đáp án đúng: Tạo tia lửa đốt hỗn hợp nhiên liệu và không khí. Tia lửa điện của bugi khởi đầu quá trình cháy trong buồng đốt của động cơ xăng."
+  },
+  {
+    "id": "science-b01-008",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Trong động cơ bốn kỳ, bốn kỳ cơ bản theo thứ tự là gì?",
+    "answers": [
+      "Nổ - xả - nạp - dừng",
+      "Nạp - xả - nạp - nổ",
+      "Nạp - nén - nổ - xả",
+      "Nén - làm mát - nạp - phanh"
+    ],
+    "correctAnswer": "Nạp - nén - nổ - xả",
+    "explanation": "Đáp án đúng: Nạp - nén - nổ - xả. Động cơ bốn kỳ lần lượt nạp hỗn hợp hoặc không khí, nén, thực hiện kỳ sinh công do quá trình cháy rồi thải khí cháy ra ngoài."
+  },
+  {
+    "id": "science-b01-009",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bộ ly hợp trên xe máy số và ô tô số sàn có chức năng cơ bản nào?",
+    "answers": [
+      "Điều chỉnh áp suất lốp",
+      "Bơm nhiên liệu vào bình",
+      "Điều khiển đèn pha",
+      "Nối hoặc ngắt truyền lực giữa động cơ và hệ truyền động"
+    ],
+    "correctAnswer": "Nối hoặc ngắt truyền lực giữa động cơ và hệ truyền động",
+    "explanation": "Đáp án đúng: Nối hoặc ngắt truyền lực giữa động cơ và hệ truyền động. Ly hợp cho phép người lái tạm thời tách động cơ khỏi hộp số để khởi hành, dừng hoặc chuyển số."
+  },
+  {
+    "id": "science-b01-010",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Dầu nhớt trong động cơ có nhiệm vụ quan trọng nào?",
+    "answers": [
+      "Tăng áp suất lốp",
+      "Thay thế xăng",
+      "Bôi trơn các chi tiết chuyển động",
+      "Tạo tia lửa điện"
+    ],
+    "correctAnswer": "Bôi trơn các chi tiết chuyển động",
+    "explanation": "Đáp án đúng: Bôi trơn các chi tiết chuyển động. Dầu động cơ giúp giảm ma sát, giảm mài mòn, hỗ trợ làm mát và làm sạch các bề mặt bên trong động cơ."
+  },
+  {
+    "id": "science-b01-011",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Trong động cơ piston, piston chuyển động chủ yếu theo kiểu nào?",
+    "answers": [
+      "Quay quanh bánh xe",
+      "Quay như turbine",
+      "Trượt quanh lốp",
+      "Lên xuống trong xi-lanh"
+    ],
+    "correctAnswer": "Lên xuống trong xi-lanh",
+    "explanation": "Đáp án đúng: Lên xuống trong xi-lanh. Áp suất khí trong buồng đốt tác dụng lên piston, tạo chuyển động tịnh tiến được truyền tới trục khuỷu."
+  },
+  {
+    "id": "science-b01-012",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Trục khuỷu của động cơ piston có nhiệm vụ chính nào?",
+    "answers": [
+      "Biến chuyển động lên xuống của piston thành chuyển động quay",
+      "Điều khiển vô lăng",
+      "Làm mát lốp",
+      "Phun xăng vào bình nhiên liệu"
+    ],
+    "correctAnswer": "Biến chuyển động lên xuống của piston thành chuyển động quay",
+    "explanation": "Đáp án đúng: Biến chuyển động lên xuống của piston thành chuyển động quay. Trục khuỷu nhận lực qua thanh truyền và tạo chuyển động quay để đưa công suất ra hệ truyền động."
+  },
+  {
+    "id": "science-b01-013",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hộp số ô tô có chức năng chính nào?",
+    "answers": [
+      "Tạo nhiên liệu",
+      "Thay đổi tỷ số truyền giữa động cơ và bánh xe",
+      "Làm lạnh động cơ",
+      "Điều khiển hệ thống đèn"
+    ],
+    "correctAnswer": "Thay đổi tỷ số truyền giữa động cơ và bánh xe",
+    "explanation": "Đáp án đúng: Thay đổi tỷ số truyền giữa động cơ và bánh xe. Các tỷ số truyền khác nhau giúp xe ưu tiên mô-men xoắn khi khởi hành hoặc tốc độ khi xe đã chạy nhanh."
+  },
+  {
+    "id": "science-b01-014",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bộ vi sai trên ô tô đặc biệt quan trọng khi xe làm gì?",
+    "answers": [
+      "Vào cua",
+      "Bấm còi",
+      "Tắt điều hòa",
+      "Bật đèn"
+    ],
+    "correctAnswer": "Vào cua",
+    "explanation": "Đáp án đúng: Vào cua. Khi xe quay vòng, bánh phía ngoài phải đi quãng đường dài hơn bánh phía trong. Vi sai cho phép hai bánh chủ động quay với tốc độ khác nhau."
+  },
+  {
+    "id": "science-b01-015",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "ABS trên ô tô có nhiệm vụ chính nào?",
+    "answers": [
+      "Tăng công suất động cơ",
+      "Tự động bơm xăng",
+      "Hạn chế bánh xe bị bó cứng khi phanh",
+      "Thay đổi tỷ số truyền"
+    ],
+    "correctAnswer": "Hạn chế bánh xe bị bó cứng khi phanh",
+    "explanation": "Đáp án đúng: Hạn chế bánh xe bị bó cứng khi phanh. ABS điều chỉnh lực phanh rất nhanh, giúp bánh xe duy trì khả năng lăn và hỗ trợ người lái kiểm soát hướng."
+  },
+  {
+    "id": "science-b01-016",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Turbo tăng áp thông thường lấy năng lượng từ đâu để quay turbine?",
+    "answers": [
+      "Máy điều hòa",
+      "Đèn pha",
+      "Lốp xe",
+      "Khí thải của động cơ"
+    ],
+    "correctAnswer": "Khí thải của động cơ",
+    "explanation": "Đáp án đúng: Khí thải của động cơ. Dòng khí thải làm quay turbine, turbine nối với máy nén để đưa nhiều không khí hơn vào động cơ."
+  },
+  {
+    "id": "science-b01-017",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Turbo giúp động cơ tăng công suất chủ yếu bằng cách nào?",
+    "answers": [
+      "Giảm số lượng piston",
+      "Tăng dung tích bình xăng",
+      "Nén thêm không khí đưa vào động cơ",
+      "Tăng kích thước bánh xe"
+    ],
+    "correctAnswer": "Nén thêm không khí đưa vào động cơ",
+    "explanation": "Đáp án đúng: Nén thêm không khí đưa vào động cơ. Lượng không khí lớn hơn cho phép đốt lượng nhiên liệu phù hợp lớn hơn, từ đó tăng khả năng sinh công."
+  },
+  {
+    "id": "science-b01-018",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Động cơ diesel thông thường đốt cháy nhiên liệu bằng nguyên lý nào?",
+    "answers": [
+      "Ma sát của bánh xe",
+      "Nhiên liệu tự cháy trong không khí bị nén nóng",
+      "Ánh sáng Mặt Trời",
+      "Bugi đánh lửa giống động cơ xăng thông thường"
+    ],
+    "correctAnswer": "Nhiên liệu tự cháy trong không khí bị nén nóng",
+    "explanation": "Đáp án đúng: Nhiên liệu tự cháy trong không khí bị nén nóng. Động cơ diesel nén không khí tới áp suất và nhiệt độ cao rồi phun nhiên liệu vào để xảy ra quá trình cháy."
+  },
+  {
+    "id": "science-b01-019",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Két nước trên nhiều ô tô có vai trò chính nào?",
+    "answers": [
+      "Chứa dầu phanh",
+      "Tản nhiệt cho hệ thống làm mát động cơ",
+      "Chứa nhiên liệu",
+      "Tạo điện cho xe"
+    ],
+    "correctAnswer": "Tản nhiệt cho hệ thống làm mát động cơ",
+    "explanation": "Đáp án đúng: Tản nhiệt cho hệ thống làm mát động cơ. Chất làm mát mang nhiệt từ động cơ tới két nước, nơi nhiệt được truyền ra không khí."
+  },
+  {
+    "id": "science-b01-020",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Túi khí trên ô tô được thiết kế chủ yếu để làm gì?",
+    "answers": [
+      "Thay thế động cơ",
+      "Giảm nguy cơ chấn thương cho người ngồi khi va chạm",
+      "Tăng tốc xe",
+      "Làm xe nổi trên nước"
+    ],
+    "correctAnswer": "Giảm nguy cơ chấn thương cho người ngồi khi va chạm",
+    "explanation": "Đáp án đúng: Giảm nguy cơ chấn thương cho người ngồi khi va chạm. Túi khí bung rất nhanh và hoạt động cùng dây an toàn để giảm tác động lên cơ thể."
+  },
+  {
+    "id": "science-b01-021",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe điện thuần túy sử dụng thiết bị nào để tạo lực quay dẫn động bánh xe?",
+    "answers": [
+      "Turbo",
+      "Bộ chế hòa khí",
+      "Bugi",
+      "Động cơ điện"
+    ],
+    "correctAnswer": "Động cơ điện",
+    "explanation": "Đáp án đúng: Động cơ điện. Điện năng từ bộ pin được cung cấp cho động cơ điện để tạo mô-men xoắn dẫn động bánh xe."
+  },
+  {
+    "id": "science-b01-022",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Điện năng của ô tô điện được lưu trữ chủ yếu trong bộ phận nào?",
+    "answers": [
+      "Bình xăng",
+      "Két nước",
+      "Ống xả",
+      "Bộ pin"
+    ],
+    "correctAnswer": "Bộ pin",
+    "explanation": "Đáp án đúng: Bộ pin. Xe điện sử dụng bộ pin có thể sạc lại để lưu trữ năng lượng cung cấp cho hệ thống truyền động."
+  },
+  {
+    "id": "science-b01-023",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Đơn vị kWh của pin xe điện biểu thị chủ yếu điều gì?",
+    "answers": [
+      "Công suất tức thời của động cơ",
+      "Tốc độ tối đa",
+      "Lượng năng lượng có thể lưu trữ",
+      "Áp suất lốp"
+    ],
+    "correctAnswer": "Lượng năng lượng có thể lưu trữ",
+    "explanation": "Đáp án đúng: Lượng năng lượng có thể lưu trữ. Kilowatt-giờ là đơn vị năng lượng và thường được dùng để mô tả dung lượng năng lượng của bộ pin."
+  },
+  {
+    "id": "science-b01-024",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Phanh tái tạo trên xe điện có thể làm gì?",
+    "answers": [
+      "Làm pin lớn hơn",
+      "Tạo xăng",
+      "Thu hồi một phần động năng thành điện năng",
+      "Loại bỏ hoàn toàn phanh cơ khí"
+    ],
+    "correctAnswer": "Thu hồi một phần động năng thành điện năng",
+    "explanation": "Đáp án đúng: Thu hồi một phần động năng thành điện năng. Khi xe giảm tốc, động cơ điện có thể hoạt động như máy phát để chuyển một phần động năng thành điện đưa về pin."
+  },
+  {
+    "id": "science-b01-025",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một lợi thế của động cơ điện là có thể tạo mô-men xoắn lớn ở điều kiện nào?",
+    "answers": [
+      "Chỉ ở tốc độ tối đa",
+      "Ngay từ tốc độ quay thấp",
+      "Chỉ khi xe xuống dốc",
+      "Chỉ khi pin gần hết"
+    ],
+    "correctAnswer": "Ngay từ tốc độ quay thấp",
+    "explanation": "Đáp án đúng: Ngay từ tốc độ quay thấp. Đặc tính này giúp nhiều xe điện phản ứng nhanh và có khả năng tăng tốc mạnh ngay từ khi bắt đầu di chuyển."
+  },
+  {
+    "id": "science-b01-026",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Tàu hỏa truyền thống di chuyển trên hệ thống nào?",
+    "answers": [
+      "Đường ray",
+      "Đường băng",
+      "Cáp treo",
+      "Đường thủy"
+    ],
+    "correctAnswer": "Đường ray",
+    "explanation": "Đáp án đúng: Đường ray. Bánh tàu bằng thép chạy trên các thanh ray, giúp định hướng chuyển động của đoàn tàu."
+  },
+  {
+    "id": "science-b01-027",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một ưu điểm của bánh thép chạy trên ray thép là gì?",
+    "answers": [
+      "Không cần hệ thống phanh",
+      "Lực cản lăn tương đối thấp",
+      "Có thể tự bay",
+      "Có thể chạy mà không cần năng lượng"
+    ],
+    "correctAnswer": "Lực cản lăn tương đối thấp",
+    "explanation": "Đáp án đúng: Lực cản lăn tương đối thấp. Điều này góp phần giúp đường sắt vận chuyển khối lượng lớn với hiệu quả năng lượng cao."
+  },
+  {
+    "id": "science-b01-028",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu điện lấy năng lượng chủ yếu từ nguồn nào?",
+    "answers": [
+      "Hệ thống cung cấp điện bên ngoài",
+      "Ánh sáng từ đèn ga",
+      "Gió tự nhiên",
+      "Lực của hành khách"
+    ],
+    "correctAnswer": "Hệ thống cung cấp điện bên ngoài",
+    "explanation": "Đáp án đúng: Hệ thống cung cấp điện bên ngoài. Tàu điện có thể nhận điện từ dây dẫn trên cao hoặc hệ thống cấp điện bố trí dọc đường ray."
+  },
+  {
+    "id": "science-b01-029",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Tàu đệm từ Maglev khác tàu hỏa thông thường ở đặc điểm nổi bật nào?",
+    "answers": [
+      "Sử dụng lực điện từ để nâng hoặc dẫn hướng đoàn tàu",
+      "Di chuyển bằng cánh quạt",
+      "Chỉ sử dụng động cơ hơi nước",
+      "Không sử dụng điện"
+    ],
+    "correctAnswer": "Sử dụng lực điện từ để nâng hoặc dẫn hướng đoàn tàu",
+    "explanation": "Đáp án đúng: Sử dụng lực điện từ để nâng hoặc dẫn hướng đoàn tàu. Công nghệ đệm từ có thể giảm hoặc loại bỏ tiếp xúc cơ học trực tiếp giữa tàu và đường dẫn khi vận hành."
+  },
+  {
+    "id": "science-b01-030",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tại sao tàu cao tốc thường có phần đầu thuôn dài?",
+    "answers": [
+      "Làm tàu nặng hơn",
+      "Tăng lực cản không khí",
+      "Giảm lực cản khí động học và các biến đổi áp suất",
+      "Tăng ma sát với đường ray"
+    ],
+    "correctAnswer": "Giảm lực cản khí động học và các biến đổi áp suất",
+    "explanation": "Đáp án đúng: Giảm lực cản khí động học và các biến đổi áp suất. Thiết kế khí động học đặc biệt quan trọng khi đoàn tàu di chuyển ở tốc độ cao và khi đi vào đường hầm."
+  },
+  {
+    "id": "science-b01-031",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Lực nào giúp một con tàu có thể nổi trên mặt nước?",
+    "answers": [
+      "Lực điện",
+      "Lực đẩy Archimedes",
+      "Lực hạt nhân",
+      "Lực từ"
+    ],
+    "correctAnswer": "Lực đẩy Archimedes",
+    "explanation": "Đáp án đúng: Lực đẩy Archimedes. Nước tác dụng lực đẩy hướng lên vật chìm trong nó; tàu nổi khi lực đẩy có thể cân bằng trọng lượng của tàu."
+  },
+  {
+    "id": "science-b01-032",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Chân vịt tàu thủy tạo lực đẩy bằng cách nào?",
+    "answers": [
+      "Đẩy nước về phía sau",
+      "Làm giảm trọng lực",
+      "Tạo đường ray dưới nước",
+      "Hút tàu về phía trước bằng từ trường"
+    ],
+    "correctAnswer": "Đẩy nước về phía sau",
+    "explanation": "Đáp án đúng: Đẩy nước về phía sau. Chân vịt truyền động lượng cho nước theo một hướng và nước tác dụng phản lực lên tàu theo hướng ngược lại."
+  },
+  {
+    "id": "science-b01-033",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bánh lái của tàu thủy chủ yếu được sử dụng để làm gì?",
+    "answers": [
+      "Đo độ sâu đại dương",
+      "Chứa nhiên liệu",
+      "Tạo điện",
+      "Điều khiển hướng di chuyển"
+    ],
+    "correctAnswer": "Điều khiển hướng di chuyển",
+    "explanation": "Đáp án đúng: Điều khiển hướng di chuyển. Khi dòng nước đi qua bánh lái đang lệch góc, lực thủy động tạo mô-men giúp tàu đổi hướng."
+  },
+  {
+    "id": "science-b01-034",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu ngầm thay đổi độ nổi chủ yếu bằng hệ thống nào?",
+    "answers": [
+      "Két dằn",
+      "Đường ray",
+      "Cánh buồm",
+      "Bánh xe"
+    ],
+    "correctAnswer": "Két dằn",
+    "explanation": "Đáp án đúng: Két dằn. Tàu ngầm điều chỉnh lượng nước và không khí trong các két dằn để thay đổi lực nổi, hỗ trợ quá trình lặn và nổi."
+  },
+  {
+    "id": "science-b01-035",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Sonar trên tàu và tàu ngầm chủ yếu sử dụng dạng sóng nào?",
+    "answers": [
+      "Sóng âm",
+      "Ánh sáng nhìn thấy",
+      "Tia X",
+      "Tia gamma"
+    ],
+    "correctAnswer": "Sóng âm",
+    "explanation": "Đáp án đúng: Sóng âm. Sonar phát và thu sóng âm trong nước để phát hiện vật thể, xác định khoảng cách hoặc khảo sát môi trường dưới nước."
+  },
+  {
+    "id": "science-b01-036",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Lực khí động học nào giúp máy bay duy trì khả năng bay lên?",
+    "answers": [
+      "Lực đàn hồi",
+      "Lực nâng",
+      "Trọng lực",
+      "Ma sát nghỉ"
+    ],
+    "correctAnswer": "Lực nâng",
+    "explanation": "Đáp án đúng: Lực nâng. Dòng không khí tương tác với cánh máy bay tạo lực khí động học có thành phần hướng lên, giúp chống lại trọng lượng của máy bay."
+  },
+  {
+    "id": "science-b01-037",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Lực nào kéo máy bay về phía Trái Đất?",
+    "answers": [
+      "Lực đẩy",
+      "Lực nâng",
+      "Lực từ",
+      "Trọng lực"
+    ],
+    "correctAnswer": "Trọng lực",
+    "explanation": "Đáp án đúng: Trọng lực. Trái Đất hút máy bay về phía tâm Trái Đất, tạo nên trọng lượng của máy bay."
+  },
+  {
+    "id": "science-b01-038",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Động cơ máy bay tạo lực đẩy chủ yếu nhằm chống lại lực nào khi bay?",
+    "answers": [
+      "Trọng lực trong mọi phương",
+      "Lực cản không khí",
+      "Lực nâng",
+      "Lực nổi của nước"
+    ],
+    "correctAnswer": "Lực cản không khí",
+    "explanation": "Đáp án đúng: Lực cản không khí. Lực đẩy đưa máy bay tiến về phía trước, trong khi lực cản khí động học chống lại chuyển động đó."
+  },
+  {
+    "id": "science-b01-039",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Động cơ phản lực tạo lực đẩy cơ bản bằng cách nào?",
+    "answers": [
+      "Kéo không khí phía trước bằng nam châm",
+      "Loại bỏ trọng lực",
+      "Giảm khối lượng máy bay về 0",
+      "Gia tốc một dòng khí về phía sau"
+    ],
+    "correctAnswer": "Gia tốc một dòng khí về phía sau",
+    "explanation": "Đáp án đúng: Gia tốc một dòng khí về phía sau. Động cơ tạo thay đổi động lượng của dòng khí và nhận phản lực theo hướng ngược lại, đẩy máy bay tiến về phía trước."
+  },
+  {
+    "id": "science-b01-040",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Cánh tà flap thường được triển khai khi cất cánh hoặc hạ cánh nhằm mục đích gì?",
+    "answers": [
+      "Thu càng đáp",
+      "Tắt động cơ",
+      "Giảm diện tích cánh",
+      "Tăng lực nâng ở tốc độ thấp"
+    ],
+    "correctAnswer": "Tăng lực nâng ở tốc độ thấp",
+    "explanation": "Đáp án đúng: Tăng lực nâng ở tốc độ thấp. Flap thay đổi hình dạng cánh, giúp tạo thêm lực nâng nhưng đồng thời cũng làm tăng lực cản."
+  },
+  {
+    "id": "science-b01-041",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Càng đáp của máy bay được sử dụng chủ yếu trong giai đoạn nào?",
+    "answers": [
+      "Tạo lực nâng chính",
+      "Bay hành trình ở độ cao lớn",
+      "Cất cánh, hạ cánh và di chuyển trên mặt đất",
+      "Tạo áp suất cabin"
+    ],
+    "correctAnswer": "Cất cánh, hạ cánh và di chuyển trên mặt đất",
+    "explanation": "Đáp án đúng: Cất cánh, hạ cánh và di chuyển trên mặt đất. Càng đáp chịu tải của máy bay khi tiếp xúc với mặt đất và thường được thu vào khi bay để giảm lực cản."
+  },
+  {
+    "id": "science-b01-042",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Aileron trên cánh máy bay chủ yếu điều khiển chuyển động nào?",
+    "answers": [
+      "Tăng giảm áp suất cabin",
+      "Lăn quanh trục dọc của thân máy bay",
+      "Đóng mở càng đáp",
+      "Khởi động động cơ"
+    ],
+    "correctAnswer": "Lăn quanh trục dọc của thân máy bay",
+    "explanation": "Đáp án đúng: Lăn quanh trục dọc của thân máy bay. Hai aileron thường lệch theo hướng đối nhau để tạo chênh lệch lực nâng giữa hai cánh và làm máy bay nghiêng."
+  },
+  {
+    "id": "science-b01-043",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Rudder trên đuôi đứng của máy bay chủ yếu điều khiển chuyển động nào?",
+    "answers": [
+      "Thay đổi áp suất lốp",
+      "Roll - nghiêng hai cánh",
+      "Thu càng đáp",
+      "Yaw - quay mũi sang trái hoặc phải"
+    ],
+    "correctAnswer": "Yaw - quay mũi sang trái hoặc phải",
+    "explanation": "Đáp án đúng: Yaw - quay mũi sang trái hoặc phải. Rudder tạo lực khí động ở đuôi đứng để điều khiển chuyển động quay quanh trục thẳng đứng."
+  },
+  {
+    "id": "science-b01-044",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Elevator trên đuôi ngang của máy bay chủ yếu điều khiển chuyển động nào?",
+    "answers": [
+      "Roll",
+      "Yaw",
+      "Quay bánh xe",
+      "Pitch - nâng hoặc hạ mũi máy bay"
+    ],
+    "correctAnswer": "Pitch - nâng hoặc hạ mũi máy bay",
+    "explanation": "Đáp án đúng: Pitch - nâng hoặc hạ mũi máy bay. Elevator thay đổi lực khí động ở phần đuôi và điều khiển góc chúi hoặc ngẩng của máy bay."
+  },
+  {
+    "id": "science-b01-045",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Số Mach dùng để so sánh tốc độ của vật với đại lượng nào?",
+    "answers": [
+      "Tốc độ ánh sáng",
+      "Tốc độ âm thanh",
+      "Tốc độ gió bằng 0",
+      "Tốc độ quay Trái Đất"
+    ],
+    "correctAnswer": "Tốc độ âm thanh",
+    "explanation": "Đáp án đúng: Tốc độ âm thanh. Mach 1 tương ứng với tốc độ bằng tốc độ âm thanh trong môi trường tại điều kiện đang xét."
+  },
+  {
+    "id": "science-b01-046",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Máy bay trực thăng tạo lực nâng chủ yếu nhờ bộ phận nào?",
+    "answers": [
+      "Đèn tín hiệu",
+      "Càng đáp",
+      "Bánh xe",
+      "Cánh quạt chính"
+    ],
+    "correctAnswer": "Cánh quạt chính",
+    "explanation": "Đáp án đúng: Cánh quạt chính. Các lá rotor quay hoạt động như những cánh khí động chuyển động liên tục và tạo lực nâng cho trực thăng."
+  },
+  {
+    "id": "science-b01-047",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Cánh quạt đuôi trên nhiều trực thăng có chức năng quan trọng nào?",
+    "answers": [
+      "Điều khiển càng đáp",
+      "Tạo toàn bộ lực nâng chính",
+      "Thay thế động cơ",
+      "Chống lại mô-men xoắn của rotor chính và hỗ trợ điều khiển hướng"
+    ],
+    "correctAnswer": "Chống lại mô-men xoắn của rotor chính và hỗ trợ điều khiển hướng",
+    "explanation": "Đáp án đúng: Chống lại mô-men xoắn của rotor chính và hỗ trợ điều khiển hướng. Nếu không được cân bằng, phản lực từ rotor chính có xu hướng làm thân trực thăng quay theo hướng ngược lại."
+  },
+  {
+    "id": "science-b01-048",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tại sao cabin của máy bay chở khách bay cao cần được điều áp?",
+    "answers": [
+      "Vì bên ngoài không còn trọng lực",
+      "Vì không khí bên ngoài biến thành nước",
+      "Vì áp suất khí quyển bên ngoài giảm mạnh khi độ cao tăng",
+      "Vì máy bay phải tăng khối lượng"
+    ],
+    "correctAnswer": "Vì áp suất khí quyển bên ngoài giảm mạnh khi độ cao tăng",
+    "explanation": "Đáp án đúng: Vì áp suất khí quyển bên ngoài giảm mạnh khi độ cao tăng. Hệ thống điều áp duy trì môi trường cabin phù hợp hơn cho hành khách và phi hành đoàn."
+  },
+  {
+    "id": "science-b01-049",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hộp đen trên máy bay thường dùng để lưu giữ loại thông tin nào?",
+    "answers": [
+      "Nhiên liệu dự phòng",
+      "Oxy cho động cơ",
+      "Dữ liệu chuyến bay và âm thanh buồng lái",
+      "Hành lý của phi công"
+    ],
+    "correctAnswer": "Dữ liệu chuyến bay và âm thanh buồng lái",
+    "explanation": "Đáp án đúng: Dữ liệu chuyến bay và âm thanh buồng lái. Các thiết bị ghi này cung cấp dữ liệu quan trọng phục vụ điều tra và phân tích sự cố hàng không."
+  },
+  {
+    "id": "science-b01-050",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Vì sao phương tiện di chuyển càng nhanh thì thiết kế khí động học thường càng quan trọng?",
+    "answers": [
+      "Không khí ngừng tác dụng lên phương tiện",
+      "Lực cản khí động học tăng mạnh khi tốc độ tăng",
+      "Khối lượng phương tiện tự động tăng gấp đôi",
+      "Trọng lực biến mất khi tốc độ tăng"
+    ],
+    "correctAnswer": "Lực cản khí động học tăng mạnh khi tốc độ tăng",
+    "explanation": "Đáp án đúng: Lực cản khí động học tăng mạnh khi tốc độ tăng. Trong nhiều điều kiện, lực cản khí động học xấp xỉ tỷ lệ với bình phương tốc độ, vì vậy hình dạng phương tiện ngày càng quan trọng ở tốc độ cao."
+  },
+  {
+    "id": "science-b01-051",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Đồng hồ tốc độ trên ô tô dùng để hiển thị đại lượng nào?",
+    "answers": [
+      "Dung tích động cơ",
+      "Tốc độ của xe",
+      "Nhiệt độ ngoài trời",
+      "Khối lượng xe"
+    ],
+    "correctAnswer": "Tốc độ của xe",
+    "explanation": "Đáp án đúng: Tốc độ của xe. Đồng hồ tốc độ cho người lái biết tốc độ tức thời của phương tiện, thường được hiển thị bằng km/h hoặc mph."
+  },
+  {
+    "id": "science-b01-052",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Đồng hồ vòng tua RPM trên ô tô cho biết điều gì?",
+    "answers": [
+      "Số vòng quay của động cơ trong một phút",
+      "Số kilomet xe đã đi",
+      "Lượng nhiên liệu còn lại",
+      "Tốc độ gió bên ngoài"
+    ],
+    "correctAnswer": "Số vòng quay của động cơ trong một phút",
+    "explanation": "Đáp án đúng: Số vòng quay của động cơ trong một phút. RPM là viết tắt của revolutions per minute, thường dùng để biểu thị tốc độ quay của trục khuỷu động cơ."
+  },
+  {
+    "id": "science-b01-053",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Dung tích động cơ 2.0L trên ô tô biểu thị gần đúng điều gì?",
+    "answers": [
+      "Dung tích bình xăng",
+      "Lượng dầu động cơ",
+      "Tổng thể tích làm việc của các xi-lanh",
+      "Dung tích két nước"
+    ],
+    "correctAnswer": "Tổng thể tích làm việc của các xi-lanh",
+    "explanation": "Đáp án đúng: Tổng thể tích làm việc của các xi-lanh. Con số 2.0L thường chỉ tổng dung tích quét của tất cả piston trong các xi-lanh của động cơ."
+  },
+  {
+    "id": "science-b01-054",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Mô-men xoắn của động cơ thể hiện gần nhất khả năng nào?",
+    "answers": [
+      "Khả năng chứa nhiên liệu",
+      "Khả năng tạo lực quay",
+      "Khả năng làm lạnh cabin",
+      "Khả năng phát sáng"
+    ],
+    "correctAnswer": "Khả năng tạo lực quay",
+    "explanation": "Đáp án đúng: Khả năng tạo lực quay. Mô-men xoắn mô tả tác dụng quay quanh một trục và là thông số quan trọng đối với khả năng kéo, tăng tốc và vận hành của phương tiện."
+  },
+  {
+    "id": "science-b01-055",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Công suất động cơ cho biết chủ yếu điều gì?",
+    "answers": [
+      "Đường kính bánh xe",
+      "Số ghế của phương tiện",
+      "Tốc độ thực hiện công hoặc truyền năng lượng",
+      "Dung tích bình nhiên liệu"
+    ],
+    "correctAnswer": "Tốc độ thực hiện công hoặc truyền năng lượng",
+    "explanation": "Đáp án đúng: Tốc độ thực hiện công hoặc truyền năng lượng. Trong hệ SI, công suất được đo bằng watt; trên phương tiện còn thường gặp kilowatt hoặc mã lực."
+  },
+  {
+    "id": "science-b01-056",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Đơn vị kW trên thông số động cơ biểu thị đại lượng nào?",
+    "answers": [
+      "Tốc độ",
+      "Khối lượng",
+      "Công suất",
+      "Quãng đường"
+    ],
+    "correctAnswer": "Công suất",
+    "explanation": "Đáp án đúng: Công suất. Kilowatt là đơn vị công suất; 1 kW bằng 1.000 watt."
+  },
+  {
+    "id": "science-b01-057",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Mã lực thường được sử dụng để mô tả thông số nào của động cơ?",
+    "answers": [
+      "Áp suất lốp",
+      "Công suất",
+      "Dung tích xi-lanh",
+      "Dung tích bình xăng"
+    ],
+    "correctAnswer": "Công suất",
+    "explanation": "Đáp án đúng: Công suất. Mã lực là một đơn vị công suất truyền thống thường được sử dụng khi mô tả động cơ ô tô và các loại máy móc."
+  },
+  {
+    "id": "science-b01-058",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hệ dẫn động FWD trên ô tô có nghĩa là gì?",
+    "answers": [
+      "Xe không sử dụng bánh chủ động",
+      "Động cơ truyền lực chủ yếu tới bánh trước",
+      "Cả bốn bánh luôn quay cùng tốc độ",
+      "Động cơ truyền lực chủ yếu tới bánh sau"
+    ],
+    "correctAnswer": "Động cơ truyền lực chủ yếu tới bánh trước",
+    "explanation": "Đáp án đúng: Động cơ truyền lực chủ yếu tới bánh trước. FWD là viết tắt của Front-Wheel Drive, nghĩa là dẫn động cầu trước."
+  },
+  {
+    "id": "science-b01-059",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hệ dẫn động RWD truyền công suất động cơ chủ yếu tới đâu?",
+    "answers": [
+      "Bánh dự phòng",
+      "Bánh trước",
+      "Vô lăng",
+      "Bánh sau"
+    ],
+    "correctAnswer": "Bánh sau",
+    "explanation": "Đáp án đúng: Bánh sau. RWD là viết tắt của Rear-Wheel Drive, tức hệ dẫn động sử dụng bánh sau làm bánh chủ động."
+  },
+  {
+    "id": "science-b01-060",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "AWD trên ô tô thường chỉ hệ thống nào?",
+    "answers": [
+      "Chỉ dẫn động bánh trước",
+      "Dẫn động có khả năng truyền lực tới cả bốn bánh",
+      "Không sử dụng hộp số",
+      "Chỉ dẫn động bánh sau"
+    ],
+    "correctAnswer": "Dẫn động có khả năng truyền lực tới cả bốn bánh",
+    "explanation": "Đáp án đúng: Dẫn động có khả năng truyền lực tới cả bốn bánh. AWD có thể phân phối mô-men xoắn tới nhiều bánh để cải thiện độ bám trong các điều kiện vận hành khác nhau."
+  },
+  {
+    "id": "science-b01-061",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Hệ thống treo trên ô tô có tác dụng chính nào?",
+    "answers": [
+      "Thay thế vô lăng",
+      "Hỗ trợ giữ bánh tiếp xúc với mặt đường và giảm rung xóc",
+      "Tạo tia lửa điện",
+      "Tạo nhiên liệu"
+    ],
+    "correctAnswer": "Hỗ trợ giữ bánh tiếp xúc với mặt đường và giảm rung xóc",
+    "explanation": "Đáp án đúng: Hỗ trợ giữ bánh tiếp xúc với mặt đường và giảm rung xóc. Hệ thống treo góp phần cải thiện độ êm, khả năng kiểm soát và độ bám của xe."
+  },
+  {
+    "id": "science-b01-062",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Giảm xóc trên phương tiện có chức năng quan trọng nào?",
+    "answers": [
+      "Tăng dung tích động cơ",
+      "Hạn chế dao động của hệ thống treo",
+      "Tăng áp suất lốp",
+      "Tạo điện cho đèn"
+    ],
+    "correctAnswer": "Hạn chế dao động của hệ thống treo",
+    "explanation": "Đáp án đúng: Hạn chế dao động của hệ thống treo. Bộ giảm chấn tiêu tán năng lượng dao động, giúp xe ổn định nhanh hơn sau khi đi qua chỗ gồ ghề."
+  },
+  {
+    "id": "science-b01-063",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Lò xo trong hệ thống treo có nhiệm vụ cơ bản nào?",
+    "answers": [
+      "Đốt nhiên liệu",
+      "Tạo tia lửa",
+      "Đỡ tải và cho phép bánh xe dao động theo mặt đường",
+      "Điều khiển hộp số"
+    ],
+    "correctAnswer": "Đỡ tải và cho phép bánh xe dao động theo mặt đường",
+    "explanation": "Đáp án đúng: Đỡ tải và cho phép bánh xe dao động theo mặt đường. Lò xo hấp thụ và lưu trữ một phần năng lượng khi hệ thống treo bị nén hoặc giãn."
+  },
+  {
+    "id": "science-b01-064",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Trợ lực lái giúp người lái thực hiện việc gì dễ dàng hơn?",
+    "answers": [
+      "Bơm nhiên liệu",
+      "Xoay vô lăng",
+      "Mở cửa",
+      "Đạp ga"
+    ],
+    "correctAnswer": "Xoay vô lăng",
+    "explanation": "Đáp án đúng: Xoay vô lăng. Hệ thống trợ lực thủy lực hoặc điện làm giảm lực người lái phải tác dụng khi điều khiển hướng bánh xe."
+  },
+  {
+    "id": "science-b01-065",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Dây an toàn trên ô tô có mục đích chính nào?",
+    "answers": [
+      "Khởi động động cơ",
+      "Điều khiển phanh",
+      "Giữ người ngồi và giảm nguy cơ chấn thương khi va chạm",
+      "Tăng tốc độ xe"
+    ],
+    "correctAnswer": "Giữ người ngồi và giảm nguy cơ chấn thương khi va chạm",
+    "explanation": "Đáp án đúng: Giữ người ngồi và giảm nguy cơ chấn thương khi va chạm. Dây an toàn hạn chế cơ thể tiếp tục lao về phía trước khi phương tiện giảm tốc đột ngột."
+  },
+  {
+    "id": "science-b01-066",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Vùng hấp thụ xung lực trên thân ô tô được thiết kế nhằm mục đích gì?",
+    "answers": [
+      "Tăng tốc độ tối đa",
+      "Chứa thêm nhiên liệu",
+      "Làm xe cứng tuyệt đối ở mọi vị trí",
+      "Biến dạng có kiểm soát để hấp thụ một phần năng lượng va chạm"
+    ],
+    "correctAnswer": "Biến dạng có kiểm soát để hấp thụ một phần năng lượng va chạm",
+    "explanation": "Đáp án đúng: Biến dạng có kiểm soát để hấp thụ một phần năng lượng va chạm. Thiết kế này giúp giảm mức độ truyền xung lực tới khoang hành khách."
+  },
+  {
+    "id": "science-b01-067",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tại sao khoảng cách phanh thường tăng đáng kể khi tốc độ xe tăng?",
+    "answers": [
+      "Phanh tự nhỏ lại",
+      "Khối lượng xe luôn tăng theo tốc độ",
+      "Trọng lực biến mất",
+      "Động năng của xe tăng theo bình phương tốc độ"
+    ],
+    "correctAnswer": "Động năng của xe tăng theo bình phương tốc độ",
+    "explanation": "Đáp án đúng: Động năng của xe tăng theo bình phương tốc độ. Khi tốc độ tăng, hệ thống phanh phải tiêu tán nhiều năng lượng hơn, vì vậy quãng đường cần để dừng xe có thể tăng mạnh."
+  },
+  {
+    "id": "science-b01-068",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hiện tượng aquaplaning xảy ra khi nào?",
+    "answers": [
+      "Lốp mất tiếp xúc hiệu quả với mặt đường do lớp nước",
+      "Ắc quy bị hết điện",
+      "Động cơ quá nóng",
+      "Xe hết nhiên liệu"
+    ],
+    "correctAnswer": "Lốp mất tiếp xúc hiệu quả với mặt đường do lớp nước",
+    "explanation": "Đáp án đúng: Lốp mất tiếp xúc hiệu quả với mặt đường do lớp nước. Khi nước không được thoát đủ nhanh, lốp có thể trượt trên một lớp nước và mất đáng kể khả năng bám đường."
+  },
+  {
+    "id": "science-b01-069",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Áp suất lốp quá thấp thường gây ra hậu quả nào?",
+    "answers": [
+      "Làm xe nhẹ hơn",
+      "Loại bỏ hoàn toàn ma sát",
+      "Tăng biến dạng lốp và lực cản lăn",
+      "Tăng dung lượng pin"
+    ],
+    "correctAnswer": "Tăng biến dạng lốp và lực cản lăn",
+    "explanation": "Đáp án đúng: Tăng biến dạng lốp và lực cản lăn. Lốp non có thể nóng hơn, làm tăng tiêu hao năng lượng và ảnh hưởng tới khả năng điều khiển."
+  },
+  {
+    "id": "science-b01-070",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Gương chiếu hậu trên phương tiện giúp người lái chủ yếu làm gì?",
+    "answers": [
+      "Làm mát động cơ",
+      "Đo tốc độ động cơ",
+      "Điều khiển phanh",
+      "Quan sát khu vực phía sau và xung quanh xe"
+    ],
+    "correctAnswer": "Quan sát khu vực phía sau và xung quanh xe",
+    "explanation": "Đáp án đúng: Quan sát khu vực phía sau và xung quanh xe. Gương giúp mở rộng vùng quan sát nhưng vẫn có thể tồn tại các điểm mù."
+  },
+  {
+    "id": "science-b01-071",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe hybrid thường kết hợp hai hệ thống tạo động lực nào?",
+    "answers": [
+      "Động cơ tên lửa và turbine gió",
+      "Động cơ hơi nước và buồm",
+      "Động cơ đốt trong và động cơ điện",
+      "Động cơ phản lực và chân vịt"
+    ],
+    "correctAnswer": "Động cơ đốt trong và động cơ điện",
+    "explanation": "Đáp án đúng: Động cơ đốt trong và động cơ điện. Xe hybrid kết hợp hai nguồn động lực nhằm cải thiện hiệu quả sử dụng năng lượng trong nhiều điều kiện vận hành."
+  },
+  {
+    "id": "science-b01-072",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Xe plug-in hybrid khác nhiều xe hybrid thông thường ở khả năng nào?",
+    "answers": [
+      "Không có động cơ điện",
+      "Có thể sạc bộ pin từ nguồn điện bên ngoài",
+      "Không có bánh xe",
+      "Chỉ sử dụng dầu diesel"
+    ],
+    "correctAnswer": "Có thể sạc bộ pin từ nguồn điện bên ngoài",
+    "explanation": "Đáp án đúng: Có thể sạc bộ pin từ nguồn điện bên ngoài. Plug-in hybrid thường có bộ pin lớn hơn và có thể chạy một quãng đường nhất định chỉ bằng điện."
+  },
+  {
+    "id": "science-b01-073",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "BMS trên xe điện có nhiệm vụ liên quan chủ yếu đến bộ phận nào?",
+    "answers": [
+      "Kính chắn gió",
+      "Lốp xe",
+      "Bộ pin",
+      "Hệ thống xả"
+    ],
+    "correctAnswer": "Bộ pin",
+    "explanation": "Đáp án đúng: Bộ pin. BMS là hệ thống quản lý pin, theo dõi các thông số như điện áp, nhiệt độ và trạng thái của các tế bào pin để hỗ trợ vận hành an toàn và hiệu quả."
+  },
+  {
+    "id": "science-b01-074",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Inverter trên nhiều xe điện có chức năng quan trọng nào?",
+    "answers": [
+      "Chứa dầu bôi trơn",
+      "Tạo xăng từ điện",
+      "Tăng áp suất lốp",
+      "Điều khiển quá trình chuyển đổi điện năng phục vụ động cơ"
+    ],
+    "correctAnswer": "Điều khiển quá trình chuyển đổi điện năng phục vụ động cơ",
+    "explanation": "Đáp án đúng: Điều khiển quá trình chuyển đổi điện năng phục vụ động cơ. Inverter thường chuyển điện một chiều từ pin thành dạng điện phù hợp cho động cơ xoay chiều và điều khiển công suất cung cấp cho động cơ."
+  },
+  {
+    "id": "science-b01-075",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Vì sao bộ pin xe điện cần hệ thống quản lý nhiệt?",
+    "answers": [
+      "Nhiệt độ ảnh hưởng tới hiệu suất, tuổi thọ và an toàn của pin",
+      "Để biến điện thành xăng",
+      "Pin chỉ hoạt động ở 0°C",
+      "Để tăng kích thước bánh xe"
+    ],
+    "correctAnswer": "Nhiệt độ ảnh hưởng tới hiệu suất, tuổi thọ và an toàn của pin",
+    "explanation": "Đáp án đúng: Nhiệt độ ảnh hưởng tới hiệu suất, tuổi thọ và an toàn của pin. Hệ thống quản lý nhiệt giúp bộ pin hoạt động trong khoảng nhiệt độ phù hợp."
+  },
+  {
+    "id": "science-b01-076",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Sạc nhanh DC cho xe điện khác sạc AC thông thường ở điểm cơ bản nào?",
+    "answers": [
+      "Chỉ hoạt động khi xe đang chạy",
+      "Có thể đưa điện một chiều công suất lớn tới hệ thống pin",
+      "Không sử dụng điện",
+      "Dùng xăng để sạc pin"
+    ],
+    "correctAnswer": "Có thể đưa điện một chiều công suất lớn tới hệ thống pin",
+    "explanation": "Đáp án đúng: Có thể đưa điện một chiều công suất lớn tới hệ thống pin. Với sạc nhanh DC, quá trình chuyển đổi chính được thực hiện tại trạm sạc thay vì phụ thuộc hoàn toàn vào bộ sạc AC tích hợp trên xe."
+  },
+  {
+    "id": "science-b01-077",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Quãng đường một xe điện đi được sau mỗi lần sạc phụ thuộc vào yếu tố nào?",
+    "answers": [
+      "Chỉ màu sơn của xe",
+      "Chỉ kích thước màn hình",
+      "Dung lượng pin, hiệu suất xe và điều kiện vận hành",
+      "Chỉ số lượng cửa"
+    ],
+    "correctAnswer": "Dung lượng pin, hiệu suất xe và điều kiện vận hành",
+    "explanation": "Đáp án đúng: Dung lượng pin, hiệu suất xe và điều kiện vận hành. Tốc độ, nhiệt độ, tải trọng, địa hình và việc sử dụng điều hòa cũng có thể ảnh hưởng tới phạm vi hoạt động."
+  },
+  {
+    "id": "science-b01-078",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tại sao xe điện thường không cần hộp số nhiều cấp phức tạp như nhiều ô tô động cơ đốt trong?",
+    "answers": [
+      "Pin tự làm bánh xe quay trực tiếp",
+      "Động cơ điện có thể hoạt động hiệu quả trên dải tốc độ quay rộng",
+      "Động cơ điện chỉ quay ở một tốc độ",
+      "Xe điện không cần truyền lực tới bánh"
+    ],
+    "correctAnswer": "Động cơ điện có thể hoạt động hiệu quả trên dải tốc độ quay rộng",
+    "explanation": "Đáp án đúng: Động cơ điện có thể hoạt động hiệu quả trên dải tốc độ quay rộng. Vì vậy nhiều xe điện chỉ cần một cấp giảm tốc thay vì hộp số nhiều cấp."
+  },
+  {
+    "id": "science-b01-079",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe điện thuần túy khi vận hành bằng pin có ống xả khí thải từ động cơ không?",
+    "answers": [
+      "Chỉ có khi sạc",
+      "Không",
+      "Chỉ có khi chạy chậm",
+      "Luôn có hai ống xả"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Xe điện thuần túy không đốt xăng hoặc diesel trong động cơ nên không tạo khí thải trực tiếp qua ống xả khi vận hành."
+  },
+  {
+    "id": "science-b01-080",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Pin lithium-ion hoạt động dựa trên sự di chuyển của loại ion nào?",
+    "answers": [
+      "Ion helium",
+      "Ion neon",
+      "Ion vàng",
+      "Ion lithium"
+    ],
+    "correctAnswer": "Ion lithium",
+    "explanation": "Đáp án đúng: Ion lithium. Trong quá trình sạc và xả, ion lithium di chuyển giữa các điện cực qua chất điện phân, còn electron đi qua mạch điện bên ngoài."
+  },
+  {
+    "id": "science-b01-081",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe tải hạng nặng thường ưu tiên động cơ có đặc tính nào?",
+    "answers": [
+      "Không cần hệ thống làm mát",
+      "Không tạo mô-men xoắn",
+      "Mô-men xoắn lớn để kéo tải",
+      "Chỉ hoạt động ở tốc độ cực cao"
+    ],
+    "correctAnswer": "Mô-men xoắn lớn để kéo tải",
+    "explanation": "Đáp án đúng: Mô-men xoắn lớn để kéo tải. Xe tải cần khả năng tạo lực kéo lớn để khởi hành, leo dốc và vận chuyển khối lượng hàng hóa lớn."
+  },
+  {
+    "id": "science-b01-082",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Phanh khí nén thường được sử dụng trên loại phương tiện nào?",
+    "answers": [
+      "Xe tải và xe buýt hạng nặng",
+      "Xuồng chèo tay",
+      "Xe đạp thông thường",
+      "Ván trượt"
+    ],
+    "correctAnswer": "Xe tải và xe buýt hạng nặng",
+    "explanation": "Đáp án đúng: Xe tải và xe buýt hạng nặng. Hệ thống phanh khí nén sử dụng khí nén để điều khiển cơ cấu phanh và phù hợp với nhiều phương tiện thương mại cỡ lớn."
+  },
+  {
+    "id": "science-b01-083",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe ben được thiết kế đặc biệt để làm gì?",
+    "answers": [
+      "Chạy trên đường ray",
+      "Bay trên không",
+      "Lặn dưới biển",
+      "Tự nâng thùng để đổ vật liệu"
+    ],
+    "correctAnswer": "Tự nâng thùng để đổ vật liệu",
+    "explanation": "Đáp án đúng: Tự nâng thùng để đổ vật liệu. Xe ben thường sử dụng hệ thống thủy lực để nâng thùng hàng và đổ đất, đá hoặc vật liệu xây dựng."
+  },
+  {
+    "id": "science-b01-084",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Máy xúc thủy lực sử dụng chất lỏng áp suất cao chủ yếu để làm gì?",
+    "answers": [
+      "Thay thế hoàn toàn động cơ",
+      "Tạo ánh sáng",
+      "Làm nhiên liệu hạt nhân",
+      "Điều khiển chuyển động của cần, tay gầu và gầu xúc"
+    ],
+    "correctAnswer": "Điều khiển chuyển động của cần, tay gầu và gầu xúc",
+    "explanation": "Đáp án đúng: Điều khiển chuyển động của cần, tay gầu và gầu xúc. Hệ thống thủy lực truyền lực thông qua chất lỏng có áp suất để tạo lực lớn tại các xi-lanh."
+  },
+  {
+    "id": "science-b01-085",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Xe bánh xích có lợi thế nào trên nền đất mềm?",
+    "answers": [
+      "Không cần động cơ",
+      "Không chịu tác dụng của trọng lực",
+      "Không tạo ma sát",
+      "Phân bố trọng lượng trên diện tích tiếp xúc lớn hơn"
+    ],
+    "correctAnswer": "Phân bố trọng lượng trên diện tích tiếp xúc lớn hơn",
+    "explanation": "Đáp án đúng: Phân bố trọng lượng trên diện tích tiếp xúc lớn hơn. Bánh xích giúp giảm áp suất trung bình lên nền đất và cải thiện khả năng di chuyển trên địa hình mềm hoặc gồ ghề."
+  },
+  {
+    "id": "science-b01-086",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Đầu máy diesel-điện thường truyền công suất tới bánh xe theo cách nào?",
+    "answers": [
+      "Sử dụng buồm",
+      "Động cơ diesel thổi trực tiếp vào bánh xe",
+      "Động cơ diesel chạy máy phát điện rồi động cơ điện kéo bánh",
+      "Sử dụng động cơ tên lửa"
+    ],
+    "correctAnswer": "Động cơ diesel chạy máy phát điện rồi động cơ điện kéo bánh",
+    "explanation": "Đáp án đúng: Động cơ diesel chạy máy phát điện rồi động cơ điện kéo bánh. Cấu hình diesel-điện giúp truyền công suất hiệu quả và tạo lực kéo lớn."
+  },
+  {
+    "id": "science-b01-087",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Pantograph trên nhiều tàu điện dùng để làm gì?",
+    "answers": [
+      "Đo tốc độ gió",
+      "Điều khiển cửa toa tàu",
+      "Phanh bánh xe",
+      "Tiếp xúc với dây điện trên cao để nhận điện"
+    ],
+    "correctAnswer": "Tiếp xúc với dây điện trên cao để nhận điện",
+    "explanation": "Đáp án đúng: Tiếp xúc với dây điện trên cao để nhận điện. Pantograph duy trì tiếp xúc điện khi đoàn tàu di chuyển dưới hệ thống dây cấp điện."
+  },
+  {
+    "id": "science-b01-088",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tại sao đoàn tàu rất nặng cần quãng đường phanh dài?",
+    "answers": [
+      "Tàu không có phanh",
+      "Bánh tàu không quay",
+      "Đường ray luôn nghiêng xuống",
+      "Khối lượng lớn tạo động lượng và động năng lớn"
+    ],
+    "correctAnswer": "Khối lượng lớn tạo động lượng và động năng lớn",
+    "explanation": "Đáp án đúng: Khối lượng lớn tạo động lượng và động năng lớn. Đồng thời độ bám giữa bánh thép và ray thép có giới hạn, nên đoàn tàu cần khoảng cách đáng kể để giảm tốc an toàn."
+  },
+  {
+    "id": "science-b01-089",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một lý do đường sắt phù hợp để vận chuyển hàng hóa nặng trên quãng đường dài là gì?",
+    "answers": [
+      "Khối lượng hàng hóa biến mất khi lên tàu",
+      "Tàu không chịu lực cản không khí",
+      "Tàu không cần năng lượng",
+      "Lực cản lăn giữa bánh thép và ray tương đối thấp"
+    ],
+    "correctAnswer": "Lực cản lăn giữa bánh thép và ray tương đối thấp",
+    "explanation": "Đáp án đúng: Lực cản lăn giữa bánh thép và ray tương đối thấp. Điều này giúp đường sắt có thể vận chuyển lượng hàng lớn với hiệu quả năng lượng tốt."
+  },
+  {
+    "id": "science-b01-090",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Tốc độ kỷ lục thử nghiệm của tàu đệm từ có thể vượt mức nào?",
+    "answers": [
+      "600 km/h",
+      "60 km/h",
+      "120 km/h",
+      "200 km/h"
+    ],
+    "correctAnswer": "600 km/h",
+    "explanation": "Đáp án đúng: 600 km/h. Một số hệ thống tàu đệm từ thử nghiệm đã vượt mốc 600 km/h nhờ giảm đáng kể ma sát tiếp xúc cơ học giữa đoàn tàu và đường dẫn."
+  },
+  {
+    "id": "science-b01-091",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Đơn vị knot thường được dùng để đo đại lượng nào trong hàng hải và hàng không?",
+    "answers": [
+      "Nhiệt độ",
+      "Khối lượng",
+      "Tốc độ",
+      "Công suất"
+    ],
+    "correctAnswer": "Tốc độ",
+    "explanation": "Đáp án đúng: Tốc độ. Một knot tương đương một hải lý mỗi giờ, tức khoảng 1,852 km/h."
+  },
+  {
+    "id": "science-b01-092",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một hải lý có độ dài xấp xỉ bao nhiêu?",
+    "answers": [
+      "10 km",
+      "1 km",
+      "0,1 km",
+      "1,852 km"
+    ],
+    "correctAnswer": "1,852 km",
+    "explanation": "Đáp án đúng: 1,852 km. Hải lý quốc tế được định nghĩa bằng chính xác 1.852 mét và được sử dụng rộng rãi trong hàng hải và hàng không."
+  },
+  {
+    "id": "science-b01-093",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu container được thiết kế chủ yếu để vận chuyển hàng hóa dưới dạng nào?",
+    "answers": [
+      "Chỉ hành khách",
+      "Container tiêu chuẩn hóa",
+      "Chỉ khí nén",
+      "Chỉ chất lỏng"
+    ],
+    "correctAnswer": "Container tiêu chuẩn hóa",
+    "explanation": "Đáp án đúng: Container tiêu chuẩn hóa. Việc tiêu chuẩn hóa container giúp hàng hóa dễ dàng chuyển giữa tàu biển, xe tải và đường sắt."
+  },
+  {
+    "id": "science-b01-094",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu chở dầu được thiết kế chủ yếu để vận chuyển loại hàng nào?",
+    "answers": [
+      "Máy bay",
+      "Hành khách đường sắt",
+      "Container rỗng duy nhất",
+      "Chất lỏng với khối lượng lớn"
+    ],
+    "correctAnswer": "Chất lỏng với khối lượng lớn",
+    "explanation": "Đáp án đúng: Chất lỏng với khối lượng lớn. Tàu chở dầu có các khoang chứa lớn chuyên dùng để vận chuyển dầu thô, sản phẩm dầu mỏ hoặc các chất lỏng phù hợp khác."
+  },
+  {
+    "id": "science-b01-095",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Tại sao thân chịu áp lực của tàu ngầm phải có kết cấu rất chắc chắn?",
+    "answers": [
+      "Trọng lực biến mất dưới nước",
+      "Để tàu có thể bay",
+      "Nước không tạo áp suất",
+      "Áp suất nước tăng theo độ sâu"
+    ],
+    "correctAnswer": "Áp suất nước tăng theo độ sâu",
+    "explanation": "Đáp án đúng: Áp suất nước tăng theo độ sâu. Khi tàu ngầm lặn sâu, thân chịu áp lực phải chống lại áp suất nước bên ngoài rất lớn."
+  },
+  {
+    "id": "science-b01-096",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tốc độ hành trình của nhiều máy bay phản lực chở khách hiện đại thường nằm khoảng nào?",
+    "answers": [
+      "150 - 200 km/h",
+      "50 - 100 km/h",
+      "800 - 950 km/h",
+      "3.000 - 4.000 km/h"
+    ],
+    "correctAnswer": "800 - 950 km/h",
+    "explanation": "Đáp án đúng: 800 - 950 km/h. Nhiều máy bay phản lực thương mại đường dài bay hành trình ở tốc độ cận âm, thường vào khoảng Mach 0,8 đến Mach 0,9."
+  },
+  {
+    "id": "science-b01-097",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Máy bay chở khách phản lực thường bay hành trình ở độ cao khoảng nào?",
+    "answers": [
+      "Khoảng 500 m",
+      "Khoảng 9 - 12 km",
+      "Khoảng 100 m",
+      "Khoảng 100 km"
+    ],
+    "correctAnswer": "Khoảng 9 - 12 km",
+    "explanation": "Đáp án đúng: Khoảng 9 - 12 km. Nhiều chuyến bay thương mại hoạt động ở tầng đối lưu phía trên hoặc gần vùng chuyển tiếp, nơi không khí loãng hơn giúp giảm lực cản."
+  },
+  {
+    "id": "science-b01-098",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Turbofan được sử dụng phổ biến trên loại phương tiện nào?",
+    "answers": [
+      "Xe đạp",
+      "Xe ben",
+      "Tàu ngầm",
+      "Máy bay phản lực chở khách"
+    ],
+    "correctAnswer": "Máy bay phản lực chở khách",
+    "explanation": "Đáp án đúng: Máy bay phản lực chở khách. Động cơ turbofan sử dụng một quạt lớn ở phía trước và có hiệu suất tốt ở dải tốc độ cận âm của hàng không thương mại."
+  },
+  {
+    "id": "science-b01-099",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Máy bay Concorde nổi tiếng vì khả năng nào?",
+    "answers": [
+      "Bay vào quỹ đạo Trái Đất",
+      "Bay bằng năng lượng Mặt Trời hoàn toàn",
+      "Cất cánh thẳng đứng như trực thăng",
+      "Chở hành khách với tốc độ siêu thanh"
+    ],
+    "correctAnswer": "Chở hành khách với tốc độ siêu thanh",
+    "explanation": "Đáp án đúng: Chở hành khách với tốc độ siêu thanh. Concorde là máy bay vận tải hành khách siêu thanh nổi tiếng, có thể bay hành trình ở tốc độ khoảng Mach 2."
+  },
+  {
+    "id": "science-b01-100",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Sonic boom xuất hiện khi một vật thể bay trong khí quyển ở điều kiện nào?",
+    "answers": [
+      "Tắt động cơ",
+      "Bay nhanh hơn tốc độ âm thanh",
+      "Đứng yên trên mặt đất",
+      "Bay chậm hơn 10 km/h"
+    ],
+    "correctAnswer": "Bay nhanh hơn tốc độ âm thanh",
+    "explanation": "Đáp án đúng: Bay nhanh hơn tốc độ âm thanh. Khi vật thể chuyển động siêu thanh, các sóng áp suất tạo thành hệ sóng xung kích; khi chúng truyền qua người quan sát có thể tạo ra tiếng nổ siêu thanh."
+  },
+  {
+    "id": "science-b01-101",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Spoiler trên ô tô hiệu suất cao thường có tác dụng khí động học nào?",
+    "answers": [
+      "Tăng áp suất lốp",
+      "Làm mát nhiên liệu",
+      "Thay đổi dòng khí và có thể tăng lực ép xuống",
+      "Tăng dung tích động cơ"
+    ],
+    "correctAnswer": "Thay đổi dòng khí và có thể tăng lực ép xuống",
+    "explanation": "Đáp án đúng: Thay đổi dòng khí và có thể tăng lực ép xuống. Spoiler và các bộ phận khí động học được thiết kế để kiểm soát dòng không khí quanh xe, giúp cải thiện độ ổn định ở tốc độ cao."
+  },
+  {
+    "id": "science-b01-102",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Downforce trên xe đua có tác dụng chính nào?",
+    "answers": [
+      "Làm xe bay lên",
+      "Giảm trọng lượng thực của xe",
+      "Tăng dung tích bình nhiên liệu",
+      "Ép xe xuống mặt đường để tăng khả năng bám"
+    ],
+    "correctAnswer": "Ép xe xuống mặt đường để tăng khả năng bám",
+    "explanation": "Đáp án đúng: Ép xe xuống mặt đường để tăng khả năng bám. Lực ép khí động học giúp lốp tạo lực bám lớn hơn, đặc biệt hữu ích khi xe vào cua ở tốc độ cao."
+  },
+  {
+    "id": "science-b01-103",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bộ khuếch tán khí động học diffuser thường được đặt ở vị trí nào trên ô tô hiệu suất cao?",
+    "answers": [
+      "Phía dưới đuôi xe",
+      "Bên trong động cơ",
+      "Bên trong bình xăng",
+      "Trên vô lăng"
+    ],
+    "correctAnswer": "Phía dưới đuôi xe",
+    "explanation": "Đáp án đúng: Phía dưới đuôi xe. Diffuser giúp kiểm soát quá trình dòng khí dưới gầm xe thoát ra phía sau và có thể góp phần tạo lực ép khí động học."
+  },
+  {
+    "id": "science-b01-104",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hệ số cản khí động học Cd càng thấp thường cho thấy điều gì?",
+    "answers": [
+      "Lốp luôn lớn hơn",
+      "Hình dạng tạo lực cản khí động học tương đối thấp hơn",
+      "Xe luôn nặng hơn",
+      "Xe luôn có động cơ mạnh hơn"
+    ],
+    "correctAnswer": "Hình dạng tạo lực cản khí động học tương đối thấp hơn",
+    "explanation": "Đáp án đúng: Hình dạng tạo lực cản khí động học tương đối thấp hơn. Tuy nhiên lực cản thực tế còn phụ thuộc diện tích cản, mật độ không khí và tốc độ của xe."
+  },
+  {
+    "id": "science-b01-105",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Nếu tốc độ xe tăng gấp đôi, lực cản khí động học trong điều kiện tương tự xấp xỉ tăng bao nhiêu lần?",
+    "answers": [
+      "4 lần",
+      "8 lần",
+      "Không thay đổi",
+      "2 lần"
+    ],
+    "correctAnswer": "4 lần",
+    "explanation": "Đáp án đúng: 4 lần. Trong mô hình khí động học cơ bản, lực cản tỷ lệ gần với bình phương tốc độ, vì vậy tăng tốc độ gấp đôi làm lực cản xấp xỉ tăng bốn lần."
+  },
+  {
+    "id": "science-b01-106",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Công suất cần thiết để thắng lực cản khí động học ở tốc độ cao tăng gần theo đại lượng nào?",
+    "answers": [
+      "Nghịch đảo tốc độ",
+      "Không phụ thuộc tốc độ",
+      "Căn bậc hai của tốc độ",
+      "Lập phương của tốc độ"
+    ],
+    "correctAnswer": "Lập phương của tốc độ",
+    "explanation": "Đáp án đúng: Lập phương của tốc độ. Vì lực cản khí động học gần tỷ lệ với bình phương tốc độ và công suất bằng lực nhân vận tốc, công suất cần để thắng lực cản tăng rất nhanh khi xe chạy nhanh hơn."
+  },
+  {
+    "id": "science-b01-107",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Siêu xe thường sử dụng vật liệu sợi carbon nhằm mục đích chính nào?",
+    "answers": [
+      "Tạo kết cấu nhẹ nhưng có độ cứng cao",
+      "Tạo điện cho bugi",
+      "Tạo nhiên liệu",
+      "Thay thế lốp cao su"
+    ],
+    "correctAnswer": "Tạo kết cấu nhẹ nhưng có độ cứng cao",
+    "explanation": "Đáp án đúng: Tạo kết cấu nhẹ nhưng có độ cứng cao. Vật liệu composite sợi carbon có tỷ lệ độ bền và độ cứng trên khối lượng tốt nên được sử dụng rộng rãi trong phương tiện hiệu suất cao."
+  },
+  {
+    "id": "science-b01-108",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Phanh carbon-ceramic trên nhiều xe hiệu suất cao có ưu điểm nổi bật nào?",
+    "answers": [
+      "Chịu nhiệt tốt và khối lượng tương đối thấp",
+      "Không bao giờ bị mòn",
+      "Không tạo nhiệt khi phanh",
+      "Không cần má phanh"
+    ],
+    "correctAnswer": "Chịu nhiệt tốt và khối lượng tương đối thấp",
+    "explanation": "Đáp án đúng: Chịu nhiệt tốt và khối lượng tương đối thấp. Đĩa carbon-ceramic có khả năng làm việc ở nhiệt độ cao và giúp giảm một phần khối lượng không được treo."
+  },
+  {
+    "id": "science-b01-109",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Launch control trên ô tô hiệu suất cao hỗ trợ chủ yếu việc gì?",
+    "answers": [
+      "Tăng dung tích động cơ",
+      "Làm mát cabin",
+      "Tự động đỗ xe",
+      "Tối ưu khả năng tăng tốc khi xuất phát"
+    ],
+    "correctAnswer": "Tối ưu khả năng tăng tốc khi xuất phát",
+    "explanation": "Đáp án đúng: Tối ưu khả năng tăng tốc khi xuất phát. Hệ thống có thể phối hợp động cơ, hộp số và kiểm soát độ bám để hạn chế trượt bánh và tạo khả năng xuất phát hiệu quả."
+  },
+  {
+    "id": "science-b01-110",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Traction control trên ô tô có chức năng chính nào?",
+    "answers": [
+      "Tăng kích thước bánh xe",
+      "Hạn chế bánh chủ động quay trượt quá mức",
+      "Điều khiển điều hòa",
+      "Tăng dung tích bình xăng"
+    ],
+    "correctAnswer": "Hạn chế bánh chủ động quay trượt quá mức",
+    "explanation": "Đáp án đúng: Hạn chế bánh chủ động quay trượt quá mức. Hệ thống kiểm soát lực kéo có thể giảm mô-men động cơ hoặc tác động phanh để hỗ trợ duy trì độ bám."
+  },
+  {
+    "id": "science-b01-111",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "ESC hoặc ESP trên ô tô được thiết kế chủ yếu để hỗ trợ điều gì?",
+    "answers": [
+      "Điều khiển đèn nội thất",
+      "Ổn định hướng chuyển động của xe",
+      "Sạc điện thoại",
+      "Tăng dung tích động cơ"
+    ],
+    "correctAnswer": "Ổn định hướng chuyển động của xe",
+    "explanation": "Đáp án đúng: Ổn định hướng chuyển động của xe. Hệ thống cân bằng điện tử có thể tác động phanh từng bánh và điều chỉnh công suất động cơ khi phát hiện xe mất ổn định."
+  },
+  {
+    "id": "science-b01-112",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Lốp slick dùng trong đua xe trên đường khô có đặc điểm nào?",
+    "answers": [
+      "Bề mặt gần như không có rãnh",
+      "Được làm hoàn toàn bằng kim loại",
+      "Không sử dụng cao su",
+      "Có gai rất sâu để đi bùn"
+    ],
+    "correctAnswer": "Bề mặt gần như không có rãnh",
+    "explanation": "Đáp án đúng: Bề mặt gần như không có rãnh. Lốp slick tối đa hóa vùng cao su tiếp xúc với mặt đường khô nhưng không phù hợp để thoát nước khi trời mưa."
+  },
+  {
+    "id": "science-b01-113",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Vì sao xe đua phải đổi sang lốp có rãnh phù hợp khi đường có nhiều nước?",
+    "answers": [
+      "Để tạo thêm nhiên liệu",
+      "Để tăng dung tích động cơ",
+      "Để hỗ trợ thoát nước và giảm nguy cơ mất tiếp xúc với mặt đường",
+      "Để giảm số bánh xe"
+    ],
+    "correctAnswer": "Để hỗ trợ thoát nước và giảm nguy cơ mất tiếp xúc với mặt đường",
+    "explanation": "Đáp án đúng: Để hỗ trợ thoát nước và giảm nguy cơ mất tiếp xúc với mặt đường. Các rãnh dẫn nước ra khỏi vùng tiếp xúc của lốp, giúp duy trì độ bám tốt hơn trên đường ướt."
+  },
+  {
+    "id": "science-b01-114",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hộp số ly hợp kép DCT có đặc điểm nổi bật nào?",
+    "answers": [
+      "Không truyền mô-men xoắn",
+      "Sử dụng hai ly hợp để hỗ trợ chuyển số nhanh",
+      "Chỉ dùng cho xe đạp",
+      "Không có bánh răng"
+    ],
+    "correctAnswer": "Sử dụng hai ly hợp để hỗ trợ chuyển số nhanh",
+    "explanation": "Đáp án đúng: Sử dụng hai ly hợp để hỗ trợ chuyển số nhanh. Một ly hợp thường phụ trách một nhóm cấp số và ly hợp còn lại phụ trách nhóm cấp số kia, giúp chuẩn bị trước cấp số tiếp theo."
+  },
+  {
+    "id": "science-b01-115",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hộp số CVT khác hộp số nhiều cấp truyền thống ở đặc điểm nào?",
+    "answers": [
+      "Có thể thay đổi tỷ số truyền liên tục trong một khoảng",
+      "Không truyền lực",
+      "Chỉ sử dụng trên tàu biển",
+      "Chỉ có đúng một tỷ số truyền cố định"
+    ],
+    "correctAnswer": "Có thể thay đổi tỷ số truyền liên tục trong một khoảng",
+    "explanation": "Đáp án đúng: Có thể thay đổi tỷ số truyền liên tục trong một khoảng. CVT không nhất thiết sử dụng các cấp số cố định như hộp số bánh răng truyền thống."
+  },
+  {
+    "id": "science-b01-116",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bộ chuyển đổi mô-men torque converter thường được tìm thấy trên loại hộp số nào?",
+    "answers": [
+      "Nhiều hộp số tự động truyền thống",
+      "Máy bay không động cơ",
+      "Xe đạp một tốc độ",
+      "Tàu buồm"
+    ],
+    "correctAnswer": "Nhiều hộp số tự động truyền thống",
+    "explanation": "Đáp án đúng: Nhiều hộp số tự động truyền thống. Torque converter sử dụng chất lỏng để truyền mô-men giữa động cơ và hộp số, đồng thời cho phép xe dừng mà động cơ vẫn hoạt động."
+  },
+  {
+    "id": "science-b01-117",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe SUV thường có đặc điểm nào so với sedan thông thường?",
+    "answers": [
+      "Không thể sử dụng động cơ điện",
+      "Thân xe và khoảng sáng gầm thường cao hơn",
+      "Không có bánh xe",
+      "Luôn chỉ có hai chỗ ngồi"
+    ],
+    "correctAnswer": "Thân xe và khoảng sáng gầm thường cao hơn",
+    "explanation": "Đáp án đúng: Thân xe và khoảng sáng gầm thường cao hơn. SUV thường được thiết kế với tư thế ngồi cao, không gian sử dụng lớn và khả năng thích nghi nhiều điều kiện đường sá."
+  },
+  {
+    "id": "science-b01-118",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe bán tải pickup có đặc điểm nhận dạng phổ biến nào?",
+    "answers": [
+      "Chỉ chạy trên đường ray",
+      "Không có cabin",
+      "Có thùng chở hàng mở phía sau cabin",
+      "Không có động cơ"
+    ],
+    "correctAnswer": "Có thùng chở hàng mở phía sau cabin",
+    "explanation": "Đáp án đúng: Có thùng chở hàng mở phía sau cabin. Thiết kế này kết hợp khoang hành khách phía trước với khu vực chở hàng riêng phía sau."
+  },
+  {
+    "id": "science-b01-119",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Khóa vi sai trên xe địa hình có thể hữu ích khi nào?",
+    "answers": [
+      "Khi bật radio",
+      "Khi xe đang đỗ trên mặt đường bằng",
+      "Khi điều hòa quá lạnh",
+      "Khi một bánh chủ động bị mất độ bám"
+    ],
+    "correctAnswer": "Khi một bánh chủ động bị mất độ bám",
+    "explanation": "Đáp án đúng: Khi một bánh chủ động bị mất độ bám. Khóa vi sai hạn chế sự chênh lệch tốc độ giữa các bánh liên quan, giúp truyền mô-men tới bánh vẫn còn khả năng bám."
+  },
+  {
+    "id": "science-b01-120",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Khoảng sáng gầm lớn mang lại lợi ích nào cho xe địa hình?",
+    "answers": [
+      "Làm động cơ không cần nhiên liệu",
+      "Làm xe không cần lốp",
+      "Giúp vượt chướng ngại vật mà giảm nguy cơ va gầm",
+      "Loại bỏ trọng lực"
+    ],
+    "correctAnswer": "Giúp vượt chướng ngại vật mà giảm nguy cơ va gầm",
+    "explanation": "Đáp án đúng: Giúp vượt chướng ngại vật mà giảm nguy cơ va gầm. Khoảng sáng gầm lớn hữu ích khi xe di chuyển qua đá, rãnh hoặc địa hình không bằng phẳng."
+  },
+  {
+    "id": "science-b01-121",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe cứu hỏa thường mang theo thiết bị chính nào để chữa cháy?",
+    "answers": [
+      "Máy bơm, vòi và nguồn nước hoặc chất chữa cháy",
+      "Cánh máy bay",
+      "Chân vịt tàu",
+      "Đường ray"
+    ],
+    "correctAnswer": "Máy bơm, vòi và nguồn nước hoặc chất chữa cháy",
+    "explanation": "Đáp án đúng: Máy bơm, vòi và nguồn nước hoặc chất chữa cháy. Xe cứu hỏa là phương tiện chuyên dụng đưa nhân lực và thiết bị chữa cháy tới hiện trường."
+  },
+  {
+    "id": "science-b01-122",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe cứu thương được thiết kế chủ yếu để làm gì?",
+    "answers": [
+      "Kéo toa tàu",
+      "Dập cháy rừng bằng cánh quạt",
+      "Chở container",
+      "Vận chuyển và hỗ trợ chăm sóc người bệnh hoặc người bị thương"
+    ],
+    "correctAnswer": "Vận chuyển và hỗ trợ chăm sóc người bệnh hoặc người bị thương",
+    "explanation": "Đáp án đúng: Vận chuyển và hỗ trợ chăm sóc người bệnh hoặc người bị thương. Khoang sau xe thường được bố trí thiết bị y tế phục vụ cấp cứu và vận chuyển."
+  },
+  {
+    "id": "science-b01-123",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Cần cẩu di động thường sử dụng hệ thống nào để tạo lực nâng lớn?",
+    "answers": [
+      "Hệ thống âm thanh",
+      "Điều hòa",
+      "Hệ thống thủy lực và cơ cấu cáp",
+      "Đèn pha"
+    ],
+    "correctAnswer": "Hệ thống thủy lực và cơ cấu cáp",
+    "explanation": "Đáp án đúng: Hệ thống thủy lực và cơ cấu cáp. Các cơ cấu này cho phép cần cẩu nâng và di chuyển tải trọng lớn trong phạm vi thiết kế."
+  },
+  {
+    "id": "science-b01-124",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Chân chống outrigger trên xe cẩu có tác dụng chính nào?",
+    "answers": [
+      "Tăng tốc độ tối đa",
+      "Tăng độ ổn định khi nâng tải",
+      "Thay thế động cơ",
+      "Tạo nhiên liệu"
+    ],
+    "correctAnswer": "Tăng độ ổn định khi nâng tải",
+    "explanation": "Đáp án đúng: Tăng độ ổn định khi nâng tải. Các chân chống mở rộng diện tích đỡ của phương tiện và giúp giảm nguy cơ xe bị lật khi cần cẩu làm việc."
+  },
+  {
+    "id": "science-b01-125",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe nâng forklift được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Bay chở khách",
+      "Nâng và di chuyển hàng hóa trong khoảng cách ngắn",
+      "Lặn dưới nước",
+      "Kéo tàu biển"
+    ],
+    "correctAnswer": "Nâng và di chuyển hàng hóa trong khoảng cách ngắn",
+    "explanation": "Đáp án đúng: Nâng và di chuyển hàng hóa trong khoảng cách ngắn. Xe nâng đặc biệt phổ biến trong nhà kho, nhà máy và trung tâm logistics."
+  },
+  {
+    "id": "science-b01-126",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Đối trọng phía sau xe nâng có vai trò chính nào?",
+    "answers": [
+      "Cân bằng mô-men do tải ở càng nâng phía trước",
+      "Tạo điện",
+      "Làm nhiên liệu",
+      "Điều khiển phanh"
+    ],
+    "correctAnswer": "Cân bằng mô-men do tải ở càng nâng phía trước",
+    "explanation": "Đáp án đúng: Cân bằng mô-men do tải ở càng nâng phía trước. Đối trọng giúp xe duy trì ổn định khi nâng hàng trong giới hạn tải trọng thiết kế."
+  },
+  {
+    "id": "science-b01-127",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe ủi bulldozer thường sử dụng bộ phận lớn nào ở phía trước?",
+    "answers": [
+      "Cánh buồm",
+      "Cánh máy bay",
+      "Lưỡi ủi",
+      "Chân vịt"
+    ],
+    "correctAnswer": "Lưỡi ủi",
+    "explanation": "Đáp án đúng: Lưỡi ủi. Lưỡi kim loại lớn phía trước được sử dụng để đẩy đất, đá và vật liệu trong các công trình xây dựng hoặc khai thác."
+  },
+  {
+    "id": "science-b01-128",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Xe lu được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Chở hành khách hàng không",
+      "Nén chặt đất hoặc lớp vật liệu làm đường",
+      "Đào hầm sâu",
+      "Kéo tàu biển"
+    ],
+    "correctAnswer": "Nén chặt đất hoặc lớp vật liệu làm đường",
+    "explanation": "Đáp án đúng: Nén chặt đất hoặc lớp vật liệu làm đường. Trọng lượng và hệ thống rung của một số xe lu giúp tăng độ chặt của nền hoặc lớp mặt đường."
+  },
+  {
+    "id": "science-b01-129",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Xe trộn bê tông quay thùng trong quá trình vận chuyển chủ yếu để làm gì?",
+    "answers": [
+      "Làm mát lốp",
+      "Giữ hỗn hợp bê tông được trộn và hạn chế phân tầng",
+      "Tạo điện cho xe",
+      "Làm xe tăng tốc"
+    ],
+    "correctAnswer": "Giữ hỗn hợp bê tông được trộn và hạn chế phân tầng",
+    "explanation": "Đáp án đúng: Giữ hỗn hợp bê tông được trộn và hạn chế phân tầng. Thùng quay giúp duy trì tính đồng đều của hỗn hợp trong quá trình vận chuyển tới công trường."
+  },
+  {
+    "id": "science-b01-130",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Xe bọc thép thường được thiết kế với đặc điểm nào?",
+    "answers": [
+      "Chỉ hoạt động dưới nước",
+      "Không có hệ thống truyền động",
+      "Thân xe có khả năng bảo vệ người và thiết bị tốt hơn phương tiện thông thường",
+      "Thân hoàn toàn bằng kính mỏng"
+    ],
+    "correctAnswer": "Thân xe có khả năng bảo vệ người và thiết bị tốt hơn phương tiện thông thường",
+    "explanation": "Đáp án đúng: Thân xe có khả năng bảo vệ người và thiết bị tốt hơn phương tiện thông thường. Xe bọc thép sử dụng kết cấu và vật liệu bảo vệ phù hợp với nhiệm vụ của phương tiện."
+  },
+  {
+    "id": "science-b01-131",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Camera trên hệ thống hỗ trợ lái ô tô có thể được sử dụng để nhận biết điều gì?",
+    "answers": [
+      "Các thiên hà xa hàng tỷ năm ánh sáng",
+      "Nhiệt độ lõi Mặt Trời",
+      "Thành phần hóa học của lõi Trái Đất",
+      "Làn đường, biển báo và các vật thể xung quanh"
+    ],
+    "correctAnswer": "Làn đường, biển báo và các vật thể xung quanh",
+    "explanation": "Đáp án đúng: Làn đường, biển báo và các vật thể xung quanh. Camera kết hợp phần mềm xử lý hình ảnh giúp nhiều hệ thống hỗ trợ người lái nhận biết môi trường giao thông."
+  },
+  {
+    "id": "science-b01-132",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Radar trên ô tô thường hữu ích để đo đại lượng nào của phương tiện phía trước?",
+    "answers": [
+      "Dung tích động cơ",
+      "Khoảng cách và vận tốc tương đối",
+      "Lượng nhiên liệu trong bình",
+      "Khối lượng chính xác"
+    ],
+    "correctAnswer": "Khoảng cách và vận tốc tương đối",
+    "explanation": "Đáp án đúng: Khoảng cách và vận tốc tương đối. Radar phát sóng vô tuyến và phân tích tín hiệu phản xạ để phát hiện vật thể và hỗ trợ xác định chuyển động tương đối."
+  },
+  {
+    "id": "science-b01-133",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "LiDAR xác định khoảng cách tới vật thể chủ yếu bằng cách nào?",
+    "answers": [
+      "Phát sóng âm duy nhất",
+      "Đo nhiệt độ động cơ",
+      "Phát ánh sáng laser và đo tín hiệu phản xạ",
+      "Sử dụng la bàn từ"
+    ],
+    "correctAnswer": "Phát ánh sáng laser và đo tín hiệu phản xạ",
+    "explanation": "Đáp án đúng: Phát ánh sáng laser và đo tín hiệu phản xạ. LiDAR có thể tạo dữ liệu khoảng cách với độ phân giải cao để xây dựng mô hình không gian xung quanh phương tiện."
+  },
+  {
+    "id": "science-b01-134",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Adaptive Cruise Control khác cruise control cơ bản ở khả năng nào?",
+    "answers": [
+      "Có thể điều chỉnh tốc độ để duy trì khoảng cách với xe phía trước",
+      "Biến ô tô thành máy bay",
+      "Tự thay lốp",
+      "Thay đổi kích thước động cơ"
+    ],
+    "correctAnswer": "Có thể điều chỉnh tốc độ để duy trì khoảng cách với xe phía trước",
+    "explanation": "Đáp án đúng: Có thể điều chỉnh tốc độ để duy trì khoảng cách với xe phía trước. Hệ thống sử dụng cảm biến để theo dõi giao thông phía trước và điều chỉnh tốc độ trong giới hạn hoạt động."
+  },
+  {
+    "id": "science-b01-135",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hệ thống cảnh báo điểm mù trên ô tô hỗ trợ người lái chủ yếu khi nào?",
+    "answers": [
+      "Khi xe cần thay màu sơn",
+      "Khi động cơ hết dầu",
+      "Khi có phương tiện nằm trong vùng khó quan sát bên cạnh xe",
+      "Khi radio mất tín hiệu"
+    ],
+    "correctAnswer": "Khi có phương tiện nằm trong vùng khó quan sát bên cạnh xe",
+    "explanation": "Đáp án đúng: Khi có phương tiện nằm trong vùng khó quan sát bên cạnh xe. Các cảm biến có thể phát hiện phương tiện ở vùng điểm mù và cảnh báo người lái."
+  },
+  {
+    "id": "science-b01-136",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Phanh khẩn cấp tự động AEB có thể làm gì khi phát hiện nguy cơ va chạm?",
+    "answers": [
+      "Tháo dây an toàn",
+      "Tự động tác động phanh trong những điều kiện nhất định",
+      "Tự động tăng tốc tối đa",
+      "Tắt toàn bộ đèn xe"
+    ],
+    "correctAnswer": "Tự động tác động phanh trong những điều kiện nhất định",
+    "explanation": "Đáp án đúng: Tự động tác động phanh trong những điều kiện nhất định. AEB được thiết kế để giảm nguy cơ hoặc mức độ nghiêm trọng của một số tình huống va chạm."
+  },
+  {
+    "id": "science-b01-137",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "GPS trên ô tô được sử dụng phổ biến cho mục đích nào?",
+    "answers": [
+      "Tăng áp suất lốp",
+      "Xác định vị trí và hỗ trợ dẫn đường",
+      "Tạo nhiên liệu",
+      "Làm mát động cơ"
+    ],
+    "correctAnswer": "Xác định vị trí và hỗ trợ dẫn đường",
+    "explanation": "Đáp án đúng: Xác định vị trí và hỗ trợ dẫn đường. Thiết bị nhận tín hiệu từ các vệ tinh định vị để tính toán vị trí của phương tiện."
+  },
+  {
+    "id": "science-b01-138",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Cảm biến siêu âm trên ô tô thường được sử dụng trong chức năng nào?",
+    "answers": [
+      "Điều khiển turbo",
+      "Hỗ trợ phát hiện vật cản khi đỗ xe",
+      "Đo khoảng cách tới Mặt Trăng",
+      "Tạo điện cho động cơ"
+    ],
+    "correctAnswer": "Hỗ trợ phát hiện vật cản khi đỗ xe",
+    "explanation": "Đáp án đúng: Hỗ trợ phát hiện vật cản khi đỗ xe. Cảm biến phát sóng siêu âm và đo tín hiệu phản xạ để ước tính khoảng cách tới vật thể gần xe."
+  },
+  {
+    "id": "science-b01-139",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "ADAS là tên gọi chung của nhóm công nghệ nào?",
+    "answers": [
+      "Hệ thống đường sắt",
+      "Động cơ phản lực",
+      "Hệ thống sản xuất nhiên liệu",
+      "Các hệ thống hỗ trợ người lái tiên tiến"
+    ],
+    "correctAnswer": "Các hệ thống hỗ trợ người lái tiên tiến",
+    "explanation": "Đáp án đúng: Các hệ thống hỗ trợ người lái tiên tiến. ADAS có thể bao gồm kiểm soát hành trình thích ứng, hỗ trợ giữ làn, cảnh báo va chạm và nhiều chức năng khác."
+  },
+  {
+    "id": "science-b01-140",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một phương tiện tự động hóa cao cần đặc biệt dựa vào yếu tố nào?",
+    "answers": [
+      "Cảm biến, máy tính và phần mềm điều khiển",
+      "Chỉ màu sơn",
+      "Chỉ kích thước bánh xe",
+      "Chỉ số lượng ghế"
+    ],
+    "correctAnswer": "Cảm biến, máy tính và phần mềm điều khiển",
+    "explanation": "Đáp án đúng: Cảm biến, máy tính và phần mềm điều khiển. Phương tiện cần nhận biết môi trường, xử lý dữ liệu và đưa ra lệnh điều khiển phù hợp."
+  },
+  {
+    "id": "science-b01-141",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Đầu máy hơi nước tạo chuyển động nhờ nguồn năng lượng nào?",
+    "answers": [
+      "Pin lithium-ion duy nhất",
+      "Sóng âm",
+      "Hơi nước áp suất cao",
+      "Ánh sáng Mặt Trời trực tiếp"
+    ],
+    "correctAnswer": "Hơi nước áp suất cao",
+    "explanation": "Đáp án đúng: Hơi nước áp suất cao. Nhiệt đun nước tạo hơi, hơi nước giãn nở và thực hiện công lên piston hoặc cơ cấu phù hợp để tạo chuyển động."
+  },
+  {
+    "id": "science-b01-142",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Trong đầu máy hơi nước cổ điển, than thường được sử dụng để làm gì?",
+    "answers": [
+      "Đốt tạo nhiệt để đun nước",
+      "Làm phanh",
+      "Bôi trơn bánh xe",
+      "Tạo đường ray"
+    ],
+    "correctAnswer": "Đốt tạo nhiệt để đun nước",
+    "explanation": "Đáp án đúng: Đốt tạo nhiệt để đun nước. Năng lượng hóa học của than được chuyển thành nhiệt, sau đó thành năng lượng của hơi nước và cuối cùng thành cơ năng."
+  },
+  {
+    "id": "science-b01-143",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Khoảng cách giữa hai thanh ray được gọi là gì?",
+    "answers": [
+      "Chiều dài cơ sở",
+      "Khổ đường ray",
+      "Mớn nước",
+      "Sải cánh"
+    ],
+    "correctAnswer": "Khổ đường ray",
+    "explanation": "Đáp án đúng: Khổ đường ray. Khổ đường ray là khoảng cách quy định giữa hai thanh ray và có nhiều tiêu chuẩn khác nhau trên thế giới."
+  },
+  {
+    "id": "science-b01-144",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Khổ đường sắt tiêu chuẩn được sử dụng rộng rãi trên thế giới có giá trị bao nhiêu?",
+    "answers": [
+      "1.435 mm",
+      "3.435 mm",
+      "2.435 mm",
+      "435 mm"
+    ],
+    "correctAnswer": "1.435 mm",
+    "explanation": "Đáp án đúng: 1.435 mm. Đây là khổ đường sắt tiêu chuẩn quốc tế được sử dụng trên phần lớn mạng lưới đường sắt của nhiều quốc gia."
+  },
+  {
+    "id": "science-b01-145",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu cao tốc Shinkansen gắn liền với quốc gia nào?",
+    "answers": [
+      "Nhật Bản",
+      "Ai Cập",
+      "Canada",
+      "Brazil"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Đáp án đúng: Nhật Bản. Shinkansen là mạng lưới đường sắt cao tốc nổi tiếng của Nhật Bản, bắt đầu khai thác thương mại từ năm 1964."
+  },
+  {
+    "id": "science-b01-146",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "TGV là hệ thống tàu cao tốc nổi tiếng có nguồn gốc từ quốc gia nào?",
+    "answers": [
+      "Australia",
+      "Mexico",
+      "Pháp",
+      "Ấn Độ"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Đáp án đúng: Pháp. TGV là hệ thống đường sắt cao tốc của Pháp và trở thành một trong những biểu tượng của công nghệ đường sắt cao tốc châu Âu."
+  },
+  {
+    "id": "science-b01-147",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu cao tốc thường sử dụng điện thay vì động cơ hơi nước vì lợi thế nào?",
+    "answers": [
+      "Động cơ điện phù hợp với công suất lớn và điều khiển hiệu quả",
+      "Tàu điện không cần động cơ",
+      "Điện không có năng lượng",
+      "Điện loại bỏ hoàn toàn lực cản"
+    ],
+    "correctAnswer": "Động cơ điện phù hợp với công suất lớn và điều khiển hiệu quả",
+    "explanation": "Đáp án đúng: Động cơ điện phù hợp với công suất lớn và điều khiển hiệu quả. Hệ truyền động điện có khả năng tạo lực kéo tốt và phù hợp với hoạt động đường sắt tốc độ cao."
+  },
+  {
+    "id": "science-b01-148",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Tại sao áp suất không khí thay đổi mạnh khi tàu cao tốc đi vào đường hầm?",
+    "answers": [
+      "Trọng lực trong đường hầm biến mất",
+      "Động cơ ngừng hoạt động",
+      "Đường ray tạo chân không tuyệt đối",
+      "Đoàn tàu nén khối không khí phía trước trong không gian hạn chế"
+    ],
+    "correctAnswer": "Đoàn tàu nén khối không khí phía trước trong không gian hạn chế",
+    "explanation": "Đáp án đúng: Đoàn tàu nén khối không khí phía trước trong không gian hạn chế. Hiệu ứng áp suất này là một lý do tàu cao tốc cần thiết kế mũi khí động học đặc biệt."
+  },
+  {
+    "id": "science-b01-149",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Ray đường sắt hiện đại thường được chế tạo chủ yếu từ vật liệu nào?",
+    "answers": [
+      "Thép",
+      "Thủy tinh",
+      "Gỗ",
+      "Cao su"
+    ],
+    "correctAnswer": "Thép",
+    "explanation": "Đáp án đúng: Thép. Ray phải chịu tải trọng lớn, lực tiếp xúc lặp lại và mài mòn nên thường được chế tạo từ các loại thép chuyên dụng."
+  },
+  {
+    "id": "science-b01-150",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tại sao bánh tàu hỏa thường được làm bằng thép?",
+    "answers": [
+      "Để tàu nổi trên nước",
+      "Để bánh không cần quay",
+      "Để hấp thụ ánh sáng",
+      "Có khả năng chịu tải lớn và làm việc tốt với ray thép"
+    ],
+    "correctAnswer": "Có khả năng chịu tải lớn và làm việc tốt với ray thép",
+    "explanation": "Đáp án đúng: Có khả năng chịu tải lớn và làm việc tốt với ray thép. Cặp bánh thép - ray thép cho phép chịu tải lớn với lực cản lăn tương đối thấp."
+  },
+  {
+    "id": "science-b01-151",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Phần thân tàu nằm dưới mặt nước được gọi chung là gì?",
+    "answers": [
+      "Phần chìm của thân tàu",
+      "Càng đáp",
+      "Sải cánh",
+      "Trục lái ô tô"
+    ],
+    "correctAnswer": "Phần chìm của thân tàu",
+    "explanation": "Đáp án đúng: Phần chìm của thân tàu. Hình dạng phần thân tiếp xúc với nước ảnh hưởng lớn tới lực cản thủy động và khả năng ổn định của tàu."
+  },
+  {
+    "id": "science-b01-152",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Mớn nước của tàu biểu thị điều gì?",
+    "answers": [
+      "Tốc độ tối đa",
+      "Độ sâu từ mặt nước tới phần thấp nhất thích hợp của thân tàu",
+      "Công suất động cơ",
+      "Chiều cao cột buồm"
+    ],
+    "correctAnswer": "Độ sâu từ mặt nước tới phần thấp nhất thích hợp của thân tàu",
+    "explanation": "Đáp án đúng: Độ sâu từ mặt nước tới phần thấp nhất thích hợp của thân tàu. Mớn nước là thông số quan trọng để xác định tàu có thể hoạt động an toàn tại vùng nước có độ sâu nhất định hay không."
+  },
+  {
+    "id": "science-b01-153",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tại sao một con tàu bằng thép rất nặng vẫn có thể nổi?",
+    "answers": [
+      "Động cơ luôn đẩy tàu lên trên",
+      "Thép không chịu trọng lực",
+      "Nước không tác dụng lên thép",
+      "Hình dạng rỗng làm mật độ trung bình của toàn tàu đủ thấp để lực nổi cân bằng trọng lượng"
+    ],
+    "correctAnswer": "Hình dạng rỗng làm mật độ trung bình của toàn tàu đủ thấp để lực nổi cân bằng trọng lượng",
+    "explanation": "Đáp án đúng: Hình dạng rỗng làm mật độ trung bình của toàn tàu đủ thấp để lực nổi cân bằng trọng lượng. Tàu chiếm chỗ một lượng nước đủ lớn để tạo lực đẩy Archimedes cân bằng trọng lượng."
+  },
+  {
+    "id": "science-b01-154",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Ballast trên tàu biển được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Thay thế động cơ",
+      "Tạo ánh sáng",
+      "Điều chỉnh độ ổn định và trạng thái tải của tàu",
+      "Tạo sóng vô tuyến"
+    ],
+    "correctAnswer": "Điều chỉnh độ ổn định và trạng thái tải của tàu",
+    "explanation": "Đáp án đúng: Điều chỉnh độ ổn định và trạng thái tải của tàu. Nước ballast có thể được đưa vào hoặc xả khỏi các két để điều chỉnh mớn nước, độ nghiêng và ổn định của tàu."
+  },
+  {
+    "id": "science-b01-155",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Tàu phá băng được thiết kế đặc biệt để hoạt động ở đâu?",
+    "answers": [
+      "Đường ray",
+      "Sa mạc",
+      "Vùng biển có băng",
+      "Đường cao tốc"
+    ],
+    "correctAnswer": "Vùng biển có băng",
+    "explanation": "Đáp án đúng: Vùng biển có băng. Tàu phá băng có thân được gia cường và hình dạng phù hợp để phá hoặc vượt qua lớp băng trên mặt nước."
+  },
+  {
+    "id": "science-b01-156",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu cánh ngầm hydrofoil giảm lực cản nước bằng cách nào?",
+    "answers": [
+      "Loại bỏ trọng lực",
+      "Biến nước thành khí",
+      "Chạy trên đường ray dưới biển",
+      "Dùng các cánh dưới nước nâng phần lớn thân tàu lên khi đạt tốc độ"
+    ],
+    "correctAnswer": "Dùng các cánh dưới nước nâng phần lớn thân tàu lên khi đạt tốc độ",
+    "explanation": "Đáp án đúng: Dùng các cánh dưới nước nâng phần lớn thân tàu lên khi đạt tốc độ. Khi thân tàu được nâng cao hơn khỏi mặt nước, diện tích tiếp xúc với nước giảm và lực cản có thể giảm đáng kể."
+  },
+  {
+    "id": "science-b01-157",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Catamaran là loại tàu có đặc điểm nào?",
+    "answers": [
+      "Chỉ có một bánh xe",
+      "Không có thân tàu",
+      "Chạy trên đường ray",
+      "Hai thân chính song song"
+    ],
+    "correctAnswer": "Hai thân chính song song",
+    "explanation": "Đáp án đúng: Hai thân chính song song. Thiết kế hai thân có thể mang lại độ ổn định và không gian boong lớn trong nhiều loại tàu."
+  },
+  {
+    "id": "science-b01-158",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Tàu buồm sử dụng nguồn năng lượng tự nhiên nào để tạo chuyển động?",
+    "answers": [
+      "Địa nhiệt",
+      "Gió",
+      "Phóng xạ",
+      "Sóng gamma"
+    ],
+    "correctAnswer": "Gió",
+    "explanation": "Đáp án đúng: Gió. Buồm tương tác với dòng không khí để tạo lực khí động học giúp tàu chuyển động trên mặt nước."
+  },
+  {
+    "id": "science-b01-159",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Mỏ neo của tàu có chức năng chính nào?",
+    "answers": [
+      "Điều khiển chân vịt",
+      "Giúp giữ tàu tại một khu vực",
+      "Tạo điện cho tàu",
+      "Tạo lực đẩy chính"
+    ],
+    "correctAnswer": "Giúp giữ tàu tại một khu vực",
+    "explanation": "Đáp án đúng: Giúp giữ tàu tại một khu vực. Mỏ neo cùng dây hoặc xích neo truyền lực xuống đáy biển để hạn chế tàu bị trôi do gió và dòng nước."
+  },
+  {
+    "id": "science-b01-160",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Chân vịt có bước biến đổi cho phép tàu làm gì?",
+    "answers": [
+      "Điều chỉnh góc của các cánh chân vịt để thay đổi lực đẩy",
+      "Biến nước thành nhiên liệu",
+      "Thay đổi chiều dài thân tàu",
+      "Loại bỏ bánh lái trong mọi trường hợp"
+    ],
+    "correctAnswer": "Điều chỉnh góc của các cánh chân vịt để thay đổi lực đẩy",
+    "explanation": "Đáp án đúng: Điều chỉnh góc của các cánh chân vịt để thay đổi lực đẩy. Cơ cấu này cho phép tối ưu lực đẩy trong nhiều điều kiện vận hành và có thể hỗ trợ đảo chiều lực đẩy."
+  },
+  {
+    "id": "science-b01-161",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Tàu ngầm muốn lặn xuống thường làm gì với két dằn chính?",
+    "answers": [
+      "Cho nước vào két dằn",
+      "Mở cửa thân tàu",
+      "Bơm toàn bộ nước ra",
+      "Tháo chân vịt"
+    ],
+    "correctAnswer": "Cho nước vào két dằn",
+    "explanation": "Đáp án đúng: Cho nước vào két dằn. Việc đưa nước vào làm tăng khối lượng của tàu so với lực nổi, hỗ trợ tàu bắt đầu quá trình lặn."
+  },
+  {
+    "id": "science-b01-162",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Để nổi lên, tàu ngầm thường làm gì với nước trong két dằn chính?",
+    "answers": [
+      "Tắt toàn bộ thiết bị",
+      "Cho thêm nước vào",
+      "Tháo bánh lái",
+      "Dùng khí nén đẩy nước ra ngoài"
+    ],
+    "correctAnswer": "Dùng khí nén đẩy nước ra ngoài",
+    "explanation": "Đáp án đúng: Dùng khí nén đẩy nước ra ngoài. Khi nước ballast được thay bằng không khí, khối lượng trung bình của tàu giảm và lực nổi có thể đưa tàu lên."
+  },
+  {
+    "id": "science-b01-163",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu ngầm hạt nhân sử dụng lò phản ứng chủ yếu để làm gì?",
+    "answers": [
+      "Cung cấp năng lượng cho hệ thống đẩy và điện trên tàu",
+      "Loại bỏ áp suất nước",
+      "Làm thân tàu nhẹ hơn",
+      "Tạo oxy trực tiếp từ uranium"
+    ],
+    "correctAnswer": "Cung cấp năng lượng cho hệ thống đẩy và điện trên tàu",
+    "explanation": "Đáp án đúng: Cung cấp năng lượng cho hệ thống đẩy và điện trên tàu. Nhiệt từ phản ứng phân hạch được sử dụng trong hệ thống năng lượng để tạo công suất cho tàu."
+  },
+  {
+    "id": "science-b01-164",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một lợi thế lớn của động lực hạt nhân đối với tàu ngầm là gì?",
+    "answers": [
+      "Có thể di chuyển nhanh hơn ánh sáng",
+      "Có thể hoạt động dưới nước trong thời gian rất dài mà không cần lấy oxy để đốt nhiên liệu",
+      "Không cần thủy thủ",
+      "Không chịu áp suất nước"
+    ],
+    "correctAnswer": "Có thể hoạt động dưới nước trong thời gian rất dài mà không cần lấy oxy để đốt nhiên liệu",
+    "explanation": "Đáp án đúng: Có thể hoạt động dưới nước trong thời gian rất dài mà không cần lấy oxy để đốt nhiên liệu. Thời gian hoạt động thực tế vẫn bị giới hạn bởi các yếu tố như nhu yếu phẩm, bảo trì và con người."
+  },
+  {
+    "id": "science-b01-165",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Kính tiềm vọng truyền thống trên tàu ngầm được sử dụng để làm gì?",
+    "answers": [
+      "Tạo lực đẩy",
+      "Quan sát phía trên mặt nước khi tàu ở gần mặt biển",
+      "Bơm nước khỏi két dằn",
+      "Đo nhiệt độ lõi Trái Đất"
+    ],
+    "correctAnswer": "Quan sát phía trên mặt nước khi tàu ở gần mặt biển",
+    "explanation": "Đáp án đúng: Quan sát phía trên mặt nước khi tàu ở gần mặt biển. Các tàu hiện đại cũng có thể sử dụng cột quang điện tử thay cho kính tiềm vọng quang học truyền thống."
+  },
+  {
+    "id": "science-b01-166",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Sonar chủ động hoạt động theo nguyên lý cơ bản nào?",
+    "answers": [
+      "Đo từ trường Mặt Trăng",
+      "Phát âm thanh rồi phân tích tiếng vọng trở lại",
+      "Chỉ thu ánh sáng Mặt Trời",
+      "Phát tia X xuyên đại dương"
+    ],
+    "correctAnswer": "Phát âm thanh rồi phân tích tiếng vọng trở lại",
+    "explanation": "Đáp án đúng: Phát âm thanh rồi phân tích tiếng vọng trở lại. Thời gian và đặc tính của tín hiệu phản xạ có thể cung cấp thông tin về khoảng cách và vật thể dưới nước."
+  },
+  {
+    "id": "science-b01-167",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Sonar thụ động khác sonar chủ động ở điểm cơ bản nào?",
+    "answers": [
+      "Chủ yếu lắng nghe âm thanh mà không cần phát xung sonar",
+      "Sử dụng tia gamma",
+      "Không sử dụng âm thanh",
+      "Chỉ hoạt động ngoài không gian"
+    ],
+    "correctAnswer": "Chủ yếu lắng nghe âm thanh mà không cần phát xung sonar",
+    "explanation": "Đáp án đúng: Chủ yếu lắng nghe âm thanh mà không cần phát xung sonar. Sonar thụ động sử dụng các hydrophone để thu âm thanh có sẵn trong môi trường nước."
+  },
+  {
+    "id": "science-b01-168",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Tại sao thân chịu áp lực của nhiều tàu ngầm có tiết diện gần hình tròn?",
+    "answers": [
+      "Hình dạng này phân bố áp lực bên ngoài tương đối đều và hiệu quả",
+      "Để tạo cánh nâng như máy bay",
+      "Để tàu có thể chạy trên đường ray",
+      "Để chứa nhiều bánh xe"
+    ],
+    "correctAnswer": "Hình dạng này phân bố áp lực bên ngoài tương đối đều và hiệu quả",
+    "explanation": "Đáp án đúng: Hình dạng này phân bố áp lực bên ngoài tương đối đều và hiệu quả. Kết cấu gần hình trụ với tiết diện tròn phù hợp để chịu áp suất nước lớn từ nhiều hướng."
+  },
+  {
+    "id": "science-b01-169",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Cánh điều khiển trên tàu ngầm hỗ trợ chủ yếu việc gì?",
+    "answers": [
+      "Điều khiển độ sâu và tư thế của tàu khi di chuyển",
+      "Thay thế két dằn hoàn toàn",
+      "Tạo không khí trong tàu",
+      "Tạo điện hạt nhân"
+    ],
+    "correctAnswer": "Điều khiển độ sâu và tư thế của tàu khi di chuyển",
+    "explanation": "Đáp án đúng: Điều khiển độ sâu và tư thế của tàu khi di chuyển. Các bề mặt thủy động học tạo lực khi nước chảy qua, tương tự vai trò của một số bề mặt điều khiển trên máy bay."
+  },
+  {
+    "id": "science-b01-170",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Hiện tượng cavitation quanh chân vịt xảy ra khi nào?",
+    "answers": [
+      "Nước đóng băng hoàn toàn",
+      "Áp suất cục bộ giảm đủ thấp để hình thành các bọt hơi trong nước",
+      "Chân vịt ngừng quay",
+      "Tàu ra khỏi khí quyển"
+    ],
+    "correctAnswer": "Áp suất cục bộ giảm đủ thấp để hình thành các bọt hơi trong nước",
+    "explanation": "Đáp án đúng: Áp suất cục bộ giảm đủ thấp để hình thành các bọt hơi trong nước. Khi các bọt này sụp đổ, chúng có thể gây tiếng ồn, rung và làm xói mòn bề mặt chân vịt."
+  },
+  {
+    "id": "science-b01-171",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Trực thăng có lợi thế nổi bật nào so với máy bay cánh cố định thông thường?",
+    "answers": [
+      "Có thể cất và hạ cánh thẳng đứng",
+      "Không chịu trọng lực",
+      "Luôn bay nhanh hơn máy bay phản lực",
+      "Không cần động cơ"
+    ],
+    "correctAnswer": "Có thể cất và hạ cánh thẳng đứng",
+    "explanation": "Đáp án đúng: Có thể cất và hạ cánh thẳng đứng. Rotor chính cho phép trực thăng tạo lực nâng mà không cần chạy dài trên đường băng."
+  },
+  {
+    "id": "science-b01-172",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Collective control trên trực thăng thay đổi điều gì?",
+    "answers": [
+      "Góc bước của các lá rotor chính cùng lúc",
+      "Chiều dài thân trực thăng",
+      "Số lượng động cơ",
+      "Áp suất lốp"
+    ],
+    "correctAnswer": "Góc bước của các lá rotor chính cùng lúc",
+    "explanation": "Đáp án đúng: Góc bước của các lá rotor chính cùng lúc. Collective thay đổi lực nâng tổng thể của rotor, giúp trực thăng tăng hoặc giảm lực nâng."
+  },
+  {
+    "id": "science-b01-173",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Cyclic control trên trực thăng chủ yếu giúp điều khiển điều gì?",
+    "answers": [
+      "Áp suất cabin",
+      "Hướng nghiêng của đĩa rotor và hướng chuyển động",
+      "Dung tích bình nhiên liệu",
+      "Màu đèn tín hiệu"
+    ],
+    "correctAnswer": "Hướng nghiêng của đĩa rotor và hướng chuyển động",
+    "explanation": "Đáp án đúng: Hướng nghiêng của đĩa rotor và hướng chuyển động. Cyclic thay đổi góc bước của các lá rotor theo vị trí trong vòng quay, làm đĩa rotor nghiêng theo hướng mong muốn."
+  },
+  {
+    "id": "science-b01-174",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Trực thăng đồng trục coaxial có đặc điểm nào?",
+    "answers": [
+      "Sử dụng đường ray",
+      "Hai rotor chính quay ngược chiều trên cùng một trục",
+      "Không có rotor",
+      "Chỉ có cánh cố định"
+    ],
+    "correctAnswer": "Hai rotor chính quay ngược chiều trên cùng một trục",
+    "explanation": "Đáp án đúng: Hai rotor chính quay ngược chiều trên cùng một trục. Mô-men phản lực của hai rotor có thể triệt tiêu phần lớn lẫn nhau nên thiết kế này không nhất thiết cần rotor đuôi truyền thống."
+  },
+  {
+    "id": "science-b01-175",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Trực thăng tandem rotor có đặc điểm nào?",
+    "answers": [
+      "Không có rotor chính",
+      "Có cánh giống tàu buồm",
+      "Có hai rotor chính bố trí trước và sau",
+      "Chỉ sử dụng động cơ piston"
+    ],
+    "correctAnswer": "Có hai rotor chính bố trí trước và sau",
+    "explanation": "Đáp án đúng: Có hai rotor chính bố trí trước và sau. Hai rotor quay theo cách phù hợp để cân bằng mô-men và có thể tạo khả năng nâng tải lớn."
+  },
+  {
+    "id": "science-b01-176",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Autorotation giúp trực thăng làm gì trong một số tình huống mất công suất động cơ?",
+    "answers": [
+      "Tạo nhiên liệu mới",
+      "Tăng tốc vượt âm",
+      "Dùng dòng không khí qua rotor để duy trì rotor quay và hỗ trợ hạ cánh",
+      "Bay lên vũ trụ"
+    ],
+    "correctAnswer": "Dùng dòng không khí qua rotor để duy trì rotor quay và hỗ trợ hạ cánh",
+    "explanation": "Đáp án đúng: Dùng dòng không khí qua rotor để duy trì rotor quay và hỗ trợ hạ cánh. Trong autorotation, dòng khí đi qua rotor có thể duy trì chuyển động quay ngay cả khi động cơ không cung cấp công suất."
+  },
+  {
+    "id": "science-b01-177",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Động cơ turboshaft được sử dụng phổ biến trên phương tiện nào?",
+    "answers": [
+      "Xe kéo tay",
+      "Trực thăng",
+      "Xe đạp",
+      "Tàu buồm"
+    ],
+    "correctAnswer": "Trực thăng",
+    "explanation": "Đáp án đúng: Trực thăng. Turboshaft là một dạng động cơ turbine khí được thiết kế chủ yếu để cung cấp công suất quay cho trục thay vì tạo lực đẩy phản lực trực tiếp."
+  },
+  {
+    "id": "science-b01-178",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Rotor đuôi trực thăng truyền thống còn giúp phi công điều khiển chuyển động nào?",
+    "answers": [
+      "Chỉ pitch",
+      "Yaw",
+      "Không điều khiển chuyển động nào",
+      "Chỉ roll"
+    ],
+    "correctAnswer": "Yaw",
+    "explanation": "Đáp án đúng: Yaw. Thay đổi lực đẩy của rotor đuôi làm mũi trực thăng quay sang trái hoặc phải quanh trục thẳng đứng."
+  },
+  {
+    "id": "science-b01-179",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Helipad là khu vực dành chủ yếu cho phương tiện nào?",
+    "answers": [
+      "Trực thăng",
+      "Tàu hỏa",
+      "Xe tải",
+      "Tàu ngầm"
+    ],
+    "correctAnswer": "Trực thăng",
+    "explanation": "Đáp án đúng: Trực thăng. Helipad là khu vực được thiết kế hoặc đánh dấu để trực thăng cất cánh và hạ cánh."
+  },
+  {
+    "id": "science-b01-180",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "V-22 Osprey thuộc kiểu phương tiện hàng không đặc biệt nào?",
+    "answers": [
+      "Tàu lượn",
+      "Máy bay không cánh",
+      "Khinh khí cầu",
+      "Máy bay tiltrotor"
+    ],
+    "correctAnswer": "Máy bay tiltrotor",
+    "explanation": "Đáp án đúng: Máy bay tiltrotor. Thiết kế tiltrotor có thể xoay cụm rotor để kết hợp khả năng cất hạ cánh thẳng đứng với khả năng bay tiến giống máy bay cánh cố định."
+  },
+  {
+    "id": "science-b01-181",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Máy bay cánh cố định cần chuyển động tương đối với không khí để tạo chủ yếu lực nào?",
+    "answers": [
+      "Lực hạt nhân",
+      "Lực nổi Archimedes trong nước",
+      "Lực nâng",
+      "Lực từ của Trái Đất"
+    ],
+    "correctAnswer": "Lực nâng",
+    "explanation": "Đáp án đúng: Lực nâng. Khi không khí chuyển động tương đối qua cánh, hình dạng và góc của cánh tạo ra lực khí động học có thành phần hướng lên."
+  },
+  {
+    "id": "science-b01-182",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Góc tấn angle of attack của cánh máy bay là góc giữa dây cung cánh và đại lượng nào?",
+    "answers": [
+      "Đường xích đạo",
+      "Dòng không khí tương đối",
+      "Mặt đất trong mọi trường hợp",
+      "Trục bánh xe"
+    ],
+    "correctAnswer": "Dòng không khí tương đối",
+    "explanation": "Đáp án đúng: Dòng không khí tương đối. Góc tấn ảnh hưởng mạnh tới lực nâng và lực cản của cánh."
+  },
+  {
+    "id": "science-b01-183",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Stall khí động học xảy ra chủ yếu khi nào?",
+    "answers": [
+      "Bánh xe ngừng quay khi đã bay",
+      "Góc tấn vượt quá giá trị tới hạn và dòng khí trên cánh bị tách mạnh",
+      "Máy bay hết hành khách",
+      "Cabin được điều áp"
+    ],
+    "correctAnswer": "Góc tấn vượt quá giá trị tới hạn và dòng khí trên cánh bị tách mạnh",
+    "explanation": "Đáp án đúng: Góc tấn vượt quá giá trị tới hạn và dòng khí trên cánh bị tách mạnh. Khi đó lực nâng giảm đáng kể và lực cản thường tăng."
+  },
+  {
+    "id": "science-b01-184",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Slat ở mép trước cánh máy bay được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Tạo điện",
+      "Điều áp cabin",
+      "Cải thiện khả năng tạo lực nâng ở góc tấn lớn và tốc độ thấp",
+      "Thu càng đáp"
+    ],
+    "correctAnswer": "Cải thiện khả năng tạo lực nâng ở góc tấn lớn và tốc độ thấp",
+    "explanation": "Đáp án đúng: Cải thiện khả năng tạo lực nâng ở góc tấn lớn và tốc độ thấp. Slat giúp kiểm soát dòng khí trên cánh và trì hoãn hiện tượng mất lực nâng trong một số điều kiện."
+  },
+  {
+    "id": "science-b01-185",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Spoiler trên cánh máy bay có thể được sử dụng để làm gì?",
+    "answers": [
+      "Tăng dung tích nhiên liệu",
+      "Giảm lực nâng và tăng lực cản khi cần",
+      "Khởi động động cơ",
+      "Tạo oxy trong cabin"
+    ],
+    "correctAnswer": "Giảm lực nâng và tăng lực cản khi cần",
+    "explanation": "Đáp án đúng: Giảm lực nâng và tăng lực cản khi cần. Sau khi hạ cánh, spoiler thường được triển khai để giảm lực nâng của cánh và giúp trọng lượng truyền xuống bánh xe nhiều hơn."
+  },
+  {
+    "id": "science-b01-186",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Reverse thrust trên máy bay phản lực thường được sử dụng khi nào?",
+    "answers": [
+      "Sau khi máy bay chạm đường băng để hỗ trợ giảm tốc",
+      "Khi bay hành trình để tăng tốc",
+      "Để tạo lực nâng",
+      "Để điều áp cabin"
+    ],
+    "correctAnswer": "Sau khi máy bay chạm đường băng để hỗ trợ giảm tốc",
+    "explanation": "Đáp án đúng: Sau khi máy bay chạm đường băng để hỗ trợ giảm tốc. Hệ thống đảo chiều lực đẩy chuyển hướng một phần dòng khí để hỗ trợ phanh bánh xe làm giảm tốc máy bay."
+  },
+  {
+    "id": "science-b01-187",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "APU trên nhiều máy bay chở khách có chức năng chính nào?",
+    "answers": [
+      "Điều khiển bánh lái",
+      "Cung cấp điện và khí nén phụ trợ khi cần",
+      "Thay thế cánh",
+      "Tạo toàn bộ lực nâng của máy bay"
+    ],
+    "correctAnswer": "Cung cấp điện và khí nén phụ trợ khi cần",
+    "explanation": "Đáp án đúng: Cung cấp điện và khí nén phụ trợ khi cần. APU là một động cơ phụ nhỏ, thường hỗ trợ cấp điện, điều hòa và khởi động động cơ chính khi máy bay ở mặt đất."
+  },
+  {
+    "id": "science-b01-188",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Pitot tube trên máy bay được sử dụng trong việc xác định đại lượng nào?",
+    "answers": [
+      "Dung tích bình nhiên liệu",
+      "Khoảng cách tới Mặt Trăng",
+      "Khối lượng hành khách",
+      "Tốc độ của máy bay so với khối không khí"
+    ],
+    "correctAnswer": "Tốc độ của máy bay so với khối không khí",
+    "explanation": "Đáp án đúng: Tốc độ của máy bay so với khối không khí. Hệ thống pitot-static sử dụng các phép đo áp suất để xác định tốc độ chỉ thị của máy bay."
+  },
+  {
+    "id": "science-b01-189",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Altimeter trên máy bay được sử dụng để hiển thị đại lượng nào?",
+    "answers": [
+      "Công suất động cơ",
+      "Khối lượng",
+      "Độ cao",
+      "Số hành khách"
+    ],
+    "correctAnswer": "Độ cao",
+    "explanation": "Đáp án đúng: Độ cao. Altimeter khí áp sử dụng áp suất khí quyển để suy ra độ cao theo thiết lập áp suất phù hợp."
+  },
+  {
+    "id": "science-b01-190",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Autopilot trên máy bay có nhiệm vụ cơ bản nào?",
+    "answers": [
+      "Tạo nhiên liệu",
+      "Tự động điều khiển một số tham số bay theo lệnh và chế độ được thiết lập",
+      "Thay thế hoàn toàn phi công trong mọi tình huống",
+      "Tạo lực nâng mà không cần cánh"
+    ],
+    "correctAnswer": "Tự động điều khiển một số tham số bay theo lệnh và chế độ được thiết lập",
+    "explanation": "Đáp án đúng: Tự động điều khiển một số tham số bay theo lệnh và chế độ được thiết lập. Autopilot có thể hỗ trợ duy trì hướng, độ cao, tốc độ hoặc đường bay tùy hệ thống."
+  },
+  {
+    "id": "science-b01-191",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Máy bay turboprop tạo phần lớn lực đẩy nhờ bộ phận nào?",
+    "answers": [
+      "Bánh xe",
+      "Đuôi đứng",
+      "Càng đáp",
+      "Cánh quạt được turbine khí dẫn động"
+    ],
+    "correctAnswer": "Cánh quạt được turbine khí dẫn động",
+    "explanation": "Đáp án đúng: Cánh quạt được turbine khí dẫn động. Động cơ turbine cung cấp công suất quay cho cánh quạt, và cánh quạt tạo phần lớn lực đẩy của máy bay."
+  },
+  {
+    "id": "science-b01-192",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Turboprop thường có lợi thế về hiệu suất trong điều kiện nào?",
+    "answers": [
+      "Bay ngoài Hệ Mặt Trời",
+      "Bay nhanh hơn ánh sáng",
+      "Chỉ khi đứng yên",
+      "Các chuyến bay tốc độ thấp hơn và chặng ngắn hoặc trung bình"
+    ],
+    "correctAnswer": "Các chuyến bay tốc độ thấp hơn và chặng ngắn hoặc trung bình",
+    "explanation": "Đáp án đúng: Các chuyến bay tốc độ thấp hơn và chặng ngắn hoặc trung bình. Turboprop thường có hiệu suất nhiên liệu tốt ở tốc độ thấp hơn máy bay phản lực lớn."
+  },
+  {
+    "id": "science-b01-193",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Máy bay glider hay tàu lượn có đặc điểm nổi bật nào?",
+    "answers": [
+      "Không chịu trọng lực",
+      "Chỉ hoạt động dưới nước",
+      "Không có cánh",
+      "Có thể bay mà không cần động cơ tạo lực đẩy liên tục"
+    ],
+    "correctAnswer": "Có thể bay mà không cần động cơ tạo lực đẩy liên tục",
+    "explanation": "Đáp án đúng: Có thể bay mà không cần động cơ tạo lực đẩy liên tục. Tàu lượn sử dụng độ cao và các dòng khí đi lên để duy trì chuyến bay trong thời gian dài."
+  },
+  {
+    "id": "science-b01-194",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Seaplane là loại máy bay có khả năng đặc biệt nào?",
+    "answers": [
+      "Bay ngoài không gian",
+      "Chạy dưới lòng đất",
+      "Chỉ chạy trên đường ray",
+      "Hoạt động trên mặt nước"
+    ],
+    "correctAnswer": "Hoạt động trên mặt nước",
+    "explanation": "Đáp án đúng: Hoạt động trên mặt nước. Thủy phi cơ sử dụng phao hoặc thân tàu đặc biệt để cất cánh và hạ cánh trên mặt nước."
+  },
+  {
+    "id": "science-b01-195",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Máy bay STOL được thiết kế nổi bật với khả năng nào?",
+    "answers": [
+      "Bay không cần cánh",
+      "Cất và hạ cánh trên đường băng tương đối ngắn",
+      "Bay nhanh hơn ánh sáng",
+      "Lặn xuống đại dương"
+    ],
+    "correctAnswer": "Cất và hạ cánh trên đường băng tương đối ngắn",
+    "explanation": "Đáp án đúng: Cất và hạ cánh trên đường băng tương đối ngắn. STOL là viết tắt của Short Takeoff and Landing."
+  },
+  {
+    "id": "science-b01-196",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "VTOL là thuật ngữ chỉ khả năng nào của phương tiện bay?",
+    "answers": [
+      "Bay vượt tốc độ ánh sáng",
+      "Chỉ hạ cánh trên nước",
+      "Bay không cần năng lượng",
+      "Cất và hạ cánh thẳng đứng"
+    ],
+    "correctAnswer": "Cất và hạ cánh thẳng đứng",
+    "explanation": "Đáp án đúng: Cất và hạ cánh thẳng đứng. VTOL là viết tắt của Vertical Take-Off and Landing và được áp dụng cho trực thăng cùng một số loại máy bay đặc biệt."
+  },
+  {
+    "id": "science-b01-197",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "UAV là tên gọi chung thường dùng cho loại phương tiện nào?",
+    "answers": [
+      "Tàu ngầm hạt nhân",
+      "Xe tải điện",
+      "Tàu cao tốc",
+      "Phương tiện bay không người lái"
+    ],
+    "correctAnswer": "Phương tiện bay không người lái",
+    "explanation": "Đáp án đúng: Phương tiện bay không người lái. UAV là viết tắt của Unmanned Aerial Vehicle và bao gồm nhiều loại máy bay hoặc thiết bị bay không có người điều khiển trực tiếp trên phương tiện."
+  },
+  {
+    "id": "science-b01-198",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Drone quadcopter thông thường sử dụng bao nhiêu rotor?",
+    "answers": [
+      "6",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Đáp án đúng: 4. Từ 'quad' chỉ bốn; quadcopter sử dụng bốn rotor và điều chỉnh tốc độ quay của chúng để tạo lực nâng cũng như điều khiển chuyển động."
+  },
+  {
+    "id": "science-b01-199",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Máy bay phản lực siêu thanh là máy bay có tốc độ lớn hơn đại lượng nào?",
+    "answers": [
+      "Tốc độ ánh sáng",
+      "Tốc độ quay của Trái Đất",
+      "Tốc độ gió 10 km/h",
+      "Tốc độ âm thanh"
+    ],
+    "correctAnswer": "Tốc độ âm thanh",
+    "explanation": "Đáp án đúng: Tốc độ âm thanh. Khi tốc độ bay lớn hơn Mach 1 trong điều kiện đang xét, phương tiện được coi là bay ở chế độ siêu thanh."
+  },
+  {
+    "id": "science-b01-200",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Điểm chung cơ bản của ô tô, tàu hỏa, tàu thủy và máy bay là gì?",
+    "answers": [
+      "Đều di chuyển trên đường ray",
+      "Đều phải biến đổi năng lượng và tạo lực để thắng các lực cản khi chuyển động",
+      "Đều sử dụng cùng một loại động cơ",
+      "Đều sử dụng cánh để tạo lực nâng"
+    ],
+    "correctAnswer": "Đều phải biến đổi năng lượng và tạo lực để thắng các lực cản khi chuyển động",
+    "explanation": "Đáp án đúng: Đều phải biến đổi năng lượng và tạo lực để thắng các lực cản khi chuyển động. Dù hoạt động trên mặt đất, đường ray, mặt nước hay trong không khí, các phương tiện đều dựa trên những nguyên lý vật lý về năng lượng, lực, chuyển động và hiệu suất."
+  },
+  {
+    "id": "science-b01-201",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Chiếc xe đạp hai bánh có bàn đạp được phát triển vào khoảng thập niên nào?",
+    "answers": [
+      "Thập niên 1860",
+      "Thập niên 2000",
+      "Thập niên 1760",
+      "Thập niên 1960"
+    ],
+    "correctAnswer": "Thập niên 1860",
+    "explanation": "Đáp án đúng: Thập niên 1860. Những mẫu velocipede có bàn đạp gắn vào bánh trước xuất hiện và trở nên phổ biến tại châu Âu trong thập niên 1860."
+  },
+  {
+    "id": "science-b01-202",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Karl Drais nổi tiếng trong lịch sử xe đạp nhờ phát triển phương tiện nào vào năm 1817?",
+    "answers": [
+      "Xe đạp điện",
+      "Xe đạp địa hình",
+      "Xe máy chạy xăng",
+      "Draisine - xe hai bánh không có bàn đạp"
+    ],
+    "correctAnswer": "Draisine - xe hai bánh không có bàn đạp",
+    "explanation": "Đáp án đúng: Draisine - xe hai bánh không có bàn đạp. Năm 1817, Karl Drais giới thiệu phương tiện hai bánh điều khiển bằng tay lái, người sử dụng dùng chân đẩy trên mặt đất."
+  },
+  {
+    "id": "science-b01-203",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một cải tiến quan trọng của xe đạp 'safety bicycle' cuối thế kỷ XIX là gì?",
+    "answers": [
+      "Bánh trước cực lớn",
+      "Sử dụng động cơ phản lực",
+      "Hai bánh có kích thước gần bằng nhau và truyền động bằng xích",
+      "Không có tay lái"
+    ],
+    "correctAnswer": "Hai bánh có kích thước gần bằng nhau và truyền động bằng xích",
+    "explanation": "Đáp án đúng: Hai bánh có kích thước gần bằng nhau và truyền động bằng xích. Thiết kế safety bicycle cuối thế kỷ XIX gần với cấu trúc cơ bản của xe đạp hiện đại hơn loại penny-farthing bánh trước rất lớn."
+  },
+  {
+    "id": "science-b01-204",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "John Boyd Dunlop nổi tiếng với cải tiến nào cho phương tiện vào cuối thế kỷ XIX?",
+    "answers": [
+      "Động cơ phản lực",
+      "Lốp khí nén",
+      "Phanh ABS",
+      "Động cơ diesel"
+    ],
+    "correctAnswer": "Lốp khí nén",
+    "explanation": "Đáp án đúng: Lốp khí nén. Dunlop phát triển lốp khí nén thực dụng vào năm 1888, ban đầu liên quan đến xe ba bánh và xe đạp."
+  },
+  {
+    "id": "science-b01-205",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Phương tiện cơ giới đường bộ đầu tiên chủ yếu sử dụng loại động lực nào trước khi động cơ xăng trở nên phổ biến?",
+    "answers": [
+      "Năng lượng hạt nhân",
+      "Hơi nước",
+      "Phản lực",
+      "Tên lửa"
+    ],
+    "correctAnswer": "Hơi nước",
+    "explanation": "Đáp án đúng: Hơi nước. Những phương tiện tự hành đầu tiên trong thế kỷ XVIII và XIX đã thử nghiệm động cơ hơi nước trước thời đại ô tô động cơ đốt trong."
+  },
+  {
+    "id": "science-b01-206",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Nicolas-Joseph Cugnot chế tạo phương tiện tự hành chạy bằng hơi nước vào khoảng năm nào?",
+    "answers": [
+      "1969",
+      "1869",
+      "1669",
+      "1769"
+    ],
+    "correctAnswer": "1769",
+    "explanation": "Đáp án đúng: 1769. Cugnot chế tạo một phương tiện ba bánh chạy bằng hơi nước tại Pháp, thường được nhắc đến trong lịch sử những phương tiện cơ giới tự hành đầu tiên."
+  },
+  {
+    "id": "science-b01-207",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Ai được biết đến với động cơ đốt trong bốn kỳ thực dụng được phát triển vào năm 1876?",
+    "answers": [
+      "Wright Brothers",
+      "Nikolaus Otto",
+      "Rudolf Diesel",
+      "James Watt"
+    ],
+    "correctAnswer": "Nikolaus Otto",
+    "explanation": "Đáp án đúng: Nikolaus Otto. Năm 1876, Otto phát triển động cơ bốn kỳ thành công, tạo nền tảng quan trọng cho nhiều động cơ xăng sau này."
+  },
+  {
+    "id": "science-b01-208",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Chu trình bốn kỳ của động cơ piston thường gồm những giai đoạn nào?",
+    "answers": [
+      "Hút nước, nén nước, đẩy nước, xả",
+      "Nén, đông lạnh, bay, phanh",
+      "Nạp, bay, lặn, xả",
+      "Nạp, nén, cháy - giãn nở, xả"
+    ],
+    "correctAnswer": "Nạp, nén, cháy - giãn nở, xả",
+    "explanation": "Đáp án đúng: Nạp, nén, cháy - giãn nở, xả. Chu trình bốn kỳ trở thành nguyên lý cơ bản của rất nhiều động cơ đốt trong dùng trên phương tiện."
+  },
+  {
+    "id": "science-b01-209",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Karl Benz chế tạo chiếc Benz Patent-Motorwagen vào khoảng năm nào?",
+    "answers": [
+      "1915",
+      "1985",
+      "1785",
+      "1885"
+    ],
+    "correctAnswer": "1885",
+    "explanation": "Đáp án đúng: 1885. Karl Benz hoàn thành chiếc Motorwagen vào năm 1885 và nhận bằng sáng chế tại Đức vào năm 1886."
+  },
+  {
+    "id": "science-b01-210",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Karl Benz thường được nhắc đến trong lịch sử phương tiện vì thành tựu nào?",
+    "answers": [
+      "Phát minh máy bay phản lực",
+      "Phát triển một trong những ô tô chạy xăng thực dụng đầu tiên",
+      "Phát minh tàu ngầm hạt nhân",
+      "Phát minh tàu cao tốc"
+    ],
+    "correctAnswer": "Phát triển một trong những ô tô chạy xăng thực dụng đầu tiên",
+    "explanation": "Đáp án đúng: Phát triển một trong những ô tô chạy xăng thực dụng đầu tiên. Benz Patent-Motorwagen là một cột mốc quan trọng trong sự hình thành của ô tô hiện đại."
+  },
+  {
+    "id": "science-b01-211",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bằng sáng chế của Benz Patent-Motorwagen được cấp vào năm nào?",
+    "answers": [
+      "1886",
+      "1926",
+      "1786",
+      "1906"
+    ],
+    "correctAnswer": "1886",
+    "explanation": "Đáp án đúng: 1886. Bằng sáng chế DRP 37435 của Karl Benz được cấp cho phương tiện sử dụng động cơ chạy xăng."
+  },
+  {
+    "id": "science-b01-212",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bertha Benz nổi tiếng với sự kiện nào trong lịch sử ô tô?",
+    "answers": [
+      "Thực hiện chuyến đi đường dài bằng ô tô năm 1888",
+      "Phát minh xe đạp",
+      "Phát minh động cơ phản lực",
+      "Chế tạo tàu cao tốc"
+    ],
+    "correctAnswer": "Thực hiện chuyến đi đường dài bằng ô tô năm 1888",
+    "explanation": "Đáp án đúng: Thực hiện chuyến đi đường dài bằng ô tô năm 1888. Chuyến đi của Bertha Benz chứng minh tính thực dụng của phương tiện và góp phần quảng bá chiếc Motorwagen."
+  },
+  {
+    "id": "science-b01-213",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Gottlieb Daimler và Wilhelm Maybach có đóng góp quan trọng nào cho lịch sử phương tiện?",
+    "answers": [
+      "Phát minh động cơ hạt nhân",
+      "Phát triển động cơ xăng tốc độ cao và ứng dụng nó vào phương tiện",
+      "Phát minh tàu đệm từ",
+      "Phát minh GPS"
+    ],
+    "correctAnswer": "Phát triển động cơ xăng tốc độ cao và ứng dụng nó vào phương tiện",
+    "explanation": "Đáp án đúng: Phát triển động cơ xăng tốc độ cao và ứng dụng nó vào phương tiện. Công việc của Daimler và Maybach trong thập niên 1880 góp phần quan trọng vào sự phát triển của phương tiện động cơ đốt trong."
+  },
+  {
+    "id": "science-b01-214",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Daimler Reitwagen năm 1885 thường được nhắc đến trong lịch sử loại phương tiện nào?",
+    "answers": [
+      "Xe máy",
+      "Tàu thủy",
+      "Máy bay",
+      "Tàu hỏa"
+    ],
+    "correctAnswer": "Xe máy",
+    "explanation": "Đáp án đúng: Xe máy. Daimler Reitwagen được chế tạo năm 1885 và thường được xem là một trong những phương tiện hai bánh động cơ đốt trong đầu tiên."
+  },
+  {
+    "id": "science-b01-215",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Rudolf Diesel nổi tiếng với việc phát triển loại động cơ nào?",
+    "answers": [
+      "Động cơ phản lực",
+      "Động cơ điện",
+      "Động cơ diesel",
+      "Động cơ tên lửa"
+    ],
+    "correctAnswer": "Động cơ diesel",
+    "explanation": "Đáp án đúng: Động cơ diesel. Rudolf Diesel phát triển động cơ đánh lửa do nén vào cuối thế kỷ XIX."
+  },
+  {
+    "id": "science-b01-216",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Nguyên mẫu động cơ diesel thành công của Rudolf Diesel xuất hiện vào thập niên nào?",
+    "answers": [
+      "Thập niên 1790",
+      "Thập niên 1890",
+      "Thập niên 1990",
+      "Thập niên 1690"
+    ],
+    "correctAnswer": "Thập niên 1890",
+    "explanation": "Đáp án đúng: Thập niên 1890. Các thử nghiệm của Rudolf Diesel trong thập niên này dẫn tới động cơ diesel thực dụng, với một mẫu thành công quan trọng vào năm 1897."
+  },
+  {
+    "id": "science-b01-217",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Ford Model T bắt đầu được sản xuất vào năm nào?",
+    "answers": [
+      "1908",
+      "1958",
+      "2008",
+      "1808"
+    ],
+    "correctAnswer": "1908",
+    "explanation": "Đáp án đúng: 1908. Ford Model T trở thành một trong những mẫu ô tô có ảnh hưởng lớn nhất trong quá trình phổ biến ô tô tới đông đảo người tiêu dùng."
+  },
+  {
+    "id": "science-b01-218",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Henry Ford nổi tiếng vì cải tiến lớn nào trong ngành sản xuất ô tô?",
+    "answers": [
+      "Phát minh động cơ phản lực",
+      "Ứng dụng dây chuyền lắp ráp chuyển động để sản xuất quy mô lớn",
+      "Phát minh xe đạp",
+      "Phát minh bánh xe"
+    ],
+    "correctAnswer": "Ứng dụng dây chuyền lắp ráp chuyển động để sản xuất quy mô lớn",
+    "explanation": "Đáp án đúng: Ứng dụng dây chuyền lắp ráp chuyển động để sản xuất quy mô lớn. Ford không phát minh ra khái niệm dây chuyền sản xuất, nhưng công ty đã phát triển và ứng dụng mạnh phương pháp này vào sản xuất ô tô."
+  },
+  {
+    "id": "science-b01-219",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Dây chuyền lắp ráp chuyển động của Ford được triển khai nổi tiếng vào khoảng năm nào?",
+    "answers": [
+      "1813",
+      "2013",
+      "1963",
+      "1913"
+    ],
+    "correctAnswer": "1913",
+    "explanation": "Đáp án đúng: 1913. Ford triển khai dây chuyền lắp ráp chuyển động tại nhà máy Highland Park, giúp giảm mạnh thời gian sản xuất Model T."
+  },
+  {
+    "id": "science-b01-220",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tác động quan trọng của sản xuất hàng loạt đối với ô tô đầu thế kỷ XX là gì?",
+    "answers": [
+      "Giảm chi phí và giúp ô tô tiếp cận nhiều người hơn",
+      "Làm tất cả ô tô chạy bằng điện",
+      "Làm ô tô biến mất",
+      "Loại bỏ động cơ"
+    ],
+    "correctAnswer": "Giảm chi phí và giúp ô tô tiếp cận nhiều người hơn",
+    "explanation": "Đáp án đúng: Giảm chi phí và giúp ô tô tiếp cận nhiều người hơn. Sản xuất quy mô lớn và tiêu chuẩn hóa linh kiện góp phần biến ô tô từ sản phẩm đắt đỏ thành phương tiện phổ biến hơn."
+  },
+  {
+    "id": "science-b01-221",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bộ khởi động điện trên ô tô đầu thế kỷ XX giúp thay thế phương pháp nào?",
+    "answers": [
+      "Quay tay để khởi động động cơ",
+      "Đẩy xe bằng chân",
+      "Dùng động cơ phản lực",
+      "Dùng hơi nước"
+    ],
+    "correctAnswer": "Quay tay để khởi động động cơ",
+    "explanation": "Đáp án đúng: Quay tay để khởi động động cơ. Bộ khởi động điện làm việc khởi động động cơ thuận tiện và an toàn hơn so với sử dụng tay quay phía trước xe."
+  },
+  {
+    "id": "science-b01-222",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "Mẫu Cadillac năm 1912 nổi tiếng với cải tiến nào?",
+    "answers": [
+      "Động cơ phản lực",
+      "Radar tự lái",
+      "Pin lithium-ion",
+      "Khởi động điện tiêu chuẩn"
+    ],
+    "correctAnswer": "Khởi động điện tiêu chuẩn",
+    "explanation": "Đáp án đúng: Khởi động điện tiêu chuẩn. Cadillac đưa hệ thống khởi động điện vào sản xuất năm 1912, giúp thay đổi đáng kể cách người dùng khởi động ô tô."
+  },
+  {
+    "id": "science-b01-223",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Phanh thủy lực bắt đầu trở thành một cải tiến quan trọng trên ô tô vào giai đoạn nào?",
+    "answers": [
+      "Đầu thế kỷ XX",
+      "Thế kỷ XVI",
+      "Thời La Mã cổ đại",
+      "Thế kỷ XV"
+    ],
+    "correctAnswer": "Đầu thế kỷ XX",
+    "explanation": "Đáp án đúng: Đầu thế kỷ XX. Phanh thủy lực giúp truyền lực phanh thông qua chất lỏng và dần thay thế nhiều hệ thống phanh cơ khí."
+  },
+  {
+    "id": "science-b01-224",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Hộp số tự động hoàn toàn Hydra-Matic được đưa vào ô tô sản xuất hàng loạt vào khoảng năm nào?",
+    "answers": [
+      "1940",
+      "1840",
+      "1890",
+      "1990"
+    ],
+    "correctAnswer": "1940",
+    "explanation": "Đáp án đúng: 1940. Hydra-Matic của General Motors là một trong những hộp số tự động hoàn toàn đầu tiên được sản xuất quy mô lớn."
+  },
+  {
+    "id": "science-b01-225",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Dây an toàn ba điểm hiện đại gắn liền với kỹ sư nào?",
+    "answers": [
+      "Nils Bohlin",
+      "Karl Benz",
+      "James Watt",
+      "Rudolf Diesel"
+    ],
+    "correctAnswer": "Nils Bohlin",
+    "explanation": "Đáp án đúng: Nils Bohlin. Kỹ sư người Thụy Điển Nils Bohlin phát triển thiết kế dây an toàn ba điểm hiện đại khi làm việc tại Volvo."
+  },
+  {
+    "id": "science-b01-226",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Dây an toàn ba điểm của Nils Bohlin được Volvo giới thiệu trên ô tô sản xuất vào năm nào?",
+    "answers": [
+      "1859",
+      "1959",
+      "1999",
+      "1929"
+    ],
+    "correctAnswer": "1959",
+    "explanation": "Đáp án đúng: 1959. Volvo đưa dây an toàn ba điểm vào các mẫu xe sản xuất năm 1959, tạo ra một bước tiến rất quan trọng về an toàn ô tô."
+  },
+  {
+    "id": "science-b01-227",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "ABS trên ô tô được phát triển nhằm giải quyết vấn đề chính nào?",
+    "answers": [
+      "Tự động bơm nhiên liệu",
+      "Hạn chế bánh xe bị khóa khi phanh mạnh",
+      "Tăng dung tích động cơ",
+      "Tăng kích thước xe"
+    ],
+    "correctAnswer": "Hạn chế bánh xe bị khóa khi phanh mạnh",
+    "explanation": "Đáp án đúng: Hạn chế bánh xe bị khóa khi phanh mạnh. ABS điều chỉnh áp suất phanh nhanh chóng để giúp bánh tiếp tục quay ở mức phù hợp và duy trì khả năng điều khiển tốt hơn."
+  },
+  {
+    "id": "science-b01-228",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "ABS điện tử bắt đầu xuất hiện rộng hơn trên ô tô cao cấp vào giai đoạn nào?",
+    "answers": [
+      "Thập niên 1920",
+      "Thập niên 1770",
+      "Thập niên 1870",
+      "Cuối thập niên 1970"
+    ],
+    "correctAnswer": "Cuối thập niên 1970",
+    "explanation": "Đáp án đúng: Cuối thập niên 1970. Các hệ thống ABS điện tử hiện đại bắt đầu xuất hiện trên một số ô tô sản xuất vào giai đoạn này rồi dần trở nên phổ biến hơn."
+  },
+  {
+    "id": "science-b01-229",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Túi khí ô tô bắt đầu trở nên phổ biến mạnh vào giai đoạn nào?",
+    "answers": [
+      "Thời cổ đại",
+      "Thế kỷ XVIII",
+      "Thế kỷ XVII",
+      "Cuối thế kỷ XX"
+    ],
+    "correctAnswer": "Cuối thế kỷ XX",
+    "explanation": "Đáp án đúng: Cuối thế kỷ XX. Công nghệ túi khí được nghiên cứu từ trước đó nhưng được triển khai ngày càng rộng trên ô tô trong những thập niên cuối thế kỷ XX."
+  },
+  {
+    "id": "science-b01-230",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một thay đổi lớn trong động cơ ô tô cuối thế kỷ XX là việc hệ thống nào dần thay thế chế hòa khí?",
+    "answers": [
+      "Phun nhiên liệu điện tử",
+      "Cánh quạt",
+      "Buồm",
+      "Động cơ hơi nước"
+    ],
+    "correctAnswer": "Phun nhiên liệu điện tử",
+    "explanation": "Đáp án đúng: Phun nhiên liệu điện tử. Hệ thống điện tử cho phép kiểm soát lượng nhiên liệu chính xác hơn, hỗ trợ cải thiện hiệu suất, khả năng vận hành và kiểm soát khí thải."
+  },
+  {
+    "id": "science-b01-231",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Xe điện có phải là phát minh chỉ xuất hiện trong thế kỷ XXI không?",
+    "answers": [
+      "Không, xe điện đã xuất hiện từ thế kỷ XIX",
+      "Có, chỉ xuất hiện sau năm 2010",
+      "Không, đã có từ thời La Mã",
+      "Có, chỉ xuất hiện sau năm 2020"
+    ],
+    "correctAnswer": "Không, xe điện đã xuất hiện từ thế kỷ XIX",
+    "explanation": "Đáp án đúng: Không, xe điện đã xuất hiện từ thế kỷ XIX. Các phương tiện điện thử nghiệm và thực dụng sơ khai đã xuất hiện từ thế kỷ XIX, rất lâu trước xe điện hiện đại."
+  },
+  {
+    "id": "science-b01-232",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Xe điện từng khá phổ biến tại một số thành phố vào khoảng giai đoạn nào?",
+    "answers": [
+      "Cuối thế kỷ XIX và đầu thế kỷ XX",
+      "Thế kỷ XV",
+      "Chỉ sau năm 2020",
+      "Thời đồ đá"
+    ],
+    "correctAnswer": "Cuối thế kỷ XIX và đầu thế kỷ XX",
+    "explanation": "Đáp án đúng: Cuối thế kỷ XIX và đầu thế kỷ XX. Xe điện từng cạnh tranh với xe hơi nước và xe xăng trong những năm đầu của ngành ô tô."
+  },
+  {
+    "id": "science-b01-233",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "hard",
+    "question": "La Jamais Contente năm 1899 nổi tiếng với thành tích nào?",
+    "answers": [
+      "Là xe đường bộ đầu tiên vượt 100 km/h",
+      "Là xe đầu tiên có GPS",
+      "Là ô tô đầu tiên chạy diesel",
+      "Là xe đầu tiên có ABS"
+    ],
+    "correctAnswer": "Là xe đường bộ đầu tiên vượt 100 km/h",
+    "explanation": "Đáp án đúng: Là xe đường bộ đầu tiên vượt 100 km/h. Đáng chú ý, La Jamais Contente là một chiếc xe chạy điện."
+  },
+  {
+    "id": "science-b01-234",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một nguyên nhân khiến xe chạy xăng vượt lên xe điện trong phần lớn thế kỷ XX là gì?",
+    "answers": [
+      "Điện chưa được phát hiện",
+      "Động cơ điện không thể quay",
+      "Xăng có mật độ năng lượng cao và việc tiếp nhiên liệu nhanh",
+      "Pin không tồn tại"
+    ],
+    "correctAnswer": "Xăng có mật độ năng lượng cao và việc tiếp nhiên liệu nhanh",
+    "explanation": "Đáp án đúng: Xăng có mật độ năng lượng cao và việc tiếp nhiên liệu nhanh. Cùng với sản xuất hàng loạt, mạng lưới nhiên liệu và các cải tiến của động cơ đốt trong, điều này giúp ô tô xăng thống trị thị trường trong nhiều thập niên."
+  },
+  {
+    "id": "science-b01-235",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Toyota Prius được giới thiệu lần đầu tại Nhật Bản vào năm nào?",
+    "answers": [
+      "2007",
+      "1987",
+      "1997",
+      "1977"
+    ],
+    "correctAnswer": "1997",
+    "explanation": "Đáp án đúng: 1997. Toyota Prius trở thành một trong những mẫu xe hybrid sản xuất hàng loạt có ảnh hưởng lớn nhất tới quá trình phổ biến công nghệ hybrid."
+  },
+  {
+    "id": "science-b01-236",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Toyota Prius có ý nghĩa lớn trong lịch sử phương tiện nhờ công nghệ nào?",
+    "answers": [
+      "Động cơ hơi nước",
+      "Động cơ phản lực",
+      "Động cơ hạt nhân",
+      "Hybrid xăng - điện"
+    ],
+    "correctAnswer": "Hybrid xăng - điện",
+    "explanation": "Đáp án đúng: Hybrid xăng - điện. Prius kết hợp động cơ đốt trong với động cơ điện và góp phần đưa công nghệ hybrid tới thị trường đại chúng."
+  },
+  {
+    "id": "science-b01-237",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Pin lithium-ion được thương mại hóa rộng rãi lần đầu vào đầu thập niên nào?",
+    "answers": [
+      "Thập niên 1890",
+      "Thập niên 1930",
+      "Thập niên 1990",
+      "Thập niên 1960"
+    ],
+    "correctAnswer": "Thập niên 1990",
+    "explanation": "Đáp án đúng: Thập niên 1990. Pin lithium-ion thương mại xuất hiện vào năm 1991 và sau đó trở thành công nghệ rất quan trọng cho thiết bị điện tử cũng như xe điện."
+  },
+  {
+    "id": "science-b01-238",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Nissan Leaf được đưa ra thị trường vào khoảng năm nào?",
+    "answers": [
+      "1980",
+      "2020",
+      "1990",
+      "2010"
+    ],
+    "correctAnswer": "2010",
+    "explanation": "Đáp án đúng: 2010. Nissan Leaf là một trong những xe điện chạy pin sản xuất quy mô lớn quan trọng của giai đoạn xe điện hiện đại."
+  },
+  {
+    "id": "science-b01-239",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Sự phát triển pin lithium-ion tác động mạnh tới xe điện chủ yếu vì điều gì?",
+    "answers": [
+      "Loại bỏ hoàn toàn thời gian sạc",
+      "Làm xe không cần động cơ",
+      "Cho phép lưu trữ nhiều năng lượng hơn với khối lượng hợp lý",
+      "Làm điện trở thành nhiên liệu hóa thạch"
+    ],
+    "correctAnswer": "Cho phép lưu trữ nhiều năng lượng hơn với khối lượng hợp lý",
+    "explanation": "Đáp án đúng: Cho phép lưu trữ nhiều năng lượng hơn với khối lượng hợp lý. Mật độ năng lượng và khả năng sạc lại của lithium-ion là những yếu tố quan trọng đối với xe điện hiện đại."
+  },
+  {
+    "id": "science-b01-240",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một cải tiến quan trọng của xe điện hiện đại so với nhiều xe điện đầu thế kỷ XX là gì?",
+    "answers": [
+      "Pin có mật độ năng lượng cao hơn và hệ thống điều khiển điện tử tiên tiến",
+      "Sử dụng bánh xe hình vuông",
+      "Không cần hệ thống phanh",
+      "Không cần làm mát"
+    ],
+    "correctAnswer": "Pin có mật độ năng lượng cao hơn và hệ thống điều khiển điện tử tiên tiến",
+    "explanation": "Đáp án đúng: Pin có mật độ năng lượng cao hơn và hệ thống điều khiển điện tử tiên tiến. Công nghệ pin, điện tử công suất, động cơ điện và phần mềm đã cải thiện đáng kể phạm vi hoạt động và hiệu suất."
+  },
+  {
+    "id": "science-b01-241",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "George Stephenson nổi tiếng với đóng góp nào trong lịch sử giao thông?",
+    "answers": [
+      "Phát minh máy bay",
+      "Phát minh ô tô điện",
+      "Phát triển đầu máy hơi nước và đường sắt",
+      "Phát minh trực thăng"
+    ],
+    "correctAnswer": "Phát triển đầu máy hơi nước và đường sắt",
+    "explanation": "Đáp án đúng: Phát triển đầu máy hơi nước và đường sắt. Stephenson là một trong những nhân vật quan trọng nhất của sự phát triển đường sắt hơi nước đầu thế kỷ XIX."
+  },
+  {
+    "id": "science-b01-242",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Đầu máy Rocket của George và Robert Stephenson nổi tiếng từ cuộc thi Rainhill Trials năm nào?",
+    "answers": [
+      "1879",
+      "1829",
+      "1729",
+      "1929"
+    ],
+    "correctAnswer": "1829",
+    "explanation": "Đáp án đúng: 1829. Rocket thể hiện nhiều đặc điểm thiết kế quan trọng và trở thành một cột mốc nổi tiếng trong lịch sử đầu máy hơi nước."
+  },
+  {
+    "id": "science-b01-243",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tuyến đường sắt Liverpool - Manchester mở cửa năm 1830 có ý nghĩa gì?",
+    "answers": [
+      "Là tuyến đường sắt hạt nhân",
+      "Là một cột mốc lớn của đường sắt vận chuyển hành khách và hàng hóa bằng đầu máy hơi nước",
+      "Là tuyến tàu đệm từ đầu tiên",
+      "Là tuyến tàu điện ngầm đầu tiên trên Sao Hỏa"
+    ],
+    "correctAnswer": "Là một cột mốc lớn của đường sắt vận chuyển hành khách và hàng hóa bằng đầu máy hơi nước",
+    "explanation": "Đáp án đúng: Là một cột mốc lớn của đường sắt vận chuyển hành khách và hàng hóa bằng đầu máy hơi nước. Tuyến này góp phần chứng minh tiềm năng thương mại của đường sắt hiện đại."
+  },
+  {
+    "id": "science-b01-244",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Đường sắt phát triển mạnh trong thế kỷ XIX đã tạo thay đổi lớn nào?",
+    "answers": [
+      "Giúp vận chuyển người và hàng hóa nhanh hơn trên đất liền",
+      "Loại bỏ hoàn toàn tàu biển",
+      "Cho phép con người bay vào vũ trụ",
+      "Làm ô tô biến mất"
+    ],
+    "correctAnswer": "Giúp vận chuyển người và hàng hóa nhanh hơn trên đất liền",
+    "explanation": "Đáp án đúng: Giúp vận chuyển người và hàng hóa nhanh hơn trên đất liền. Đường sắt trở thành một phần quan trọng của Cách mạng Công nghiệp và mạng lưới vận tải."
+  },
+  {
+    "id": "science-b01-245",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Tàu điện ngầm London bắt đầu hoạt động vào năm nào?",
+    "answers": [
+      "1763",
+      "1903",
+      "1863",
+      "1963"
+    ],
+    "correctAnswer": "1863",
+    "explanation": "Đáp án đúng: 1863. Metropolitan Railway tại London mở cửa năm 1863 và được xem là tuyến đường sắt đô thị ngầm đầu tiên trên thế giới."
+  },
+  {
+    "id": "science-b01-246",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Shinkansen của Nhật Bản bắt đầu hoạt động thương mại vào năm nào?",
+    "answers": [
+      "1964",
+      "1984",
+      "2004",
+      "1944"
+    ],
+    "correctAnswer": "1964",
+    "explanation": "Đáp án đúng: 1964. Tuyến Tokaido Shinkansen khai trương giữa Tokyo và Osaka, trở thành một cột mốc lớn của đường sắt cao tốc hiện đại."
+  },
+  {
+    "id": "science-b01-247",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Shinkansen đánh dấu bước phát triển quan trọng nào của giao thông đường sắt?",
+    "answers": [
+      "Đường sắt cao tốc chuyên dụng hiện đại",
+      "Thay tàu điện bằng tàu buồm",
+      "Sử dụng động cơ tên lửa",
+      "Quay lại sử dụng ngựa kéo"
+    ],
+    "correctAnswer": "Đường sắt cao tốc chuyên dụng hiện đại",
+    "explanation": "Đáp án đúng: Đường sắt cao tốc chuyên dụng hiện đại. Shinkansen chứng minh khả năng vận chuyển hành khách tốc độ cao, tần suất lớn và trở thành hình mẫu cho nhiều mạng lưới cao tốc sau này."
+  },
+  {
+    "id": "science-b01-248",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "TGV của Pháp bắt đầu khai thác thương mại vào năm nào?",
+    "answers": [
+      "1961",
+      "1981",
+      "1941",
+      "2001"
+    ],
+    "correctAnswer": "1981",
+    "explanation": "Đáp án đúng: 1981. TGV bắt đầu dịch vụ thương mại trên tuyến Paris - Lyon và trở thành một biểu tượng của đường sắt cao tốc châu Âu."
+  },
+  {
+    "id": "science-b01-249",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Trước thời đại động cơ, tàu biển đường dài chủ yếu dựa vào nguồn năng lượng nào?",
+    "answers": [
+      "Điện hạt nhân",
+      "Động cơ phản lực",
+      "Gió",
+      "Pin lithium-ion"
+    ],
+    "correctAnswer": "Gió",
+    "explanation": "Đáp án đúng: Gió. Trong hàng nghìn năm, buồm là một trong những phương thức tạo lực đẩy quan trọng nhất của tàu biển."
+  },
+  {
+    "id": "science-b01-250",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Robert Fulton nổi tiếng với sự phát triển của loại phương tiện nào đầu thế kỷ XIX?",
+    "answers": [
+      "Xe điện",
+      "Máy bay phản lực",
+      "Tàu đệm từ",
+      "Tàu hơi nước thương mại"
+    ],
+    "correctAnswer": "Tàu hơi nước thương mại",
+    "explanation": "Đáp án đúng: Tàu hơi nước thương mại. Chuyến tàu hơi nước thành công của Fulton trên sông Hudson năm 1807 góp phần chứng minh tính thực dụng của vận tải thủy chạy hơi nước."
+  },
+  {
+    "id": "science-b01-251",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Sự chuyển đổi từ tàu buồm sang tàu hơi nước mang lại lợi thế lớn nào?",
+    "answers": [
+      "Tàu không cần nhiên liệu",
+      "Tàu có thể bay",
+      "Tàu không còn chịu lực cản nước",
+      "Tàu ít phụ thuộc vào hướng và sức gió hơn"
+    ],
+    "correctAnswer": "Tàu ít phụ thuộc vào hướng và sức gió hơn",
+    "explanation": "Đáp án đúng: Tàu ít phụ thuộc vào hướng và sức gió hơn. Động cơ cho phép tàu duy trì hành trình chủ động hơn so với chỉ sử dụng buồm."
+  },
+  {
+    "id": "science-b01-252",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Chân vịt dần thay thế bánh guồng trên nhiều tàu hơi nước chủ yếu vì ưu điểm nào?",
+    "answers": [
+      "Không tiếp xúc với nước",
+      "Không cần động cơ",
+      "Không cần quay",
+      "Hiệu quả và phù hợp hơn với nhiều loại tàu biển"
+    ],
+    "correctAnswer": "Hiệu quả và phù hợp hơn với nhiều loại tàu biển",
+    "explanation": "Đáp án đúng: Hiệu quả và phù hợp hơn với nhiều loại tàu biển. Chân vịt chìm dưới nước trở thành hệ thống tạo lực đẩy phổ biến trên tàu động cơ."
+  },
+  {
+    "id": "science-b01-253",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Việc sử dụng thép thay cho gỗ trong đóng tàu mang lại lợi ích quan trọng nào?",
+    "answers": [
+      "Loại bỏ hoàn toàn ăn mòn",
+      "Làm tàu không chịu trọng lực",
+      "Làm tàu không cần động cơ",
+      "Cho phép đóng tàu lớn và có kết cấu chịu lực tốt hơn"
+    ],
+    "correctAnswer": "Cho phép đóng tàu lớn và có kết cấu chịu lực tốt hơn",
+    "explanation": "Đáp án đúng: Cho phép đóng tàu lớn và có kết cấu chịu lực tốt hơn. Sự phát triển luyện kim góp phần quan trọng vào sự xuất hiện của những tàu biển kích thước rất lớn."
+  },
+  {
+    "id": "science-b01-254",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Động cơ diesel trở nên quan trọng đối với tàu biển trong thế kỷ XX chủ yếu vì lý do nào?",
+    "answers": [
+      "Hiệu suất tốt và phù hợp với vận hành đường dài",
+      "Không cần hệ thống làm mát",
+      "Không tạo nhiệt",
+      "Không cần nhiên liệu"
+    ],
+    "correctAnswer": "Hiệu suất tốt và phù hợp với vận hành đường dài",
+    "explanation": "Đáp án đúng: Hiệu suất tốt và phù hợp với vận hành đường dài. Động cơ diesel cỡ lớn trở thành một trong những loại động cơ phổ biến nhất của tàu thương mại."
+  },
+  {
+    "id": "science-b01-255",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Container hóa vận tải biển phát triển mạnh từ nửa sau thế kỷ XX nhờ lợi ích nào?",
+    "answers": [
+      "Làm hàng hóa không có khối lượng",
+      "Loại bỏ nhu cầu cảng biển",
+      "Chuẩn hóa việc chuyển hàng giữa tàu, xe tải và đường sắt",
+      "Làm tàu không cần thủy thủ"
+    ],
+    "correctAnswer": "Chuẩn hóa việc chuyển hàng giữa tàu, xe tải và đường sắt",
+    "explanation": "Đáp án đúng: Chuẩn hóa việc chuyển hàng giữa tàu, xe tải và đường sắt. Container hóa làm giảm đáng kể công việc bốc dỡ riêng lẻ và thay đổi hệ thống logistics toàn cầu."
+  },
+  {
+    "id": "science-b01-256",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Anh em Wright thực hiện chuyến bay có động cơ nổi tiếng vào năm nào?",
+    "answers": [
+      "1953",
+      "2003",
+      "1803",
+      "1903"
+    ],
+    "correctAnswer": "1903",
+    "explanation": "Đáp án đúng: 1903. Ngày 17/12/1903, Wright Flyer thực hiện các chuyến bay có động cơ và được điều khiển tại Kitty Hawk, Bắc Carolina."
+  },
+  {
+    "id": "science-b01-257",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Hai anh em thực hiện chuyến bay Wright Flyer năm 1903 là ai?",
+    "answers": [
+      "James Watt và Rudolf Diesel",
+      "Orville và Wilbur Wright",
+      "Henry và Edsel Ford",
+      "Karl và Bertha Benz"
+    ],
+    "correctAnswer": "Orville và Wilbur Wright",
+    "explanation": "Đáp án đúng: Orville và Wilbur Wright. Hai anh em Wright nghiên cứu khí động học, cánh quạt và hệ thống điều khiển để phát triển máy bay có khả năng bay được điều khiển."
+  },
+  {
+    "id": "science-b01-258",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một đóng góp đặc biệt quan trọng của anh em Wright ngoài việc tạo động cơ là gì?",
+    "answers": [
+      "Phát minh tàu ngầm",
+      "Phát minh đường sắt",
+      "Phát triển hệ thống điều khiển máy bay theo nhiều trục",
+      "Phát minh động cơ diesel"
+    ],
+    "correctAnswer": "Phát triển hệ thống điều khiển máy bay theo nhiều trục",
+    "explanation": "Đáp án đúng: Phát triển hệ thống điều khiển máy bay theo nhiều trục. Khả năng kiểm soát hướng và tư thế máy bay là yếu tố quan trọng giúp chuyến bay có động cơ trở nên thực dụng."
+  },
+  {
+    "id": "science-b01-259",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Charles Lindbergh nổi tiếng với chuyến bay xuyên Đại Tây Dương một mình không dừng vào năm nào?",
+    "answers": [
+      "1927",
+      "1907",
+      "1967",
+      "1947"
+    ],
+    "correctAnswer": "1927",
+    "explanation": "Đáp án đúng: 1927. Lindbergh bay từ New York tới Paris trên chiếc Spirit of St. Louis, đánh dấu một cột mốc nổi tiếng của hàng không đường dài."
+  },
+  {
+    "id": "science-b01-260",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Frank Whittle và Hans von Ohain được biết đến với đóng góp quan trọng nào?",
+    "answers": [
+      "Phát triển động cơ phản lực hiện đại một cách độc lập",
+      "Phát minh tàu điện ngầm",
+      "Phát minh xe đạp",
+      "Phát minh dây an toàn"
+    ],
+    "correctAnswer": "Phát triển động cơ phản lực hiện đại một cách độc lập",
+    "explanation": "Đáp án đúng: Phát triển động cơ phản lực hiện đại một cách độc lập. Whittle tại Anh và von Ohain tại Đức là hai nhân vật quan trọng trong sự hình thành động cơ turbojet."
+  },
+  {
+    "id": "science-b01-261",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Máy bay phản lực Heinkel He 178 thực hiện chuyến bay đầu tiên vào năm nào?",
+    "answers": [
+      "1939",
+      "1979",
+      "1959",
+      "1919"
+    ],
+    "correctAnswer": "1939",
+    "explanation": "Đáp án đúng: 1939. Heinkel He 178 của Đức được ghi nhận là máy bay đầu tiên bay thành công chỉ nhờ động cơ turbojet."
+  },
+  {
+    "id": "science-b01-262",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Kỷ nguyên máy bay phản lực thương mại phát triển mạnh sau giai đoạn nào?",
+    "answers": [
+      "Trước khi động cơ hơi nước xuất hiện",
+      "Sau Chiến tranh thế giới thứ hai",
+      "Sau thời La Mã",
+      "Thời đồ đá"
+    ],
+    "correctAnswer": "Sau Chiến tranh thế giới thứ hai",
+    "explanation": "Đáp án đúng: Sau Chiến tranh thế giới thứ hai. Công nghệ turbine khí phát triển nhanh và dần được ứng dụng rộng rãi vào hàng không dân dụng."
+  },
+  {
+    "id": "science-b01-263",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Boeing 707 bắt đầu dịch vụ thương mại vào năm nào?",
+    "answers": [
+      "1978",
+      "1998",
+      "1938",
+      "1958"
+    ],
+    "correctAnswer": "1958",
+    "explanation": "Đáp án đúng: 1958. Boeing 707 góp phần quan trọng vào việc phổ biến vận tải hành khách bằng máy bay phản lực đường dài."
+  },
+  {
+    "id": "science-b01-264",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Boeing 747 thực hiện chuyến bay đầu tiên vào năm nào?",
+    "answers": [
+      "1969",
+      "1989",
+      "1949",
+      "2009"
+    ],
+    "correctAnswer": "1969",
+    "explanation": "Đáp án đúng: 1969. Boeing 747 với thân rộng và sức chở lớn trở thành một trong những máy bay có ảnh hưởng nhất trong lịch sử hàng không thương mại."
+  },
+  {
+    "id": "science-b01-265",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Boeing 747 tạo ra thay đổi đáng kể nào đối với hàng không dân dụng?",
+    "answers": [
+      "Không cần động cơ",
+      "Cho phép máy bay bay vào quỹ đạo",
+      "Loại bỏ hoàn toàn sân bay",
+      "Tăng mạnh khả năng chuyên chở hành khách trên các đường bay dài"
+    ],
+    "correctAnswer": "Tăng mạnh khả năng chuyên chở hành khách trên các đường bay dài",
+    "explanation": "Đáp án đúng: Tăng mạnh khả năng chuyên chở hành khách trên các đường bay dài. Máy bay thân rộng như 747 giúp giảm chi phí trên mỗi ghế và mở rộng vận tải hàng không đại chúng."
+  },
+  {
+    "id": "science-b01-266",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Concorde bắt đầu chở hành khách thương mại vào năm nào?",
+    "answers": [
+      "2006",
+      "1976",
+      "1996",
+      "1956"
+    ],
+    "correctAnswer": "1976",
+    "explanation": "Đáp án đúng: 1976. Concorde khai thác thương mại với tốc độ siêu thanh, nhanh hơn khoảng hai lần tốc độ âm thanh trong hành trình."
+  },
+  {
+    "id": "science-b01-267",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Concorde ngừng hoạt động thương mại vào năm nào?",
+    "answers": [
+      "2013",
+      "1983",
+      "2003",
+      "1993"
+    ],
+    "correctAnswer": "2003",
+    "explanation": "Đáp án đúng: 2003. Concorde kết thúc dịch vụ thương mại sau gần ba thập niên khai thác."
+  },
+  {
+    "id": "science-b01-268",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một cải tiến quan trọng của động cơ turbofan hiện đại so với turbojet đời đầu là gì?",
+    "answers": [
+      "Không cần nhiên liệu",
+      "Hiệu suất nhiên liệu tốt hơn và tiếng ồn thấp hơn trong nhiều ứng dụng",
+      "Không cần không khí",
+      "Có thể hoạt động dưới nước"
+    ],
+    "correctAnswer": "Hiệu suất nhiên liệu tốt hơn và tiếng ồn thấp hơn trong nhiều ứng dụng",
+    "explanation": "Đáp án đúng: Hiệu suất nhiên liệu tốt hơn và tiếng ồn thấp hơn trong nhiều ứng dụng. Turbofan tỷ lệ bypass cao trở thành lựa chọn phổ biến cho máy bay chở khách hiện đại."
+  },
+  {
+    "id": "science-b01-269",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Igor Sikorsky nổi tiếng với đóng góp nào trong lịch sử hàng không?",
+    "answers": [
+      "Phát minh tàu cao tốc",
+      "Phát minh động cơ diesel",
+      "Phát minh ô tô",
+      "Phát triển trực thăng rotor đơn thực dụng"
+    ],
+    "correctAnswer": "Phát triển trực thăng rotor đơn thực dụng",
+    "explanation": "Đáp án đúng: Phát triển trực thăng rotor đơn thực dụng. Sikorsky là một trong những nhân vật quan trọng nhất trong sự phát triển của trực thăng hiện đại."
+  },
+  {
+    "id": "science-b01-270",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Nguyên mẫu trực thăng VS-300 của Igor Sikorsky bay thử vào khoảng năm nào?",
+    "answers": [
+      "1999",
+      "1939",
+      "1909",
+      "1969"
+    ],
+    "correctAnswer": "1939",
+    "explanation": "Đáp án đúng: 1939. VS-300 trở thành một bước quan trọng trong quá trình hoàn thiện cấu hình trực thăng rotor chính và rotor đuôi."
+  },
+  {
+    "id": "science-b01-271",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Bộ chuyển đổi xúc tác catalytic converter trở nên phổ biến trên ô tô nhằm mục đích gì?",
+    "answers": [
+      "Tạo xăng",
+      "Giảm một số chất ô nhiễm trong khí thải",
+      "Thay thế hộp số",
+      "Tăng số bánh xe"
+    ],
+    "correctAnswer": "Giảm một số chất ô nhiễm trong khí thải",
+    "explanation": "Đáp án đúng: Giảm một số chất ô nhiễm trong khí thải. Bộ xúc tác thúc đẩy các phản ứng hóa học chuyển một số thành phần độc hại trong khí xả thành các chất ít gây hại hơn."
+  },
+  {
+    "id": "science-b01-272",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Turbocharger trên ô tô tận dụng nguồn năng lượng nào để nén không khí nạp?",
+    "answers": [
+      "Ánh sáng từ đèn pha",
+      "Ma sát của lốp",
+      "Năng lượng từ radio",
+      "Năng lượng của dòng khí xả"
+    ],
+    "correctAnswer": "Năng lượng của dòng khí xả",
+    "explanation": "Đáp án đúng: Năng lượng của dòng khí xả. Khí xả quay turbine, turbine nối với máy nén để đưa nhiều không khí hơn vào động cơ."
+  },
+  {
+    "id": "science-b01-273",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một xu hướng quan trọng trong thiết kế động cơ ô tô hiện đại là downsizing kết hợp turbo nhằm mục tiêu nào?",
+    "answers": [
+      "Giảm dung tích động cơ trong khi vẫn duy trì công suất phù hợp và cải thiện hiệu suất",
+      "Loại bỏ hệ thống làm mát",
+      "Biến ô tô thành tàu thủy",
+      "Tăng số bánh lên tám bánh"
+    ],
+    "correctAnswer": "Giảm dung tích động cơ trong khi vẫn duy trì công suất phù hợp và cải thiện hiệu suất",
+    "explanation": "Đáp án đúng: Giảm dung tích động cơ trong khi vẫn duy trì công suất phù hợp và cải thiện hiệu suất. Turbo cho phép động cơ nhỏ hơn nạp nhiều không khí khi cần công suất cao."
+  },
+  {
+    "id": "science-b01-274",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Phanh tái sinh trở nên đặc biệt quan trọng cùng sự phát triển của loại xe nào?",
+    "answers": [
+      "Xe đạp không phanh",
+      "Xe hybrid và xe điện",
+      "Tàu buồm",
+      "Xe ngựa"
+    ],
+    "correctAnswer": "Xe hybrid và xe điện",
+    "explanation": "Đáp án đúng: Xe hybrid và xe điện. Động cơ điện có thể hoạt động như máy phát trong quá trình giảm tốc để thu hồi một phần động năng và nạp lại pin."
+  },
+  {
+    "id": "science-b01-275",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Một thay đổi lớn của ô tô từ cuối thế kỷ XX sang thế kỷ XXI là gì?",
+    "answers": [
+      "Ngày càng tích hợp nhiều máy tính, cảm biến và phần mềm",
+      "Quay lại sử dụng động cơ hơi nước",
+      "Loại bỏ toàn bộ hệ thống điện",
+      "Chuyển sang bánh xe bằng gỗ"
+    ],
+    "correctAnswer": "Ngày càng tích hợp nhiều máy tính, cảm biến và phần mềm",
+    "explanation": "Đáp án đúng: Ngày càng tích hợp nhiều máy tính, cảm biến và phần mềm. Điều khiển động cơ, phanh, cân bằng, an toàn, giải trí và hỗ trợ lái ngày càng phụ thuộc vào hệ thống điện tử."
+  },
+  {
+    "id": "science-b01-276",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Electronic Stability Control phát triển dựa trên khả năng phối hợp chủ yếu giữa những hệ thống nào?",
+    "answers": [
+      "Đèn pha và còi",
+      "Cảm biến chuyển động, phanh từng bánh và điều khiển động cơ",
+      "Radio và điều hòa",
+      "Ghế và cửa xe"
+    ],
+    "correctAnswer": "Cảm biến chuyển động, phanh từng bánh và điều khiển động cơ",
+    "explanation": "Đáp án đúng: Cảm biến chuyển động, phanh từng bánh và điều khiển động cơ. Hệ thống điện tử có thể nhận biết xu hướng mất ổn định và can thiệp để hỗ trợ người lái."
+  },
+  {
+    "id": "science-b01-277",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "easy",
+    "question": "Camera lùi trên ô tô được phát triển rộng rãi nhằm hỗ trợ thao tác nào?",
+    "answers": [
+      "Sạc pin",
+      "Làm mát động cơ",
+      "Quan sát khi lùi xe",
+      "Tăng tốc"
+    ],
+    "correctAnswer": "Quan sát khi lùi xe",
+    "explanation": "Đáp án đúng: Quan sát khi lùi xe. Camera phía sau giúp người lái quan sát vùng mà gương hoặc mắt thường khó nhìn thấy."
+  },
+  {
+    "id": "science-b01-278",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Cruise control thích ứng là bước phát triển từ cruise control truyền thống nhờ bổ sung khả năng nào?",
+    "answers": [
+      "Biến xe thành máy bay",
+      "Tự thay lốp khi chạy",
+      "Tự thay nhiên liệu",
+      "Theo dõi phương tiện phía trước và tự điều chỉnh tốc độ"
+    ],
+    "correctAnswer": "Theo dõi phương tiện phía trước và tự điều chỉnh tốc độ",
+    "explanation": "Đáp án đúng: Theo dõi phương tiện phía trước và tự điều chỉnh tốc độ. Radar hoặc cảm biến khác giúp hệ thống phản ứng với tốc độ của giao thông phía trước."
+  },
+  {
+    "id": "science-b01-279",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Sự xuất hiện của GPS đã thay đổi việc dẫn đường trên phương tiện như thế nào?",
+    "answers": [
+      "Làm phương tiện không cần người điều khiển trong mọi trường hợp",
+      "Cho phép xác định vị trí và dẫn đường tự động theo dữ liệu bản đồ",
+      "Tạo nhiên liệu miễn phí",
+      "Loại bỏ đường giao thông"
+    ],
+    "correctAnswer": "Cho phép xác định vị trí và dẫn đường tự động theo dữ liệu bản đồ",
+    "explanation": "Đáp án đúng: Cho phép xác định vị trí và dẫn đường tự động theo dữ liệu bản đồ. Thiết bị định vị vệ tinh đã thay đổi mạnh cách tài xế, tàu biển và máy bay xác định vị trí và lập hành trình."
+  },
+  {
+    "id": "science-b01-280",
+    "category": "science",
+    "topic": "vehicles",
+    "difficulty": "medium",
+    "question": "Xu hướng điện hóa phương tiện trong thế kỷ XXI tập trung vào thay đổi lớn nào?",
+    "answers": [
+      "Thay bánh xe bằng chân vịt",
+      "Chuyển tất cả phương tiện sang hơi nước",
+      "Chuyển một phần hoặc toàn bộ hệ truyền động sang sử dụng điện",
+      "Loại bỏ động cơ điện"
+    ],
+    "correctAnswer": "Chuyển một phần hoặc toàn bộ hệ truyền động sang sử dụng điện",
+    "explanation": "Đáp án đúng: Chuyển một phần hoặc toàn bộ hệ truyền động sang sử dụng điện. Hybrid, plug-in hybrid và xe điện thuần túy là những cấp độ khác nhau của quá trình điện hóa phương tiện."
+  }
+]

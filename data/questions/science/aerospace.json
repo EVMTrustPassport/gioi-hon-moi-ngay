@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "science-b02-001",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Bộ phận nào của máy bay tạo ra phần lớn lực nâng?",
+    "answers": [
+      "Đuôi đứng",
+      "Bánh xe",
+      "Cửa khoang",
+      "Cánh"
+    ],
+    "correctAnswer": "Cánh",
+    "explanation": "Đáp án đúng: Cánh. Hình dạng và góc của cánh giúp tạo lực nâng khi máy bay chuyển động trong không khí."
+  },
+  {
+    "id": "science-b02-002",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Bốn lực cơ bản tác dụng lên máy bay khi bay là gì?",
+    "answers": [
+      "Điện, từ, nhiệt và ánh sáng",
+      "Nén, kéo, xoắn và nhiệt",
+      "Áp suất, điện, nhiệt và từ trường",
+      "Lực nâng, trọng lực, lực đẩy và lực cản"
+    ],
+    "correctAnswer": "Lực nâng, trọng lực, lực đẩy và lực cản",
+    "explanation": "Đáp án đúng: Lực nâng, trọng lực, lực đẩy và lực cản. Đây là bốn lực cơ bản dùng để mô tả chuyển động của máy bay."
+  },
+  {
+    "id": "science-b02-003",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Động cơ máy bay chủ yếu tạo ra lực nào?",
+    "answers": [
+      "Lực từ",
+      "Trọng lực",
+      "Lực nổi",
+      "Lực đẩy"
+    ],
+    "correctAnswer": "Lực đẩy",
+    "explanation": "Đáp án đúng: Lực đẩy. Động cơ tạo lực đẩy giúp máy bay chuyển động về phía trước."
+  },
+  {
+    "id": "science-b02-004",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Bộ phận nào giúp phi công điều khiển hướng quay sang trái hoặc phải quanh trục đứng?",
+    "answers": [
+      "Bánh lái hướng",
+      "Càng đáp",
+      "Ghế ngồi",
+      "Khoang hành lý"
+    ],
+    "correctAnswer": "Bánh lái hướng",
+    "explanation": "Đáp án đúng: Bánh lái hướng. Rudder thường nằm trên đuôi đứng và điều khiển chuyển động yaw."
+  },
+  {
+    "id": "science-b02-005",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Aileron trên cánh máy bay chủ yếu dùng để điều khiển chuyển động nào?",
+    "answers": [
+      "Lăn quanh trục dọc",
+      "Giảm áp suất cabin",
+      "Tăng tốc động cơ",
+      "Mở càng đáp"
+    ],
+    "correctAnswer": "Lăn quanh trục dọc",
+    "explanation": "Đáp án đúng: Lăn quanh trục dọc. Hai aileron thay đổi lực nâng giữa hai cánh để máy bay nghiêng sang trái hoặc phải."
+  },
+  {
+    "id": "science-b02-006",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Elevator trên đuôi máy bay chủ yếu điều khiển chuyển động nào?",
+    "answers": [
+      "Tăng áp suất cabin",
+      "Chúc hoặc ngẩng mũi",
+      "Đóng cửa máy bay",
+      "Quay bánh xe"
+    ],
+    "correctAnswer": "Chúc hoặc ngẩng mũi",
+    "explanation": "Đáp án đúng: Chúc hoặc ngẩng mũi. Elevator điều khiển chuyển động pitch của máy bay."
+  },
+  {
+    "id": "science-b02-007",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Càng đáp của máy bay có chức năng chính nào?",
+    "answers": [
+      "Hỗ trợ cất cánh, hạ cánh và di chuyển trên mặt đất",
+      "Điều khiển radar",
+      "Tạo lực nâng chính",
+      "Tạo oxy"
+    ],
+    "correctAnswer": "Hỗ trợ cất cánh, hạ cánh và di chuyển trên mặt đất",
+    "explanation": "Đáp án đúng: Hỗ trợ cất cánh, hạ cánh và di chuyển trên mặt đất."
+  },
+  {
+    "id": "science-b02-008",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Flap trên cánh thường được sử dụng khi nào?",
+    "answers": [
+      "Chỉ khi bay trong vũ trụ",
+      "Chỉ khi đỗ",
+      "Chỉ khi máy bay tắt động cơ",
+      "Cất cánh và hạ cánh"
+    ],
+    "correctAnswer": "Cất cánh và hạ cánh",
+    "explanation": "Đáp án đúng: Cất cánh và hạ cánh. Flap giúp tăng lực nâng và lực cản ở tốc độ thấp."
+  },
+  {
+    "id": "science-b02-009",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Buồng lái của máy bay được gọi là gì?",
+    "answers": [
+      "Runway",
+      "Hangar",
+      "Cabin",
+      "Cockpit"
+    ],
+    "correctAnswer": "Cockpit",
+    "explanation": "Đáp án đúng: Cockpit. Đây là khu vực phi công điều khiển máy bay."
+  },
+  {
+    "id": "science-b02-010",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Đường dành cho máy bay cất và hạ cánh tại sân bay gọi là gì?",
+    "answers": [
+      "Đường hầm",
+      "Đường băng",
+      "Đường cao tốc",
+      "Đường ray"
+    ],
+    "correctAnswer": "Đường băng",
+    "explanation": "Đáp án đúng: Đường băng. Máy bay sử dụng runway để tăng tốc cất cánh hoặc giảm tốc sau khi hạ cánh."
+  },
+  {
+    "id": "science-b02-011",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Động cơ turbojet tạo lực đẩy chủ yếu bằng cách nào?",
+    "answers": [
+      "Đẩy dòng khí tốc độ cao về phía sau",
+      "Quay bánh xe",
+      "Sử dụng từ trường Trái Đất",
+      "Đẩy nước xuống dưới"
+    ],
+    "correctAnswer": "Đẩy dòng khí tốc độ cao về phía sau",
+    "explanation": "Đáp án đúng: Đẩy dòng khí tốc độ cao về phía sau. Phản lực của dòng khí tạo lực đẩy máy bay về phía trước."
+  },
+  {
+    "id": "science-b02-012",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Trong động cơ phản lực, máy nén có nhiệm vụ gì?",
+    "answers": [
+      "Nén không khí trước khi vào buồng đốt",
+      "Làm lạnh cabin",
+      "Điều khiển cánh",
+      "Làm bánh xe quay"
+    ],
+    "correctAnswer": "Nén không khí trước khi vào buồng đốt",
+    "explanation": "Đáp án đúng: Nén không khí trước khi vào buồng đốt."
+  },
+  {
+    "id": "science-b02-013",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Nhiên liệu được đốt cháy chủ yếu ở bộ phận nào của động cơ turbine khí?",
+    "answers": [
+      "Buồng đốt",
+      "Càng đáp",
+      "Cánh máy bay",
+      "Máy nén"
+    ],
+    "correctAnswer": "Buồng đốt",
+    "explanation": "Đáp án đúng: Buồng đốt. Không khí nén được trộn với nhiên liệu rồi đốt cháy tại đây."
+  },
+  {
+    "id": "science-b02-014",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Turbine trong động cơ phản lực lấy năng lượng chủ yếu từ đâu?",
+    "answers": [
+      "Bánh xe",
+      "Ánh sáng Mặt Trời",
+      "Pin điện thoại",
+      "Dòng khí nóng sau quá trình cháy"
+    ],
+    "correctAnswer": "Dòng khí nóng sau quá trình cháy",
+    "explanation": "Đáp án đúng: Dòng khí nóng sau quá trình cháy. Dòng khí làm turbine quay và turbine kéo máy nén."
+  },
+  {
+    "id": "science-b02-015",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Loại động cơ phản lực nào được sử dụng rất phổ biến trên máy bay chở khách hiện đại?",
+    "answers": [
+      "Động cơ tên lửa rắn",
+      "Turbofan",
+      "Động cơ Stirling",
+      "Động cơ hơi nước"
+    ],
+    "correctAnswer": "Turbofan",
+    "explanation": "Đáp án đúng: Turbofan. Động cơ turbofan có hiệu suất tốt và phù hợp với máy bay chở khách."
+  },
+  {
+    "id": "science-b02-016",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Máy bay chở khách phản lực thường bay hành trình ở độ cao khoảng nào?",
+    "answers": [
+      "100-200 m",
+      "500 km",
+      "50-60 km",
+      "9-12 km"
+    ],
+    "correctAnswer": "9-12 km",
+    "explanation": "Đáp án đúng: 9-12 km. Nhiều chuyến bay thương mại hành trình ở khoảng 30.000-40.000 feet."
+  },
+  {
+    "id": "science-b02-017",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tốc độ hành trình của nhiều máy bay chở khách phản lực thường vào khoảng nào?",
+    "answers": [
+      "20 km/h",
+      "800-950 km/h",
+      "80-100 km/h",
+      "2.000-3.000 km/h"
+    ],
+    "correctAnswer": "800-950 km/h",
+    "explanation": "Đáp án đúng: 800-950 km/h. Tốc độ cụ thể phụ thuộc loại máy bay và điều kiện bay."
+  },
+  {
+    "id": "science-b02-018",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Mach 1 có nghĩa là gì?",
+    "answers": [
+      "1 vòng Trái Đất mỗi giây",
+      "Xấp xỉ tốc độ âm thanh",
+      "Tốc độ ánh sáng",
+      "1 km/h"
+    ],
+    "correctAnswer": "Xấp xỉ tốc độ âm thanh",
+    "explanation": "Đáp án đúng: Xấp xỉ tốc độ âm thanh. Giá trị vận tốc thực tế của Mach 1 thay đổi theo điều kiện khí quyển."
+  },
+  {
+    "id": "science-b02-019",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Máy bay bay nhanh hơn Mach 1 được gọi là gì?",
+    "answers": [
+      "Máy bay siêu thanh",
+      "Khinh khí cầu",
+      "Máy bay dưới âm",
+      "Tàu lượn"
+    ],
+    "correctAnswer": "Máy bay siêu thanh",
+    "explanation": "Đáp án đúng: Máy bay siêu thanh. Supersonic là vùng tốc độ lớn hơn tốc độ âm thanh."
+  },
+  {
+    "id": "science-b02-020",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Sonic boom thường liên quan đến hiện tượng nào?",
+    "answers": [
+      "Xe đạp chạy chậm",
+      "Máy bay đang đỗ",
+      "Vật thể bay siêu thanh",
+      "Vệ tinh đứng yên"
+    ],
+    "correctAnswer": "Vật thể bay siêu thanh",
+    "explanation": "Đáp án đúng: Vật thể bay siêu thanh. Sóng xung kích do vật thể chuyển động nhanh hơn âm thanh có thể tạo tiếng nổ âm thanh."
+  },
+  {
+    "id": "science-b02-021",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tên lửa tạo lực đẩy dựa chủ yếu trên nguyên lý nào?",
+    "answers": [
+      "Đẩy khí về phía sau để nhận phản lực về phía trước",
+      "Dựa vào bánh xe",
+      "Dựa vào cánh quạt gió",
+      "Dựa vào lực nổi của nước"
+    ],
+    "correctAnswer": "Đẩy khí về phía sau để nhận phản lực về phía trước",
+    "explanation": "Đáp án đúng: Đẩy khí về phía sau để nhận phản lực về phía trước. Đây là ứng dụng của định luật III Newton."
+  },
+  {
+    "id": "science-b02-022",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tên lửa có thể hoạt động trong chân không không?",
+    "answers": [
+      "Chỉ khi có gió",
+      "Không",
+      "Có",
+      "Chỉ khi có oxy bên ngoài"
+    ],
+    "correctAnswer": "Có",
+    "explanation": "Đáp án đúng: Có. Tên lửa mang theo cả nhiên liệu và chất oxy hóa cần thiết cho quá trình cháy."
+  },
+  {
+    "id": "science-b02-023",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vì sao động cơ phản lực thông thường của máy bay không hoạt động giống tên lửa trong chân không?",
+    "answers": [
+      "Nó không sử dụng nhiên liệu",
+      "Nó cần lấy không khí từ khí quyển",
+      "Nó cần nước biển",
+      "Nó cần đường ray"
+    ],
+    "correctAnswer": "Nó cần lấy không khí từ khí quyển",
+    "explanation": "Đáp án đúng: Nó cần lấy không khí từ khí quyển. Động cơ phản lực hút không khí bên ngoài, trong khi tên lửa mang chất oxy hóa theo."
+  },
+  {
+    "id": "science-b02-024",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Hai thành phần cơ bản cần cho quá trình cháy trong nhiều động cơ tên lửa hóa học là gì?",
+    "answers": [
+      "Nhiên liệu và chất oxy hóa",
+      "Sắt và đồng",
+      "Nitơ và cát",
+      "Nước và muối"
+    ],
+    "correctAnswer": "Nhiên liệu và chất oxy hóa",
+    "explanation": "Đáp án đúng: Nhiên liệu và chất oxy hóa. Phản ứng giữa chúng giải phóng năng lượng tạo khí nóng tốc độ cao."
+  },
+  {
+    "id": "science-b02-025",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Bộ phận hình chuông ở phía dưới nhiều động cơ tên lửa gọi là gì?",
+    "answers": [
+      "Radar",
+      "Máy nén",
+      "Cánh quạt",
+      "Vòi phun"
+    ],
+    "correctAnswer": "Vòi phun",
+    "explanation": "Đáp án đúng: Vòi phun. Vòi phun giúp biến năng lượng của khí nóng thành dòng khí có vận tốc rất cao."
+  },
+  {
+    "id": "science-b02-026",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tên lửa nhiều tầng có ưu điểm quan trọng nào?",
+    "answers": [
+      "Không cần nhiên liệu",
+      "Không cần động cơ",
+      "Có thể loại bỏ phần khối lượng không còn cần thiết trong quá trình bay",
+      "Không chịu trọng lực"
+    ],
+    "correctAnswer": "Có thể loại bỏ phần khối lượng không còn cần thiết trong quá trình bay",
+    "explanation": "Đáp án đúng: Có thể loại bỏ phần khối lượng không còn cần thiết trong quá trình bay. Các tầng đã hết nhiên liệu có thể được tách ra."
+  },
+  {
+    "id": "science-b02-027",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tầng đầu của tên lửa thường có nhiệm vụ chính nào?",
+    "answers": [
+      "Tạo lực đẩy rất lớn trong giai đoạn đầu",
+      "Tạo mưa",
+      "Phát sóng truyền hình",
+      "Chụp ảnh hành khách"
+    ],
+    "correctAnswer": "Tạo lực đẩy rất lớn trong giai đoạn đầu",
+    "explanation": "Đáp án đúng: Tạo lực đẩy rất lớn trong giai đoạn đầu để nâng phương tiện khỏi mặt đất và tăng tốc."
+  },
+  {
+    "id": "science-b02-028",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tốc độ quỹ đạo thấp quanh Trái Đất vào khoảng bao nhiêu?",
+    "answers": [
+      "Khoảng 7,8 km/s",
+      "Khoảng 780 km/s",
+      "Khoảng 10 m/s",
+      "Khoảng 78 m/s"
+    ],
+    "correctAnswer": "Khoảng 7,8 km/s",
+    "explanation": "Đáp án đúng: Khoảng 7,8 km/s. Giá trị cụ thể phụ thuộc độ cao của quỹ đạo."
+  },
+  {
+    "id": "science-b02-029",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "7,8 km/s tương đương xấp xỉ bao nhiêu km/h?",
+    "answers": [
+      "2.800 km/h",
+      "280.000 km/h",
+      "28.000 km/h",
+      "280 km/h"
+    ],
+    "correctAnswer": "28.000 km/h",
+    "explanation": "Đáp án đúng: 28.000 km/h. Đây là mức tốc độ điển hình để duy trì quỹ đạo thấp quanh Trái Đất."
+  },
+  {
+    "id": "science-b02-030",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "hard",
+    "question": "Vận tốc thoát khỏi Trái Đất tại gần bề mặt xấp xỉ bao nhiêu?",
+    "answers": [
+      "112 km/s",
+      "1,12 km/s",
+      "11,2 km/s",
+      "112 m/s"
+    ],
+    "correctAnswer": "11,2 km/s",
+    "explanation": "Đáp án đúng: 11,2 km/s. Đây là vận tốc thoát lý tưởng tại bề mặt nếu bỏ qua khí quyển và các yếu tố khác."
+  },
+  {
+    "id": "science-b02-031",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Vệ tinh nhân tạo là gì?",
+    "answers": [
+      "Một đám mây",
+      "Vật thể do con người đưa vào quỹ đạo",
+      "Một loại máy bay",
+      "Một ngôi sao"
+    ],
+    "correctAnswer": "Vật thể do con người đưa vào quỹ đạo",
+    "explanation": "Đáp án đúng: Vật thể do con người đưa vào quỹ đạo."
+  },
+  {
+    "id": "science-b02-032",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Vệ tinh nhân tạo đầu tiên của loài người là gì?",
+    "answers": [
+      "Voyager 1",
+      "Sputnik 1",
+      "Hubble",
+      "Apollo 11"
+    ],
+    "correctAnswer": "Sputnik 1",
+    "explanation": "Đáp án đúng: Sputnik 1. Liên Xô phóng Sputnik 1 vào năm 1957."
+  },
+  {
+    "id": "science-b02-033",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Sputnik 1 được phóng vào năm nào?",
+    "answers": [
+      "1967",
+      "1977",
+      "1947",
+      "1957"
+    ],
+    "correctAnswer": "1957",
+    "explanation": "Đáp án đúng: 1957. Sự kiện này đánh dấu một cột mốc mở đầu kỷ nguyên không gian."
+  },
+  {
+    "id": "science-b02-034",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vệ tinh GPS chủ yếu giúp thực hiện chức năng nào?",
+    "answers": [
+      "Thay đổi trọng lực",
+      "Tạo nhiên liệu",
+      "Định vị và dẫn đường",
+      "Tạo oxy"
+    ],
+    "correctAnswer": "Định vị và dẫn đường",
+    "explanation": "Đáp án đúng: Định vị và dẫn đường. Máy thu sử dụng tín hiệu từ nhiều vệ tinh để xác định vị trí."
+  },
+  {
+    "id": "science-b02-035",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vệ tinh khí tượng được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Sản xuất ô tô",
+      "Điều khiển tàu ngầm",
+      "Khoan dầu",
+      "Quan sát thời tiết và khí quyển"
+    ],
+    "correctAnswer": "Quan sát thời tiết và khí quyển",
+    "explanation": "Đáp án đúng: Quan sát thời tiết và khí quyển. Dữ liệu vệ tinh rất quan trọng đối với dự báo thời tiết."
+  },
+  {
+    "id": "science-b02-036",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vệ tinh địa tĩnh có đặc điểm nổi bật nào khi quan sát từ mặt đất?",
+    "answers": [
+      "Bay qua mỗi giây",
+      "Luôn rơi xuống đất",
+      "Không chuyển động quanh Trái Đất",
+      "Có vẻ đứng gần như cố định trên một vị trí"
+    ],
+    "correctAnswer": "Có vẻ đứng gần như cố định trên một vị trí",
+    "explanation": "Đáp án đúng: Có vẻ đứng gần như cố định trên một vị trí. Chu kỳ quỹ đạo của nó phù hợp với tốc độ quay của Trái Đất."
+  },
+  {
+    "id": "science-b02-037",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "hard",
+    "question": "Vệ tinh địa tĩnh thường nằm ở độ cao xấp xỉ bao nhiêu so với xích đạo?",
+    "answers": [
+      "3.578 km",
+      "358 km",
+      "358.000 km",
+      "35.786 km"
+    ],
+    "correctAnswer": "35.786 km",
+    "explanation": "Đáp án đúng: 35.786 km. Đây là độ cao quỹ đạo địa tĩnh điển hình phía trên xích đạo."
+  },
+  {
+    "id": "science-b02-038",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "ISS hoạt động chủ yếu ở loại quỹ đạo nào?",
+    "answers": [
+      "Quỹ đạo quanh Sao Hỏa",
+      "Quỹ đạo quanh Mặt Trời",
+      "Quỹ đạo địa tĩnh",
+      "Quỹ đạo Trái Đất thấp"
+    ],
+    "correctAnswer": "Quỹ đạo Trái Đất thấp",
+    "explanation": "Đáp án đúng: Quỹ đạo Trái Đất thấp. ISS bay ở độ cao khoảng vài trăm kilomet."
+  },
+  {
+    "id": "science-b02-039",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "ISS hoàn thành một vòng quanh Trái Đất trong khoảng bao lâu?",
+    "answers": [
+      "1 năm",
+      "24 giờ",
+      "Khoảng 90 phút",
+      "30 ngày"
+    ],
+    "correctAnswer": "Khoảng 90 phút",
+    "explanation": "Đáp án đúng: Khoảng 90 phút. ISS di chuyển với tốc độ khoảng 28.000 km/h."
+  },
+  {
+    "id": "science-b02-040",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "ISS là viết tắt của tên nào?",
+    "answers": [
+      "Hệ thống an toàn hàng không",
+      "Trạm Mặt Trăng Quốc tế",
+      "Trạm Vũ trụ Quốc tế",
+      "Hệ thống vệ tinh Internet"
+    ],
+    "correctAnswer": "Trạm Vũ trụ Quốc tế",
+    "explanation": "Đáp án đúng: Trạm Vũ trụ Quốc tế."
+  },
+  {
+    "id": "science-b02-041",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Người đầu tiên bay vào không gian là ai?",
+    "answers": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "John Glenn"
+    ],
+    "correctAnswer": "Yuri Gagarin",
+    "explanation": "Đáp án đúng: Yuri Gagarin. Ông thực hiện chuyến bay Vostok 1 năm 1961."
+  },
+  {
+    "id": "science-b02-042",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Yuri Gagarin bay vào không gian vào năm nào?",
+    "answers": [
+      "1961",
+      "1971",
+      "1951",
+      "1981"
+    ],
+    "correctAnswer": "1961",
+    "explanation": "Đáp án đúng: 1961. Chuyến bay Vostok 1 diễn ra ngày 12/4/1961."
+  },
+  {
+    "id": "science-b02-043",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Người đầu tiên bước lên Mặt Trăng là ai?",
+    "answers": [
+      "Yuri Gagarin",
+      "Alan Shepard",
+      "John Glenn",
+      "Neil Armstrong"
+    ],
+    "correctAnswer": "Neil Armstrong",
+    "explanation": "Đáp án đúng: Neil Armstrong. Ông bước lên bề mặt Mặt Trăng trong nhiệm vụ Apollo 11."
+  },
+  {
+    "id": "science-b02-044",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Apollo 11 đưa con người lên Mặt Trăng vào năm nào?",
+    "answers": [
+      "1959",
+      "1969",
+      "1989",
+      "1979"
+    ],
+    "correctAnswer": "1969",
+    "explanation": "Đáp án đúng: 1969. Apollo 11 hạ cánh xuống Mặt Trăng tháng 7/1969."
+  },
+  {
+    "id": "science-b02-045",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Hai phi hành gia Apollo 11 bước trên bề mặt Mặt Trăng là ai?",
+    "answers": [
+      "Armstrong và Gagarin",
+      "Gagarin và Glenn",
+      "Neil Armstrong và Buzz Aldrin",
+      "Aldrin và Glenn"
+    ],
+    "correctAnswer": "Neil Armstrong và Buzz Aldrin",
+    "explanation": "Đáp án đúng: Neil Armstrong và Buzz Aldrin. Michael Collins ở lại trên module chỉ huy trên quỹ đạo Mặt Trăng."
+  },
+  {
+    "id": "science-b02-046",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tên lửa đưa Apollo 11 lên không gian là loại nào?",
+    "answers": [
+      "V-2",
+      "Falcon 1",
+      "Soyuz",
+      "Saturn V"
+    ],
+    "correctAnswer": "Saturn V",
+    "explanation": "Đáp án đúng: Saturn V. Đây là tên lửa hạng nặng được sử dụng trong chương trình Apollo."
+  },
+  {
+    "id": "science-b02-047",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Saturn V cao xấp xỉ bao nhiêu?",
+    "answers": [
+      "211 mét",
+      "11 mét",
+      "51 mét",
+      "111 mét"
+    ],
+    "correctAnswer": "111 mét",
+    "explanation": "Đáp án đúng: 111 mét. Saturn V là một trong những tên lửa lớn và mạnh nhất từng được đưa vào hoạt động."
+  },
+  {
+    "id": "science-b02-048",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tàu thăm dò Voyager 1 được phóng vào năm nào?",
+    "answers": [
+      "1987",
+      "1967",
+      "1997",
+      "1977"
+    ],
+    "correctAnswer": "1977",
+    "explanation": "Đáp án đúng: 1977. Voyager 1 được phóng để nghiên cứu các hành tinh ngoài và sau đó tiếp tục hành trình ra xa."
+  },
+  {
+    "id": "science-b02-049",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Voyager 1 đã bay qua gần hai hành tinh lớn nào?",
+    "answers": [
+      "Sao Hỏa và Sao Hải Vương",
+      "Sao Mộc và Sao Thổ",
+      "Sao Kim và Sao Hỏa",
+      "Sao Thủy và Trái Đất"
+    ],
+    "correctAnswer": "Sao Mộc và Sao Thổ",
+    "explanation": "Đáp án đúng: Sao Mộc và Sao Thổ. Voyager 1 thực hiện các lần bay qua hai hành tinh này trước khi tiếp tục ra ngoài Hệ Mặt Trời."
+  },
+  {
+    "id": "science-b02-050",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Kính thiên văn không gian Hubble được phóng vào năm nào?",
+    "answers": [
+      "1970",
+      "1980",
+      "1990",
+      "2000"
+    ],
+    "correctAnswer": "1990",
+    "explanation": "Đáp án đúng: 1990. Hubble hoạt động trên quỹ đạo Trái Đất và thực hiện nhiều quan sát thiên văn quan trọng."
+  },
+  {
+    "id": "science-b02-051",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tại sao kính thiên văn đặt ngoài không gian có lợi thế lớn?",
+    "answers": [
+      "Không bị khí quyển Trái Đất làm nhiễu theo cùng cách như kính dưới mặt đất",
+      "Không cần nguồn điện",
+      "Không cần ánh sáng",
+      "Có thể nhìn xuyên mọi vật"
+    ],
+    "correctAnswer": "Không bị khí quyển Trái Đất làm nhiễu theo cùng cách như kính dưới mặt đất",
+    "explanation": "Đáp án đúng: Không bị khí quyển Trái Đất làm nhiễu theo cùng cách như kính dưới mặt đất."
+  },
+  {
+    "id": "science-b02-052",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tàu con thoi Space Shuttle thực hiện chuyến bay đầu tiên vào năm nào?",
+    "answers": [
+      "1981",
+      "1991",
+      "1971",
+      "1961"
+    ],
+    "correctAnswer": "1981",
+    "explanation": "Đáp án đúng: 1981. Columbia thực hiện nhiệm vụ STS-1, chuyến bay đầu tiên của chương trình Space Shuttle."
+  },
+  {
+    "id": "science-b02-053",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Điểm đặc biệt của tàu con thoi Space Shuttle là gì?",
+    "answers": [
+      "Không cần tên lửa khi phóng",
+      "Toàn bộ tên lửa được dùng một lần",
+      "Có thể bay bằng cánh quạt trong vũ trụ",
+      "Orbiter có thể tái sử dụng và hạ cánh như tàu lượn"
+    ],
+    "correctAnswer": "Orbiter có thể tái sử dụng và hạ cánh như tàu lượn",
+    "explanation": "Đáp án đúng: Orbiter có thể tái sử dụng và hạ cánh như tàu lượn."
+  },
+  {
+    "id": "science-b02-054",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Chương trình Space Shuttle kết thúc vào năm nào?",
+    "answers": [
+      "2001",
+      "1991",
+      "2021",
+      "2011"
+    ],
+    "correctAnswer": "2011",
+    "explanation": "Đáp án đúng: 2011. Nhiệm vụ STS-135 của Atlantis là chuyến bay cuối cùng của chương trình."
+  },
+  {
+    "id": "science-b02-055",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Rover là tên thường dùng cho loại phương tiện nào trong thám hiểm không gian?",
+    "answers": [
+      "Xe tự hành trên bề mặt thiên thể",
+      "Vệ tinh địa tĩnh",
+      "Máy bay chở khách",
+      "Tên lửa đẩy"
+    ],
+    "correctAnswer": "Xe tự hành trên bề mặt thiên thể",
+    "explanation": "Đáp án đúng: Xe tự hành trên bề mặt thiên thể. Rover có thể di chuyển để nghiên cứu nhiều khu vực khác nhau."
+  },
+  {
+    "id": "science-b02-056",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Curiosity là xe tự hành đang nghiên cứu thiên thể nào?",
+    "answers": [
+      "Mặt Trăng",
+      "Sao Kim",
+      "Sao Hỏa",
+      "Sao Thủy"
+    ],
+    "correctAnswer": "Sao Hỏa",
+    "explanation": "Đáp án đúng: Sao Hỏa. Curiosity hạ cánh xuống Sao Hỏa năm 2012."
+  },
+  {
+    "id": "science-b02-057",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Perseverance hạ cánh xuống Sao Hỏa vào năm nào?",
+    "answers": [
+      "2001",
+      "1991",
+      "2021",
+      "2011"
+    ],
+    "correctAnswer": "2021",
+    "explanation": "Đáp án đúng: 2021. Perseverance hạ cánh tại miệng hố Jezero."
+  },
+  {
+    "id": "science-b02-058",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Ingenuity là phương tiện đặc biệt nào được đưa tới Sao Hỏa?",
+    "answers": [
+      "Khinh khí cầu chở người",
+      "Trực thăng nhỏ",
+      "Tàu ngầm",
+      "Tàu hỏa"
+    ],
+    "correctAnswer": "Trực thăng nhỏ",
+    "explanation": "Đáp án đúng: Trực thăng nhỏ. Ingenuity được đưa tới Sao Hỏa cùng Perseverance."
+  },
+  {
+    "id": "science-b02-059",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Ingenuity tạo dấu mốc nào vào năm 2021?",
+    "answers": [
+      "Thực hiện chuyến bay có động cơ được điều khiển đầu tiên trên một hành tinh khác",
+      "Rời Hệ Mặt Trời",
+      "Bay tới Sao Mộc",
+      "Đưa người lên Sao Hỏa"
+    ],
+    "correctAnswer": "Thực hiện chuyến bay có động cơ được điều khiển đầu tiên trên một hành tinh khác",
+    "explanation": "Đáp án đúng: Thực hiện chuyến bay có động cơ được điều khiển đầu tiên trên một hành tinh khác."
+  },
+  {
+    "id": "science-b02-060",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tín hiệu vô tuyến từ Trái Đất tới Sao Hỏa có truyền đến tức thời không?",
+    "answers": [
+      "Không, thường mất vài phút đến hơn 20 phút một chiều tùy vị trí",
+      "Luôn mất đúng 1 giây",
+      "Luôn mất đúng 24 giờ",
+      "Có, luôn tức thời"
+    ],
+    "correctAnswer": "Không, thường mất vài phút đến hơn 20 phút một chiều tùy vị trí",
+    "explanation": "Đáp án đúng: Không, thường mất vài phút đến hơn 20 phút một chiều tùy vị trí. Sóng vô tuyến truyền với tốc độ ánh sáng nhưng khoảng cách giữa hai hành tinh rất lớn."
+  },
+  {
+    "id": "science-b02-061",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Vệ tinh ở quỹ đạo có phải hoàn toàn không chịu lực hấp dẫn của Trái Đất không?",
+    "answers": [
+      "Chỉ khi có Mặt Trời",
+      "Không",
+      "Chỉ vào ban đêm",
+      "Có"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Chính lực hấp dẫn của Trái Đất góp phần giữ vệ tinh chuyển động trên quỹ đạo."
+  },
+  {
+    "id": "science-b02-062",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vì sao phi hành gia trên ISS có cảm giác gần như không trọng lượng?",
+    "answers": [
+      "ISS và phi hành gia cùng ở trạng thái rơi tự do quanh Trái Đất",
+      "Mặt Trăng hút hết trọng lực",
+      "Ngoài khí quyển không có hấp dẫn",
+      "ISS tạo phản trọng lực"
+    ],
+    "correctAnswer": "ISS và phi hành gia cùng ở trạng thái rơi tự do quanh Trái Đất",
+    "explanation": "Đáp án đúng: ISS và phi hành gia cùng ở trạng thái rơi tự do quanh Trái Đất. Hiện tượng này thường được gọi là vi trọng lực."
+  },
+  {
+    "id": "science-b02-063",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Nếu vệ tinh ở quỹ đạo thấp bị giảm tốc đáng kể, điều gì có thể xảy ra?",
+    "answers": [
+      "Ngừng chịu hấp dẫn",
+      "Bay nhanh ra khỏi thiên hà",
+      "Biến thành sao",
+      "Quỹ đạo hạ thấp và cuối cùng có thể rơi vào khí quyển"
+    ],
+    "correctAnswer": "Quỹ đạo hạ thấp và cuối cùng có thể rơi vào khí quyển",
+    "explanation": "Đáp án đúng: Quỹ đạo hạ thấp và cuối cùng có thể rơi vào khí quyển."
+  },
+  {
+    "id": "science-b02-064",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Quỹ đạo là kết quả của sự kết hợp chủ yếu giữa yếu tố nào?",
+    "answers": [
+      "Chuyển động ngang và lực hấp dẫn",
+      "Gió và mưa",
+      "Điện và nhiệt",
+      "Âm thanh và ánh sáng"
+    ],
+    "correctAnswer": "Chuyển động ngang và lực hấp dẫn",
+    "explanation": "Đáp án đúng: Chuyển động ngang và lực hấp dẫn. Vật thể liên tục rơi về phía thiên thể nhưng chuyển động ngang đủ nhanh để liên tục 'trượt' quanh nó."
+  },
+  {
+    "id": "science-b02-065",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "hard",
+    "question": "Quỹ đạo càng thấp quanh Trái Đất thì vệ tinh thường phải chuyển động như thế nào?",
+    "answers": [
+      "Chậm hơn",
+      "Nhanh hơn",
+      "Không có quy luật",
+      "Đứng yên"
+    ],
+    "correctAnswer": "Nhanh hơn",
+    "explanation": "Đáp án đúng: Nhanh hơn. Trong quỹ đạo tròn, quỹ đạo thấp hơn có vận tốc quỹ đạo lớn hơn."
+  },
+  {
+    "id": "science-b02-066",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tên lửa tái sử dụng được phát triển chủ yếu nhằm lợi ích nào?",
+    "answers": [
+      "Không cần nhiên liệu",
+      "Loại bỏ trọng lực",
+      "Không cần bệ phóng",
+      "Có thể sử dụng lại một phần phần cứng và giảm chi phí tiềm năng"
+    ],
+    "correctAnswer": "Có thể sử dụng lại một phần phần cứng và giảm chi phí tiềm năng",
+    "explanation": "Đáp án đúng: Có thể sử dụng lại một phần phần cứng và giảm chi phí tiềm năng."
+  },
+  {
+    "id": "science-b02-067",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Một tầng tên lửa muốn hạ cánh thẳng đứng bằng động cơ phải làm gì trước khi chạm đất?",
+    "answers": [
+      "Tăng tốc tối đa",
+      "Mở cánh máy bay chở khách",
+      "Tắt mọi hệ thống từ rất sớm",
+      "Giảm vận tốc bằng lực đẩy của động cơ"
+    ],
+    "correctAnswer": "Giảm vận tốc bằng lực đẩy của động cơ",
+    "explanation": "Đáp án đúng: Giảm vận tốc bằng lực đẩy của động cơ. Tầng tên lửa phải kiểm soát hướng và tốc độ rất chính xác."
+  },
+  {
+    "id": "science-b02-068",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tấm chắn nhiệt trên tàu vũ trụ có vai trò đặc biệt quan trọng khi nào?",
+    "answers": [
+      "Khi tái nhập khí quyển",
+      "Khi vệ tinh chụp ảnh",
+      "Khi đỗ trên bệ phóng",
+      "Khi phi hành gia ăn"
+    ],
+    "correctAnswer": "Khi tái nhập khí quyển",
+    "explanation": "Đáp án đúng: Khi tái nhập khí quyển. Phương tiện phải chịu nhiệt độ rất cao do tương tác mạnh với khí quyển ở tốc độ lớn."
+  },
+  {
+    "id": "science-b02-069",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tại sao tàu vũ trụ không thể đơn giản lao thẳng vào khí quyển với tốc độ quỹ đạo mà không có bảo vệ nhiệt?",
+    "answers": [
+      "Không khí không có trọng lượng",
+      "Radio sẽ tự tắt",
+      "Tàu sẽ mất màu sơn ngay lập tức",
+      "Quá trình tái nhập tạo ra tải nhiệt cực lớn"
+    ],
+    "correctAnswer": "Quá trình tái nhập tạo ra tải nhiệt cực lớn",
+    "explanation": "Đáp án đúng: Quá trình tái nhập tạo ra tải nhiệt cực lớn. Tấm chắn nhiệt và quỹ đạo tái nhập được thiết kế để quản lý năng lượng rất lớn này."
+  },
+  {
+    "id": "science-b02-070",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Capsule chở người thường sử dụng hệ thống nào để giảm tốc cuối cùng khi trở về Trái Đất?",
+    "answers": [
+      "Dù",
+      "Buồm",
+      "Cánh quạt bàn",
+      "Bánh xe tăng"
+    ],
+    "correctAnswer": "Dù",
+    "explanation": "Đáp án đúng: Dù. Nhiều capsule sử dụng một hoặc nhiều tầng dù để giảm tốc trước khi tiếp đất hoặc xuống biển."
+  },
+  {
+    "id": "science-b02-071",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Trong tàu vũ trụ có người, hệ thống hỗ trợ sự sống phải cung cấp thứ quan trọng nào?",
+    "answers": [
+      "Oxy",
+      "Nước biển",
+      "Xăng",
+      "Than đá"
+    ],
+    "correctAnswer": "Oxy",
+    "explanation": "Đáp án đúng: Oxy. Phi hành gia cần môi trường có thành phần khí và áp suất phù hợp để sống."
+  },
+  {
+    "id": "science-b02-072",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Ngoài cung cấp oxy, hệ thống hỗ trợ sự sống còn phải loại bỏ khí nào do con người thở ra?",
+    "answers": [
+      "CO2",
+      "Neon",
+      "Argon hoàn toàn",
+      "Helium"
+    ],
+    "correctAnswer": "CO2",
+    "explanation": "Đáp án đúng: CO2. Carbon dioxide phải được kiểm soát để không tích tụ đến mức nguy hiểm."
+  },
+  {
+    "id": "science-b02-073",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Nước trên trạm vũ trụ có thể được xử lý và tái chế nhằm mục đích gì?",
+    "answers": [
+      "Tăng tốc độ quỹ đạo",
+      "Giảm lượng nước phải vận chuyển từ Trái Đất",
+      "Tăng trọng lượng trạm",
+      "Tạo trọng lực"
+    ],
+    "correctAnswer": "Giảm lượng nước phải vận chuyển từ Trái Đất",
+    "explanation": "Đáp án đúng: Giảm lượng nước phải vận chuyển từ Trái Đất. Tái chế tài nguyên rất quan trọng đối với nhiệm vụ không gian dài ngày."
+  },
+  {
+    "id": "science-b02-074",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Bộ đồ phi hành gia khi hoạt động ngoài tàu phải cung cấp chức năng quan trọng nào?",
+    "answers": [
+      "Không khí từ môi trường ngoài",
+      "Lực hấp dẫn nhân tạo hoàn chỉnh",
+      "Áp suất và oxy thích hợp",
+      "Xăng cho tên lửa"
+    ],
+    "correctAnswer": "Áp suất và oxy thích hợp",
+    "explanation": "Đáp án đúng: Áp suất và oxy thích hợp. Không gian gần như chân không nên bộ đồ phải hoạt động như một hệ thống hỗ trợ sự sống cá nhân."
+  },
+  {
+    "id": "science-b02-075",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Một nguy cơ đối với phi hành gia ngoài từ trường bảo vệ mạnh của Trái Đất là gì?",
+    "answers": [
+      "Bức xạ không gian",
+      "Sấm sét trong chân không",
+      "Mưa trên Mặt Trăng",
+      "Sóng biển"
+    ],
+    "correctAnswer": "Bức xạ không gian",
+    "explanation": "Đáp án đúng: Bức xạ không gian. Đây là một trong những thách thức lớn đối với các nhiệm vụ dài ngày ngoài quỹ đạo thấp."
+  },
+  {
+    "id": "science-b02-076",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Khinh khí cầu chở người đầu tiên thành công vào năm 1783 gắn liền với hai anh em nào?",
+    "answers": [
+      "Montgolfier",
+      "Wright",
+      "Lumière",
+      "Benz"
+    ],
+    "correctAnswer": "Montgolfier",
+    "explanation": "Đáp án đúng: Montgolfier. Anh em Joseph-Michel và Jacques-Étienne Montgolfier có vai trò quan trọng trong sự phát triển khinh khí cầu nóng."
+  },
+  {
+    "id": "science-b02-077",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Otto Lilienthal nổi tiếng trong lịch sử hàng không nhờ nghiên cứu loại phương tiện nào?",
+    "answers": [
+      "Tên lửa",
+      "Tàu lượn",
+      "Trực thăng phản lực",
+      "Vệ tinh"
+    ],
+    "correctAnswer": "Tàu lượn",
+    "explanation": "Đáp án đúng: Tàu lượn. Những chuyến bay thử nghiệm của Lilienthal cuối thế kỷ XIX đóng góp kiến thức quan trọng về khí động học."
+  },
+  {
+    "id": "science-b02-078",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Robert H. Goddard thực hiện vụ phóng tên lửa nhiên liệu lỏng thành công đầu tiên vào năm nào?",
+    "answers": [
+      "1966",
+      "1946",
+      "1926",
+      "1906"
+    ],
+    "correctAnswer": "1926",
+    "explanation": "Đáp án đúng: 1926. Công trình của Goddard đóng vai trò quan trọng trong sự phát triển tên lửa hiện đại."
+  },
+  {
+    "id": "science-b02-079",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tên lửa V-2 trong thập niên 1940 có ý nghĩa công nghệ nào?",
+    "answers": [
+      "Là máy bay chở khách đầu tiên",
+      "Là một bước phát triển lớn của tên lửa đạn đạo nhiên liệu lỏng",
+      "Là vệ tinh đầu tiên",
+      "Là trực thăng đầu tiên"
+    ],
+    "correctAnswer": "Là một bước phát triển lớn của tên lửa đạn đạo nhiên liệu lỏng",
+    "explanation": "Đáp án đúng: Là một bước phát triển lớn của tên lửa đạn đạo nhiên liệu lỏng. Công nghệ tên lửa sau chiến tranh tiếp tục phát triển mạnh cho các chương trình không gian."
+  },
+  {
+    "id": "science-b02-080",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Chuck Yeager nổi tiếng với cột mốc hàng không nào vào năm 1947?",
+    "answers": [
+      "Bay có điều khiển vượt tốc độ âm thanh",
+      "Phóng vệ tinh đầu tiên",
+      "Bay lên Mặt Trăng",
+      "Phát minh trực thăng"
+    ],
+    "correctAnswer": "Bay có điều khiển vượt tốc độ âm thanh",
+    "explanation": "Đáp án đúng: Bay có điều khiển vượt tốc độ âm thanh. Yeager thực hiện chuyến bay lịch sử bằng Bell X-1."
+  },
+  {
+    "id": "science-b02-081",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Bell X-1 gắn với cột mốc nào?",
+    "answers": [
+      "Máy bay đầu tiên có bánh xe",
+      "Máy bay điện đầu tiên",
+      "Máy bay có người lái đầu tiên được xác nhận vượt Mach 1 trong bay có điều khiển",
+      "Máy bay đầu tiên lên Mặt Trăng"
+    ],
+    "correctAnswer": "Máy bay có người lái đầu tiên được xác nhận vượt Mach 1 trong bay có điều khiển",
+    "explanation": "Đáp án đúng: Máy bay có người lái đầu tiên được xác nhận vượt Mach 1 trong bay có điều khiển."
+  },
+  {
+    "id": "science-b02-082",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Sputnik 1 năm 1957 mở đầu giai đoạn thường được gọi là gì?",
+    "answers": [
+      "Kỷ nguyên không gian",
+      "Kỷ nguyên hơi nước",
+      "Thời đồ đá",
+      "Kỷ băng hà"
+    ],
+    "correctAnswer": "Kỷ nguyên không gian",
+    "explanation": "Đáp án đúng: Kỷ nguyên không gian. Việc đưa vệ tinh nhân tạo vào quỹ đạo tạo ra bước ngoặt lớn trong khoa học và công nghệ."
+  },
+  {
+    "id": "science-b02-083",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Valentina Tereshkova trở thành người phụ nữ đầu tiên bay vào không gian vào năm nào?",
+    "answers": [
+      "1983",
+      "1973",
+      "1963",
+      "1953"
+    ],
+    "correctAnswer": "1963",
+    "explanation": "Đáp án đúng: 1963. Bà thực hiện chuyến bay trên tàu Vostok 6."
+  },
+  {
+    "id": "science-b02-084",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Alexei Leonov tạo dấu mốc nào vào năm 1965?",
+    "answers": [
+      "Phóng Sputnik 1",
+      "Thực hiện chuyến đi bộ ngoài không gian đầu tiên",
+      "Bay xuyên Đại Tây Dương",
+      "Bước lên Mặt Trăng"
+    ],
+    "correctAnswer": "Thực hiện chuyến đi bộ ngoài không gian đầu tiên",
+    "explanation": "Đáp án đúng: Thực hiện chuyến đi bộ ngoài không gian đầu tiên."
+  },
+  {
+    "id": "science-b02-085",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Apollo 8 năm 1968 nổi tiếng vì thành tựu nào?",
+    "answers": [
+      "Đưa con người bay quanh Mặt Trăng",
+      "Hạ cánh người lên Sao Hỏa",
+      "Phóng vệ tinh đầu tiên",
+      "Tạo ISS"
+    ],
+    "correctAnswer": "Đưa con người bay quanh Mặt Trăng",
+    "explanation": "Đáp án đúng: Đưa con người bay quanh Mặt Trăng. Apollo 8 là nhiệm vụ có người đầu tiên rời quỹ đạo thấp Trái Đất và bay quanh Mặt Trăng."
+  },
+  {
+    "id": "science-b02-086",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Trạm vũ trụ Mir được phóng module lõi vào năm nào?",
+    "answers": [
+      "1986",
+      "1976",
+      "1996",
+      "2006"
+    ],
+    "correctAnswer": "1986",
+    "explanation": "Đáp án đúng: 1986. Mir trở thành một trạm vũ trụ quan trọng trong lịch sử các nhiệm vụ dài ngày."
+  },
+  {
+    "id": "science-b02-087",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Module đầu tiên của ISS được phóng vào năm nào?",
+    "answers": [
+      "1978",
+      "1988",
+      "1998",
+      "2008"
+    ],
+    "correctAnswer": "1998",
+    "explanation": "Đáp án đúng: 1998. Việc lắp ráp Trạm Vũ trụ Quốc tế tiếp tục trong nhiều năm sau đó."
+  },
+  {
+    "id": "science-b02-088",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "New Horizons thực hiện chuyến bay qua gần Sao Diêm Vương vào năm nào?",
+    "answers": [
+      "2025",
+      "2015",
+      "2005",
+      "1995"
+    ],
+    "correctAnswer": "2015",
+    "explanation": "Đáp án đúng: 2015. New Horizons cung cấp những hình ảnh và dữ liệu chi tiết chưa từng có về Sao Diêm Vương."
+  },
+  {
+    "id": "science-b02-089",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Kính thiên văn không gian James Webb được phóng vào năm nào?",
+    "answers": [
+      "2011",
+      "2001",
+      "2021",
+      "1991"
+    ],
+    "correctAnswer": "2021",
+    "explanation": "Đáp án đúng: 2021. James Webb được thiết kế đặc biệt mạnh trong quan sát hồng ngoại."
+  },
+  {
+    "id": "science-b02-090",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "James Webb hoạt động gần khu vực nào trong hệ Mặt Trời - Trái Đất?",
+    "answers": [
+      "Bề mặt Sao Hỏa",
+      "Bề mặt Mặt Trăng",
+      "Điểm Lagrange L2",
+      "Quỹ đạo thấp 100 km"
+    ],
+    "correctAnswer": "Điểm Lagrange L2",
+    "explanation": "Đáp án đúng: Điểm Lagrange L2. Kính hoạt động trên một quỹ đạo quanh vùng L2 của hệ Mặt Trời - Trái Đất."
+  },
+  {
+    "id": "science-b02-091",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Phương tiện nào phù hợp nhất để đưa vệ tinh từ mặt đất lên quỹ đạo?",
+    "answers": [
+      "Tên lửa",
+      "Tàu thủy",
+      "Ô tô",
+      "Xe đạp"
+    ],
+    "correctAnswer": "Tên lửa",
+    "explanation": "Đáp án đúng: Tên lửa. Tên lửa có thể tạo lực đẩy trong khí quyển và chân không."
+  },
+  {
+    "id": "science-b02-092",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Máy bay thông thường và tên lửa khác nhau quan trọng ở điểm nào?",
+    "answers": [
+      "Tên lửa không tạo lực đẩy",
+      "Máy bay không có động cơ",
+      "Tên lửa luôn có cánh lớn hơn",
+      "Máy bay lấy chất oxy hóa từ không khí, tên lửa mang theo chất oxy hóa"
+    ],
+    "correctAnswer": "Máy bay lấy chất oxy hóa từ không khí, tên lửa mang theo chất oxy hóa",
+    "explanation": "Đáp án đúng: Máy bay lấy chất oxy hóa từ không khí, tên lửa mang theo chất oxy hóa. Vì vậy tên lửa có thể hoạt động ngoài khí quyển."
+  },
+  {
+    "id": "science-b02-093",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tại sao tên lửa cần rất nhiều nhiên liệu khi phóng lên quỹ đạo?",
+    "answers": [
+      "Vì không gian chứa nhiều nước",
+      "Phải tăng tốc lên vận tốc rất lớn đồng thời chống lại trọng lực và các tổn thất khác",
+      "Vì tên lửa không có động cơ",
+      "Vì vệ tinh tạo ma sát cực lớn trong chân không"
+    ],
+    "correctAnswer": "Phải tăng tốc lên vận tốc rất lớn đồng thời chống lại trọng lực và các tổn thất khác",
+    "explanation": "Đáp án đúng: Phải tăng tốc lên vận tốc rất lớn đồng thời chống lại trọng lực và các tổn thất khác."
+  },
+  {
+    "id": "science-b02-094",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tại sao tên lửa thường phóng theo quỹ đạo dần nghiêng thay vì chỉ bay thẳng đứng mãi?",
+    "answers": [
+      "Để động cơ ngừng hoạt động",
+      "Cần tạo vận tốc ngang rất lớn để vào quỹ đạo",
+      "Để tìm nhiều không khí hơn",
+      "Để giảm kích thước Trái Đất"
+    ],
+    "correctAnswer": "Cần tạo vận tốc ngang rất lớn để vào quỹ đạo",
+    "explanation": "Đáp án đúng: Cần tạo vận tốc ngang rất lớn để vào quỹ đạo. Đạt độ cao thôi chưa đủ; phương tiện còn phải đạt vận tốc quỹ đạo."
+  },
+  {
+    "id": "science-b02-095",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vật thể trên quỹ đạo thấp có thể di chuyển khoảng 28.000 km/h nhưng phi hành gia bên trong vẫn sinh hoạt được vì sao?",
+    "answers": [
+      "Không gian làm thời gian dừng lại",
+      "Phi hành gia và tàu cùng chuyển động gần như cùng vận tốc",
+      "Con người không cảm nhận được bất kỳ gia tốc nào",
+      "Tàu đứng yên"
+    ],
+    "correctAnswer": "Phi hành gia và tàu cùng chuyển động gần như cùng vận tốc",
+    "explanation": "Đáp án đúng: Phi hành gia và tàu cùng chuyển động gần như cùng vận tốc. Vận tốc lớn ổn định không đồng nghĩa với việc cơ thể luôn cảm nhận một lực lớn."
+  },
+  {
+    "id": "science-b02-096",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Khoảng cách trung bình từ Trái Đất tới Mặt Trăng xấp xỉ bao nhiêu?",
+    "answers": [
+      "3.844 km",
+      "384.400 km",
+      "38.440 km",
+      "3.844.000 km"
+    ],
+    "correctAnswer": "384.400 km",
+    "explanation": "Đáp án đúng: Khoảng 384.400 km. Khoảng cách thực tế thay đổi do quỹ đạo Mặt Trăng không phải hình tròn hoàn hảo."
+  },
+  {
+    "id": "science-b02-097",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Ánh sáng mất khoảng bao lâu để đi từ Mặt Trăng tới Trái Đất?",
+    "answers": [
+      "Khoảng 1,3 giây",
+      "Khoảng 1 ngày",
+      "Khoảng 13 phút",
+      "Khoảng 1 giờ"
+    ],
+    "correctAnswer": "Khoảng 1,3 giây",
+    "explanation": "Đáp án đúng: Khoảng 1,3 giây. Khoảng cách trung bình Mặt Trăng - Trái Đất khoảng 384.400 km."
+  },
+  {
+    "id": "science-b02-098",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Ánh sáng từ Mặt Trời tới Trái Đất mất khoảng bao lâu?",
+    "answers": [
+      "80 phút",
+      "8 phút 20 giây",
+      "8 giây",
+      "24 giờ"
+    ],
+    "correctAnswer": "8 phút 20 giây",
+    "explanation": "Đáp án đúng: Khoảng 8 phút 20 giây. Khoảng cách trung bình giữa Trái Đất và Mặt Trời khoảng 150 triệu km."
+  },
+  {
+    "id": "science-b02-099",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Một năm ánh sáng là đơn vị đo gì?",
+    "answers": [
+      "Nhiệt độ",
+      "Thời gian",
+      "Khối lượng",
+      "Khoảng cách"
+    ],
+    "correctAnswer": "Khoảng cách",
+    "explanation": "Đáp án đúng: Khoảng cách. Một năm ánh sáng là quãng đường ánh sáng truyền trong chân không trong một năm."
+  },
+  {
+    "id": "science-b02-100",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "hard",
+    "question": "Một năm ánh sáng xấp xỉ bao nhiêu kilomet?",
+    "answers": [
+      "9,46 triệu km",
+      "946 nghìn km",
+      "9,46 nghìn tỷ km",
+      "94,6 tỷ km"
+    ],
+    "correctAnswer": "9,46 nghìn tỷ km",
+    "explanation": "Đáp án đúng: Khoảng 9,46 nghìn tỷ km. Khoảng cách giữa các ngôi sao lớn đến mức kilomet trở nên bất tiện nên thiên văn học thường sử dụng năm ánh sáng."
+  },
+  {
+    "id": "science-b02-101",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Trực thăng tạo lực nâng chủ yếu bằng bộ phận nào?",
+    "answers": [
+      "Cửa cabin",
+      "Rotor chính",
+      "Bánh xe",
+      "Đèn tín hiệu"
+    ],
+    "correctAnswer": "Rotor chính",
+    "explanation": "Đáp án đúng: Rotor chính. Các cánh rotor quay tạo lực khí động học giúp trực thăng nâng khỏi mặt đất."
+  },
+  {
+    "id": "science-b02-102",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Rotor đuôi trên nhiều trực thăng có nhiệm vụ quan trọng nào?",
+    "answers": [
+      "Thay thế càng đáp",
+      "Chứa nhiên liệu",
+      "Tạo điện cho thành phố",
+      "Chống mô-men xoắn của rotor chính và hỗ trợ điều khiển hướng"
+    ],
+    "correctAnswer": "Chống mô-men xoắn của rotor chính và hỗ trợ điều khiển hướng",
+    "explanation": "Đáp án đúng: Chống mô-men xoắn của rotor chính và hỗ trợ điều khiển hướng."
+  },
+  {
+    "id": "science-b02-103",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Ưu điểm nổi bật của trực thăng so với máy bay cánh cố định là gì?",
+    "answers": [
+      "Có thể cất và hạ cánh thẳng đứng",
+      "Không cần động cơ",
+      "Không chịu trọng lực",
+      "Luôn bay nhanh hơn"
+    ],
+    "correctAnswer": "Có thể cất và hạ cánh thẳng đứng",
+    "explanation": "Đáp án đúng: Có thể cất và hạ cánh thẳng đứng. Trực thăng không cần đường băng dài như phần lớn máy bay."
+  },
+  {
+    "id": "science-b02-104",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Trực thăng có khả năng đứng gần như yên một chỗ trên không được gọi là gì?",
+    "answers": [
+      "Bay siêu thanh",
+      "Bay treo",
+      "Bay đạn đạo",
+      "Bay quỹ đạo"
+    ],
+    "correctAnswer": "Bay treo",
+    "explanation": "Đáp án đúng: Bay treo. Khi hover, lực nâng của rotor cân bằng gần với trọng lượng trực thăng."
+  },
+  {
+    "id": "science-b02-105",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Nếu động cơ trực thăng gặp sự cố, kỹ thuật nào có thể giúp một số trực thăng hạ xuống có kiểm soát?",
+    "answers": [
+      "Warp drive",
+      "Supersonic boom",
+      "Autorotation",
+      "Afterburner"
+    ],
+    "correctAnswer": "Autorotation",
+    "explanation": "Đáp án đúng: Autorotation. Luồng không khí đi qua rotor khi trực thăng hạ xuống có thể duy trì rotor quay để hỗ trợ hạ cánh."
+  },
+  {
+    "id": "science-b02-106",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Máy bay cánh cố định muốn tạo đủ lực nâng để cất cánh thường cần làm gì?",
+    "answers": [
+      "Đứng yên hoàn toàn",
+      "Tắt động cơ",
+      "Đạt tốc độ đủ lớn so với không khí",
+      "Gập toàn bộ cánh"
+    ],
+    "correctAnswer": "Đạt tốc độ đủ lớn so với không khí",
+    "explanation": "Đáp án đúng: Đạt tốc độ đủ lớn so với không khí. Dòng không khí qua cánh tạo lực khí động học cần thiết."
+  },
+  {
+    "id": "science-b02-107",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Góc giữa dây cung cánh và dòng không khí tương đối được gọi là gì?",
+    "answers": [
+      "Góc từ",
+      "Góc phản xạ",
+      "Góc tấn",
+      "Góc quỹ đạo"
+    ],
+    "correctAnswer": "Góc tấn",
+    "explanation": "Đáp án đúng: Góc tấn. Angle of attack ảnh hưởng mạnh đến lực nâng và hiện tượng thất tốc."
+  },
+  {
+    "id": "science-b02-108",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Điều gì có thể xảy ra nếu góc tấn của cánh tăng vượt quá giới hạn tới hạn?",
+    "answers": [
+      "Động cơ biến thành tên lửa",
+      "Máy bay tự vào quỹ đạo",
+      "Trọng lực biến mất",
+      "Thất tốc"
+    ],
+    "correctAnswer": "Thất tốc",
+    "explanation": "Đáp án đúng: Thất tốc. Dòng khí trên cánh bị tách mạnh làm lực nâng giảm đáng kể."
+  },
+  {
+    "id": "science-b02-109",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Thất tốc của máy bay chủ yếu liên quan trực tiếp đến yếu tố nào?",
+    "answers": [
+      "Hết điện cabin",
+      "Màu sơn máy bay",
+      "Góc tấn quá lớn",
+      "Đèn tắt"
+    ],
+    "correctAnswer": "Góc tấn quá lớn",
+    "explanation": "Đáp án đúng: Góc tấn quá lớn. Thất tốc khí động học không đơn giản chỉ là máy bay bay chậm."
+  },
+  {
+    "id": "science-b02-110",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Bộ phận nào của máy bay thường chứa hành khách?",
+    "answers": [
+      "Cánh tà",
+      "Càng đáp",
+      "Thân máy bay",
+      "Động cơ"
+    ],
+    "correctAnswer": "Thân máy bay",
+    "explanation": "Đáp án đúng: Thân máy bay. Fuselage chứa cockpit, cabin và nhiều hệ thống khác."
+  },
+  {
+    "id": "science-b02-111",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Lực cản không khí tác dụng lên máy bay theo hướng nào?",
+    "answers": [
+      "Luôn hướng lên trên",
+      "Luôn hướng về Mặt Trời",
+      "Luôn hướng xuống dưới",
+      "Ngược với hướng chuyển động tương đối"
+    ],
+    "correctAnswer": "Ngược với hướng chuyển động tương đối",
+    "explanation": "Đáp án đúng: Ngược với hướng chuyển động tương đối. Lực cản chống lại chuyển động của máy bay qua không khí."
+  },
+  {
+    "id": "science-b02-112",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Thiết kế máy bay có hình dạng khí động học tốt nhằm giảm chủ yếu lực nào?",
+    "answers": [
+      "Lực cản",
+      "Lực hấp dẫn của Mặt Trăng",
+      "Lực từ",
+      "Trọng lực"
+    ],
+    "correctAnswer": "Lực cản",
+    "explanation": "Đáp án đúng: Lực cản. Giảm drag có thể giúp tăng hiệu suất và giảm tiêu thụ nhiên liệu."
+  },
+  {
+    "id": "science-b02-113",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Winglet ở đầu cánh máy bay có thể giúp giảm loại lực cản nào?",
+    "answers": [
+      "Lực cản cảm ứng",
+      "Trọng lực",
+      "Ma sát bánh xe khi đỗ",
+      "Lực từ"
+    ],
+    "correctAnswer": "Lực cản cảm ứng",
+    "explanation": "Đáp án đúng: Lực cản cảm ứng. Winglet có thể làm giảm ảnh hưởng của xoáy đầu cánh."
+  },
+  {
+    "id": "science-b02-114",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Xoáy đầu cánh xuất hiện chủ yếu do nguyên nhân nào?",
+    "answers": [
+      "Radar phát sóng",
+      "Bánh xe quay",
+      "Động cơ quá lạnh",
+      "Chênh lệch áp suất giữa hai phía của cánh"
+    ],
+    "correctAnswer": "Chênh lệch áp suất giữa hai phía của cánh",
+    "explanation": "Đáp án đúng: Chênh lệch áp suất giữa hai phía của cánh. Không khí có xu hướng chuyển quanh đầu cánh và tạo xoáy."
+  },
+  {
+    "id": "science-b02-115",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Máy bay cánh xuôi thường có lợi thế đặc biệt khi bay ở tốc độ cao vì sao?",
+    "answers": [
+      "Loại bỏ hoàn toàn trọng lực",
+      "Tạo oxy",
+      "Không cần động cơ",
+      "Giúp trì hoãn một số hiệu ứng nén của không khí khi tiến gần tốc độ âm thanh"
+    ],
+    "correctAnswer": "Giúp trì hoãn một số hiệu ứng nén của không khí khi tiến gần tốc độ âm thanh",
+    "explanation": "Đáp án đúng: Cánh xuôi đặc biệt hữu ích đối với máy bay tốc độ cao."
+  },
+  {
+    "id": "science-b02-116",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Cánh delta thường được sử dụng trên một số máy bay tốc độ cao vì có hình dạng gần giống gì?",
+    "answers": [
+      "Hình tròn",
+      "Tam giác",
+      "Hình vuông",
+      "Ngôi sao"
+    ],
+    "correctAnswer": "Tam giác",
+    "explanation": "Đáp án đúng: Tam giác. Cánh delta từng được sử dụng trên nhiều máy bay tốc độ cao và siêu thanh."
+  },
+  {
+    "id": "science-b02-117",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Concorde sử dụng kiểu cánh nổi bật nào?",
+    "answers": [
+      "Không có cánh",
+      "Cánh hình tròn",
+      "Cánh delta",
+      "Cánh quạt trực thăng"
+    ],
+    "correctAnswer": "Cánh delta",
+    "explanation": "Đáp án đúng: Cánh delta. Concorde sử dụng thiết kế cánh delta thanh mảnh phù hợp với chuyến bay siêu thanh."
+  },
+  {
+    "id": "science-b02-118",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Concorde có tốc độ hành trình khoảng bao nhiêu?",
+    "answers": [
+      "Mach 20",
+      "Mach 2",
+      "Mach 10",
+      "Mach 0,2"
+    ],
+    "correctAnswer": "Mach 2",
+    "explanation": "Đáp án đúng: Khoảng Mach 2. Concorde có thể bay nhanh hơn khoảng hai lần tốc độ âm thanh."
+  },
+  {
+    "id": "science-b02-119",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "SR-71 Blackbird nổi tiếng vì khả năng bay ở tốc độ khoảng mức nào?",
+    "answers": [
+      "Trên Mach 3",
+      "Mach 0,1",
+      "Khoảng 100 km/h",
+      "Trên Mach 20"
+    ],
+    "correctAnswer": "Trên Mach 3",
+    "explanation": "Đáp án đúng: Trên Mach 3. SR-71 là một trong những máy bay có người lái nhanh nhất từng hoạt động."
+  },
+  {
+    "id": "science-b02-120",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Máy bay bay ở tốc độ từ Mach 5 trở lên thường được xếp vào vùng nào?",
+    "answers": [
+      "Dưới âm",
+      "Tốc độ đường bộ",
+      "Cận âm",
+      "Siêu vượt âm"
+    ],
+    "correctAnswer": "Siêu vượt âm",
+    "explanation": "Đáp án đúng: Siêu vượt âm. Hypersonic thường chỉ vùng tốc độ từ Mach 5 trở lên."
+  },
+  {
+    "id": "science-b02-121",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Máy bay cánh quạt nhỏ thường có thể sử dụng loại động cơ nào?",
+    "answers": [
+      "Động cơ hơi nước tàu biển",
+      "Động cơ piston",
+      "Động cơ tên lửa hạt nhân",
+      "Motor xe máy"
+    ],
+    "correctAnswer": "Động cơ piston",
+    "explanation": "Đáp án đúng: Động cơ piston. Nhiều máy bay nhỏ sử dụng động cơ piston quay cánh quạt."
+  },
+  {
+    "id": "science-b02-122",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Động cơ turboprop sử dụng turbine khí chủ yếu để làm gì?",
+    "answers": [
+      "Tạo trọng lực",
+      "Quay bánh xe ô tô",
+      "Quay cánh quạt",
+      "Chạy radar"
+    ],
+    "correctAnswer": "Quay cánh quạt",
+    "explanation": "Đáp án đúng: Quay cánh quạt. Phần lớn lực đẩy của turboprop được tạo bởi cánh quạt."
+  },
+  {
+    "id": "science-b02-123",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Turboprop thường có hiệu quả tốt trong loại chuyến bay nào?",
+    "answers": [
+      "Bay liên hành tinh",
+      "Bay trong chân không",
+      "Bay Mach 10",
+      "Các tuyến ngắn và tốc độ vừa phải"
+    ],
+    "correctAnswer": "Các tuyến ngắn và tốc độ vừa phải",
+    "explanation": "Đáp án đúng: Các tuyến ngắn và tốc độ vừa phải. Turboprop được sử dụng nhiều trên máy bay khu vực."
+  },
+  {
+    "id": "science-b02-124",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Afterburner trên một số động cơ phản lực dùng để làm gì?",
+    "answers": [
+      "Tăng lực đẩy trong thời gian cần thiết bằng cách đốt thêm nhiên liệu trong dòng khí xả",
+      "Giảm trọng lực",
+      "Tạo oxy",
+      "Hạ càng đáp"
+    ],
+    "correctAnswer": "Tăng lực đẩy trong thời gian cần thiết bằng cách đốt thêm nhiên liệu trong dòng khí xả",
+    "explanation": "Đáp án đúng: Tăng lực đẩy bằng cách đốt thêm nhiên liệu phía sau turbine."
+  },
+  {
+    "id": "science-b02-125",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Nhược điểm lớn của việc sử dụng afterburner là gì?",
+    "answers": [
+      "Không tạo thêm lực đẩy",
+      "Làm động cơ ngừng quay",
+      "Tiêu thụ nhiên liệu rất lớn",
+      "Không tạo nhiệt"
+    ],
+    "correctAnswer": "Tiêu thụ nhiên liệu rất lớn",
+    "explanation": "Đáp án đúng: Tiêu thụ nhiên liệu rất lớn. Vì vậy afterburner thường không được dùng liên tục."
+  },
+  {
+    "id": "science-b02-126",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "hard",
+    "question": "Ramjet khác turbojet ở điểm quan trọng nào?",
+    "answers": [
+      "Ramjet sử dụng bánh xe để nén khí",
+      "Ramjet không sử dụng máy nén quay truyền thống",
+      "Ramjet hoạt động tốt khi đứng yên",
+      "Ramjet không cần không khí"
+    ],
+    "correctAnswer": "Ramjet không sử dụng máy nén quay truyền thống",
+    "explanation": "Đáp án đúng: Ramjet không sử dụng máy nén quay truyền thống mà tận dụng tốc độ tiến của phương tiện để nén không khí."
+  },
+  {
+    "id": "science-b02-127",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "hard",
+    "question": "Scramjet được thiết kế để quá trình cháy diễn ra khi dòng khí trong buồng đốt vẫn ở trạng thái nào?",
+    "answers": [
+      "Dạng lỏng",
+      "Đông đặc",
+      "Siêu thanh",
+      "Đứng yên"
+    ],
+    "correctAnswer": "Siêu thanh",
+    "explanation": "Đáp án đúng: Siêu thanh. Scramjet là viết tắt của supersonic combustion ramjet."
+  },
+  {
+    "id": "science-b02-128",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Động cơ tên lửa khác động cơ phản lực hút khí ở ưu điểm quan trọng nào?",
+    "answers": [
+      "Có thể hoạt động trong chân không",
+      "Không tạo khí xả",
+      "Không cần nhiên liệu",
+      "Không tạo nhiệt"
+    ],
+    "correctAnswer": "Có thể hoạt động trong chân không",
+    "explanation": "Đáp án đúng: Có thể hoạt động trong chân không vì tên lửa mang theo chất oxy hóa."
+  },
+  {
+    "id": "science-b02-129",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Động cơ tên lửa nhiên liệu rắn có đặc điểm cơ bản nào?",
+    "answers": [
+      "Chỉ dùng nước",
+      "Không tạo khí nóng",
+      "Nhiên liệu và chất oxy hóa được chứa trong hỗn hợp rắn",
+      "Hút oxy từ khí quyển"
+    ],
+    "correctAnswer": "Nhiên liệu và chất oxy hóa được chứa trong hỗn hợp rắn",
+    "explanation": "Đáp án đúng: Nhiên liệu và chất oxy hóa nằm trong thuốc phóng rắn."
+  },
+  {
+    "id": "science-b02-130",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Động cơ tên lửa nhiên liệu lỏng có lợi thế nào so với nhiều động cơ nhiên liệu rắn?",
+    "answers": [
+      "Không sinh nhiệt",
+      "Không cần bình chứa",
+      "Không cần nhiên liệu",
+      "Có khả năng kiểm soát lực đẩy và tắt động cơ tốt hơn trong nhiều thiết kế"
+    ],
+    "correctAnswer": "Có khả năng kiểm soát lực đẩy và tắt động cơ tốt hơn trong nhiều thiết kế",
+    "explanation": "Đáp án đúng: Động cơ nhiên liệu lỏng thường cho phép kiểm soát hoạt động linh hoạt hơn."
+  },
+  {
+    "id": "science-b02-131",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Payload của tên lửa có nghĩa là gì?",
+    "answers": [
+      "Bệ phóng",
+      "Khói tên lửa",
+      "Vỏ động cơ",
+      "Tải trọng hữu ích"
+    ],
+    "correctAnswer": "Tải trọng hữu ích",
+    "explanation": "Đáp án đúng: Tải trọng hữu ích. Payload có thể là vệ tinh, tàu vũ trụ, thiết bị khoa học hoặc hàng hóa."
+  },
+  {
+    "id": "science-b02-132",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Fairing ở đầu nhiều tên lửa có chức năng gì?",
+    "answers": [
+      "Chứa bánh xe",
+      "Bảo vệ tải trọng khi bay qua khí quyển",
+      "Tạo oxy",
+      "Làm ghế phi hành gia"
+    ],
+    "correctAnswer": "Bảo vệ tải trọng khi bay qua khí quyển",
+    "explanation": "Đáp án đúng: Bảo vệ tải trọng khỏi lực khí động học và môi trường trong giai đoạn đầu của chuyến bay."
+  },
+  {
+    "id": "science-b02-133",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Fairing thường được tách bỏ khi nào?",
+    "answers": [
+      "Khi tên lửa đã lên đủ cao và không còn cần lớp bảo vệ khí động học",
+      "Ngay trước khi động cơ khởi động",
+      "Không bao giờ tách",
+      "Sau khi vệ tinh hoạt động 10 năm"
+    ],
+    "correctAnswer": "Khi tên lửa đã lên đủ cao và không còn cần lớp bảo vệ khí động học",
+    "explanation": "Đáp án đúng: Fairing được bỏ đi để giảm khối lượng khi nó không còn cần thiết."
+  },
+  {
+    "id": "science-b02-134",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Max Q trong một vụ phóng tên lửa là gì?",
+    "answers": [
+      "Thời điểm vệ tinh chụp ảnh",
+      "Thời điểm tên lửa hết nhiên liệu hoàn toàn",
+      "Thời điểm phi hành gia ngủ",
+      "Thời điểm áp suất động khí động học đạt mức cực đại"
+    ],
+    "correctAnswer": "Thời điểm áp suất động khí động học đạt mức cực đại",
+    "explanation": "Đáp án đúng: Thời điểm áp suất động đạt cực đại. Đây là giai đoạn tải khí động học lên phương tiện rất đáng chú ý."
+  },
+  {
+    "id": "science-b02-135",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Gravity turn trong chuyến bay tên lửa nhằm mục tiêu chính nào?",
+    "answers": [
+      "Tạo trọng lực nhân tạo",
+      "Quay tên lửa xuống đất ngay lập tức",
+      "Chuyển dần từ bay lên cao sang tạo vận tốc ngang",
+      "Dừng động cơ"
+    ],
+    "correctAnswer": "Chuyển dần từ bay lên cao sang tạo vận tốc ngang",
+    "explanation": "Đáp án đúng: Chuyển dần sang tạo vận tốc ngang cần thiết để đạt quỹ đạo."
+  },
+  {
+    "id": "science-b02-136",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Để vào quỹ đạo Trái Đất, yếu tố quan trọng hơn việc chỉ bay thật cao là gì?",
+    "answers": [
+      "Có nhiều cửa sổ",
+      "Có cánh lớn",
+      "Có bánh xe",
+      "Đạt đủ vận tốc ngang"
+    ],
+    "correctAnswer": "Đạt đủ vận tốc ngang",
+    "explanation": "Đáp án đúng: Đạt đủ vận tốc ngang. Một vật có thể bay rất cao nhưng vẫn rơi trở lại nếu không có vận tốc quỹ đạo."
+  },
+  {
+    "id": "science-b02-137",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Chuyến bay suborbital khác orbital ở điểm cơ bản nào?",
+    "answers": [
+      "Không có khác biệt",
+      "Suborbital không đạt quỹ đạo ổn định quanh Trái Đất",
+      "Suborbital luôn nhanh hơn orbital",
+      "Orbital không vào không gian"
+    ],
+    "correctAnswer": "Suborbital không đạt quỹ đạo ổn định quanh Trái Đất",
+    "explanation": "Đáp án đúng: Suborbital có thể lên không gian nhưng quỹ đạo đưa phương tiện trở lại Trái Đất thay vì duy trì vòng quanh hành tinh."
+  },
+  {
+    "id": "science-b02-138",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Đường Kármán thường được quy ước ở độ cao khoảng bao nhiêu?",
+    "answers": [
+      "100 km",
+      "10.000 km",
+      "10 km",
+      "1.000 km"
+    ],
+    "correctAnswer": "100 km",
+    "explanation": "Đáp án đúng: Khoảng 100 km. Đây là một quy ước phổ biến về ranh giới của không gian."
+  },
+  {
+    "id": "science-b02-139",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tại sao phóng tên lửa gần xích đạo về hướng đông có thể có lợi?",
+    "answers": [
+      "Trọng lực bằng 0",
+      "Không có khí quyển",
+      "Khoảng cách tới Mặt Trăng ngắn hơn rất nhiều",
+      "Có thể tận dụng vận tốc quay của Trái Đất"
+    ],
+    "correctAnswer": "Có thể tận dụng vận tốc quay của Trái Đất",
+    "explanation": "Đáp án đúng: Có thể tận dụng một phần vận tốc quay của Trái Đất để hỗ trợ việc đạt vận tốc quỹ đạo."
+  },
+  {
+    "id": "science-b02-140",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Bệ phóng tên lửa thường có hệ thống phun lượng lớn nước nhằm mục đích nào?",
+    "answers": [
+      "Làm nhiên liệu chính",
+      "Giảm tác động âm thanh và nhiệt trong quá trình phóng",
+      "Tạo mưa",
+      "Làm tên lửa nổi"
+    ],
+    "correctAnswer": "Giảm tác động âm thanh và nhiệt trong quá trình phóng",
+    "explanation": "Đáp án đúng: Hệ thống nước có thể hấp thụ năng lượng âm thanh và hỗ trợ bảo vệ cơ sở phóng."
+  },
+  {
+    "id": "science-b02-141",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "LEO là viết tắt của loại quỹ đạo nào?",
+    "answers": [
+      "Quỹ đạo Mặt Trăng",
+      "Quỹ đạo Mặt Trời",
+      "Quỹ đạo Trái Đất thấp",
+      "Quỹ đạo Sao Hỏa"
+    ],
+    "correctAnswer": "Quỹ đạo Trái Đất thấp",
+    "explanation": "Đáp án đúng: Quỹ đạo Trái Đất thấp, tiếng Anh là Low Earth Orbit."
+  },
+  {
+    "id": "science-b02-142",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Nhiều vệ tinh quan sát Trái Đất hoạt động ở loại quỹ đạo nào?",
+    "answers": [
+      "Quỹ đạo Trái Đất thấp",
+      "Bề mặt Mặt Trăng",
+      "Bên trong Mặt Trời",
+      "Ngoài thiên hà"
+    ],
+    "correctAnswer": "Quỹ đạo Trái Đất thấp",
+    "explanation": "Đáp án đúng: Quỹ đạo Trái Đất thấp. Khoảng cách tương đối gần giúp quan sát bề mặt với độ chi tiết cao."
+  },
+  {
+    "id": "science-b02-143",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "MEO là vùng quỹ đạo nằm chủ yếu ở đâu?",
+    "answers": [
+      "Ngoài Hệ Mặt Trời",
+      "Giữa quỹ đạo thấp và quỹ đạo địa tĩnh",
+      "Bên trong Mặt Trăng",
+      "Bên dưới mặt đất"
+    ],
+    "correctAnswer": "Giữa quỹ đạo thấp và quỹ đạo địa tĩnh",
+    "explanation": "Đáp án đúng: MEO là Medium Earth Orbit, nằm cao hơn LEO và thấp hơn vùng GEO."
+  },
+  {
+    "id": "science-b02-144",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Nhiều vệ tinh của hệ thống GPS hoạt động trong vùng quỹ đạo nào?",
+    "answers": [
+      "MEO",
+      "LEO rất thấp 100 km",
+      "Bề mặt Trái Đất",
+      "Quỹ đạo quanh Sao Hỏa"
+    ],
+    "correctAnswer": "MEO",
+    "explanation": "Đáp án đúng: MEO. Các vệ tinh GPS hoạt động ở độ cao khoảng 20.200 km."
+  },
+  {
+    "id": "science-b02-145",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vệ tinh địa tĩnh phải quay quanh Trái Đất theo hướng nào?",
+    "answers": [
+      "Cùng hướng quay của Trái Đất",
+      "Theo hướng Bắc-Nam",
+      "Ngược hướng bắt buộc",
+      "Không cần quay"
+    ],
+    "correctAnswer": "Cùng hướng quay của Trái Đất",
+    "explanation": "Đáp án đúng: Cùng hướng quay của Trái Đất và nằm trên mặt phẳng xích đạo."
+  },
+  {
+    "id": "science-b02-146",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Một ứng dụng quan trọng của vệ tinh địa tĩnh là gì?",
+    "answers": [
+      "Sản xuất thép",
+      "Lọc nước biển trực tiếp",
+      "Thông tin liên lạc và quan sát thời tiết",
+      "Đào đường hầm"
+    ],
+    "correctAnswer": "Thông tin liên lạc và quan sát thời tiết",
+    "explanation": "Đáp án đúng: Thông tin liên lạc và quan sát thời tiết. Vệ tinh có thể liên tục quan sát một khu vực rộng."
+  },
+  {
+    "id": "science-b02-147",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Quỹ đạo cực có đặc điểm nào?",
+    "answers": [
+      "Không quay quanh Trái Đất",
+      "Luôn nằm trên xích đạo",
+      "Đi gần qua khu vực hai cực của Trái Đất",
+      "Chỉ tồn tại trên Mặt Trăng"
+    ],
+    "correctAnswer": "Đi gần qua khu vực hai cực của Trái Đất",
+    "explanation": "Đáp án đúng: Đi gần qua hai cực. Khi Trái Đất quay bên dưới, vệ tinh có thể quan sát nhiều khu vực khác nhau."
+  },
+  {
+    "id": "science-b02-148",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Quỹ đạo đồng bộ Mặt Trời hữu ích cho vệ tinh quan sát Trái Đất vì sao?",
+    "answers": [
+      "Có thể đi qua một khu vực vào thời gian Mặt Trời địa phương gần tương tự",
+      "Không chịu hấp dẫn",
+      "Không có ban đêm",
+      "Vệ tinh luôn nằm giữa Trái Đất và Mặt Trời"
+    ],
+    "correctAnswer": "Có thể đi qua một khu vực vào thời gian Mặt Trời địa phương gần tương tự",
+    "explanation": "Đáp án đúng: Điều kiện chiếu sáng tương đối nhất quán rất hữu ích cho việc so sánh ảnh."
+  },
+  {
+    "id": "science-b02-149",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vệ tinh liên lạc hoạt động như một trạm chuyển tiếp nhằm làm gì?",
+    "answers": [
+      "Tạo trọng lực",
+      "Tạo nhiên liệu",
+      "Nhận và truyền lại tín hiệu",
+      "Tạo mưa"
+    ],
+    "correctAnswer": "Nhận và truyền lại tín hiệu",
+    "explanation": "Đáp án đúng: Nhận và truyền lại tín hiệu giữa các khu vực cách xa nhau."
+  },
+  {
+    "id": "science-b02-150",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tấm pin Mặt Trời trên nhiều vệ tinh dùng để làm gì?",
+    "answers": [
+      "Tạo nhiên liệu tên lửa rắn",
+      "Tạo trọng lực",
+      "Tạo điện",
+      "Tạo oxy trực tiếp"
+    ],
+    "correctAnswer": "Tạo điện",
+    "explanation": "Đáp án đúng: Tạo điện. Pin quang điện chuyển năng lượng ánh sáng thành điện năng."
+  },
+  {
+    "id": "science-b02-151",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tàu vũ trụ không người lái gửi đi nghiên cứu thiên thể thường được gọi là gì?",
+    "answers": [
+      "Máy kéo",
+      "Tàu điện ngầm",
+      "Tàu thăm dò",
+      "Xe buýt"
+    ],
+    "correctAnswer": "Tàu thăm dò",
+    "explanation": "Đáp án đúng: Tàu thăm dò. Space probe có thể nghiên cứu hành tinh, Mặt Trăng, tiểu hành tinh và các thiên thể khác."
+  },
+  {
+    "id": "science-b02-152",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Flyby trong thám hiểm không gian có nghĩa là gì?",
+    "answers": [
+      "Tàu bay qua gần thiên thể để quan sát",
+      "Tàu quay về Trái Đất ngay",
+      "Tàu ngừng hoạt động",
+      "Tàu hạ cánh vĩnh viễn"
+    ],
+    "correctAnswer": "Tàu bay qua gần thiên thể để quan sát",
+    "explanation": "Đáp án đúng: Tàu bay qua gần thiên thể để thu thập dữ liệu mà không nhất thiết đi vào quỹ đạo."
+  },
+  {
+    "id": "science-b02-153",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Orbiter là tàu vũ trụ được thiết kế chủ yếu để làm gì?",
+    "answers": [
+      "Đào đất",
+      "Đi vào quỹ đạo quanh một thiên thể",
+      "Chạy trên bề mặt",
+      "Bay trong khí quyển Trái Đất như trực thăng"
+    ],
+    "correctAnswer": "Đi vào quỹ đạo quanh một thiên thể",
+    "explanation": "Đáp án đúng: Đi vào quỹ đạo quanh một thiên thể để thực hiện quan sát dài hạn."
+  },
+  {
+    "id": "science-b02-154",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Lander là loại tàu được thiết kế để làm gì?",
+    "answers": [
+      "Chỉ bay qua",
+      "Chỉ ở quỹ đạo Trái Đất",
+      "Hạ xuống bề mặt thiên thể",
+      "Bay như máy bay chở khách"
+    ],
+    "correctAnswer": "Hạ xuống bề mặt thiên thể",
+    "explanation": "Đáp án đúng: Hạ xuống bề mặt thiên thể. Lander có thể mang theo thiết bị khoa học hoặc rover."
+  },
+  {
+    "id": "science-b02-155",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Rover khác lander ở khả năng nổi bật nào?",
+    "answers": [
+      "Có thể di chuyển trên bề mặt",
+      "Không cần năng lượng",
+      "Không chịu trọng lực",
+      "Có thể tạo Mặt Trời"
+    ],
+    "correctAnswer": "Có thể di chuyển trên bề mặt",
+    "explanation": "Đáp án đúng: Có thể di chuyển trên bề mặt để khảo sát nhiều địa điểm."
+  },
+  {
+    "id": "science-b02-156",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Sample-return mission là nhiệm vụ nhằm làm gì?",
+    "answers": [
+      "Đưa toàn bộ hành tinh về Trái Đất",
+      "Tạo vệ tinh mới",
+      "Phóng máy bay",
+      "Mang mẫu vật từ thiên thể về Trái Đất"
+    ],
+    "correctAnswer": "Mang mẫu vật từ thiên thể về Trái Đất",
+    "explanation": "Đáp án đúng: Mang mẫu vật về Trái Đất để nghiên cứu bằng các phòng thí nghiệm."
+  },
+  {
+    "id": "science-b02-157",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Hayabusa2 đã mang mẫu vật về Trái Đất từ thiên thể nào?",
+    "answers": [
+      "Sao Hải Vương",
+      "Mặt Trời",
+      "Sao Mộc",
+      "Tiểu hành tinh Ryugu"
+    ],
+    "correctAnswer": "Tiểu hành tinh Ryugu",
+    "explanation": "Đáp án đúng: Tiểu hành tinh Ryugu. Capsule chứa mẫu trở về Trái Đất năm 2020."
+  },
+  {
+    "id": "science-b02-158",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "OSIRIS-REx thu thập mẫu từ tiểu hành tinh nào?",
+    "answers": [
+      "Eros",
+      "Bennu",
+      "Vesta",
+      "Ceres"
+    ],
+    "correctAnswer": "Bennu",
+    "explanation": "Đáp án đúng: Bennu. Mẫu vật được đưa về Trái Đất vào năm 2023."
+  },
+  {
+    "id": "science-b02-159",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Gravity assist giúp tàu vũ trụ làm gì?",
+    "answers": [
+      "Thay đổi vận tốc và hướng bằng chuyển động và hấp dẫn của hành tinh",
+      "Dừng thời gian",
+      "Tạo nhiên liệu từ chân không",
+      "Tắt trọng lực"
+    ],
+    "correctAnswer": "Thay đổi vận tốc và hướng bằng chuyển động và hấp dẫn của hành tinh",
+    "explanation": "Đáp án đúng: Tàu có thể trao đổi năng lượng quỹ đạo với hành tinh để thay đổi vận tốc tương đối với Mặt Trời."
+  },
+  {
+    "id": "science-b02-160",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Voyager sử dụng kỹ thuật nào để hỗ trợ hành trình qua các hành tinh ngoài?",
+    "answers": [
+      "Cánh buồm thông thường",
+      "Gravity assist",
+      "Đường ray",
+      "Phanh ABS"
+    ],
+    "correctAnswer": "Gravity assist",
+    "explanation": "Đáp án đúng: Gravity assist. Các lần bay qua hành tinh giúp thay đổi quỹ đạo và vận tốc của tàu."
+  },
+  {
+    "id": "science-b02-161",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Lực hấp dẫn trên bề mặt Mặt Trăng xấp xỉ bằng bao nhiêu so với Trái Đất?",
+    "answers": [
+      "Khoảng 1/6",
+      "Khoảng 1/100",
+      "Gấp 6 lần",
+      "Bằng nhau"
+    ],
+    "correctAnswer": "Khoảng 1/6",
+    "explanation": "Đáp án đúng: Khoảng 1/6. Một người sẽ có trọng lượng nhỏ hơn đáng kể trên Mặt Trăng."
+  },
+  {
+    "id": "science-b02-162",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Mặt Trăng có khí quyển dày giống Trái Đất không?",
+    "answers": [
+      "Có nhiều oxy tự do",
+      "Không",
+      "Dày hơn Trái Đất",
+      "Có"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Mặt Trăng chỉ có một ngoại quyển cực kỳ loãng."
+  },
+  {
+    "id": "science-b02-163",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Vì Mặt Trăng gần như không có khí quyển nên dù có hoạt động hiệu quả để hạ cánh không?",
+    "answers": [
+      "Chỉ ban đêm",
+      "Có, giống Trái Đất",
+      "Chỉ ở cực Bắc",
+      "Không"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Không có đủ không khí để dù tạo lực cản cần thiết."
+  },
+  {
+    "id": "science-b02-164",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tàu hạ cánh Mặt Trăng thường phải giảm tốc cuối bằng phương pháp nào?",
+    "answers": [
+      "Dù khí quyển",
+      "Động cơ tên lửa",
+      "Cánh quạt gió",
+      "Phanh bánh xe từ quỹ đạo"
+    ],
+    "correctAnswer": "Động cơ tên lửa",
+    "explanation": "Đáp án đúng: Động cơ tên lửa. Không có khí quyển đủ dày để sử dụng dù như trên Trái Đất."
+  },
+  {
+    "id": "science-b02-165",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Một ngày Mặt Trăng, tính từ một lần Mặt Trời mọc đến lần tiếp theo, dài khoảng bao nhiêu ngày Trái Đất?",
+    "answers": [
+      "Khoảng 29,5 ngày",
+      "365 ngày",
+      "24 giờ",
+      "7 ngày"
+    ],
+    "correctAnswer": "Khoảng 29,5 ngày",
+    "explanation": "Đáp án đúng: Khoảng 29,5 ngày Trái Đất. Vì vậy một chu kỳ ngày-đêm trên bề mặt Mặt Trăng rất dài."
+  },
+  {
+    "id": "science-b02-166",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Chương trình đưa con người lên Mặt Trăng của Hoa Kỳ trong thế kỷ XX có tên gì?",
+    "answers": [
+      "Voyager",
+      "Viking",
+      "Pioneer",
+      "Apollo"
+    ],
+    "correctAnswer": "Apollo",
+    "explanation": "Đáp án đúng: Apollo. Sáu nhiệm vụ Apollo đã đưa con người hạ cánh thành công trên Mặt Trăng."
+  },
+  {
+    "id": "science-b02-167",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Có bao nhiêu nhiệm vụ Apollo đã đưa người hạ cánh thành công trên Mặt Trăng?",
+    "answers": [
+      "3",
+      "1",
+      "6",
+      "12"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Đáp án đúng: 6. Đó là Apollo 11, 12, 14, 15, 16 và 17."
+  },
+  {
+    "id": "science-b02-168",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Có tổng cộng bao nhiêu người từng bước trên Mặt Trăng trong chương trình Apollo?",
+    "answers": [
+      "6",
+      "12",
+      "2",
+      "24"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Đáp án đúng: 12 người. Mỗi trong sáu lần hạ cánh thành công có hai phi hành gia đi trên bề mặt."
+  },
+  {
+    "id": "science-b02-169",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Nhiệm vụ Apollo cuối cùng đưa người lên Mặt Trăng là nhiệm vụ nào?",
+    "answers": [
+      "Apollo 17",
+      "Apollo 13",
+      "Apollo 20",
+      "Apollo 11"
+    ],
+    "correctAnswer": "Apollo 17",
+    "explanation": "Đáp án đúng: Apollo 17. Nhiệm vụ diễn ra vào năm 1972."
+  },
+  {
+    "id": "science-b02-170",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Apollo 13 có hạ cánh xuống Mặt Trăng không?",
+    "answers": [
+      "Không",
+      "Có",
+      "Hạ cánh hai lần",
+      "Hạ cánh xuống Sao Hỏa"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Nhiệm vụ hạ cánh bị hủy sau sự cố nghiêm trọng, nhưng phi hành đoàn trở về Trái Đất an toàn."
+  },
+  {
+    "id": "science-b02-171",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Sao Hỏa thường được gọi bằng biệt danh nào?",
+    "answers": [
+      "Hành tinh Đỏ",
+      "Hành tinh Băng",
+      "Hành tinh Vòng",
+      "Hành tinh Xanh"
+    ],
+    "correctAnswer": "Hành tinh Đỏ",
+    "explanation": "Đáp án đúng: Hành tinh Đỏ. Màu đỏ đặc trưng liên quan nhiều đến các oxit sắt trên bề mặt."
+  },
+  {
+    "id": "science-b02-172",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Khí quyển Sao Hỏa chủ yếu chứa khí nào?",
+    "answers": [
+      "Oxy",
+      "Carbon dioxide",
+      "Hydro",
+      "Helium"
+    ],
+    "correctAnswer": "Carbon dioxide",
+    "explanation": "Đáp án đúng: Carbon dioxide. CO2 chiếm phần lớn khí quyển mỏng của Sao Hỏa."
+  },
+  {
+    "id": "science-b02-173",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Một ngày trên Sao Hỏa dài khoảng bao lâu?",
+    "answers": [
+      "7 ngày",
+      "24 giờ 39 phút",
+      "48 giờ",
+      "12 giờ"
+    ],
+    "correctAnswer": "24 giờ 39 phút",
+    "explanation": "Đáp án đúng: Khoảng 24 giờ 39 phút. Một ngày Sao Hỏa thường được gọi là một sol."
+  },
+  {
+    "id": "science-b02-174",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Olympus Mons trên Sao Hỏa là gì?",
+    "answers": [
+      "Một vệ tinh",
+      "Một tàu vũ trụ",
+      "Một núi lửa khổng lồ",
+      "Một đại dương"
+    ],
+    "correctAnswer": "Một núi lửa khổng lồ",
+    "explanation": "Đáp án đúng: Một núi lửa khổng lồ. Olympus Mons là núi lửa lớn nổi bật trong Hệ Mặt Trời."
+  },
+  {
+    "id": "science-b02-175",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Valles Marineris trên Sao Hỏa là gì?",
+    "answers": [
+      "Hệ thống hẻm vực khổng lồ",
+      "Một ngọn núi",
+      "Một vệ tinh",
+      "Một tàu thăm dò"
+    ],
+    "correctAnswer": "Hệ thống hẻm vực khổng lồ",
+    "explanation": "Đáp án đúng: Hệ thống hẻm vực khổng lồ kéo dài hàng nghìn kilomet trên Sao Hỏa."
+  },
+  {
+    "id": "science-b02-176",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Viking 1 hạ cánh thành công trên Sao Hỏa vào năm nào?",
+    "answers": [
+      "1986",
+      "1996",
+      "1976",
+      "1966"
+    ],
+    "correctAnswer": "1976",
+    "explanation": "Đáp án đúng: 1976. Viking 1 là một trong những nhiệm vụ hạ cánh thành công quan trọng đầu tiên trên Sao Hỏa."
+  },
+  {
+    "id": "science-b02-177",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Sojourner năm 1997 nổi tiếng vì là gì?",
+    "answers": [
+      "Một trong những rover thành công đầu tiên hoạt động trên Sao Hỏa",
+      "Vệ tinh đầu tiên",
+      "Người đầu tiên lên Sao Hỏa",
+      "Tên lửa đầu tiên"
+    ],
+    "correctAnswer": "Một trong những rover thành công đầu tiên hoạt động trên Sao Hỏa",
+    "explanation": "Đáp án đúng: Sojourner hoạt động trong nhiệm vụ Mars Pathfinder và chứng minh khả năng sử dụng rover nhỏ trên Sao Hỏa."
+  },
+  {
+    "id": "science-b02-178",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Spirit và Opportunity hạ cánh trên Sao Hỏa vào năm nào?",
+    "answers": [
+      "2014",
+      "1994",
+      "1984",
+      "2004"
+    ],
+    "correctAnswer": "2004",
+    "explanation": "Đáp án đúng: 2004. Hai rover nghiên cứu địa chất và bằng chứng về môi trường nước trong quá khứ."
+  },
+  {
+    "id": "science-b02-179",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Curiosity hạ cánh trên Sao Hỏa bằng hệ thống đặc biệt nào trong giai đoạn cuối?",
+    "answers": [
+      "Khinh khí cầu",
+      "Cánh tà máy bay",
+      "Sky crane",
+      "Tàu ngầm"
+    ],
+    "correctAnswer": "Sky crane",
+    "explanation": "Đáp án đúng: Sky crane. Một tầng hạ cánh dùng động cơ treo phía trên và hạ rover bằng dây."
+  },
+  {
+    "id": "science-b02-180",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Perseverance được thiết kế để lưu trữ mẫu đá Sao Hỏa nhằm hỗ trợ mục tiêu nào?",
+    "answers": [
+      "Tạo vệ tinh",
+      "Biến đá thành nhiên liệu ngay",
+      "Khả năng đưa mẫu về Trái Đất trong tương lai",
+      "Xây nhà trên Sao Hỏa"
+    ],
+    "correctAnswer": "Khả năng đưa mẫu về Trái Đất trong tương lai",
+    "explanation": "Đáp án đúng: Rover thu thập và niêm phong các mẫu để phục vụ nghiên cứu khoa học và khả năng thu hồi trong tương lai."
+  },
+  {
+    "id": "science-b02-181",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tàu thăm dò nào nổi tiếng với nhiệm vụ nghiên cứu Sao Thổ trong nhiều năm?",
+    "answers": [
+      "Sputnik 1",
+      "Cassini",
+      "Apollo 11",
+      "Vostok 1"
+    ],
+    "correctAnswer": "Cassini",
+    "explanation": "Đáp án đúng: Cassini. Tàu đi vào quỹ đạo Sao Thổ năm 2004 và nghiên cứu hệ Sao Thổ tới năm 2017."
+  },
+  {
+    "id": "science-b02-182",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Huygens hạ cánh trên Titan vào năm nào?",
+    "answers": [
+      "2015",
+      "1985",
+      "1995",
+      "2005"
+    ],
+    "correctAnswer": "2005",
+    "explanation": "Đáp án đúng: 2005. Huygens hạ xuống Titan, vệ tinh lớn nhất của Sao Thổ."
+  },
+  {
+    "id": "science-b02-183",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Titan đặc biệt vì có đặc điểm nào?",
+    "answers": [
+      "Có khí quyển dày và các hồ hydrocarbon trên bề mặt",
+      "Có rừng giống Trái Đất",
+      "Là một ngôi sao",
+      "Không có khí quyển"
+    ],
+    "correctAnswer": "Có khí quyển dày và các hồ hydrocarbon trên bề mặt",
+    "explanation": "Đáp án đúng: Titan có khí quyển dày và các hồ, biển chứa methane và ethane lỏng."
+  },
+  {
+    "id": "science-b02-184",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Juno là tàu vũ trụ nghiên cứu chủ yếu hành tinh nào?",
+    "answers": [
+      "Sao Thủy",
+      "Sao Hỏa",
+      "Sao Kim",
+      "Sao Mộc"
+    ],
+    "correctAnswer": "Sao Mộc",
+    "explanation": "Đáp án đúng: Sao Mộc. Juno đi vào quỹ đạo Sao Mộc năm 2016."
+  },
+  {
+    "id": "science-b02-185",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Galileo là tàu thăm dò từng nghiên cứu sâu hệ hành tinh nào?",
+    "answers": [
+      "Sao Hỏa",
+      "Sao Thủy",
+      "Sao Kim",
+      "Sao Mộc"
+    ],
+    "correctAnswer": "Sao Mộc",
+    "explanation": "Đáp án đúng: Sao Mộc. Galileo nghiên cứu hành tinh và nhiều vệ tinh của nó."
+  },
+  {
+    "id": "science-b02-186",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Mariner 2 năm 1962 thực hiện chuyến bay qua thành công hành tinh nào?",
+    "answers": [
+      "Sao Thổ",
+      "Sao Mộc",
+      "Sao Hải Vương",
+      "Sao Kim"
+    ],
+    "correctAnswer": "Sao Kim",
+    "explanation": "Đáp án đúng: Sao Kim. Mariner 2 là một cột mốc quan trọng của thám hiểm liên hành tinh."
+  },
+  {
+    "id": "science-b02-187",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "MESSENGER là nhiệm vụ nghiên cứu hành tinh nào?",
+    "answers": [
+      "Sao Mộc",
+      "Sao Thổ",
+      "Sao Thủy",
+      "Sao Hỏa"
+    ],
+    "correctAnswer": "Sao Thủy",
+    "explanation": "Đáp án đúng: Sao Thủy. MESSENGER trở thành tàu đầu tiên đi vào quỹ đạo Sao Thủy."
+  },
+  {
+    "id": "science-b02-188",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Voyager 2 là tàu duy nhất đến nay đã bay qua gần hai hành tinh nào?",
+    "answers": [
+      "Sao Thiên Vương và Sao Hải Vương",
+      "Sao Kim và Sao Thủy",
+      "Sao Mộc và Trái Đất",
+      "Trái Đất và Sao Hỏa"
+    ],
+    "correctAnswer": "Sao Thiên Vương và Sao Hải Vương",
+    "explanation": "Đáp án đúng: Sao Thiên Vương và Sao Hải Vương. Voyager 2 bay qua Uranus năm 1986 và Neptune năm 1989."
+  },
+  {
+    "id": "science-b02-189",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "New Horizons mất khoảng bao lâu để đi từ Trái Đất tới Sao Diêm Vương?",
+    "answers": [
+      "Khoảng 90 năm",
+      "Khoảng 9 ngày",
+      "Khoảng 9,5 năm",
+      "Khoảng 9 tháng"
+    ],
+    "correctAnswer": "Khoảng 9,5 năm",
+    "explanation": "Đáp án đúng: Khoảng 9,5 năm. Tàu được phóng năm 2006 và bay qua Sao Diêm Vương năm 2015."
+  },
+  {
+    "id": "science-b02-190",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Parker Solar Probe được thiết kế chủ yếu để nghiên cứu thiên thể nào?",
+    "answers": [
+      "Mặt Trăng",
+      "Sao Hỏa",
+      "Sao Thổ",
+      "Mặt Trời"
+    ],
+    "correctAnswer": "Mặt Trời",
+    "explanation": "Đáp án đúng: Mặt Trời. Tàu thực hiện những lần tiếp cận rất gần để nghiên cứu vành nhật hoa và gió Mặt Trời."
+  },
+  {
+    "id": "science-b02-191",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "easy",
+    "question": "Tên lửa cần cánh tạo lực nâng giống máy bay để hoạt động trong không gian không?",
+    "answers": [
+      "Chỉ ngoài Hệ Mặt Trời",
+      "Chỉ trên Mặt Trăng",
+      "Không",
+      "Có"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Tên lửa tạo lực đẩy bằng động cơ và có thể điều khiển trong chân không bằng nhiều phương pháp khác nhau."
+  },
+  {
+    "id": "science-b02-192",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Trong chân không, cánh máy bay thông thường có thể tạo lực nâng khí động học như trong khí quyển không?",
+    "answers": [
+      "Có như bình thường",
+      "Không",
+      "Tạo lực nâng mạnh hơn vô hạn",
+      "Chỉ khi sơn màu trắng"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Không có dòng không khí đủ để cánh tạo lực nâng khí động học theo cách thông thường."
+  },
+  {
+    "id": "science-b02-193",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Trong không gian, tàu vũ trụ có thể đổi hướng bằng cách nào?",
+    "answers": [
+      "Mở cửa cabin",
+      "Dùng cánh tà trong chân không",
+      "Sử dụng động cơ đẩy hoặc hệ thống điều khiển tư thế",
+      "Quay vô lăng để bánh trước đổi hướng"
+    ],
+    "correctAnswer": "Sử dụng động cơ đẩy hoặc hệ thống điều khiển tư thế",
+    "explanation": "Đáp án đúng: Tàu có thể dùng thruster, bánh đà phản ứng hoặc các hệ thống điều khiển tư thế khác."
+  },
+  {
+    "id": "science-b02-194",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Reaction wheel trên vệ tinh có thể được sử dụng để làm gì?",
+    "answers": [
+      "Tạo nhiên liệu",
+      "Thay đổi tư thế của vệ tinh",
+      "Tạo oxy",
+      "Đưa vệ tinh từ mặt đất lên quỹ đạo"
+    ],
+    "correctAnswer": "Thay đổi tư thế của vệ tinh",
+    "explanation": "Đáp án đúng: Thay đổi tư thế của vệ tinh. Việc thay đổi tốc độ quay của bánh đà tạo phản ứng làm thân vệ tinh xoay."
+  },
+  {
+    "id": "science-b02-195",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Star tracker trên tàu vũ trụ có thể giúp xác định điều gì?",
+    "answers": [
+      "Độ sâu đại dương",
+      "Áp suất lốp",
+      "Lượng xăng của ô tô",
+      "Hướng và tư thế của tàu dựa vào vị trí các ngôi sao"
+    ],
+    "correctAnswer": "Hướng và tư thế của tàu dựa vào vị trí các ngôi sao",
+    "explanation": "Đáp án đúng: Star tracker quan sát các mẫu sao và so sánh với dữ liệu để xác định hướng của tàu."
+  },
+  {
+    "id": "science-b02-196",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tàu vũ trụ hoạt động xa Mặt Trời có thể sử dụng nguồn điện nào thay cho pin Mặt Trời?",
+    "answers": [
+      "Than đá",
+      "Động cơ diesel ô tô",
+      "Cối xay gió",
+      "Máy phát nhiệt điện đồng vị phóng xạ"
+    ],
+    "correctAnswer": "Máy phát nhiệt điện đồng vị phóng xạ",
+    "explanation": "Đáp án đúng: Máy phát nhiệt điện đồng vị phóng xạ, thường viết tắt là RTG. Voyager là ví dụ nổi tiếng sử dụng nguồn điện này."
+  },
+  {
+    "id": "science-b02-197",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Tại sao nhiều tàu thăm dò rất xa sử dụng RTG?",
+    "answers": [
+      "Không gian không có nhiệt độ",
+      "Pin Mặt Trời chỉ hoạt động trên Trái Đất",
+      "Ánh sáng Mặt Trời ở xa trở nên yếu hơn nhiều",
+      "RTG tạo trọng lực"
+    ],
+    "correctAnswer": "Ánh sáng Mặt Trời ở xa trở nên yếu hơn nhiều",
+    "explanation": "Đáp án đúng: Ánh sáng Mặt Trời giảm mạnh theo khoảng cách, khiến việc sử dụng pin Mặt Trời trở nên khó khăn hơn đối với một số nhiệm vụ rất xa."
+  },
+  {
+    "id": "science-b02-198",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Deep Space Network được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Liên lạc với các tàu thăm dò không gian xa",
+      "Điều khiển đèn giao thông",
+      "Theo dõi tàu ngầm bằng sonar",
+      "Sạc xe điện"
+    ],
+    "correctAnswer": "Liên lạc với các tàu thăm dò không gian xa",
+    "explanation": "Đáp án đúng: Liên lạc với các tàu thăm dò không gian xa bằng các anten vô tuyến lớn."
+  },
+  {
+    "id": "science-b02-199",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "hard",
+    "question": "Nếu tín hiệu vô tuyến mất 20 phút để đi từ Trái Đất tới một tàu trên Sao Hỏa, thời gian sớm nhất để nhận phản hồi sau khi tàu nhận lệnh là khoảng bao lâu nếu bỏ qua thời gian xử lý?",
+    "answers": [
+      "10 phút",
+      "1 phút",
+      "20 phút",
+      "40 phút"
+    ],
+    "correctAnswer": "40 phút",
+    "explanation": "Đáp án đúng: 40 phút. Tín hiệu cần 20 phút đi tới Sao Hỏa và phản hồi cần thêm khoảng 20 phút quay lại."
+  },
+  {
+    "id": "science-b02-200",
+    "category": "science",
+    "topic": "aerospace",
+    "difficulty": "medium",
+    "question": "Yếu tố nào là một trong những giới hạn cơ bản khiến không thể điều khiển rover trên Sao Hỏa theo thời gian thực như xe điều khiển từ xa trên Trái Đất?",
+    "answers": [
+      "Sao Hỏa không có trọng lực",
+      "Rover không sử dụng máy tính",
+      "Độ trễ truyền tín hiệu do khoảng cách rất lớn",
+      "Sóng vô tuyến không truyền trong chân không"
+    ],
+    "correctAnswer": "Độ trễ truyền tín hiệu do khoảng cách rất lớn",
+    "explanation": "Đáp án đúng: Độ trễ truyền tín hiệu do khoảng cách rất lớn. Vì vậy rover phải có mức độ tự động hóa nhất định thay vì nhận từng thao tác tức thời từ Trái Đất."
+  }
+]

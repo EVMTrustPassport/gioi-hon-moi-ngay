@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "biology-b04-001",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Động vật thuộc nhóm sinh vật nhân sơ hay nhân thực?",
+    "answers": [
+      "Sinh vật nhân sơ",
+      "Virus",
+      "Không có tế bào",
+      "Sinh vật nhân thực"
+    ],
+    "correctAnswer": "Sinh vật nhân thực",
+    "explanation": "Đáp án đúng: Sinh vật nhân thực. Tế bào động vật có nhân được bao bọc bởi màng nhân và chứa nhiều bào quan có màng."
+  },
+  {
+    "id": "biology-b04-002",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Động vật lấy chất hữu cơ chủ yếu bằng cách nào?",
+    "answers": [
+      "Chỉ hấp thu ánh sáng",
+      "Tự quang hợp như cây xanh",
+      "Tự tạo vật chất từ đá",
+      "Tiêu thụ các sinh vật hoặc chất hữu cơ khác"
+    ],
+    "correctAnswer": "Tiêu thụ các sinh vật hoặc chất hữu cơ khác",
+    "explanation": "Đáp án đúng: Tiêu thụ các sinh vật hoặc chất hữu cơ khác. Động vật là sinh vật dị dưỡng và phải thu nhận chất hữu cơ từ môi trường."
+  },
+  {
+    "id": "biology-b04-003",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Phần lớn động vật có khả năng đặc trưng nào trong ít nhất một giai đoạn của vòng đời?",
+    "answers": [
+      "Tạo thành đá",
+      "Quang hợp",
+      "Không phản ứng với môi trường",
+      "Di chuyển chủ động"
+    ],
+    "correctAnswer": "Di chuyển chủ động",
+    "explanation": "Đáp án đúng: Di chuyển chủ động. Khả năng vận động giúp nhiều loài động vật tìm thức ăn, tìm bạn tình và tránh kẻ săn mồi."
+  },
+  {
+    "id": "biology-b04-004",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tế bào động vật khác tế bào thực vật điển hình ở điểm nào?",
+    "answers": [
+      "Không có thành tế bào cellulose",
+      "Không có ribosome",
+      "Không có màng tế bào",
+      "Không có DNA"
+    ],
+    "correctAnswer": "Không có thành tế bào cellulose",
+    "explanation": "Đáp án đúng: Không có thành tế bào cellulose. Tế bào động vật có màng sinh chất nhưng không có thành cellulose như tế bào thực vật."
+  },
+  {
+    "id": "biology-b04-005",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Động vật có xương sống được gọi như vậy vì chúng có cấu trúc nào?",
+    "answers": [
+      "Rễ",
+      "Cột sống",
+      "Lục lạp",
+      "Vỏ cellulose"
+    ],
+    "correctAnswer": "Cột sống",
+    "explanation": "Đáp án đúng: Cột sống. Động vật có xương sống có cột sống thuộc bộ xương trong, giúp nâng đỡ cơ thể và bảo vệ tủy sống."
+  },
+  {
+    "id": "biology-b04-006",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Nhóm nào sau đây là động vật có xương sống?",
+    "answers": [
+      "Sứa",
+      "Cá",
+      "Ốc sên",
+      "Giun đất"
+    ],
+    "correctAnswer": "Cá",
+    "explanation": "Đáp án đúng: Cá. Cá thuộc động vật có xương sống, trong khi giun đất, sứa và ốc sên đều thuộc các nhóm động vật không xương sống."
+  },
+  {
+    "id": "biology-b04-007",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Nhóm nào sau đây là động vật không xương sống?",
+    "answers": [
+      "Bò sát",
+      "Chim",
+      "Thú",
+      "Côn trùng"
+    ],
+    "correctAnswer": "Côn trùng",
+    "explanation": "Đáp án đúng: Côn trùng. Côn trùng thuộc ngành Chân khớp và không có cột sống."
+  },
+  {
+    "id": "biology-b04-008",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hệ cơ quan nào tiếp nhận thông tin và phối hợp nhanh hoạt động của cơ thể động vật?",
+    "answers": [
+      "Hệ bài tiết",
+      "Hệ tiêu hóa",
+      "Hệ thần kinh",
+      "Hệ sinh dục"
+    ],
+    "correctAnswer": "Hệ thần kinh",
+    "explanation": "Đáp án đúng: Hệ thần kinh. Hệ thần kinh tiếp nhận kích thích, xử lý thông tin và điều khiển nhiều phản ứng của cơ thể."
+  },
+  {
+    "id": "biology-b04-009",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Hệ cơ quan nào có chức năng phân giải thức ăn và hấp thu chất dinh dưỡng?",
+    "answers": [
+      "Hệ thần kinh",
+      "Hệ sinh dục",
+      "Hệ tiêu hóa",
+      "Hệ vận động"
+    ],
+    "correctAnswer": "Hệ tiêu hóa",
+    "explanation": "Đáp án đúng: Hệ tiêu hóa. Hệ tiêu hóa biến đổi thức ăn thành những chất cơ thể có thể hấp thu và sử dụng."
+  },
+  {
+    "id": "biology-b04-010",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Hô hấp ở động vật có mục đích quan trọng nào?",
+    "answers": [
+      "Trao đổi khí với môi trường",
+      "Tạo diệp lục",
+      "Tạo ánh sáng",
+      "Tạo thành tế bào cellulose"
+    ],
+    "correctAnswer": "Trao đổi khí với môi trường",
+    "explanation": "Đáp án đúng: Trao đổi khí với môi trường. Động vật thường lấy oxy phục vụ hô hấp tế bào và thải carbon dioxide ra môi trường."
+  },
+  {
+    "id": "biology-b04-011",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Bề mặt trao đổi khí hiệu quả thường có đặc điểm nào?",
+    "answers": [
+      "Không tiếp xúc môi trường",
+      "Không cho khí khuếch tán",
+      "Mỏng và có diện tích bề mặt lớn",
+      "Rất dày và hoàn toàn khô"
+    ],
+    "correctAnswer": "Mỏng và có diện tích bề mặt lớn",
+    "explanation": "Đáp án đúng: Mỏng và có diện tích bề mặt lớn. Những đặc điểm này giúp tăng tốc độ khuếch tán khí qua bề mặt trao đổi."
+  },
+  {
+    "id": "biology-b04-012",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cơ quan hô hấp đặc trưng của phần lớn cá là gì?",
+    "answers": [
+      "Phổi",
+      "Khí quản",
+      "Mang",
+      "Da khô"
+    ],
+    "correctAnswer": "Mang",
+    "explanation": "Đáp án đúng: Mang. Mang giúp cá lấy oxy hòa tan trong nước và thải carbon dioxide."
+  },
+  {
+    "id": "biology-b04-013",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Phần lớn thú trưởng thành trao đổi khí chủ yếu bằng cơ quan nào?",
+    "answers": [
+      "Lục lạp",
+      "Khí quản côn trùng",
+      "Phổi",
+      "Mang"
+    ],
+    "correctAnswer": "Phổi",
+    "explanation": "Đáp án đúng: Phổi. Phổi có bề mặt trao đổi khí lớn và liên hệ chặt chẽ với hệ tuần hoàn."
+  },
+  {
+    "id": "biology-b04-014",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hệ tuần hoàn có chức năng cơ bản nào?",
+    "answers": [
+      "Tạo DNA",
+      "Quang hợp",
+      "Tạo thành tế bào",
+      "Vận chuyển các chất trong cơ thể"
+    ],
+    "correctAnswer": "Vận chuyển các chất trong cơ thể",
+    "explanation": "Đáp án đúng: Vận chuyển các chất trong cơ thể. Hệ tuần hoàn phân phối khí, chất dinh dưỡng, hormone và vận chuyển nhiều sản phẩm chuyển hóa."
+  },
+  {
+    "id": "biology-b04-015",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Trong hệ tuần hoàn kín, máu có đặc điểm nào?",
+    "answers": [
+      "Luôn chảy tự do trong khoang cơ thể",
+      "Không được tim bơm",
+      "Không vận chuyển chất",
+      "Lưu thông trong hệ thống mạch"
+    ],
+    "correctAnswer": "Lưu thông trong hệ thống mạch",
+    "explanation": "Đáp án đúng: Lưu thông trong hệ thống mạch. Trong hệ tuần hoàn kín, máu được duy trì trong tim và hệ mạch."
+  },
+  {
+    "id": "biology-b04-016",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hệ bài tiết có vai trò quan trọng nào?",
+    "answers": [
+      "Tạo ánh sáng",
+      "Tạo thành tế bào",
+      "Tạo thức ăn bằng quang hợp",
+      "Loại bỏ các sản phẩm chuyển hóa không cần thiết"
+    ],
+    "correctAnswer": "Loại bỏ các sản phẩm chuyển hóa không cần thiết",
+    "explanation": "Đáp án đúng: Loại bỏ các sản phẩm chuyển hóa không cần thiết. Bài tiết đồng thời góp phần duy trì cân bằng môi trường bên trong cơ thể."
+  },
+  {
+    "id": "biology-b04-017",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Khả năng giữ môi trường bên trong cơ thể tương đối ổn định được gọi là gì?",
+    "answers": [
+      "Thụ phấn",
+      "Biến thái",
+      "Cân bằng nội môi",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Cân bằng nội môi",
+    "explanation": "Đáp án đúng: Cân bằng nội môi. Đây là khả năng điều chỉnh các điều kiện bên trong như nhiệt độ, pH và nồng độ các chất trong giới hạn phù hợp."
+  },
+  {
+    "id": "biology-b04-018",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Sinh sản hữu tính ở động vật thường có sự kết hợp của hai loại tế bào nào?",
+    "answers": [
+      "Hai tế bào da",
+      "Giao tử đực và giao tử cái",
+      "Hai tế bào cơ",
+      "Hai tế bào thần kinh"
+    ],
+    "correctAnswer": "Giao tử đực và giao tử cái",
+    "explanation": "Đáp án đúng: Giao tử đực và giao tử cái. Sự kết hợp giữa các giao tử trong thụ tinh tạo thành hợp tử."
+  },
+  {
+    "id": "biology-b04-019",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tế bào sinh dục đực ở phần lớn động vật được gọi là gì?",
+    "answers": [
+      "Tinh trùng",
+      "Hồng cầu",
+      "Trứng",
+      "Neuron"
+    ],
+    "correctAnswer": "Tinh trùng",
+    "explanation": "Đáp án đúng: Tinh trùng. Tinh trùng là giao tử đực và thường mang một bộ nhiễm sắc thể đơn bội."
+  },
+  {
+    "id": "biology-b04-020",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tế bào sinh dục cái ở động vật được gọi là gì?",
+    "answers": [
+      "Neuron",
+      "Trứng",
+      "Tiểu cầu",
+      "Tinh trùng"
+    ],
+    "correctAnswer": "Trứng",
+    "explanation": "Đáp án đúng: Trứng. Trứng là giao tử cái và khi kết hợp với giao tử đực thích hợp có thể tạo thành hợp tử."
+  },
+  {
+    "id": "biology-b04-021",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Đặc điểm chung nhất của động vật không xương sống là gì?",
+    "answers": [
+      "Không có cột sống",
+      "Không thể sinh sản",
+      "Không có tế bào",
+      "Không có DNA"
+    ],
+    "correctAnswer": "Không có cột sống",
+    "explanation": "Đáp án đúng: Không có cột sống. Động vật không xương sống bao gồm rất nhiều nhóm với cấu tạo và lối sống đa dạng."
+  },
+  {
+    "id": "biology-b04-022",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Sứa thuộc ngành động vật nào?",
+    "answers": [
+      "Chân khớp",
+      "Ruột khoang",
+      "Động vật có dây sống",
+      "Thân mềm"
+    ],
+    "correctAnswer": "Ruột khoang",
+    "explanation": "Đáp án đúng: Ruột khoang. Sứa thuộc ngành Cnidaria, nhóm có các tế bào gai chuyên hóa hỗ trợ bắt mồi và tự vệ."
+  },
+  {
+    "id": "biology-b04-023",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Đặc điểm nổi bật của ngành Ruột khoang là sự hiện diện của loại tế bào nào?",
+    "answers": [
+      "Tế bào khí khổng",
+      "Hồng cầu",
+      "Tế bào lông hút",
+      "Tế bào gai"
+    ],
+    "correctAnswer": "Tế bào gai",
+    "explanation": "Đáp án đúng: Tế bào gai. Các tế bào chuyên hóa này chứa cấu trúc có thể phóng ra để bắt mồi hoặc phòng vệ."
+  },
+  {
+    "id": "biology-b04-024",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "San hô thuộc nhóm động vật nào?",
+    "answers": [
+      "Bò sát",
+      "Cá",
+      "Thân mềm",
+      "Ruột khoang"
+    ],
+    "correctAnswer": "Ruột khoang",
+    "explanation": "Đáp án đúng: Ruột khoang. San hô là động vật thuộc ngành Cnidaria và nhiều loài sống thành tập đoàn."
+  },
+  {
+    "id": "biology-b04-025",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Rạn san hô có ý nghĩa sinh thái quan trọng nào?",
+    "answers": [
+      "Cung cấp môi trường sống cho rất nhiều sinh vật biển",
+      "Làm đại dương không còn oxy",
+      "Chỉ tồn tại ở nước ngọt",
+      "Ngăn mọi loài cá sinh sản"
+    ],
+    "correctAnswer": "Cung cấp môi trường sống cho rất nhiều sinh vật biển",
+    "explanation": "Đáp án đúng: Cung cấp môi trường sống cho rất nhiều sinh vật biển. Rạn san hô là hệ sinh thái có mức đa dạng sinh học rất cao."
+  },
+  {
+    "id": "biology-b04-026",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Giun đất thuộc ngành nào?",
+    "answers": [
+      "Thân mềm",
+      "Giun đốt",
+      "Da gai",
+      "Ruột khoang"
+    ],
+    "correctAnswer": "Giun đốt",
+    "explanation": "Đáp án đúng: Giun đốt. Cơ thể giun đất được chia thành nhiều đốt nối tiếp nhau."
+  },
+  {
+    "id": "biology-b04-027",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Giun đất hô hấp chủ yếu qua đâu?",
+    "answers": [
+      "Mang",
+      "Phổi",
+      "Khí quản",
+      "Bề mặt da ẩm"
+    ],
+    "correctAnswer": "Bề mặt da ẩm",
+    "explanation": "Đáp án đúng: Bề mặt da ẩm. Oxy và carbon dioxide khuếch tán qua bề mặt cơ thể ẩm của giun đất."
+  },
+  {
+    "id": "biology-b04-028",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Giun đất có vai trò có lợi nào đối với đất?",
+    "answers": [
+      "Biến đất thành đá",
+      "Làm đất mất toàn bộ khoáng chất",
+      "Góp phần làm đất tơi xốp và phân giải vật chất hữu cơ",
+      "Ngăn mọi cây phát triển"
+    ],
+    "correctAnswer": "Góp phần làm đất tơi xốp và phân giải vật chất hữu cơ",
+    "explanation": "Đáp án đúng: Góp phần làm đất tơi xốp và phân giải vật chất hữu cơ. Hoạt động đào hang và ăn vật chất hữu cơ của giun đất có ảnh hưởng tích cực tới cấu trúc đất."
+  },
+  {
+    "id": "biology-b04-029",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Ốc sên thuộc ngành động vật nào?",
+    "answers": [
+      "Chân khớp",
+      "Thân mềm",
+      "Da gai",
+      "Giun đốt"
+    ],
+    "correctAnswer": "Thân mềm",
+    "explanation": "Đáp án đúng: Thân mềm. Ốc sên thuộc ngành Mollusca, một ngành động vật không xương sống rất đa dạng."
+  },
+  {
+    "id": "biology-b04-030",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Mực và bạch tuộc thuộc ngành nào?",
+    "answers": [
+      "Chân khớp",
+      "Giun tròn",
+      "Thân mềm",
+      "Ruột khoang"
+    ],
+    "correctAnswer": "Thân mềm",
+    "explanation": "Đáp án đúng: Thân mềm. Mực và bạch tuộc thuộc lớp Chân đầu của ngành Thân mềm."
+  },
+  {
+    "id": "biology-b04-031",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Bạch tuộc có bao nhiêu tay?",
+    "answers": [
+      "10",
+      "6",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Đáp án đúng: 8. Bạch tuộc có tám tay linh hoạt với nhiều giác hút hỗ trợ vận động, cảm nhận và bắt giữ thức ăn."
+  },
+  {
+    "id": "biology-b04-032",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Mực ống thường có tổng cộng bao nhiêu phần phụ dạng tay và xúc tu quanh miệng?",
+    "answers": [
+      "12",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Đáp án đúng: 10. Mực ống điển hình có tám tay ngắn và hai xúc tu dài hơn dùng để hỗ trợ bắt mồi."
+  },
+  {
+    "id": "biology-b04-033",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Đặc điểm nào giúp nhiều loài thân mềm như trai bảo vệ cơ thể?",
+    "answers": [
+      "Lông vũ",
+      "Vảy sừng",
+      "Xương sống",
+      "Vỏ cứng"
+    ],
+    "correctAnswer": "Vỏ cứng",
+    "explanation": "Đáp án đúng: Vỏ cứng. Ở nhiều loài thân mềm, lớp vỏ giàu calcium carbonate giúp bảo vệ phần cơ thể mềm bên trong."
+  },
+  {
+    "id": "biology-b04-034",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Côn trùng thuộc ngành động vật nào?",
+    "answers": [
+      "Chân khớp",
+      "Ruột khoang",
+      "Giun đốt",
+      "Thân mềm"
+    ],
+    "correctAnswer": "Chân khớp",
+    "explanation": "Đáp án đúng: Chân khớp. Côn trùng thuộc ngành Arthropoda, ngành động vật có số lượng loài được mô tả rất lớn."
+  },
+  {
+    "id": "biology-b04-035",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Đặc điểm nổi bật của động vật chân khớp là gì?",
+    "answers": [
+      "Có các phần phụ phân đốt với khớp động",
+      "Có lông vũ",
+      "Có tuyến sữa",
+      "Có cột sống"
+    ],
+    "correctAnswer": "Có các phần phụ phân đốt với khớp động",
+    "explanation": "Đáp án đúng: Có các phần phụ phân đốt với khớp động. Các chân và phần phụ có khớp giúp động vật chân khớp vận động rất linh hoạt."
+  },
+  {
+    "id": "biology-b04-036",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Bộ xương ngoài của động vật chân khớp chủ yếu chứa chất nào?",
+    "answers": [
+      "Chitin",
+      "Cellulose",
+      "Tinh bột",
+      "Hemoglobin"
+    ],
+    "correctAnswer": "Chitin",
+    "explanation": "Đáp án đúng: Chitin. Chitin là polysaccharide cấu trúc quan trọng trong bộ xương ngoài của nhiều động vật chân khớp."
+  },
+  {
+    "id": "biology-b04-037",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Vì bộ xương ngoài không lớn lên liên tục cùng cơ thể, động vật chân khớp phải thực hiện quá trình nào để tăng kích thước?",
+    "answers": [
+      "Lột xác",
+      "Nảy mầm",
+      "Thụ phấn",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Lột xác",
+    "explanation": "Đáp án đúng: Lột xác. Động vật chân khớp định kỳ loại bỏ lớp vỏ cũ và hình thành bộ xương ngoài mới lớn hơn."
+  },
+  {
+    "id": "biology-b04-038",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cơ thể côn trùng trưởng thành điển hình được chia thành mấy phần chính?",
+    "answers": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Đáp án đúng: 3. Cơ thể côn trùng điển hình gồm đầu, ngực và bụng."
+  },
+  {
+    "id": "biology-b04-039",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Ba phần chính của cơ thể côn trùng là gì?",
+    "answers": [
+      "Ngực, bụng và đuôi",
+      "Đầu, thân và chân",
+      "Đầu, cổ và đuôi",
+      "Đầu, ngực và bụng"
+    ],
+    "correctAnswer": "Đầu, ngực và bụng",
+    "explanation": "Đáp án đúng: Đầu, ngực và bụng. Đây là cách phân chia cơ thể đặc trưng của côn trùng trưởng thành."
+  },
+  {
+    "id": "biology-b04-040",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Côn trùng trưởng thành điển hình có bao nhiêu chân?",
+    "answers": [
+      "6",
+      "10",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Đáp án đúng: 6. Côn trùng có ba đôi chân gắn với phần ngực."
+  },
+  {
+    "id": "biology-b04-041",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Nhện trưởng thành thường có bao nhiêu chân?",
+    "answers": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Đáp án đúng: 8. Nhện thuộc lớp Hình nhện và có bốn đôi chân, khác với ba đôi chân của côn trùng."
+  },
+  {
+    "id": "biology-b04-042",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Nhện có phải là côn trùng không?",
+    "answers": [
+      "Không, nhện thuộc lớp Hình nhện",
+      "Có, vì nhện có tám chân",
+      "Có, vì nhện không có xương sống",
+      "Có, mọi động vật nhỏ đều là côn trùng"
+    ],
+    "correctAnswer": "Không, nhện thuộc lớp Hình nhện",
+    "explanation": "Đáp án đúng: Không, nhện thuộc lớp Hình nhện. Nhện và côn trùng đều thuộc ngành Chân khớp nhưng thuộc những lớp khác nhau."
+  },
+  {
+    "id": "biology-b04-043",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Côn trùng trao đổi khí chủ yếu thông qua hệ thống nào?",
+    "answers": [
+      "Mang giống cá",
+      "Mạch gỗ",
+      "Hệ thống khí quản",
+      "Phổi giống người"
+    ],
+    "correctAnswer": "Hệ thống khí quản",
+    "explanation": "Đáp án đúng: Hệ thống khí quản. Không khí đi qua các lỗ thở rồi vào mạng lưới ống khí phân nhánh trong cơ thể."
+  },
+  {
+    "id": "biology-b04-044",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Ong mật thuộc nhóm động vật nào?",
+    "answers": [
+      "Chim",
+      "Thú",
+      "Côn trùng",
+      "Bò sát"
+    ],
+    "correctAnswer": "Côn trùng",
+    "explanation": "Đáp án đúng: Côn trùng. Ong mật có ba phần cơ thể và ba đôi chân, mang những đặc điểm điển hình của côn trùng."
+  },
+  {
+    "id": "biology-b04-045",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Vai trò sinh thái đặc biệt quan trọng của nhiều loài ong là gì?",
+    "answers": [
+      "Thụ phấn cho thực vật",
+      "Tạo oxy bằng quang hợp",
+      "Tạo đất đá",
+      "Tạo mạch gỗ cho cây"
+    ],
+    "correctAnswer": "Thụ phấn cho thực vật",
+    "explanation": "Đáp án đúng: Thụ phấn cho thực vật. Khi ong thu thập mật và phấn hoa, chúng có thể vận chuyển hạt phấn giữa các hoa."
+  },
+  {
+    "id": "biology-b04-046",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Bướm trải qua kiểu phát triển nào?",
+    "answers": [
+      "Chỉ lớn về kích thước",
+      "Biến thái hoàn toàn",
+      "Không biến thái",
+      "Phân đôi"
+    ],
+    "correctAnswer": "Biến thái hoàn toàn",
+    "explanation": "Đáp án đúng: Biến thái hoàn toàn. Vòng đời của bướm trải qua các giai đoạn trứng, ấu trùng, nhộng và trưởng thành."
+  },
+  {
+    "id": "biology-b04-047",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Thứ tự đúng trong vòng đời của bướm là gì?",
+    "answers": [
+      "Trứng → sâu bướm → nhộng → bướm trưởng thành",
+      "Sâu bướm → trưởng thành → trứng → nhộng",
+      "Nhộng → trứng → trưởng thành → sâu bướm",
+      "Trứng → nhộng → sâu bướm → trưởng thành"
+    ],
+    "correctAnswer": "Trứng → sâu bướm → nhộng → bướm trưởng thành",
+    "explanation": "Đáp án đúng: Trứng → sâu bướm → nhộng → bướm trưởng thành. Đây là vòng đời biến thái hoàn toàn điển hình của bướm."
+  },
+  {
+    "id": "biology-b04-048",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Châu chấu phát triển theo kiểu biến thái nào?",
+    "answers": [
+      "Phân đôi",
+      "Biến thái không hoàn toàn",
+      "Không trải qua bất kỳ thay đổi nào",
+      "Biến thái hoàn toàn"
+    ],
+    "correctAnswer": "Biến thái không hoàn toàn",
+    "explanation": "Đáp án đúng: Biến thái không hoàn toàn. Châu chấu phát triển từ trứng thành con non rồi thành con trưởng thành mà không có giai đoạn nhộng."
+  },
+  {
+    "id": "biology-b04-049",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tôm và cua thuộc nhóm động vật chân khớp nào?",
+    "answers": [
+      "Giáp xác",
+      "Chim",
+      "Côn trùng",
+      "Hình nhện"
+    ],
+    "correctAnswer": "Giáp xác",
+    "explanation": "Đáp án đúng: Giáp xác. Tôm và cua là những đại diện quen thuộc của nhóm giáp xác thuộc ngành Chân khớp."
+  },
+  {
+    "id": "biology-b04-050",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Phần lớn giáp xác sống dưới nước như tôm và cua trao đổi khí chủ yếu bằng gì?",
+    "answers": [
+      "Mang",
+      "Phổi",
+      "Lục lạp",
+      "Khí quản côn trùng"
+    ],
+    "correctAnswer": "Mang",
+    "explanation": "Đáp án đúng: Mang. Mang tạo bề mặt trao đổi khí với nước, cho phép nhiều loài giáp xác hấp thu oxy hòa tan."
+  },
+  {
+    "id": "biology-b04-051",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cá sống chủ yếu trong môi trường nào?",
+    "answers": [
+      "Nước",
+      "Đất khô",
+      "Sa mạc",
+      "Không khí"
+    ],
+    "correctAnswer": "Nước",
+    "explanation": "Đáp án đúng: Nước. Cá là nhóm động vật có xương sống thích nghi chủ yếu với đời sống trong môi trường nước."
+  },
+  {
+    "id": "biology-b04-052",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cơ quan hô hấp chủ yếu của cá là gì?",
+    "answers": [
+      "Mang",
+      "Da",
+      "Phổi",
+      "Khí quản"
+    ],
+    "correctAnswer": "Mang",
+    "explanation": "Đáp án đúng: Mang. Mang có diện tích trao đổi khí lớn, giúp cá hấp thu oxy hòa tan trong nước và thải carbon dioxide."
+  },
+  {
+    "id": "biology-b04-053",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cá sử dụng bộ phận nào chủ yếu để tạo lực đẩy và điều khiển chuyển động trong nước?",
+    "answers": [
+      "Chân",
+      "Vây và thân",
+      "Cánh",
+      "Lông vũ"
+    ],
+    "correctAnswer": "Vây và thân",
+    "explanation": "Đáp án đúng: Vây và thân. Sự phối hợp giữa chuyển động của thân, đuôi và các vây giúp cá tiến lên, đổi hướng và giữ thăng bằng."
+  },
+  {
+    "id": "biology-b04-054",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hình dạng thuôn của cơ thể nhiều loài cá mang lại lợi ích nào?",
+    "answers": [
+      "Giúp cá sống không cần oxy",
+      "Giúp cá bay",
+      "Tăng lực cản tối đa",
+      "Giảm lực cản của nước"
+    ],
+    "correctAnswer": "Giảm lực cản của nước",
+    "explanation": "Đáp án đúng: Giảm lực cản của nước. Cơ thể thuôn giúp nước đi qua thuận lợi hơn và hỗ trợ cá bơi hiệu quả."
+  },
+  {
+    "id": "biology-b04-055",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cá mập thuộc nhóm cá nào?",
+    "answers": [
+      "Cá xương",
+      "Cá sụn",
+      "Bò sát",
+      "Lưỡng cư"
+    ],
+    "correctAnswer": "Cá sụn",
+    "explanation": "Đáp án đúng: Cá sụn. Bộ xương của cá mập được cấu tạo chủ yếu từ sụn thay vì xương cứng."
+  },
+  {
+    "id": "biology-b04-056",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cá đuối thuộc nhóm nào?",
+    "answers": [
+      "Lưỡng cư",
+      "Cá xương",
+      "Cá sụn",
+      "Thú"
+    ],
+    "correctAnswer": "Cá sụn",
+    "explanation": "Đáp án đúng: Cá sụn. Cá đuối cùng cá mập thuộc nhóm cá sụn và có bộ xương chủ yếu bằng sụn."
+  },
+  {
+    "id": "biology-b04-057",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Đặc điểm cơ bản phân biệt cá sụn với cá xương là gì?",
+    "answers": [
+      "Cá sụn luôn sống trên cạn",
+      "Cá sụn không có tế bào",
+      "Cá sụn không cần oxy",
+      "Bộ xương cá sụn chủ yếu bằng sụn"
+    ],
+    "correctAnswer": "Bộ xương cá sụn chủ yếu bằng sụn",
+    "explanation": "Đáp án đúng: Bộ xương cá sụn chủ yếu bằng sụn. Đây là một trong những đặc điểm quan trọng phân biệt cá sụn với cá xương."
+  },
+  {
+    "id": "biology-b04-058",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Cơ quan đường bên của cá giúp cá chủ yếu cảm nhận điều gì?",
+    "answers": [
+      "Dao động và chuyển động của nước",
+      "Ánh sáng Mặt Trời từ không gian",
+      "Từ trường của mọi hành tinh",
+      "Mùi trong không khí trên cao"
+    ],
+    "correctAnswer": "Dao động và chuyển động của nước",
+    "explanation": "Đáp án đúng: Dao động và chuyển động của nước. Hệ đường bên giúp cá phát hiện những thay đổi cơ học trong môi trường nước."
+  },
+  {
+    "id": "biology-b04-059",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Bóng hơi ở nhiều loài cá xương có chức năng quan trọng nào?",
+    "answers": [
+      "Bơm máu",
+      "Tạo thức ăn",
+      "Tạo xương",
+      "Điều chỉnh độ nổi"
+    ],
+    "correctAnswer": "Điều chỉnh độ nổi",
+    "explanation": "Đáp án đúng: Điều chỉnh độ nổi. Bằng cách điều chỉnh lượng khí trong bóng hơi, nhiều loài cá xương có thể duy trì độ sâu với ít năng lượng hơn."
+  },
+  {
+    "id": "biology-b04-060",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Cá mập thường không có cấu trúc điều chỉnh độ nổi nào phổ biến ở nhiều cá xương?",
+    "answers": [
+      "Bóng hơi",
+      "Não",
+      "Tim",
+      "Mang"
+    ],
+    "correctAnswer": "Bóng hơi",
+    "explanation": "Đáp án đúng: Bóng hơi. Cá mập không có bóng hơi điển hình như nhiều loài cá xương và sử dụng các cơ chế khác để hỗ trợ độ nổi."
+  },
+  {
+    "id": "biology-b04-061",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Tim của cá điển hình có bao nhiêu ngăn chính?",
+    "answers": [
+      "5",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Đáp án đúng: 2. Tim cá điển hình gồm một tâm nhĩ và một tâm thất chính."
+  },
+  {
+    "id": "biology-b04-062",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hệ tuần hoàn của cá thuộc dạng nào?",
+    "answers": [
+      "Không có tuần hoàn",
+      "Tuần hoàn kín",
+      "Chỉ tuần hoàn hở",
+      "Máu không đi qua mạch"
+    ],
+    "correctAnswer": "Tuần hoàn kín",
+    "explanation": "Đáp án đúng: Tuần hoàn kín. Máu của cá lưu thông trong hệ thống tim và mạch máu."
+  },
+  {
+    "id": "biology-b04-063",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Trong một vòng tuần hoàn điển hình của cá, máu từ tim được đưa tới cơ quan nào trước để trao đổi khí?",
+    "answers": [
+      "Não",
+      "Mang",
+      "Thận",
+      "Dạ dày"
+    ],
+    "correctAnswer": "Mang",
+    "explanation": "Đáp án đúng: Mang. Máu được tim bơm tới mang để nhận oxy trước khi tiếp tục phân phối tới các mô của cơ thể."
+  },
+  {
+    "id": "biology-b04-064",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Phần lớn cá là động vật biến nhiệt. Điều này có nghĩa là gì?",
+    "answers": [
+      "Nhiệt độ cơ thể luôn đúng 37°C",
+      "Nhiệt độ cơ thể chịu ảnh hưởng mạnh của môi trường",
+      "Cá không có nhiệt độ",
+      "Cá tự tạo nhiệt vô hạn"
+    ],
+    "correctAnswer": "Nhiệt độ cơ thể chịu ảnh hưởng mạnh của môi trường",
+    "explanation": "Đáp án đúng: Nhiệt độ cơ thể chịu ảnh hưởng mạnh của môi trường. Nhiệt độ cơ thể của phần lớn cá thay đổi theo điều kiện nhiệt của môi trường xung quanh."
+  },
+  {
+    "id": "biology-b04-065",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Phần lớn cá di chuyển về phía trước nhờ chuyển động chính của bộ phận nào?",
+    "answers": [
+      "Miệng",
+      "Thân và đuôi",
+      "Mang",
+      "Mắt"
+    ],
+    "correctAnswer": "Thân và đuôi",
+    "explanation": "Đáp án đúng: Thân và đuôi. Các chuyển động uốn của thân và đuôi tạo lực đẩy giúp cá tiến về phía trước."
+  },
+  {
+    "id": "biology-b04-066",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Vây ngực và vây bụng của nhiều loài cá có vai trò nào?",
+    "answers": [
+      "Điều khiển hướng và giữ thăng bằng",
+      "Tiêu hóa thức ăn",
+      "Tạo trứng",
+      "Tạo máu"
+    ],
+    "correctAnswer": "Điều khiển hướng và giữ thăng bằng",
+    "explanation": "Đáp án đúng: Điều khiển hướng và giữ thăng bằng. Các vây phối hợp giúp cá điều chỉnh tư thế và chuyển động trong môi trường ba chiều."
+  },
+  {
+    "id": "biology-b04-067",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Vảy và lớp chất nhầy trên da nhiều loài cá có tác dụng nào?",
+    "answers": [
+      "Tạo xương sống",
+      "Bảo vệ cơ thể và góp phần giảm ma sát",
+      "Thay thế hoàn toàn mang",
+      "Tạo ánh sáng"
+    ],
+    "correctAnswer": "Bảo vệ cơ thể và góp phần giảm ma sát",
+    "explanation": "Đáp án đúng: Bảo vệ cơ thể và góp phần giảm ma sát. Lớp phủ ngoài vừa bảo vệ bề mặt vừa giúp cá di chuyển thuận lợi trong nước."
+  },
+  {
+    "id": "biology-b04-068",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Cá nước ngọt phải đối mặt với xu hướng nào do thẩm thấu?",
+    "answers": [
+      "Nước biến thành glucose",
+      "Nước luôn bị hút hết khỏi cơ thể",
+      "Không có trao đổi nước",
+      "Nước có xu hướng đi vào cơ thể"
+    ],
+    "correctAnswer": "Nước có xu hướng đi vào cơ thể",
+    "explanation": "Đáp án đúng: Nước có xu hướng đi vào cơ thể. Dịch cơ thể của cá nước ngọt thường có nồng độ chất tan cao hơn môi trường nước xung quanh."
+  },
+  {
+    "id": "biology-b04-069",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Cá biển xương thường phải đối mặt với vấn đề sinh lý nào?",
+    "answers": [
+      "Luôn nhận quá nhiều nước bằng thẩm thấu",
+      "Không có trao đổi nước",
+      "Không cần điều hòa muối",
+      "Có xu hướng mất nước ra môi trường"
+    ],
+    "correctAnswer": "Có xu hướng mất nước ra môi trường",
+    "explanation": "Đáp án đúng: Có xu hướng mất nước ra môi trường. Môi trường nước biển có nồng độ muối cao nên nhiều cá biển xương cần những cơ chế điều hòa nước và ion thích hợp."
+  },
+  {
+    "id": "biology-b04-070",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Cá hồi nổi tiếng với tập tính di cư nào?",
+    "answers": [
+      "Không bao giờ di chuyển",
+      "Chỉ sống trong sa mạc",
+      "Từ đất liền bay ra biển",
+      "Nhiều loài từ biển trở về nước ngọt để sinh sản"
+    ],
+    "correctAnswer": "Nhiều loài từ biển trở về nước ngọt để sinh sản",
+    "explanation": "Đáp án đúng: Nhiều loài từ biển trở về nước ngọt để sinh sản. Cá hồi là ví dụ nổi tiếng về hiện tượng di cư giữa môi trường biển và nước ngọt."
+  },
+  {
+    "id": "biology-b04-071",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Cá ngựa đực nổi bật với đặc điểm sinh sản nào?",
+    "answers": [
+      "Không tham gia sinh sản",
+      "Mang phôi trong túi ấp",
+      "Đẻ trứng trên cây",
+      "Nuôi con bằng sữa"
+    ],
+    "correctAnswer": "Mang phôi trong túi ấp",
+    "explanation": "Đáp án đúng: Mang phôi trong túi ấp. Ở cá ngựa, con cái chuyển trứng vào túi ấp của con đực và con đực mang phôi trong quá trình phát triển."
+  },
+  {
+    "id": "biology-b04-072",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cá voi có phải là cá không?",
+    "answers": [
+      "Có, vì sống dưới nước",
+      "Có, vì có vây",
+      "Không, cá voi là động vật có vú",
+      "Có, vì cơ thể lớn"
+    ],
+    "correctAnswer": "Không, cá voi là động vật có vú",
+    "explanation": "Đáp án đúng: Không, cá voi là động vật có vú. Cá voi hô hấp bằng phổi, sinh con và con non được nuôi bằng sữa."
+  },
+  {
+    "id": "biology-b04-073",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cá heo thuộc lớp động vật nào?",
+    "answers": [
+      "Lưỡng cư",
+      "Cá",
+      "Thú",
+      "Bò sát"
+    ],
+    "correctAnswer": "Thú",
+    "explanation": "Đáp án đúng: Thú. Mặc dù sống hoàn toàn dưới nước, cá heo là động vật có vú và hô hấp bằng phổi."
+  },
+  {
+    "id": "biology-b04-074",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Vì sao cá không thể lấy oxy trực tiếp từ phân tử H₂O bằng mang?",
+    "answers": [
+      "Mang lấy oxy hòa tan trong nước chứ không phân tách phân tử nước",
+      "Cá tự tạo oxy bằng quang hợp",
+      "Mang chỉ hấp thu hydro",
+      "Cá không cần oxy"
+    ],
+    "correctAnswer": "Mang lấy oxy hòa tan trong nước chứ không phân tách phân tử nước",
+    "explanation": "Đáp án đúng: Mang lấy oxy hòa tan trong nước chứ không phân tách phân tử nước. Oxy mà cá sử dụng tồn tại dưới dạng khí oxy hòa tan trong môi trường nước."
+  },
+  {
+    "id": "biology-b04-075",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Đặc điểm nào kết hợp tốt nhất giúp cá thích nghi với đời sống dưới nước?",
+    "answers": [
+      "Da khô, chân dài và khí quản",
+      "Lông vũ, cánh và phổi",
+      "Tuyến sữa và lông mao",
+      "Cơ thể thuôn, vây và mang"
+    ],
+    "correctAnswer": "Cơ thể thuôn, vây và mang",
+    "explanation": "Đáp án đúng: Cơ thể thuôn, vây và mang. Những đặc điểm này lần lượt hỗ trợ giảm lực cản, vận động và trao đổi khí trong môi trường nước."
+  },
+  {
+    "id": "biology-b04-076",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Ếch thuộc lớp động vật nào?",
+    "answers": [
+      "Bò sát",
+      "Lưỡng cư",
+      "Chim",
+      "Thú"
+    ],
+    "correctAnswer": "Lưỡng cư",
+    "explanation": "Đáp án đúng: Lưỡng cư. Ếch là đại diện quen thuộc của nhóm động vật có xương sống có vòng đời liên hệ chặt chẽ với cả môi trường nước và trên cạn."
+  },
+  {
+    "id": "biology-b04-077",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tên gọi 'lưỡng cư' phản ánh đặc điểm chung nào của nhiều loài trong nhóm?",
+    "answers": [
+      "Có hai trái tim",
+      "Vòng đời gắn với cả môi trường nước và trên cạn",
+      "Chỉ sống ở biển sâu",
+      "Chỉ sống trên cây"
+    ],
+    "correctAnswer": "Vòng đời gắn với cả môi trường nước và trên cạn",
+    "explanation": "Đáp án đúng: Vòng đời gắn với cả môi trường nước và trên cạn. Nhiều loài lưỡng cư sinh sản trong nước nhưng con trưởng thành có thể sống phần lớn thời gian trên cạn."
+  },
+  {
+    "id": "biology-b04-078",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Ấu trùng của ếch thường được gọi là gì?",
+    "answers": [
+      "Sâu non",
+      "Nòng nọc",
+      "Nhộng",
+      "Ấu trùng cá"
+    ],
+    "correctAnswer": "Nòng nọc",
+    "explanation": "Đáp án đúng: Nòng nọc. Nòng nọc là giai đoạn ấu trùng sống trong nước của ếch và nhiều loài lưỡng cư không đuôi."
+  },
+  {
+    "id": "biology-b04-079",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Nòng nọc hô hấp chủ yếu bằng cơ quan nào trong giai đoạn đầu?",
+    "answers": [
+      "Mang",
+      "Túi khí",
+      "Khí quản",
+      "Phổi"
+    ],
+    "correctAnswer": "Mang",
+    "explanation": "Đáp án đúng: Mang. Trong giai đoạn sống dưới nước, nòng nọc sử dụng mang để trao đổi khí."
+  },
+  {
+    "id": "biology-b04-080",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Ếch trưởng thành hô hấp chủ yếu nhờ những cơ quan nào?",
+    "answers": [
+      "Chỉ khí quản",
+      "Phổi và da",
+      "Chỉ mang",
+      "Chỉ túi khí"
+    ],
+    "correctAnswer": "Phổi và da",
+    "explanation": "Đáp án đúng: Phổi và da. Ếch trưởng thành sử dụng phổi đồng thời bề mặt da ẩm cũng đóng vai trò quan trọng trong trao đổi khí."
+  },
+  {
+    "id": "biology-b04-081",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Tại sao da của nhiều loài lưỡng cư cần được giữ ẩm?",
+    "answers": [
+      "Để tạo lông vũ",
+      "Hỗ trợ trao đổi khí qua da",
+      "Để quang hợp",
+      "Để tạo vảy cứng"
+    ],
+    "correctAnswer": "Hỗ trợ trao đổi khí qua da",
+    "explanation": "Đáp án đúng: Hỗ trợ trao đổi khí qua da. Bề mặt ẩm tạo điều kiện cho oxy và carbon dioxide hòa tan rồi khuếch tán qua da."
+  },
+  {
+    "id": "biology-b04-082",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Lưỡng cư thuộc nhóm động vật biến nhiệt hay hằng nhiệt?",
+    "answers": [
+      "Luôn 37°C",
+      "Hằng nhiệt",
+      "Không có nhiệt độ",
+      "Biến nhiệt"
+    ],
+    "correctAnswer": "Biến nhiệt",
+    "explanation": "Đáp án đúng: Biến nhiệt. Nhiệt độ cơ thể của lưỡng cư phụ thuộc đáng kể vào nhiệt độ môi trường."
+  },
+  {
+    "id": "biology-b04-083",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Tim của phần lớn lưỡng cư trưởng thành có bao nhiêu ngăn?",
+    "answers": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Đáp án đúng: 3. Tim của phần lớn lưỡng cư trưởng thành gồm hai tâm nhĩ và một tâm thất."
+  },
+  {
+    "id": "biology-b04-084",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Ếch thường sinh sản ở đâu?",
+    "answers": [
+      "Chỉ trong sa mạc",
+      "Chỉ trên đỉnh núi tuyết",
+      "Trong hoặc gần môi trường nước",
+      "Trong tổ chim"
+    ],
+    "correctAnswer": "Trong hoặc gần môi trường nước",
+    "explanation": "Đáp án đúng: Trong hoặc gần môi trường nước. Trứng của nhiều loài lưỡng cư không có lớp vỏ cứng chống mất nước nên sự sinh sản thường phụ thuộc môi trường ẩm hoặc nước."
+  },
+  {
+    "id": "biology-b04-085",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Ở nhiều loài ếch, thụ tinh thường diễn ra theo hình thức nào?",
+    "answers": [
+      "Thụ tinh ngoài",
+      "Luôn thụ tinh trong",
+      "Nảy chồi",
+      "Không có thụ tinh"
+    ],
+    "correctAnswer": "Thụ tinh ngoài",
+    "explanation": "Đáp án đúng: Thụ tinh ngoài. Ở nhiều loài ếch, trứng và tinh trùng được giải phóng vào môi trường nước và sự thụ tinh diễn ra bên ngoài cơ thể con cái."
+  },
+  {
+    "id": "biology-b04-086",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Quá trình nòng nọc phát triển thành ếch trưởng thành được gọi là gì?",
+    "answers": [
+      "Biến thái",
+      "Quang hợp",
+      "Thụ phấn",
+      "Nảy mầm"
+    ],
+    "correctAnswer": "Biến thái",
+    "explanation": "Đáp án đúng: Biến thái. Trong quá trình này, cơ thể nòng nọc thay đổi mạnh về hình thái và sinh lý để trở thành ếch trưởng thành."
+  },
+  {
+    "id": "biology-b04-087",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Trong quá trình biến thái của ếch, bộ phận nào phát triển để thích nghi với vận động trên cạn?",
+    "answers": [
+      "Các chi",
+      "Lông vũ",
+      "Mang ngoài",
+      "Vây cá"
+    ],
+    "correctAnswer": "Các chi",
+    "explanation": "Đáp án đúng: Các chi. Chân sau và chân trước phát triển giúp ếch chuyển từ kiểu vận động của nòng nọc sang bơi, nhảy và di chuyển trên cạn."
+  },
+  {
+    "id": "biology-b04-088",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Điều gì thường xảy ra với đuôi của nòng nọc khi biến thái thành ếch?",
+    "answers": [
+      "Biến thành mang",
+      "Biến thành vỏ cứng",
+      "Phát triển thành cánh",
+      "Dần được hấp thu"
+    ],
+    "correctAnswer": "Dần được hấp thu",
+    "explanation": "Đáp án đúng: Dần được hấp thu. Các mô của đuôi được phân giải và tái sử dụng trong quá trình biến thái."
+  },
+  {
+    "id": "biology-b04-089",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Kỳ giông thuộc nhóm nào?",
+    "answers": [
+      "Bò sát",
+      "Cá",
+      "Lưỡng cư",
+      "Thú"
+    ],
+    "correctAnswer": "Lưỡng cư",
+    "explanation": "Đáp án đúng: Lưỡng cư. Kỳ giông là một nhóm lưỡng cư có đuôi, khác với ếch và cóc trưởng thành thuộc nhóm không đuôi."
+  },
+  {
+    "id": "biology-b04-090",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cóc thuộc nhóm động vật nào?",
+    "answers": [
+      "Cá",
+      "Lưỡng cư",
+      "Chim",
+      "Bò sát"
+    ],
+    "correctAnswer": "Lưỡng cư",
+    "explanation": "Đáp án đúng: Lưỡng cư. Cóc cùng với ếch thuộc bộ lưỡng cư không đuôi."
+  },
+  {
+    "id": "biology-b04-091",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Da thấm nước khiến lưỡng cư đặc biệt nhạy cảm với yếu tố nào?",
+    "answers": [
+      "Ánh sáng từ các ngôi sao",
+      "Trọng lực bằng không",
+      "Ô nhiễm môi trường",
+      "Từ trường Mặt Trời"
+    ],
+    "correctAnswer": "Ô nhiễm môi trường",
+    "explanation": "Đáp án đúng: Ô nhiễm môi trường. Da lưỡng cư tương đối thấm nên nhiều chất ô nhiễm trong nước và đất có thể ảnh hưởng trực tiếp đến cơ thể chúng."
+  },
+  {
+    "id": "biology-b04-092",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Vì sao lưỡng cư thường được sử dụng như sinh vật chỉ thị môi trường?",
+    "answers": [
+      "Chúng sống được ở mọi nơi",
+      "Chúng không chịu ảnh hưởng bởi ô nhiễm",
+      "Chúng nhạy cảm với nhiều thay đổi của môi trường",
+      "Chúng không cần nước"
+    ],
+    "correctAnswer": "Chúng nhạy cảm với nhiều thay đổi của môi trường",
+    "explanation": "Đáp án đúng: Chúng nhạy cảm với nhiều thay đổi của môi trường. Đặc điểm da, vòng đời và sự phụ thuộc vào cả môi trường nước lẫn trên cạn khiến nhiều quần thể lưỡng cư phản ứng rõ với biến đổi môi trường."
+  },
+  {
+    "id": "biology-b04-093",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Ếch có vai trò nào trong lưới thức ăn?",
+    "answers": [
+      "Chỉ là sinh vật sản xuất",
+      "Không tham gia lưới thức ăn",
+      "Vừa là động vật săn mồi vừa là thức ăn của nhiều loài khác",
+      "Tự tạo thức ăn bằng quang hợp"
+    ],
+    "correctAnswer": "Vừa là động vật săn mồi vừa là thức ăn của nhiều loài khác",
+    "explanation": "Đáp án đúng: Vừa là động vật săn mồi vừa là thức ăn của nhiều loài khác. Ếch có thể ăn côn trùng và đồng thời trở thành thức ăn cho rắn, chim, cá cùng nhiều động vật khác."
+  },
+  {
+    "id": "biology-b04-094",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Một lợi ích sinh thái của nhiều loài ếch và cóc là gì?",
+    "answers": [
+      "Tạo khoáng chất từ ánh sáng",
+      "Kiểm soát số lượng nhiều loài côn trùng",
+      "Làm nước biển biến thành nước ngọt",
+      "Tạo oxy bằng quang hợp"
+    ],
+    "correctAnswer": "Kiểm soát số lượng nhiều loài côn trùng",
+    "explanation": "Đáp án đúng: Kiểm soát số lượng nhiều loài côn trùng. Nhiều loài lưỡng cư ăn lượng lớn côn trùng và góp phần duy trì cân bằng sinh thái."
+  },
+  {
+    "id": "biology-b04-095",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Đặc điểm nào khiến lưỡng cư chưa hoàn toàn độc lập với môi trường nước?",
+    "answers": [
+      "Lưỡng cư không thể sống trên cạn",
+      "Sinh sản và phát triển ban đầu của nhiều loài vẫn phụ thuộc nước",
+      "Tất cả lưỡng cư đều có mang suốt đời",
+      "Lưỡng cư không có phổi"
+    ],
+    "correctAnswer": "Sinh sản và phát triển ban đầu của nhiều loài vẫn phụ thuộc nước",
+    "explanation": "Đáp án đúng: Sinh sản và phát triển ban đầu của nhiều loài vẫn phụ thuộc nước. Trứng thiếu lớp vỏ chống mất nước hiệu quả và ấu trùng của nhiều loài phát triển trong môi trường nước."
+  },
+  {
+    "id": "biology-b04-096",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Rắn thuộc lớp động vật nào?",
+    "answers": [
+      "Lưỡng cư",
+      "Cá",
+      "Thú",
+      "Bò sát"
+    ],
+    "correctAnswer": "Bò sát",
+    "explanation": "Đáp án đúng: Bò sát. Rắn thuộc lớp Reptilia và có nhiều đặc điểm thích nghi với đời sống trên cạn."
+  },
+  {
+    "id": "biology-b04-097",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Thằn lằn thuộc nhóm động vật nào?",
+    "answers": [
+      "Lưỡng cư",
+      "Chim",
+      "Thú",
+      "Bò sát"
+    ],
+    "correctAnswer": "Bò sát",
+    "explanation": "Đáp án đúng: Bò sát. Thằn lằn là một trong những nhóm bò sát phổ biến và phân bố rộng."
+  },
+  {
+    "id": "biology-b04-098",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cá sấu thuộc lớp nào?",
+    "answers": [
+      "Cá",
+      "Lưỡng cư",
+      "Thú",
+      "Bò sát"
+    ],
+    "correctAnswer": "Bò sát",
+    "explanation": "Đáp án đúng: Bò sát. Dù dành nhiều thời gian trong nước, cá sấu là bò sát và hô hấp bằng phổi."
+  },
+  {
+    "id": "biology-b04-099",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Rùa thuộc nhóm nào?",
+    "answers": [
+      "Bò sát",
+      "Thú",
+      "Lưỡng cư",
+      "Cá"
+    ],
+    "correctAnswer": "Bò sát",
+    "explanation": "Đáp án đúng: Bò sát. Rùa là bò sát có cơ thể được bảo vệ đặc biệt bởi mai và yếm."
+  },
+  {
+    "id": "biology-b04-100",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Bò sát hô hấp chủ yếu bằng gì?",
+    "answers": [
+      "Phổi",
+      "Da",
+      "Khí quản côn trùng",
+      "Mang"
+    ],
+    "correctAnswer": "Phổi",
+    "explanation": "Đáp án đúng: Phổi. Bò sát hô hấp bằng phổi trong suốt giai đoạn sống sau khi nở."
+  },
+  {
+    "id": "biology-b04-101",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Da của phần lớn bò sát có đặc điểm nào?",
+    "answers": [
+      "Luôn ẩm và trơn như ếch",
+      "Khô và có lớp vảy sừng",
+      "Phủ lông vũ",
+      "Phủ lông mao dày"
+    ],
+    "correctAnswer": "Khô và có lớp vảy sừng",
+    "explanation": "Đáp án đúng: Khô và có lớp vảy sừng. Lớp phủ giàu keratin giúp bảo vệ cơ thể và hạn chế mất nước."
+  },
+  {
+    "id": "biology-b04-102",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Lớp vảy sừng của bò sát có lợi ích quan trọng nào khi sống trên cạn?",
+    "answers": [
+      "Hạn chế mất nước",
+      "Giúp quang hợp",
+      "Hấp thu oxy thay phổi",
+      "Tạo sữa"
+    ],
+    "correctAnswer": "Hạn chế mất nước",
+    "explanation": "Đáp án đúng: Hạn chế mất nước. Lớp da sừng hóa là một thích nghi quan trọng giúp bò sát sống hiệu quả hơn trong môi trường trên cạn."
+  },
+  {
+    "id": "biology-b04-103",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Bò sát là động vật biến nhiệt hay hằng nhiệt?",
+    "answers": [
+      "Biến nhiệt",
+      "Luôn 37°C",
+      "Không có nhiệt độ",
+      "Hằng nhiệt"
+    ],
+    "correctAnswer": "Biến nhiệt",
+    "explanation": "Đáp án đúng: Biến nhiệt. Nhiệt độ cơ thể của bò sát chịu ảnh hưởng đáng kể từ nhiệt độ môi trường."
+  },
+  {
+    "id": "biology-b04-104",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Tại sao nhiều loài bò sát thường phơi nắng vào buổi sáng?",
+    "answers": [
+      "Để hấp thu nước qua vảy",
+      "Để tăng nhiệt độ cơ thể",
+      "Để quang hợp",
+      "Để tạo lông"
+    ],
+    "correctAnswer": "Để tăng nhiệt độ cơ thể",
+    "explanation": "Đáp án đúng: Để tăng nhiệt độ cơ thể. Là động vật biến nhiệt, bò sát thường sử dụng nguồn nhiệt từ môi trường để điều chỉnh nhiệt độ cơ thể."
+  },
+  {
+    "id": "biology-b04-105",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Thụ tinh ở bò sát chủ yếu diễn ra theo hình thức nào?",
+    "answers": [
+      "Không cần giao tử",
+      "Nảy chồi",
+      "Thụ tinh trong",
+      "Thụ tinh ngoài"
+    ],
+    "correctAnswer": "Thụ tinh trong",
+    "explanation": "Đáp án đúng: Thụ tinh trong. Đây là một đặc điểm quan trọng giúp quá trình sinh sản của bò sát ít phụ thuộc vào môi trường nước hơn lưỡng cư."
+  },
+  {
+    "id": "biology-b04-106",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Trứng có màng ối của bò sát mang lại lợi thế tiến hóa quan trọng nào?",
+    "answers": [
+      "Cho phép phôi phát triển trên cạn tốt hơn",
+      "Cho phép phôi quang hợp",
+      "Giúp trứng không cần oxy",
+      "Biến trứng thành hạt"
+    ],
+    "correctAnswer": "Cho phép phôi phát triển trên cạn tốt hơn",
+    "explanation": "Đáp án đúng: Cho phép phôi phát triển trên cạn tốt hơn. Các màng phôi và lớp vỏ bảo vệ tạo môi trường thích hợp cho phôi phát triển mà không phải nằm trực tiếp trong nước."
+  },
+  {
+    "id": "biology-b04-107",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Đặc điểm sinh sản nào giúp bò sát độc lập với môi trường nước hơn lưỡng cư?",
+    "answers": [
+      "Thụ tinh trong và trứng có màng phôi bảo vệ",
+      "Thụ tinh ngoài và trứng không có vỏ",
+      "Trứng phải phát triển hoàn toàn trong nước",
+      "Ấu trùng có mang"
+    ],
+    "correctAnswer": "Thụ tinh trong và trứng có màng phôi bảo vệ",
+    "explanation": "Đáp án đúng: Thụ tinh trong và trứng có màng phôi bảo vệ. Những đặc điểm này là bước thích nghi quan trọng của động vật có xương sống với sinh sản trên cạn."
+  },
+  {
+    "id": "biology-b04-108",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Tim của phần lớn bò sát có cấu tạo như thế nào?",
+    "answers": [
+      "3 ngăn với tâm thất chưa ngăn hoàn toàn",
+      "1 ngăn",
+      "4 ngăn hoàn toàn ở mọi loài",
+      "2 ngăn"
+    ],
+    "correctAnswer": "3 ngăn với tâm thất chưa ngăn hoàn toàn",
+    "explanation": "Đáp án đúng: 3 ngăn với tâm thất chưa ngăn hoàn toàn. Phần lớn bò sát có hai tâm nhĩ và một tâm thất có vách ngăn chưa hoàn chỉnh."
+  },
+  {
+    "id": "biology-b04-109",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Nhóm bò sát hiện đại nào có tim 4 ngăn hoàn chỉnh?",
+    "answers": [
+      "Rắn",
+      "Thằn lằn",
+      "Rùa",
+      "Cá sấu"
+    ],
+    "correctAnswer": "Cá sấu",
+    "explanation": "Đáp án đúng: Cá sấu. Cá sấu có tim bốn ngăn hoàn chỉnh, khác với cấu tạo tim điển hình ba ngăn của phần lớn bò sát khác."
+  },
+  {
+    "id": "biology-b04-110",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Rắn sử dụng bộ phận nào để thu nhận các phân tử mùi trong môi trường rồi đưa tới cơ quan cảm giác chuyên hóa?",
+    "answers": [
+      "Đuôi",
+      "Răng",
+      "Vảy bụng",
+      "Lưỡi chẻ"
+    ],
+    "correctAnswer": "Lưỡi chẻ",
+    "explanation": "Đáp án đúng: Lưỡi chẻ. Rắn liên tục đưa lưỡi ra ngoài để thu nhận các phân tử hóa học rồi chuyển chúng tới cơ quan Jacobson trong khoang miệng."
+  },
+  {
+    "id": "biology-b04-111",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Nọc độc của rắn độc chủ yếu có vai trò nào?",
+    "answers": [
+      "Hỗ trợ bắt mồi và tự vệ",
+      "Giúp rắn quang hợp",
+      "Giúp rắn tạo lông",
+      "Giúp rắn thở dưới nước bằng mang"
+    ],
+    "correctAnswer": "Hỗ trợ bắt mồi và tự vệ",
+    "explanation": "Đáp án đúng: Hỗ trợ bắt mồi và tự vệ. Nọc độc là hỗn hợp nhiều chất sinh học có thể tác động tới hệ thần kinh, máu hoặc mô của con mồi tùy loài."
+  },
+  {
+    "id": "biology-b04-112",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Rắn thay lớp da ngoài định kỳ thông qua quá trình nào?",
+    "answers": [
+      "Lột xác",
+      "Biến thái",
+      "Quang hợp",
+      "Thụ phấn"
+    ],
+    "correctAnswer": "Lột xác",
+    "explanation": "Đáp án đúng: Lột xác. Khi cơ thể phát triển, lớp biểu bì ngoài cũ được thay thế bằng lớp mới."
+  },
+  {
+    "id": "biology-b04-113",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Mai rùa có chức năng chính nào?",
+    "answers": [
+      "Giúp rùa quang hợp",
+      "Bảo vệ cơ thể",
+      "Tạo sữa",
+      "Tạo oxy"
+    ],
+    "correctAnswer": "Bảo vệ cơ thể",
+    "explanation": "Đáp án đúng: Bảo vệ cơ thể. Mai rùa là cấu trúc xương đặc biệt liên kết với bộ xương và tạo lớp bảo vệ rất hiệu quả."
+  },
+  {
+    "id": "biology-b04-114",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Rùa biển hô hấp bằng gì?",
+    "answers": [
+      "Lông",
+      "Khí quản",
+      "Mang",
+      "Phổi"
+    ],
+    "correctAnswer": "Phổi",
+    "explanation": "Đáp án đúng: Phổi. Dù dành phần lớn cuộc đời trong đại dương, rùa biển vẫn phải nổi lên mặt nước để hít không khí."
+  },
+  {
+    "id": "biology-b04-115",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "So với lưỡng cư, đặc điểm nào giúp bò sát thích nghi tốt hơn với môi trường khô trên cạn?",
+    "answers": [
+      "Da luôn ẩm và trứng không có màng bảo vệ",
+      "Hô hấp chủ yếu bằng mang",
+      "Ấu trùng bắt buộc sống trong nước",
+      "Da sừng hóa hạn chế mất nước, phổi phát triển và sinh sản ít phụ thuộc nước"
+    ],
+    "correctAnswer": "Da sừng hóa hạn chế mất nước, phổi phát triển và sinh sản ít phụ thuộc nước",
+    "explanation": "Đáp án đúng: Da sừng hóa hạn chế mất nước, phổi phát triển và sinh sản ít phụ thuộc nước. Sự kết hợp các đặc điểm này giúp bò sát mở rộng mạnh khả năng sinh sống trong môi trường trên cạn."
+  },
+  {
+    "id": "biology-b04-116",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Đặc điểm bao phủ cơ thể đặc trưng của chim là gì?",
+    "answers": [
+      "Lông mao",
+      "Da trần",
+      "Vảy cá",
+      "Lông vũ"
+    ],
+    "correctAnswer": "Lông vũ",
+    "explanation": "Đáp án đúng: Lông vũ. Lông vũ là đặc điểm đặc trưng của chim, có vai trò bảo vệ cơ thể, giữ nhiệt và ở nhiều loài còn hỗ trợ hoạt động bay."
+  },
+  {
+    "id": "biology-b04-117",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Chi trước của phần lớn các loài chim đã biến đổi thành cấu trúc nào?",
+    "answers": [
+      "Xúc tu",
+      "Cánh",
+      "Vây",
+      "Mang"
+    ],
+    "correctAnswer": "Cánh",
+    "explanation": "Đáp án đúng: Cánh. Chi trước của chim biến đổi thành cánh, một thích nghi quan trọng liên quan đến khả năng bay."
+  },
+  {
+    "id": "biology-b04-118",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Chim hô hấp chủ yếu bằng cơ quan nào?",
+    "answers": [
+      "Da",
+      "Khí quản côn trùng",
+      "Mang",
+      "Phổi"
+    ],
+    "correctAnswer": "Phổi",
+    "explanation": "Đáp án đúng: Phổi. Chim có hệ hô hấp bằng phổi phát triển cao và được hỗ trợ bởi hệ thống túi khí."
+  },
+  {
+    "id": "biology-b04-119",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hệ thống nào hỗ trợ hoạt động hô hấp rất hiệu quả của chim?",
+    "answers": [
+      "Tuyến mồ hôi",
+      "Bóng hơi",
+      "Mang",
+      "Túi khí"
+    ],
+    "correctAnswer": "Túi khí",
+    "explanation": "Đáp án đúng: Túi khí. Hệ thống túi khí giúp duy trì dòng không khí qua phổi và góp phần đáp ứng nhu cầu trao đổi khí cao của chim."
+  },
+  {
+    "id": "biology-b04-120",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Tim của chim có bao nhiêu ngăn?",
+    "answers": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Đáp án đúng: 4. Tim chim gồm hai tâm nhĩ và hai tâm thất, giúp phân tách hoàn toàn máu giàu oxy và máu nghèo oxy."
+  },
+  {
+    "id": "biology-b04-121",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Chim thuộc nhóm động vật hằng nhiệt hay biến nhiệt?",
+    "answers": [
+      "Không có nhiệt độ",
+      "Hằng nhiệt",
+      "Luôn bằng nhiệt độ môi trường",
+      "Biến nhiệt"
+    ],
+    "correctAnswer": "Hằng nhiệt",
+    "explanation": "Đáp án đúng: Hằng nhiệt. Chim có khả năng duy trì nhiệt độ cơ thể tương đối ổn định dù nhiệt độ môi trường thay đổi."
+  },
+  {
+    "id": "biology-b04-122",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Lông vũ giúp chim duy trì nhiệt độ cơ thể bằng cách nào?",
+    "answers": [
+      "Thay thế hoạt động của tim",
+      "Làm cơ thể hoàn toàn mất nhiệt",
+      "Giữ một lớp không khí cách nhiệt quanh cơ thể",
+      "Biến ánh sáng thành máu"
+    ],
+    "correctAnswer": "Giữ một lớp không khí cách nhiệt quanh cơ thể",
+    "explanation": "Đáp án đúng: Giữ một lớp không khí cách nhiệt quanh cơ thể. Lớp không khí giữa các lông làm giảm sự mất nhiệt ra môi trường."
+  },
+  {
+    "id": "biology-b04-123",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Chim sinh sản chủ yếu bằng hình thức nào?",
+    "answers": [
+      "Đẻ trứng",
+      "Phân đôi",
+      "Nảy chồi",
+      "Tạo bào tử"
+    ],
+    "correctAnswer": "Đẻ trứng",
+    "explanation": "Đáp án đúng: Đẻ trứng. Chim thụ tinh trong và phôi tiếp tục phát triển bên trong trứng sau khi được đẻ ra."
+  },
+  {
+    "id": "biology-b04-124",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Vỏ trứng chim có chức năng quan trọng nào?",
+    "answers": [
+      "Ngăn hoàn toàn mọi khí đi qua",
+      "Bảo vệ phôi đồng thời vẫn cho phép trao đổi khí",
+      "Giúp trứng tự di chuyển",
+      "Tạo thức ăn bằng quang hợp"
+    ],
+    "correctAnswer": "Bảo vệ phôi đồng thời vẫn cho phép trao đổi khí",
+    "explanation": "Đáp án đúng: Bảo vệ phôi đồng thời vẫn cho phép trao đổi khí. Vỏ trứng có các lỗ rất nhỏ cho phép khí trao đổi giữa phôi và môi trường."
+  },
+  {
+    "id": "biology-b04-125",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Lòng đỏ của trứng chim có vai trò chủ yếu nào?",
+    "answers": [
+      "Cung cấp chất dinh dưỡng cho phôi",
+      "Tạo cánh cho chim mẹ",
+      "Hấp thu ánh sáng để quang hợp",
+      "Tạo lông cho chim bố"
+    ],
+    "correctAnswer": "Cung cấp chất dinh dưỡng cho phôi",
+    "explanation": "Đáp án đúng: Cung cấp chất dinh dưỡng cho phôi. Lòng đỏ chứa nguồn dinh dưỡng quan trọng phục vụ sự phát triển của phôi."
+  },
+  {
+    "id": "biology-b04-126",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Chim cánh cụt có phải là chim không?",
+    "answers": [
+      "Không, chúng là cá",
+      "Không, chúng là thú",
+      "Không, chúng là bò sát",
+      "Có, nhưng chúng không bay bằng cánh trong không khí"
+    ],
+    "correctAnswer": "Có, nhưng chúng không bay bằng cánh trong không khí",
+    "explanation": "Đáp án đúng: Có, nhưng chúng không bay bằng cánh trong không khí. Chim cánh cụt là chim có cánh biến đổi mạnh để bơi dưới nước."
+  },
+  {
+    "id": "biology-b04-127",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Đà điểu có khả năng bay không?",
+    "answers": [
+      "Có thể bay rất cao",
+      "Chỉ bay dưới nước",
+      "Chỉ bay ban đêm",
+      "Không"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Đà điểu là chim không biết bay nhưng có đôi chân khỏe và khả năng chạy nhanh."
+  },
+  {
+    "id": "biology-b04-128",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Xương của nhiều loài chim bay có đặc điểm nào hỗ trợ giảm khối lượng cơ thể?",
+    "answers": [
+      "Xương được cấu tạo từ cellulose",
+      "Toàn bộ xương đặc hoàn toàn",
+      "Không có bộ xương",
+      "Nhiều xương có khoang chứa khí"
+    ],
+    "correctAnswer": "Nhiều xương có khoang chứa khí",
+    "explanation": "Đáp án đúng: Nhiều xương có khoang chứa khí. Cấu trúc này góp phần tạo bộ xương vừa nhẹ vừa thích hợp với hoạt động bay."
+  },
+  {
+    "id": "biology-b04-129",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Cơ ngực phát triển mạnh ở nhiều loài chim bay có vai trò gì?",
+    "answers": [
+      "Tạo lực vận động cánh",
+      "Lọc máu",
+      "Tiêu hóa thức ăn",
+      "Sản xuất trứng"
+    ],
+    "correctAnswer": "Tạo lực vận động cánh",
+    "explanation": "Đáp án đúng: Tạo lực vận động cánh. Các cơ ngực lớn tạo lực mạnh cho những chuyển động của cánh khi bay."
+  },
+  {
+    "id": "biology-b04-130",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hình dạng cơ thể thuôn của nhiều loài chim bay giúp ích gì?",
+    "answers": [
+      "Giảm lực cản không khí",
+      "Ngăn chim hô hấp",
+      "Làm chim nặng hơn",
+      "Tăng tối đa lực cản"
+    ],
+    "correctAnswer": "Giảm lực cản không khí",
+    "explanation": "Đáp án đúng: Giảm lực cản không khí. Hình dạng khí động học giúp chim di chuyển qua không khí hiệu quả hơn."
+  },
+  {
+    "id": "biology-b04-131",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Mỏ chim có đặc điểm nào đáng chú ý?",
+    "answers": [
+      "Mỏ chỉ có chức năng hô hấp",
+      "Mọi loài chim đều có mỏ giống hệt nhau",
+      "Hình dạng thường thích nghi với loại thức ăn và cách kiếm ăn",
+      "Mỏ được cấu tạo từ xương sống"
+    ],
+    "correctAnswer": "Hình dạng thường thích nghi với loại thức ăn và cách kiếm ăn",
+    "explanation": "Đáp án đúng: Hình dạng thường thích nghi với loại thức ăn và cách kiếm ăn. Sự đa dạng của mỏ phản ánh nhiều kiểu khai thác nguồn thức ăn khác nhau."
+  },
+  {
+    "id": "biology-b04-132",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Mỏ dài và nhọn của chim hút mật thích nghi chủ yếu với việc gì?",
+    "answers": [
+      "Đào hang sâu dưới đất",
+      "Lấy mật từ hoa",
+      "Nghiền xương lớn",
+      "Lọc máu"
+    ],
+    "correctAnswer": "Lấy mật từ hoa",
+    "explanation": "Đáp án đúng: Lấy mật từ hoa. Cấu tạo mỏ giúp nhiều loài chim tiếp cận nguồn mật nằm sâu bên trong hoa."
+  },
+  {
+    "id": "biology-b04-133",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Đại bàng có kiểu mỏ nào thích hợp với việc xé thịt?",
+    "answers": [
+      "Mỏ dẹt rất rộng",
+      "Không có mỏ",
+      "Mỏ khỏe và cong",
+      "Mỏ dạng ống mềm"
+    ],
+    "correctAnswer": "Mỏ khỏe và cong",
+    "explanation": "Đáp án đúng: Mỏ khỏe và cong. Mỏ của nhiều loài chim săn mồi thích nghi với việc giữ và xé thức ăn."
+  },
+  {
+    "id": "biology-b04-134",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Chân có màng bơi của vịt là một thích nghi chủ yếu với hoạt động nào?",
+    "answers": [
+      "Đào đá",
+      "Bơi",
+      "Bay cao",
+      "Leo vách đứng"
+    ],
+    "correctAnswer": "Bơi",
+    "explanation": "Đáp án đúng: Bơi. Màng giữa các ngón chân làm tăng diện tích tiếp xúc với nước và giúp tạo lực đẩy hiệu quả."
+  },
+  {
+    "id": "biology-b04-135",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hiện tượng nhiều loài chim di chuyển theo mùa giữa các khu vực được gọi là gì?",
+    "answers": [
+      "Lột xác",
+      "Di cư",
+      "Biến thái",
+      "Phân đôi"
+    ],
+    "correctAnswer": "Di cư",
+    "explanation": "Đáp án đúng: Di cư. Chim có thể di chuyển quãng đường rất lớn theo mùa để tìm thức ăn, nơi sinh sản hoặc điều kiện khí hậu phù hợp."
+  },
+  {
+    "id": "biology-b04-136",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Khả năng định hướng khi di cư của chim có thể dựa vào những tín hiệu nào?",
+    "answers": [
+      "Chỉ màu sắc của lông",
+      "Chỉ kích thước cơ thể",
+      "Mặt Trời, các ngôi sao, địa hình và từ trường Trái Đất",
+      "Không sử dụng bất kỳ tín hiệu nào"
+    ],
+    "correctAnswer": "Mặt Trời, các ngôi sao, địa hình và từ trường Trái Đất",
+    "explanation": "Đáp án đúng: Mặt Trời, các ngôi sao, địa hình và từ trường Trái Đất. Tùy loài, chim có thể kết hợp nhiều nguồn thông tin để định hướng."
+  },
+  {
+    "id": "biology-b04-137",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Tại sao chim cần lượng năng lượng lớn khi bay?",
+    "answers": [
+      "Vì chim không hô hấp",
+      "Vì chim không có tim",
+      "Vì chim không sử dụng oxy",
+      "Hoạt động của cơ bay và trao đổi chất diễn ra rất mạnh"
+    ],
+    "correctAnswer": "Hoạt động của cơ bay và trao đổi chất diễn ra rất mạnh",
+    "explanation": "Đáp án đúng: Hoạt động của cơ bay và trao đổi chất diễn ra rất mạnh. Bay là hoạt động tiêu tốn nhiều năng lượng và đòi hỏi hệ hô hấp, tuần hoàn hoạt động hiệu quả."
+  },
+  {
+    "id": "biology-b04-138",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Chim có vai trò sinh thái nào sau đây?",
+    "answers": [
+      "Phát tán hạt, thụ phấn và kiểm soát sinh vật khác",
+      "Không tham gia hệ sinh thái",
+      "Chỉ làm giảm oxy",
+      "Luôn phá hủy thực vật"
+    ],
+    "correctAnswer": "Phát tán hạt, thụ phấn và kiểm soát sinh vật khác",
+    "explanation": "Đáp án đúng: Phát tán hạt, thụ phấn và kiểm soát sinh vật khác. Các loài chim đảm nhiệm nhiều vai trò khác nhau trong hệ sinh thái."
+  },
+  {
+    "id": "biology-b04-139",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Loài chim nào nổi tiếng với khả năng hoạt động săn mồi vào ban đêm?",
+    "answers": [
+      "Chim cánh cụt",
+      "Đà điểu",
+      "Gà",
+      "Cú"
+    ],
+    "correctAnswer": "Cú",
+    "explanation": "Đáp án đúng: Cú. Nhiều loài cú có thị giác và thính giác thích nghi tốt với hoạt động săn mồi trong điều kiện ánh sáng yếu."
+  },
+  {
+    "id": "biology-b04-140",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Tổ hợp đặc điểm nào hỗ trợ mạnh khả năng bay ở chim?",
+    "answers": [
+      "Cánh, lông vũ, cơ ngực phát triển và hệ hô hấp hiệu quả",
+      "Da ẩm và thụ tinh ngoài",
+      "Vảy sừng và cơ thể sát đất",
+      "Mang, vây và bóng hơi"
+    ],
+    "correctAnswer": "Cánh, lông vũ, cơ ngực phát triển và hệ hô hấp hiệu quả",
+    "explanation": "Đáp án đúng: Cánh, lông vũ, cơ ngực phát triển và hệ hô hấp hiệu quả. Khả năng bay là kết quả phối hợp của nhiều đặc điểm giải phẫu và sinh lý."
+  },
+  {
+    "id": "biology-b04-141",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Đặc điểm nổi bật nhất dùng để nhận biết động vật có vú là gì?",
+    "answers": [
+      "Con cái có tuyến sữa",
+      "Có sáu chân",
+      "Có vảy",
+      "Có mang"
+    ],
+    "correctAnswer": "Con cái có tuyến sữa",
+    "explanation": "Đáp án đúng: Con cái có tuyến sữa. Tuyến sữa tạo sữa để nuôi con non và là đặc điểm đặc trưng của lớp Thú."
+  },
+  {
+    "id": "biology-b04-142",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Lớp phủ cơ thể đặc trưng của động vật có vú là gì?",
+    "answers": [
+      "Vảy cá",
+      "Lông",
+      "Chitin",
+      "Lông vũ"
+    ],
+    "correctAnswer": "Lông",
+    "explanation": "Đáp án đúng: Lông. Lông là đặc điểm đặc trưng của thú và có nhiều chức năng như giữ nhiệt, bảo vệ và cảm giác."
+  },
+  {
+    "id": "biology-b04-143",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Động vật có vú hô hấp bằng gì?",
+    "answers": [
+      "Phổi",
+      "Khí quản côn trùng",
+      "Da là chủ yếu",
+      "Mang"
+    ],
+    "correctAnswer": "Phổi",
+    "explanation": "Đáp án đúng: Phổi. Tất cả các loài thú, kể cả cá voi và cá heo sống dưới nước, đều hô hấp bằng phổi."
+  },
+  {
+    "id": "biology-b04-144",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tim của động vật có vú có bao nhiêu ngăn?",
+    "answers": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Đáp án đúng: 4. Tim thú có hai tâm nhĩ và hai tâm thất, giúp phân tách hoàn toàn hai dòng máu."
+  },
+  {
+    "id": "biology-b04-145",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Động vật có vú thuộc nhóm nào về điều hòa nhiệt độ?",
+    "answers": [
+      "Biến nhiệt",
+      "Hằng nhiệt",
+      "Luôn bằng nhiệt độ nước",
+      "Không điều hòa nhiệt"
+    ],
+    "correctAnswer": "Hằng nhiệt",
+    "explanation": "Đáp án đúng: Hằng nhiệt. Thú duy trì nhiệt độ cơ thể tương đối ổn định nhờ các cơ chế sinh lý và hành vi."
+  },
+  {
+    "id": "biology-b04-146",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Cơ hoành ở thú có vai trò quan trọng nhất trong hoạt động nào?",
+    "answers": [
+      "Tiêu hóa hóa học",
+      "Lọc máu",
+      "Hô hấp",
+      "Tạo tế bào máu"
+    ],
+    "correctAnswer": "Hô hấp",
+    "explanation": "Đáp án đúng: Hô hấp. Sự co và giãn của cơ hoành làm thay đổi thể tích lồng ngực và hỗ trợ quá trình thông khí phổi."
+  },
+  {
+    "id": "biology-b04-147",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Cá voi thuộc lớp động vật nào?",
+    "answers": [
+      "Bò sát",
+      "Lưỡng cư",
+      "Thú",
+      "Cá"
+    ],
+    "correctAnswer": "Thú",
+    "explanation": "Đáp án đúng: Thú. Cá voi hô hấp bằng phổi, sinh con và nuôi con bằng sữa."
+  },
+  {
+    "id": "biology-b04-148",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Dơi thuộc lớp nào?",
+    "answers": [
+      "Bò sát",
+      "Chim",
+      "Thú",
+      "Côn trùng"
+    ],
+    "correctAnswer": "Thú",
+    "explanation": "Đáp án đúng: Thú. Dơi có lông, tuyến sữa và các đặc điểm cơ bản của động vật có vú."
+  },
+  {
+    "id": "biology-b04-149",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Dơi nổi bật vì là nhóm thú có khả năng nào?",
+    "answers": [
+      "Quang hợp",
+      "Bay chủ động thực sự",
+      "Thở bằng mang",
+      "Sống không cần oxy"
+    ],
+    "correctAnswer": "Bay chủ động thực sự",
+    "explanation": "Đáp án đúng: Bay chủ động thực sự. Dơi là nhóm động vật có vú duy nhất có khả năng bay chủ động thực sự bằng cánh."
+  },
+  {
+    "id": "biology-b04-150",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Nhiều loài dơi định hướng và săn mồi trong bóng tối bằng cơ chế nào?",
+    "answers": [
+      "Tạo ánh sáng Mặt Trời",
+      "Định vị bằng tiếng vang",
+      "Đường bên",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Định vị bằng tiếng vang",
+    "explanation": "Đáp án đúng: Định vị bằng tiếng vang. Dơi phát ra âm thanh và phân tích tiếng vọng phản xạ để xác định vị trí vật thể."
+  },
+  {
+    "id": "biology-b04-151",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Cá heo có thể sử dụng cơ chế nào để xác định vật thể dưới nước?",
+    "answers": [
+      "Tạo điện như pin",
+      "Đọc ánh sáng bằng da",
+      "Định vị bằng tiếng vang",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Định vị bằng tiếng vang",
+    "explanation": "Đáp án đúng: Định vị bằng tiếng vang. Cá heo phát âm và phân tích tiếng vọng để nhận biết môi trường xung quanh."
+  },
+  {
+    "id": "biology-b04-152",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Voi thuộc nhóm động vật nào?",
+    "answers": [
+      "Chim",
+      "Thú",
+      "Bò sát",
+      "Lưỡng cư"
+    ],
+    "correctAnswer": "Thú",
+    "explanation": "Đáp án đúng: Thú. Voi là động vật có vú lớn sống trên cạn và con non được nuôi bằng sữa mẹ."
+  },
+  {
+    "id": "biology-b04-153",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Hổ thuộc nhóm thức ăn nào?",
+    "answers": [
+      "Động vật ăn thịt",
+      "Động vật ăn cỏ",
+      "Sinh vật sản xuất",
+      "Sinh vật quang hợp"
+    ],
+    "correctAnswer": "Động vật ăn thịt",
+    "explanation": "Đáp án đúng: Động vật ăn thịt. Hổ là động vật săn mồi lớn với hệ răng và cơ thể thích nghi với việc săn bắt con mồi."
+  },
+  {
+    "id": "biology-b04-154",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Bò thuộc nhóm động vật nào theo chế độ ăn chủ yếu?",
+    "answers": [
+      "Ăn thực vật",
+      "Chỉ ăn khoáng chất",
+      "Tự dưỡng",
+      "Ăn thịt"
+    ],
+    "correctAnswer": "Ăn thực vật",
+    "explanation": "Đáp án đúng: Ăn thực vật. Thức ăn của bò chủ yếu là các loại thực vật như cỏ."
+  },
+  {
+    "id": "biology-b04-155",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Bò thuộc nhóm động vật nhai lại. Đặc điểm này hỗ trợ tiêu hóa loại thức ăn nào?",
+    "answers": [
+      "Thực vật giàu cellulose",
+      "Kim loại",
+      "Ánh sáng",
+      "Đá"
+    ],
+    "correctAnswer": "Thực vật giàu cellulose",
+    "explanation": "Đáp án đúng: Thực vật giàu cellulose. Hệ tiêu hóa của động vật nhai lại chứa vi sinh vật cộng sinh giúp phân giải cellulose."
+  },
+  {
+    "id": "biology-b04-156",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Dạ dày của bò thường được mô tả gồm bao nhiêu ngăn?",
+    "answers": [
+      "4",
+      "3",
+      "6",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Đáp án đúng: 4. Dạ dày bò gồm dạ cỏ, dạ tổ ong, dạ lá sách và dạ múi khế."
+  },
+  {
+    "id": "biology-b04-157",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Động vật ăn thịt thường có răng nanh phát triển để làm gì?",
+    "answers": [
+      "Nghiền hạt như cối xay",
+      "Giữ và xé con mồi",
+      "Quang hợp",
+      "Lọc nước qua mang"
+    ],
+    "correctAnswer": "Giữ và xé con mồi",
+    "explanation": "Đáp án đúng: Giữ và xé con mồi. Răng nanh dài và sắc là một thích nghi phổ biến ở nhiều thú săn mồi."
+  },
+  {
+    "id": "biology-b04-158",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Răng hàm rộng của nhiều động vật ăn cỏ thích nghi với chức năng nào?",
+    "answers": [
+      "Tiêm nọc độc",
+      "Hút máu",
+      "Nghiền thức ăn thực vật",
+      "Trao đổi khí"
+    ],
+    "correctAnswer": "Nghiền thức ăn thực vật",
+    "explanation": "Đáp án đúng: Nghiền thức ăn thực vật. Bề mặt răng hàm rộng giúp nghiền nhỏ vật liệu thực vật trước khi tiêu hóa."
+  },
+  {
+    "id": "biology-b04-159",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Kangaroo thuộc nhóm thú nào?",
+    "answers": [
+      "Bò sát",
+      "Thú đẻ trứng",
+      "Chim",
+      "Thú có túi"
+    ],
+    "correctAnswer": "Thú có túi",
+    "explanation": "Đáp án đúng: Thú có túi. Con non kangaroo sinh ra ở giai đoạn phát triển rất sớm và tiếp tục phát triển gắn với túi của mẹ."
+  },
+  {
+    "id": "biology-b04-160",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Thú mỏ vịt có đặc điểm sinh sản đặc biệt nào?",
+    "answers": [
+      "Phân đôi",
+      "Không có sinh sản hữu tính",
+      "Sinh sản bằng bào tử",
+      "Đẻ trứng"
+    ],
+    "correctAnswer": "Đẻ trứng",
+    "explanation": "Đáp án đúng: Đẻ trứng. Thú mỏ vịt thuộc nhóm thú đơn huyệt, một nhóm thú hiện đại vẫn sinh sản bằng cách đẻ trứng."
+  },
+  {
+    "id": "biology-b04-161",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Thú có nhau thai có đặc điểm nào?",
+    "answers": [
+      "Phôi luôn phát triển ngoài nước",
+      "Không có phôi",
+      "Phôi phát triển trong tử cung và trao đổi chất với mẹ qua nhau thai",
+      "Tất cả đều đẻ trứng"
+    ],
+    "correctAnswer": "Phôi phát triển trong tử cung và trao đổi chất với mẹ qua nhau thai",
+    "explanation": "Đáp án đúng: Phôi phát triển trong tử cung và trao đổi chất với mẹ qua nhau thai. Nhau thai hỗ trợ trao đổi khí, chất dinh dưỡng và chất thải giữa mẹ và phôi."
+  },
+  {
+    "id": "biology-b04-162",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Con người thuộc lớp động vật nào?",
+    "answers": [
+      "Chim",
+      "Thú",
+      "Lưỡng cư",
+      "Bò sát"
+    ],
+    "correctAnswer": "Thú",
+    "explanation": "Đáp án đúng: Thú. Con người có những đặc điểm của động vật có vú như lông, tuyến sữa, phổi và tim bốn ngăn."
+  },
+  {
+    "id": "biology-b04-163",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Con người thuộc bộ động vật nào?",
+    "answers": [
+      "Gặm nhấm",
+      "Linh trưởng",
+      "Ăn thịt",
+      "Guốc chẵn"
+    ],
+    "correctAnswer": "Linh trưởng",
+    "explanation": "Đáp án đúng: Linh trưởng. Con người thuộc bộ Linh trưởng cùng với các nhóm như khỉ và vượn."
+  },
+  {
+    "id": "biology-b04-164",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Một đặc điểm nổi bật của nhiều loài linh trưởng là gì?",
+    "answers": [
+      "Có sáu chân",
+      "Có mang",
+      "Có lông vũ",
+      "Bàn tay có khả năng cầm nắm tốt"
+    ],
+    "correctAnswer": "Bàn tay có khả năng cầm nắm tốt",
+    "explanation": "Đáp án đúng: Bàn tay có khả năng cầm nắm tốt. Chi trước linh hoạt hỗ trợ nhiều loài linh trưởng leo trèo và thao tác với vật thể."
+  },
+  {
+    "id": "biology-b04-165",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Lớp mỡ dưới da dày ở nhiều thú biển như cá voi có tác dụng quan trọng nào?",
+    "answers": [
+      "Quang hợp",
+      "Thay thế phổi",
+      "Tạo mang",
+      "Giữ nhiệt"
+    ],
+    "correctAnswer": "Giữ nhiệt",
+    "explanation": "Đáp án đúng: Giữ nhiệt. Lớp mỡ dày làm giảm sự mất nhiệt trong môi trường nước lạnh."
+  },
+  {
+    "id": "biology-b04-166",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Gấu Bắc Cực có nhiều đặc điểm thích nghi với môi trường lạnh. Đặc điểm nào hỗ trợ giữ nhiệt?",
+    "answers": [
+      "Da luôn ẩm",
+      "Mang lớn",
+      "Vây cá",
+      "Lông dày và lớp mỡ dưới da"
+    ],
+    "correctAnswer": "Lông dày và lớp mỡ dưới da",
+    "explanation": "Đáp án đúng: Lông dày và lớp mỡ dưới da. Các lớp cách nhiệt này giúp hạn chế mất nhiệt trong môi trường rất lạnh."
+  },
+  {
+    "id": "biology-b04-167",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Ngủ đông ở một số loài thú giúp chúng chủ yếu đối phó với điều kiện nào?",
+    "answers": [
+      "Thời tiết lạnh và nguồn thức ăn khan hiếm",
+      "Không có thay đổi môi trường",
+      "Nguồn thức ăn vô hạn",
+      "Nhiệt độ luôn tối ưu"
+    ],
+    "correctAnswer": "Thời tiết lạnh và nguồn thức ăn khan hiếm",
+    "explanation": "Đáp án đúng: Thời tiết lạnh và nguồn thức ăn khan hiếm. Trong trạng thái ngủ đông, hoạt động trao đổi chất giảm mạnh giúp tiết kiệm năng lượng."
+  },
+  {
+    "id": "biology-b04-168",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Tại sao thú cần lượng năng lượng tương đối lớn để duy trì cơ thể?",
+    "answers": [
+      "Vì thú không tiêu hóa thức ăn",
+      "Vì thú không có hệ tuần hoàn",
+      "Vì thú không hô hấp",
+      "Phải duy trì nhiệt độ cơ thể tương đối ổn định"
+    ],
+    "correctAnswer": "Phải duy trì nhiệt độ cơ thể tương đối ổn định",
+    "explanation": "Đáp án đúng: Phải duy trì nhiệt độ cơ thể tương đối ổn định. Quá trình sinh nhiệt và điều hòa thân nhiệt đòi hỏi nguồn năng lượng đáng kể."
+  },
+  {
+    "id": "biology-b04-169",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Chăm sóc con non phát triển ở nhiều loài thú mang lại lợi ích nào?",
+    "answers": [
+      "Loại bỏ hoàn toàn chọn lọc tự nhiên",
+      "Làm con non không cần thức ăn",
+      "Làm con non không cần hô hấp",
+      "Tăng khả năng sống sót của con non"
+    ],
+    "correctAnswer": "Tăng khả năng sống sót của con non",
+    "explanation": "Đáp án đúng: Tăng khả năng sống sót của con non. Việc cung cấp thức ăn, bảo vệ và truyền đạt hành vi giúp con non có cơ hội sống sót cao hơn."
+  },
+  {
+    "id": "biology-b04-170",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Tổ hợp đặc điểm nào đặc trưng nhất cho lớp Thú?",
+    "answers": [
+      "Có lông, tuyến sữa, phổi và hằng nhiệt",
+      "Có mang, vây và đường bên",
+      "Có lông vũ, túi khí và mỏ",
+      "Da trần ẩm và biến thái qua nòng nọc"
+    ],
+    "correctAnswer": "Có lông, tuyến sữa, phổi và hằng nhiệt",
+    "explanation": "Đáp án đúng: Có lông, tuyến sữa, phổi và hằng nhiệt. Đây là tổ hợp những đặc điểm quan trọng giúp phân biệt thú với các nhóm động vật có xương sống khác."
+  },
+  {
+    "id": "biology-b04-171",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Sự kết hợp giữa giao tử đực và giao tử cái được gọi là gì?",
+    "answers": [
+      "Hô hấp",
+      "Quang hợp",
+      "Thụ tinh",
+      "Lột xác"
+    ],
+    "correctAnswer": "Thụ tinh",
+    "explanation": "Đáp án đúng: Thụ tinh. Thụ tinh là quá trình kết hợp giữa giao tử đực và giao tử cái để hình thành hợp tử."
+  },
+  {
+    "id": "biology-b04-172",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tế bào đầu tiên hình thành sau thụ tinh được gọi là gì?",
+    "answers": [
+      "Tinh trùng",
+      "Neuron",
+      "Hồng cầu",
+      "Hợp tử"
+    ],
+    "correctAnswer": "Hợp tử",
+    "explanation": "Đáp án đúng: Hợp tử. Hợp tử hình thành từ sự kết hợp của hai giao tử và là điểm bắt đầu của một cơ thể mới trong sinh sản hữu tính."
+  },
+  {
+    "id": "biology-b04-173",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Thụ tinh ngoài thường gặp ở nhiều động vật sống trong môi trường nào?",
+    "answers": [
+      "Hang không có nước",
+      "Không gian",
+      "Sa mạc khô",
+      "Nước"
+    ],
+    "correctAnswer": "Nước",
+    "explanation": "Đáp án đúng: Nước. Môi trường nước giúp giao tử không bị khô và tạo điều kiện để tinh trùng tiếp cận trứng."
+  },
+  {
+    "id": "biology-b04-174",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Thụ tinh trong có ưu điểm quan trọng nào đối với động vật sống trên cạn?",
+    "answers": [
+      "Làm giao tử không cần DNA",
+      "Cho phép phôi quang hợp",
+      "Loại bỏ hoàn toàn nhu cầu sinh sản",
+      "Giảm sự phụ thuộc của quá trình thụ tinh vào nước bên ngoài"
+    ],
+    "correctAnswer": "Giảm sự phụ thuộc của quá trình thụ tinh vào nước bên ngoài",
+    "explanation": "Đáp án đúng: Giảm sự phụ thuộc của quá trình thụ tinh vào nước bên ngoài. Giao tử gặp nhau bên trong cơ thể con cái nên được bảo vệ tốt hơn khỏi môi trường khô."
+  },
+  {
+    "id": "biology-b04-175",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Động vật đẻ trứng được gọi là gì?",
+    "answers": [
+      "Sinh vật tự dưỡng",
+      "Động vật noãn sinh",
+      "Sinh vật phân giải",
+      "Sinh vật nhân sơ"
+    ],
+    "correctAnswer": "Động vật noãn sinh",
+    "explanation": "Đáp án đúng: Động vật noãn sinh. Ở nhóm này, con non phát triển trong trứng được đẻ ra ngoài cơ thể mẹ."
+  },
+  {
+    "id": "biology-b04-176",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Ở động vật đẻ con, phôi thường phát triển ở đâu trước khi được sinh ra?",
+    "answers": [
+      "Trong đất bắt buộc",
+      "Trong không khí",
+      "Trên lá cây",
+      "Bên trong cơ thể mẹ"
+    ],
+    "correctAnswer": "Bên trong cơ thể mẹ",
+    "explanation": "Đáp án đúng: Bên trong cơ thể mẹ. Ở nhiều động vật đẻ con, phôi được bảo vệ và phát triển trong hệ sinh sản của con mẹ."
+  },
+  {
+    "id": "biology-b04-177",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Biến thái là quá trình nào?",
+    "answers": [
+      "Sinh vật tạo thức ăn",
+      "Tế bào phân giải glucose",
+      "Con non thay đổi rõ rệt về hình thái và cấu tạo khi phát triển thành trưởng thành",
+      "Con vật chỉ tăng khối lượng mà không thay đổi"
+    ],
+    "correctAnswer": "Con non thay đổi rõ rệt về hình thái và cấu tạo khi phát triển thành trưởng thành",
+    "explanation": "Đáp án đúng: Con non thay đổi rõ rệt về hình thái và cấu tạo khi phát triển thành trưởng thành. Biến thái xuất hiện ở nhiều nhóm như côn trùng và lưỡng cư."
+  },
+  {
+    "id": "biology-b04-178",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Biến thái hoàn toàn ở côn trùng có giai đoạn nào mà biến thái không hoàn toàn không có?",
+    "answers": [
+      "Trứng",
+      "Nhộng",
+      "Giao tử",
+      "Con trưởng thành"
+    ],
+    "correctAnswer": "Nhộng",
+    "explanation": "Đáp án đúng: Nhộng. Côn trùng biến thái hoàn toàn trải qua trứng, ấu trùng, nhộng và trưởng thành."
+  },
+  {
+    "id": "biology-b04-179",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Ấu trùng và con trưởng thành có chế độ ăn khác nhau có thể mang lại lợi ích gì?",
+    "answers": [
+      "Giảm cạnh tranh thức ăn giữa các giai đoạn",
+      "Loại bỏ hoàn toàn kẻ săn mồi",
+      "Ngăn quá trình sinh sản",
+      "Làm cả hai không cần thức ăn"
+    ],
+    "correctAnswer": "Giảm cạnh tranh thức ăn giữa các giai đoạn",
+    "explanation": "Đáp án đúng: Giảm cạnh tranh thức ăn giữa các giai đoạn. Khi sử dụng các nguồn tài nguyên khác nhau, ấu trùng và con trưởng thành ít cạnh tranh trực tiếp với nhau hơn."
+  },
+  {
+    "id": "biology-b04-180",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Sinh sản hữu tính tạo ra con non có đặc điểm di truyền như thế nào?",
+    "answers": [
+      "Không nhận vật chất di truyền",
+      "Luôn giống hệt một bố hoặc mẹ",
+      "Không có DNA",
+      "Có sự kết hợp vật chất di truyền từ bố và mẹ"
+    ],
+    "correctAnswer": "Có sự kết hợp vật chất di truyền từ bố và mẹ",
+    "explanation": "Đáp án đúng: Có sự kết hợp vật chất di truyền từ bố và mẹ. Điều này góp phần tạo ra biến dị di truyền giữa các cá thể."
+  },
+  {
+    "id": "biology-b04-181",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Một lợi thế quan trọng của sinh sản hữu tính là gì?",
+    "answers": [
+      "Không cần giao tử",
+      "Mọi con non giống hệt nhau",
+      "Không xảy ra di truyền",
+      "Tạo ra đa dạng di truyền"
+    ],
+    "correctAnswer": "Tạo ra đa dạng di truyền",
+    "explanation": "Đáp án đúng: Tạo ra đa dạng di truyền. Sự tái tổ hợp vật chất di truyền tạo nên nhiều tổ hợp gene khác nhau ở thế hệ sau."
+  },
+  {
+    "id": "biology-b04-182",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Sinh sản vô tính thường tạo ra con non có đặc điểm nào?",
+    "answers": [
+      "Không có DNA",
+      "Có kiểu gene rất giống cơ thể mẹ nếu không có đột biến",
+      "Luôn khác hoàn toàn cơ thể mẹ",
+      "Luôn có hai bố mẹ"
+    ],
+    "correctAnswer": "Có kiểu gene rất giống cơ thể mẹ nếu không có đột biến",
+    "explanation": "Đáp án đúng: Có kiểu gene rất giống cơ thể mẹ nếu không có đột biến. Sinh sản vô tính không có sự kết hợp giao tử từ hai cá thể."
+  },
+  {
+    "id": "biology-b04-183",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Thủy tức có thể sinh sản vô tính bằng hình thức nào?",
+    "answers": [
+      "Quang hợp",
+      "Thụ phấn",
+      "Tạo hạt",
+      "Nảy chồi"
+    ],
+    "correctAnswer": "Nảy chồi",
+    "explanation": "Đáp án đúng: Nảy chồi. Một chồi nhỏ hình thành trên cơ thể thủy tức, phát triển rồi có thể tách ra thành cá thể mới."
+  },
+  {
+    "id": "biology-b04-184",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Chăm sóc trứng và con non thường có tác động nào?",
+    "answers": [
+      "Tăng khả năng sống sót của thế hệ sau",
+      "Loại bỏ nhu cầu sinh sản",
+      "Làm con non không cần năng lượng",
+      "Ngăn hoàn toàn con non trưởng thành"
+    ],
+    "correctAnswer": "Tăng khả năng sống sót của thế hệ sau",
+    "explanation": "Đáp án đúng: Tăng khả năng sống sót của thế hệ sau. Bảo vệ, giữ ấm và cung cấp thức ăn có thể làm giảm nguy cơ tử vong ở con non."
+  },
+  {
+    "id": "biology-b04-185",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Loài sinh rất nhiều con nhưng chăm sóc ít thường theo chiến lược nào?",
+    "answers": [
+      "Không chịu tác động của môi trường",
+      "Đảm bảo mọi con non đều sống",
+      "Dựa vào số lượng lớn để một phần con non sống sót",
+      "Không có chọn lọc tự nhiên"
+    ],
+    "correctAnswer": "Dựa vào số lượng lớn để một phần con non sống sót",
+    "explanation": "Đáp án đúng: Dựa vào số lượng lớn để một phần con non sống sót. Nhiều loài tạo số lượng lớn trứng hoặc con non nhưng đầu tư ít vào từng cá thể."
+  },
+  {
+    "id": "biology-b04-186",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tập tính động vật là gì?",
+    "answers": [
+      "Chuỗi phản ứng của động vật trước các kích thích",
+      "Quá trình tạo cellulose",
+      "Quá trình quang hợp",
+      "Quá trình hình thành đá"
+    ],
+    "correctAnswer": "Chuỗi phản ứng của động vật trước các kích thích",
+    "explanation": "Đáp án đúng: Chuỗi phản ứng của động vật trước các kích thích. Tập tính giúp động vật thích nghi với môi trường và tăng khả năng sống sót, sinh sản."
+  },
+  {
+    "id": "biology-b04-187",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tập tính bẩm sinh có đặc điểm nào?",
+    "answers": [
+      "Có cơ sở di truyền và xuất hiện mà không cần học đầy đủ trước đó",
+      "Chỉ có ở con người",
+      "Chỉ xuất hiện sau nhiều năm huấn luyện",
+      "Không liên quan hệ thần kinh"
+    ],
+    "correctAnswer": "Có cơ sở di truyền và xuất hiện mà không cần học đầy đủ trước đó",
+    "explanation": "Đáp án đúng: Có cơ sở di truyền và xuất hiện mà không cần học đầy đủ trước đó. Nhiều hành vi bản năng có thể xuất hiện ngay khi động vật đạt giai đoạn phát triển phù hợp."
+  },
+  {
+    "id": "biology-b04-188",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "easy",
+    "question": "Tập tính học được hình thành chủ yếu nhờ yếu tố nào?",
+    "answers": [
+      "Thụ phấn",
+      "Tạo thành tế bào",
+      "Kinh nghiệm và quá trình học tập",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Kinh nghiệm và quá trình học tập",
+    "explanation": "Đáp án đúng: Kinh nghiệm và quá trình học tập. Động vật có thể thay đổi hành vi dựa trên những trải nghiệm trong quá trình sống."
+  },
+  {
+    "id": "biology-b04-189",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Chó tiết nước bọt khi nghe âm thanh đã được liên kết nhiều lần với thức ăn là ví dụ của hiện tượng nào?",
+    "answers": [
+      "Thụ tinh",
+      "Biến thái",
+      "Điều kiện hóa",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Điều kiện hóa",
+    "explanation": "Đáp án đúng: Điều kiện hóa. Động vật hình thành mối liên hệ giữa một tín hiệu và một sự kiện thông qua quá trình học tập."
+  },
+  {
+    "id": "biology-b04-190",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Động vật bảo vệ một khu vực khỏi các cá thể khác thường đang thể hiện tập tính gì?",
+    "answers": [
+      "Lột xác",
+      "Biến thái",
+      "Bảo vệ lãnh thổ",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Bảo vệ lãnh thổ",
+    "explanation": "Đáp án đúng: Bảo vệ lãnh thổ. Lãnh thổ có thể chứa nguồn thức ăn, nơi ở hoặc địa điểm sinh sản quan trọng."
+  },
+  {
+    "id": "biology-b04-191",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Sống thành đàn có thể mang lại lợi ích nào cho động vật?",
+    "answers": [
+      "Hỗ trợ tìm thức ăn và giảm nguy cơ bị săn mồi",
+      "Không cần sinh sản",
+      "Làm mọi cá thể bất tử",
+      "Loại bỏ hoàn toàn cạnh tranh"
+    ],
+    "correctAnswer": "Hỗ trợ tìm thức ăn và giảm nguy cơ bị săn mồi",
+    "explanation": "Đáp án đúng: Hỗ trợ tìm thức ăn và giảm nguy cơ bị săn mồi. Sống theo nhóm có thể giúp phát hiện nguy hiểm, phòng vệ và phối hợp kiếm ăn."
+  },
+  {
+    "id": "biology-b04-192",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Màu sắc giúp động vật hòa lẫn với môi trường được gọi là gì?",
+    "answers": [
+      "Biến thái",
+      "Lên men",
+      "Ngụy trang",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Ngụy trang",
+    "explanation": "Đáp án đúng: Ngụy trang. Màu sắc, hoa văn hoặc hình dạng giống môi trường có thể giúp động vật tránh bị phát hiện."
+  },
+  {
+    "id": "biology-b04-193",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Ngụy trang có thể giúp động vật săn mồi bằng cách nào?",
+    "answers": [
+      "Tạo thêm oxy",
+      "Tăng nhiệt độ Mặt Trời",
+      "Làm con mồi mất DNA",
+      "Giúp tiếp cận con mồi mà khó bị phát hiện"
+    ],
+    "correctAnswer": "Giúp tiếp cận con mồi mà khó bị phát hiện",
+    "explanation": "Đáp án đúng: Giúp tiếp cận con mồi mà khó bị phát hiện. Ngụy trang không chỉ giúp tránh kẻ săn mồi mà còn hỗ trợ nhiều loài săn mồi phục kích."
+  },
+  {
+    "id": "biology-b04-194",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Màu sắc cảnh báo nổi bật ở một số động vật thường có ý nghĩa gì?",
+    "answers": [
+      "Giúp động vật quang hợp",
+      "Cảnh báo kẻ săn mồi về độc tính hoặc khả năng phòng vệ",
+      "Làm động vật vô hình hoàn toàn",
+      "Cho biết động vật không có DNA"
+    ],
+    "correctAnswer": "Cảnh báo kẻ săn mồi về độc tính hoặc khả năng phòng vệ",
+    "explanation": "Đáp án đúng: Cảnh báo kẻ săn mồi về độc tính hoặc khả năng phòng vệ. Màu sắc nổi bật có thể giúp kẻ săn mồi học cách tránh những con mồi nguy hiểm."
+  },
+  {
+    "id": "biology-b04-195",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Hiện tượng một loài có hình dạng hoặc màu sắc giống loài khác để tăng khả năng sống sót được gọi là gì?",
+    "answers": [
+      "Hô hấp",
+      "Thụ tinh",
+      "Tiêu hóa",
+      "Bắt chước"
+    ],
+    "correctAnswer": "Bắt chước",
+    "explanation": "Đáp án đúng: Bắt chước. Sự giống nhau với một loài nguy hiểm hoặc không hấp dẫn có thể giúp một số động vật giảm nguy cơ bị săn mồi."
+  },
+  {
+    "id": "biology-b04-196",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "medium",
+    "question": "Di cư ở động vật thường liên quan đến mục đích nào?",
+    "answers": [
+      "Ngừng sinh sản vĩnh viễn",
+      "Tạo cellulose",
+      "Tìm thức ăn, nơi sinh sản hoặc điều kiện môi trường phù hợp",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Tìm thức ăn, nơi sinh sản hoặc điều kiện môi trường phù hợp",
+    "explanation": "Đáp án đúng: Tìm thức ăn, nơi sinh sản hoặc điều kiện môi trường phù hợp. Di cư giúp động vật khai thác những môi trường thuận lợi vào các thời điểm khác nhau."
+  },
+  {
+    "id": "biology-b04-197",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Trong sinh học tiến hóa, thích nghi được hiểu là gì?",
+    "answers": [
+      "Đặc điểm giúp sinh vật tăng khả năng sống sót hoặc sinh sản trong môi trường nhất định",
+      "Một đặc điểm luôn có lợi trong mọi môi trường",
+      "Khả năng thay đổi gene theo ý muốn",
+      "Mọi thay đổi xảy ra trong đời cá thể đều được di truyền"
+    ],
+    "correctAnswer": "Đặc điểm giúp sinh vật tăng khả năng sống sót hoặc sinh sản trong môi trường nhất định",
+    "explanation": "Đáp án đúng: Đặc điểm giúp sinh vật tăng khả năng sống sót hoặc sinh sản trong môi trường nhất định. Giá trị của một đặc điểm thích nghi phụ thuộc vào điều kiện môi trường."
+  },
+  {
+    "id": "biology-b04-198",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Chọn lọc tự nhiên tác động trực tiếp lên yếu tố nào?",
+    "answers": [
+      "Màu sắc của môi trường mà không liên quan sinh vật",
+      "Mong muốn tiến hóa của sinh vật",
+      "Các khác biệt về khả năng sống sót và sinh sản giữa các cá thể",
+      "Mọi cá thể theo cách hoàn toàn giống nhau"
+    ],
+    "correctAnswer": "Các khác biệt về khả năng sống sót và sinh sản giữa các cá thể",
+    "explanation": "Đáp án đúng: Các khác biệt về khả năng sống sót và sinh sản giữa các cá thể. Những biến dị di truyền có lợi trong một môi trường có thể trở nên phổ biến hơn qua nhiều thế hệ."
+  },
+  {
+    "id": "biology-b04-199",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Vì sao đa dạng sinh học động vật có ý nghĩa quan trọng đối với hệ sinh thái?",
+    "answers": [
+      "Hệ sinh thái chỉ cần một loài",
+      "Mọi loài có chức năng hoàn toàn giống nhau",
+      "Động vật không ảnh hưởng đến hệ sinh thái",
+      "Các loài đảm nhiệm nhiều vai trò khác nhau và tạo nên mạng lưới tương tác sinh thái"
+    ],
+    "correctAnswer": "Các loài đảm nhiệm nhiều vai trò khác nhau và tạo nên mạng lưới tương tác sinh thái",
+    "explanation": "Đáp án đúng: Các loài đảm nhiệm nhiều vai trò khác nhau và tạo nên mạng lưới tương tác sinh thái. Động vật có thể là sinh vật tiêu thụ, thụ phấn, phát tán hạt, săn mồi và thực hiện nhiều chức năng sinh thái khác."
+  },
+  {
+    "id": "biology-b04-200",
+    "category": "biology",
+    "topic": "animals",
+    "difficulty": "hard",
+    "question": "Nhận định nào mô tả đúng nhất sự đa dạng của giới Động vật?",
+    "answers": [
+      "Tất cả động vật có cấu tạo và cách sống giống nhau",
+      "Tất cả động vật đều có xương sống",
+      "Động vật đã tiến hóa nhiều cấu tạo, cách sống và hình thức thích nghi khác nhau",
+      "Tất cả động vật đều sống trên cạn"
+    ],
+    "correctAnswer": "Động vật đã tiến hóa nhiều cấu tạo, cách sống và hình thức thích nghi khác nhau",
+    "explanation": "Đáp án đúng: Động vật đã tiến hóa nhiều cấu tạo, cách sống và hình thức thích nghi khác nhau. Từ các động vật không xương sống nhỏ bé đến cá, lưỡng cư, bò sát, chim và thú, giới Động vật thể hiện mức độ đa dạng sinh học rất lớn."
+  }
+]

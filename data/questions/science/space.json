@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "science-b04-001",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Trái Đất là hành tinh thứ mấy tính từ Mặt Trời?",
+    "answers": [
+      "Thứ tư",
+      "Thứ ba",
+      "Thứ hai",
+      "Thứ năm"
+    ],
+    "correctAnswer": "Thứ ba",
+    "explanation": "Đáp án đúng: Thứ ba. Trái Đất nằm sau Sao Thủy và Sao Kim."
+  },
+  {
+    "id": "science-b04-002",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Trái Đất mất khoảng bao lâu để quay một vòng quanh Mặt Trời?",
+    "answers": [
+      "30 ngày",
+      "24 giờ",
+      "365,25 ngày",
+      "12 giờ"
+    ],
+    "correctAnswer": "365,25 ngày",
+    "explanation": "Đáp án đúng: Khoảng 365,25 ngày, tạo nên một năm."
+  },
+  {
+    "id": "science-b04-003",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Trái Đất mất khoảng bao lâu để tự quay một vòng quanh trục?",
+    "answers": [
+      "24 giờ",
+      "30 ngày",
+      "12 tháng",
+      "365 ngày"
+    ],
+    "correctAnswer": "24 giờ",
+    "explanation": "Đáp án đúng: Khoảng 24 giờ."
+  },
+  {
+    "id": "science-b04-004",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hiện tượng ngày và đêm chủ yếu do điều gì tạo ra?",
+    "answers": [
+      "Mặt Trăng che Mặt Trời mỗi ngày",
+      "Trái Đất tự quay",
+      "Trái Đất thay đổi kích thước",
+      "Mặt Trời quay quanh Trái Đất"
+    ],
+    "correctAnswer": "Trái Đất tự quay",
+    "explanation": "Đáp án đúng: Trái Đất tự quay quanh trục."
+  },
+  {
+    "id": "science-b04-005",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Trục quay của Trái Đất nghiêng khoảng bao nhiêu độ so với phương vuông góc với mặt phẳng quỹ đạo?",
+    "answers": [
+      "23,5°",
+      "90°",
+      "5°",
+      "45°"
+    ],
+    "correctAnswer": "23,5°",
+    "explanation": "Đáp án đúng: Khoảng 23,5°."
+  },
+  {
+    "id": "science-b04-006",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Nguyên nhân chính tạo ra các mùa trên Trái Đất là gì?",
+    "answers": [
+      "Mặt Trăng",
+      "Khoảng cách Trái Đất-Mặt Trời thay đổi hoàn toàn",
+      "Gió Mặt Trời",
+      "Trục Trái Đất nghiêng khi quay quanh Mặt Trời"
+    ],
+    "correctAnswer": "Trục Trái Đất nghiêng khi quay quanh Mặt Trời",
+    "explanation": "Đáp án đúng: Độ nghiêng trục kết hợp với chuyển động quanh Mặt Trời làm thay đổi góc chiếu và thời gian nhận ánh sáng."
+  },
+  {
+    "id": "science-b04-007",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Khoảng bao nhiêu phần trăm bề mặt Trái Đất được bao phủ bởi nước?",
+    "answers": [
+      "Khoảng 10%",
+      "Khoảng 30%",
+      "Khoảng 95%",
+      "Khoảng 71%"
+    ],
+    "correctAnswer": "Khoảng 71%",
+    "explanation": "Đáp án đúng: Khoảng 71%."
+  },
+  {
+    "id": "science-b04-008",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Khí chiếm tỷ lệ lớn nhất trong khí quyển Trái Đất là gì?",
+    "answers": [
+      "Oxy",
+      "Carbon dioxide",
+      "Hydro",
+      "Nitơ"
+    ],
+    "correctAnswer": "Nitơ",
+    "explanation": "Đáp án đúng: Nitơ, chiếm khoảng 78% khí quyển khô."
+  },
+  {
+    "id": "science-b04-009",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Oxy chiếm khoảng bao nhiêu phần trăm khí quyển Trái Đất?",
+    "answers": [
+      "50%",
+      "78%",
+      "1%",
+      "21%"
+    ],
+    "correctAnswer": "21%",
+    "explanation": "Đáp án đúng: Khoảng 21%."
+  },
+  {
+    "id": "science-b04-010",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Vệ tinh tự nhiên của Trái Đất là gì?",
+    "answers": [
+      "Sao Kim",
+      "Sao Hỏa",
+      "Mặt Trăng",
+      "Mặt Trời"
+    ],
+    "correctAnswer": "Mặt Trăng",
+    "explanation": "Đáp án đúng: Mặt Trăng."
+  },
+  {
+    "id": "science-b04-011",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Mặt Trăng quay quanh thiên thể nào?",
+    "answers": [
+      "Sao Hỏa",
+      "Trái Đất",
+      "Sao Mộc",
+      "Sao Kim"
+    ],
+    "correctAnswer": "Trái Đất",
+    "explanation": "Đáp án đúng: Trái Đất."
+  },
+  {
+    "id": "science-b04-012",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Khoảng cách trung bình từ Trái Đất đến Mặt Trăng là bao nhiêu?",
+    "answers": [
+      "Khoảng 38.000 km",
+      "Khoảng 150 triệu km",
+      "Khoảng 1,5 triệu km",
+      "Khoảng 384.400 km"
+    ],
+    "correctAnswer": "Khoảng 384.400 km",
+    "explanation": "Đáp án đúng: Khoảng 384.400 km."
+  },
+  {
+    "id": "science-b04-013",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Đường kính Mặt Trăng khoảng bao nhiêu?",
+    "answers": [
+      "1.000 km",
+      "20.000 km",
+      "12.742 km",
+      "3.474 km"
+    ],
+    "correctAnswer": "3.474 km",
+    "explanation": "Đáp án đúng: Khoảng 3.474 km."
+  },
+  {
+    "id": "science-b04-014",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Mặt Trăng có tự phát ra ánh sáng nhìn thấy mạnh như Mặt Trời không?",
+    "answers": [
+      "Không",
+      "Chỉ ban đêm",
+      "Chỉ khi trăng tròn",
+      "Có"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Ánh sáng Mặt Trăng nhìn thấy chủ yếu là ánh sáng Mặt Trời phản xạ."
+  },
+  {
+    "id": "science-b04-015",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tại sao từ Trái Đất chúng ta thường nhìn thấy gần như cùng một mặt của Mặt Trăng?",
+    "answers": [
+      "Trái Đất không quay",
+      "Mặt Trăng không quay",
+      "Mặt Trăng có một mặt phát sáng",
+      "Mặt Trăng bị khóa thủy triều với Trái Đất"
+    ],
+    "correctAnswer": "Mặt Trăng bị khóa thủy triều với Trái Đất",
+    "explanation": "Đáp án đúng: Chu kỳ tự quay của Mặt Trăng gần bằng chu kỳ nó quay quanh Trái Đất."
+  },
+  {
+    "id": "science-b04-016",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Mặt Trăng mất khoảng bao lâu để hoàn thành một vòng quỹ đạo quanh Trái Đất so với các sao?",
+    "answers": [
+      "7 ngày",
+      "365 ngày",
+      "27,3 ngày",
+      "24 giờ"
+    ],
+    "correctAnswer": "27,3 ngày",
+    "explanation": "Đáp án đúng: Khoảng 27,3 ngày."
+  },
+  {
+    "id": "science-b04-017",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Chu kỳ từ một lần trăng tròn đến lần trăng tròn tiếp theo khoảng bao lâu?",
+    "answers": [
+      "24 giờ",
+      "29,5 ngày",
+      "14 ngày",
+      "365 ngày"
+    ],
+    "correctAnswer": "29,5 ngày",
+    "explanation": "Đáp án đúng: Khoảng 29,5 ngày, gọi là tháng giao hội."
+  },
+  {
+    "id": "science-b04-018",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Khi Mặt Trăng nằm giữa Trái Đất và Mặt Trời, hiện tượng nào có thể xảy ra nếu ba thiên thể thẳng hàng phù hợp?",
+    "answers": [
+      "Nguyệt thực",
+      "Mưa sao băng",
+      "Nhật thực",
+      "Cực quang"
+    ],
+    "correctAnswer": "Nhật thực",
+    "explanation": "Đáp án đúng: Nhật thực."
+  },
+  {
+    "id": "science-b04-019",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Khi Trái Đất nằm giữa Mặt Trời và Mặt Trăng, hiện tượng nào có thể xảy ra nếu chúng thẳng hàng?",
+    "answers": [
+      "Siêu tân tinh",
+      "Nhật thực",
+      "Mưa sao băng",
+      "Nguyệt thực"
+    ],
+    "correctAnswer": "Nguyệt thực",
+    "explanation": "Đáp án đúng: Nguyệt thực."
+  },
+  {
+    "id": "science-b04-020",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Lực hấp dẫn của Mặt Trăng góp phần lớn tạo ra hiện tượng nào trên Trái Đất?",
+    "answers": [
+      "Sấm sét",
+      "Núi lửa",
+      "Thủy triều",
+      "Động đất"
+    ],
+    "correctAnswer": "Thủy triều",
+    "explanation": "Đáp án đúng: Thủy triều. Mặt Trời cũng góp phần vào thủy triều."
+  },
+  {
+    "id": "science-b04-021",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Con người lần đầu tiên đặt chân lên Mặt Trăng vào năm nào?",
+    "answers": [
+      "1959",
+      "1979",
+      "1969",
+      "1989"
+    ],
+    "correctAnswer": "1969",
+    "explanation": "Đáp án đúng: 1969."
+  },
+  {
+    "id": "science-b04-022",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Sứ mệnh đầu tiên đưa con người đặt chân lên Mặt Trăng là gì?",
+    "answers": [
+      "Sputnik 1",
+      "Apollo 8",
+      "Voyager 1",
+      "Apollo 11"
+    ],
+    "correctAnswer": "Apollo 11",
+    "explanation": "Đáp án đúng: Apollo 11."
+  },
+  {
+    "id": "science-b04-023",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Người đầu tiên bước lên bề mặt Mặt Trăng là ai?",
+    "answers": [
+      "Yuri Gagarin",
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "John Glenn"
+    ],
+    "correctAnswer": "Neil Armstrong",
+    "explanation": "Đáp án đúng: Neil Armstrong."
+  },
+  {
+    "id": "science-b04-024",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Người thứ hai bước lên Mặt Trăng là ai?",
+    "answers": [
+      "Michael Collins",
+      "Alan Shepard",
+      "Yuri Gagarin",
+      "Buzz Aldrin"
+    ],
+    "correctAnswer": "Buzz Aldrin",
+    "explanation": "Đáp án đúng: Buzz Aldrin."
+  },
+  {
+    "id": "science-b04-025",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ai ở lại tàu chỉ huy trên quỹ đạo Mặt Trăng trong sứ mệnh Apollo 11?",
+    "answers": [
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "John Glenn",
+      "Michael Collins"
+    ],
+    "correctAnswer": "Michael Collins",
+    "explanation": "Đáp án đúng: Michael Collins."
+  },
+  {
+    "id": "science-b04-026",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tàu đổ bộ Mặt Trăng của Apollo 11 có tên là gì?",
+    "answers": [
+      "Columbia",
+      "Voyager",
+      "Eagle",
+      "Discovery"
+    ],
+    "correctAnswer": "Eagle",
+    "explanation": "Đáp án đúng: Eagle."
+  },
+  {
+    "id": "science-b04-027",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Có tổng cộng bao nhiêu người đã từng đi bộ trên Mặt Trăng?",
+    "answers": [
+      "6",
+      "2",
+      "12",
+      "24"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Đáp án đúng: 12 người, trong các sứ mệnh Apollo từ 1969 đến 1972."
+  },
+  {
+    "id": "science-b04-028",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sứ mệnh Apollo cuối cùng đưa con người lên bề mặt Mặt Trăng là gì?",
+    "answers": [
+      "Apollo 13",
+      "Apollo 17",
+      "Apollo 11",
+      "Apollo 20"
+    ],
+    "correctAnswer": "Apollo 17",
+    "explanation": "Đáp án đúng: Apollo 17 vào năm 1972."
+  },
+  {
+    "id": "science-b04-029",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Mặt Trời là loại thiên thể nào?",
+    "answers": [
+      "Ngôi sao",
+      "Sao chổi",
+      "Hành tinh",
+      "Vệ tinh"
+    ],
+    "correctAnswer": "Ngôi sao",
+    "explanation": "Đáp án đúng: Ngôi sao."
+  },
+  {
+    "id": "science-b04-030",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Mặt Trời nằm ở trung tâm của hệ nào?",
+    "answers": [
+      "Vũ trụ",
+      "Ngân Hà",
+      "Hệ Mặt Trời",
+      "Hệ Trái Đất"
+    ],
+    "correctAnswer": "Hệ Mặt Trời",
+    "explanation": "Đáp án đúng: Hệ Mặt Trời."
+  },
+  {
+    "id": "science-b04-031",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Khoảng cách trung bình từ Trái Đất đến Mặt Trời khoảng bao nhiêu?",
+    "answers": [
+      "384.400 km",
+      "15 triệu km",
+      "1,5 triệu km",
+      "150 triệu km"
+    ],
+    "correctAnswer": "150 triệu km",
+    "explanation": "Đáp án đúng: Khoảng 149,6 triệu km."
+  },
+  {
+    "id": "science-b04-032",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Một đơn vị thiên văn AU xấp xỉ bằng khoảng cách nào?",
+    "answers": [
+      "Trái Đất-Mặt Trăng",
+      "Khoảng cách trung bình Trái Đất-Mặt Trời",
+      "Mặt Trời-Sao Thủy",
+      "Đường kính Trái Đất"
+    ],
+    "correctAnswer": "Khoảng cách trung bình Trái Đất-Mặt Trời",
+    "explanation": "Đáp án đúng: Một AU xấp xỉ 149,6 triệu km."
+  },
+  {
+    "id": "science-b04-033",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ánh sáng từ Mặt Trời mất khoảng bao lâu để đến Trái Đất?",
+    "answers": [
+      "1 giờ",
+      "1 giây",
+      "24 giờ",
+      "8 phút 20 giây"
+    ],
+    "correctAnswer": "8 phút 20 giây",
+    "explanation": "Đáp án đúng: Khoảng 8 phút 20 giây."
+  },
+  {
+    "id": "science-b04-034",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Mặt Trời chủ yếu gồm hai nguyên tố nào?",
+    "answers": [
+      "Oxy và nitơ",
+      "Carbon và silicon",
+      "Hydro và helium",
+      "Sắt và nickel"
+    ],
+    "correctAnswer": "Hydro và helium",
+    "explanation": "Đáp án đúng: Hydro và helium."
+  },
+  {
+    "id": "science-b04-035",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Nguồn năng lượng chính của Mặt Trời đến từ quá trình nào?",
+    "answers": [
+      "Phân hạch uranium",
+      "Đốt than",
+      "Đốt hydro bằng oxy",
+      "Nhiệt hạch hạt nhân"
+    ],
+    "correctAnswer": "Nhiệt hạch hạt nhân",
+    "explanation": "Đáp án đúng: Nhiệt hạch hạt nhân."
+  },
+  {
+    "id": "science-b04-036",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Trong lõi Mặt Trời, hydro chủ yếu được hợp nhất để tạo thành nguyên tố nào?",
+    "answers": [
+      "Carbon",
+      "Sắt",
+      "Oxy",
+      "Helium"
+    ],
+    "correctAnswer": "Helium",
+    "explanation": "Đáp án đúng: Helium."
+  },
+  {
+    "id": "science-b04-037",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Nhiệt độ bề mặt nhìn thấy của Mặt Trời khoảng bao nhiêu?",
+    "answers": [
+      "Khoảng 500°C",
+      "Khoảng 5.500°C",
+      "Khoảng 1 triệu°C",
+      "Khoảng 100°C"
+    ],
+    "correctAnswer": "Khoảng 5.500°C",
+    "explanation": "Đáp án đúng: Quang quyển có nhiệt độ khoảng 5.500°C."
+  },
+  {
+    "id": "science-b04-038",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Nhiệt độ lõi Mặt Trời xấp xỉ bao nhiêu?",
+    "answers": [
+      "5.500°C",
+      "Khoảng 15 triệu°C",
+      "100.000°C",
+      "1.000°C"
+    ],
+    "correctAnswer": "Khoảng 15 triệu°C",
+    "explanation": "Đáp án đúng: Khoảng 15 triệu°C."
+  },
+  {
+    "id": "science-b04-039",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Đường kính Mặt Trời xấp xỉ bao nhiêu?",
+    "answers": [
+      "384.400 km",
+      "12.742 km",
+      "1,39 triệu km",
+      "140.000 km"
+    ],
+    "correctAnswer": "1,39 triệu km",
+    "explanation": "Đáp án đúng: Khoảng 1,39 triệu km."
+  },
+  {
+    "id": "science-b04-040",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Mặt Trời chứa khoảng bao nhiêu phần trăm khối lượng của toàn Hệ Mặt Trời?",
+    "answers": [
+      "Khoảng 10%",
+      "Khoảng 50%",
+      "Khoảng 25%",
+      "Khoảng 99,8%"
+    ],
+    "correctAnswer": "Khoảng 99,8%",
+    "explanation": "Đáp án đúng: Khoảng 99,8%."
+  },
+  {
+    "id": "science-b04-041",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vết đen Mặt Trời là những vùng có đặc điểm nào?",
+    "answers": [
+      "Lạnh dưới 0°C",
+      "Là các lỗ xuyên qua Mặt Trời",
+      "Mát hơn vùng xung quanh và có từ trường mạnh",
+      "Không có vật chất"
+    ],
+    "correctAnswer": "Mát hơn vùng xung quanh và có từ trường mạnh",
+    "explanation": "Đáp án đúng: Vết đen có nhiệt độ thấp hơn quang quyển xung quanh và liên quan tới từ trường mạnh."
+  },
+  {
+    "id": "science-b04-042",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Chu kỳ hoạt động vết đen Mặt Trời trung bình khoảng bao lâu?",
+    "answers": [
+      "1 năm",
+      "100 năm",
+      "11 năm",
+      "24 giờ"
+    ],
+    "correctAnswer": "11 năm",
+    "explanation": "Đáp án đúng: Khoảng 11 năm."
+  },
+  {
+    "id": "science-b04-043",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Solar flare là gì?",
+    "answers": [
+      "Một hành tinh",
+      "Bùng phát năng lượng mạnh trên Mặt Trời",
+      "Một vệ tinh",
+      "Một hố đen"
+    ],
+    "correctAnswer": "Bùng phát năng lượng mạnh trên Mặt Trời",
+    "explanation": "Đáp án đúng: Bùng phát Mặt Trời."
+  },
+  {
+    "id": "science-b04-044",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "CME trong thiên văn Mặt Trời là gì?",
+    "answers": [
+      "Sự phóng khối lượng vành nhật hoa",
+      "Một vệ tinh của Sao Mộc",
+      "Một kính thiên văn",
+      "Một loại hành tinh"
+    ],
+    "correctAnswer": "Sự phóng khối lượng vành nhật hoa",
+    "explanation": "Đáp án đúng: Coronal Mass Ejection."
+  },
+  {
+    "id": "science-b04-045",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Gió Mặt Trời chủ yếu gồm gì?",
+    "answers": [
+      "Nước",
+      "Oxy lỏng",
+      "Bụi than",
+      "Các hạt mang điện"
+    ],
+    "correctAnswer": "Các hạt mang điện",
+    "explanation": "Đáp án đúng: Chủ yếu là plasma gồm proton, electron và các ion khác."
+  },
+  {
+    "id": "science-b04-046",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Cực quang trên Trái Đất có liên quan đến tương tác giữa các hạt từ Mặt Trời với gì?",
+    "answers": [
+      "Từ trường và khí quyển Trái Đất",
+      "Đại dương",
+      "Mặt Trăng",
+      "Lõi Trái Đất trực tiếp"
+    ],
+    "correctAnswer": "Từ trường và khí quyển Trái Đất",
+    "explanation": "Đáp án đúng: Các hạt năng lượng tương tác với từ quyển và khí quyển tạo ra ánh sáng cực quang."
+  },
+  {
+    "id": "science-b04-047",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hệ Mặt Trời có bao nhiêu hành tinh được công nhận?",
+    "answers": [
+      "10",
+      "8",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Đáp án đúng: 8 hành tinh."
+  },
+  {
+    "id": "science-b04-048",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh gần Mặt Trời nhất là gì?",
+    "answers": [
+      "Trái Đất",
+      "Sao Kim",
+      "Sao Hỏa",
+      "Sao Thủy"
+    ],
+    "correctAnswer": "Sao Thủy",
+    "explanation": "Đáp án đúng: Sao Thủy."
+  },
+  {
+    "id": "science-b04-049",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh xa Mặt Trời nhất trong 8 hành tinh là gì?",
+    "answers": [
+      "Sao Mộc",
+      "Sao Thổ",
+      "Sao Thiên Vương",
+      "Sao Hải Vương"
+    ],
+    "correctAnswer": "Sao Hải Vương",
+    "explanation": "Đáp án đúng: Sao Hải Vương."
+  },
+  {
+    "id": "science-b04-050",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Thứ tự bốn hành tinh gần Mặt Trời nhất là gì?",
+    "answers": [
+      "Thủy - Trái Đất - Kim - Hỏa",
+      "Hỏa - Kim - Thủy - Trái Đất",
+      "Kim - Thủy - Hỏa - Trái Đất",
+      "Thủy - Kim - Trái Đất - Hỏa"
+    ],
+    "correctAnswer": "Thủy - Kim - Trái Đất - Hỏa",
+    "explanation": "Đáp án đúng: Sao Thủy, Sao Kim, Trái Đất, Sao Hỏa."
+  },
+  {
+    "id": "science-b04-051",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh nhỏ nhất trong Hệ Mặt Trời là gì?",
+    "answers": [
+      "Sao Kim",
+      "Sao Hỏa",
+      "Sao Thủy",
+      "Trái Đất"
+    ],
+    "correctAnswer": "Sao Thủy",
+    "explanation": "Đáp án đúng: Sao Thủy."
+  },
+  {
+    "id": "science-b04-052",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Một năm trên Sao Thủy kéo dài khoảng bao nhiêu ngày Trái Đất?",
+    "answers": [
+      "687 ngày",
+      "225 ngày",
+      "88 ngày",
+      "365 ngày"
+    ],
+    "correctAnswer": "88 ngày",
+    "explanation": "Đáp án đúng: Khoảng 88 ngày."
+  },
+  {
+    "id": "science-b04-053",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao Thủy có bao nhiêu vệ tinh tự nhiên đã biết?",
+    "answers": [
+      "2",
+      "0",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "0",
+    "explanation": "Đáp án đúng: Sao Thủy không có vệ tinh tự nhiên."
+  },
+  {
+    "id": "science-b04-054",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Bề mặt Sao Thủy có nhiều đặc điểm giống thiên thể nào?",
+    "answers": [
+      "Sao Hải Vương",
+      "Mặt Trăng",
+      "Sao Mộc",
+      "Mặt Trời"
+    ],
+    "correctAnswer": "Mặt Trăng",
+    "explanation": "Đáp án đúng: Mặt Trăng, do có rất nhiều hố va chạm."
+  },
+  {
+    "id": "science-b04-055",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh thứ hai tính từ Mặt Trời là gì?",
+    "answers": [
+      "Sao Hỏa",
+      "Sao Thủy",
+      "Sao Kim",
+      "Trái Đất"
+    ],
+    "correctAnswer": "Sao Kim",
+    "explanation": "Đáp án đúng: Sao Kim."
+  },
+  {
+    "id": "science-b04-056",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh nóng nhất trong Hệ Mặt Trời là gì?",
+    "answers": [
+      "Sao Kim",
+      "Sao Mộc",
+      "Sao Thủy",
+      "Sao Hỏa"
+    ],
+    "correctAnswer": "Sao Kim",
+    "explanation": "Đáp án đúng: Sao Kim."
+  },
+  {
+    "id": "science-b04-057",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tại sao Sao Kim nóng hơn Sao Thủy dù ở xa Mặt Trời hơn?",
+    "answers": [
+      "Sao Kim có phản ứng hạt nhân",
+      "Sao Thủy có đại dương",
+      "Sao Kim lớn hơn Mặt Trời",
+      "Hiệu ứng nhà kính rất mạnh"
+    ],
+    "correctAnswer": "Hiệu ứng nhà kính rất mạnh",
+    "explanation": "Đáp án đúng: Khí quyển dày giàu CO2 giữ nhiệt rất mạnh."
+  },
+  {
+    "id": "science-b04-058",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Khí quyển Sao Kim chủ yếu chứa khí nào?",
+    "answers": [
+      "Oxy",
+      "Hydro",
+      "Carbon dioxide",
+      "Helium"
+    ],
+    "correctAnswer": "Carbon dioxide",
+    "explanation": "Đáp án đúng: Carbon dioxide."
+  },
+  {
+    "id": "science-b04-059",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao Kim có bao nhiêu vệ tinh tự nhiên?",
+    "answers": [
+      "14",
+      "1",
+      "2",
+      "0"
+    ],
+    "correctAnswer": "0",
+    "explanation": "Đáp án đúng: Không có."
+  },
+  {
+    "id": "science-b04-060",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Điểm đặc biệt về chuyển động tự quay của Sao Kim là gì?",
+    "answers": [
+      "Quay một vòng mỗi giờ",
+      "Quay ngược chiều so với phần lớn hành tinh",
+      "Không tự quay",
+      "Luôn hướng một mặt về Mặt Trời"
+    ],
+    "correctAnswer": "Quay ngược chiều so với phần lớn hành tinh",
+    "explanation": "Đáp án đúng: Sao Kim có chuyển động tự quay nghịch hành."
+  },
+  {
+    "id": "science-b04-061",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Sao Hỏa thường được gọi là gì?",
+    "answers": [
+      "Hành tinh Xanh",
+      "Hành tinh Đỏ",
+      "Hành tinh Băng",
+      "Hành tinh Vành đai"
+    ],
+    "correctAnswer": "Hành tinh Đỏ",
+    "explanation": "Đáp án đúng: Hành tinh Đỏ."
+  },
+  {
+    "id": "science-b04-062",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Màu đỏ của Sao Hỏa chủ yếu do chất nào trên bề mặt?",
+    "answers": [
+      "Methane lỏng",
+      "Đồng",
+      "Vàng",
+      "Oxide sắt"
+    ],
+    "correctAnswer": "Oxide sắt",
+    "explanation": "Đáp án đúng: Các oxide sắt tạo màu đỏ đặc trưng."
+  },
+  {
+    "id": "science-b04-063",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao Hỏa có bao nhiêu vệ tinh tự nhiên?",
+    "answers": [
+      "2",
+      "0",
+      "8",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Đáp án đúng: Phobos và Deimos."
+  },
+  {
+    "id": "science-b04-064",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hai vệ tinh của Sao Hỏa tên là gì?",
+    "answers": [
+      "Titan và Rhea",
+      "Triton và Charon",
+      "Phobos và Deimos",
+      "Io và Europa"
+    ],
+    "correctAnswer": "Phobos và Deimos",
+    "explanation": "Đáp án đúng: Phobos và Deimos."
+  },
+  {
+    "id": "science-b04-065",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Olympus Mons trên Sao Hỏa là gì?",
+    "answers": [
+      "Một vệ tinh",
+      "Một đại dương",
+      "Một núi lửa khổng lồ",
+      "Một hố đen"
+    ],
+    "correctAnswer": "Một núi lửa khổng lồ",
+    "explanation": "Đáp án đúng: Olympus Mons là núi lửa khiên khổng lồ."
+  },
+  {
+    "id": "science-b04-066",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Olympus Mons cao khoảng bao nhiêu so với mốc địa hình tham chiếu của Sao Hỏa?",
+    "answers": [
+      "Khoảng 100 km",
+      "Khoảng 5 km",
+      "Hơn 20 km",
+      "Khoảng 1 km"
+    ],
+    "correctAnswer": "Hơn 20 km",
+    "explanation": "Đáp án đúng: Olympus Mons cao hơn 20 km tùy cách đo."
+  },
+  {
+    "id": "science-b04-067",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Valles Marineris trên Sao Hỏa là gì?",
+    "answers": [
+      "Một núi lửa",
+      "Một đại dương",
+      "Một vệ tinh",
+      "Hệ thống hẻm núi khổng lồ"
+    ],
+    "correctAnswer": "Hệ thống hẻm núi khổng lồ",
+    "explanation": "Đáp án đúng: Đây là một hệ thống hẻm núi khổng lồ kéo dài hàng nghìn km."
+  },
+  {
+    "id": "science-b04-068",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Một ngày trên Sao Hỏa dài khoảng bao lâu?",
+    "answers": [
+      "7 ngày",
+      "24 giờ 39 phút",
+      "12 giờ",
+      "48 giờ"
+    ],
+    "correctAnswer": "24 giờ 39 phút",
+    "explanation": "Đáp án đúng: Khoảng 24 giờ 39 phút."
+  },
+  {
+    "id": "science-b04-069",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Một năm trên Sao Hỏa dài khoảng bao nhiêu ngày Trái Đất?",
+    "answers": [
+      "88 ngày",
+      "687 ngày",
+      "225 ngày",
+      "365 ngày"
+    ],
+    "correctAnswer": "687 ngày",
+    "explanation": "Đáp án đúng: Khoảng 687 ngày."
+  },
+  {
+    "id": "science-b04-070",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Robot Curiosity hạ cánh xuống Sao Hỏa vào năm nào?",
+    "answers": [
+      "2020",
+      "2012",
+      "2002",
+      "1997"
+    ],
+    "correctAnswer": "2012",
+    "explanation": "Đáp án đúng: 2012."
+  },
+  {
+    "id": "science-b04-071",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh lớn nhất Hệ Mặt Trời là gì?",
+    "answers": [
+      "Sao Mộc",
+      "Sao Hải Vương",
+      "Trái Đất",
+      "Sao Thổ"
+    ],
+    "correctAnswer": "Sao Mộc",
+    "explanation": "Đáp án đúng: Sao Mộc."
+  },
+  {
+    "id": "science-b04-072",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao Mộc thuộc nhóm hành tinh nào?",
+    "answers": [
+      "Hành tinh lùn",
+      "Hành tinh khí khổng lồ",
+      "Hành tinh đá",
+      "Tiểu hành tinh"
+    ],
+    "correctAnswer": "Hành tinh khí khổng lồ",
+    "explanation": "Đáp án đúng: Hành tinh khí khổng lồ."
+  },
+  {
+    "id": "science-b04-073",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vết Đỏ Lớn trên Sao Mộc là gì?",
+    "answers": [
+      "Một hố va chạm",
+      "Một núi lửa",
+      "Một lục địa",
+      "Một cơn bão khổng lồ"
+    ],
+    "correctAnswer": "Một cơn bão khổng lồ",
+    "explanation": "Đáp án đúng: Đây là hệ thống bão tồn tại rất lâu trong khí quyển Sao Mộc."
+  },
+  {
+    "id": "science-b04-074",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Bốn vệ tinh lớn nổi tiếng của Sao Mộc được gọi chung là gì?",
+    "answers": [
+      "Vệ tinh Hubble",
+      "Vệ tinh Galileo",
+      "Vệ tinh Voyager",
+      "Vệ tinh Apollo"
+    ],
+    "correctAnswer": "Vệ tinh Galileo",
+    "explanation": "Đáp án đúng: Các vệ tinh Galileo."
+  },
+  {
+    "id": "science-b04-075",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Bốn vệ tinh Galileo của Sao Mộc gồm những vệ tinh nào?",
+    "answers": [
+      "Phobos, Deimos, Triton, Charon",
+      "Io, Europa, Ganymede, Callisto",
+      "Mimas, Titania, Ariel, Miranda",
+      "Titan, Rhea, Iapetus, Dione"
+    ],
+    "correctAnswer": "Io, Europa, Ganymede, Callisto",
+    "explanation": "Đáp án đúng: Io, Europa, Ganymede và Callisto."
+  },
+  {
+    "id": "science-b04-076",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vệ tinh lớn nhất Hệ Mặt Trời là gì?",
+    "answers": [
+      "Ganymede",
+      "Mặt Trăng",
+      "Europa",
+      "Titan"
+    ],
+    "correctAnswer": "Ganymede",
+    "explanation": "Đáp án đúng: Ganymede, vệ tinh của Sao Mộc."
+  },
+  {
+    "id": "science-b04-077",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Europa được các nhà khoa học đặc biệt quan tâm vì có khả năng tồn tại gì dưới lớp băng?",
+    "answers": [
+      "Khí quyển oxy dày như Trái Đất",
+      "Rừng nhiệt đới",
+      "Đại dương nước lỏng",
+      "Dầu mỏ"
+    ],
+    "correctAnswer": "Đại dương nước lỏng",
+    "explanation": "Đáp án đúng: Bằng chứng cho thấy Europa có thể có đại dương nước mặn dưới lớp vỏ băng."
+  },
+  {
+    "id": "science-b04-078",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh nổi tiếng nhất với hệ thống vành đai lớn là gì?",
+    "answers": [
+      "Sao Kim",
+      "Sao Hỏa",
+      "Sao Thổ",
+      "Sao Thủy"
+    ],
+    "correctAnswer": "Sao Thổ",
+    "explanation": "Đáp án đúng: Sao Thổ."
+  },
+  {
+    "id": "science-b04-079",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vành đai Sao Thổ chủ yếu gồm gì?",
+    "answers": [
+      "Nước lỏng",
+      "Dung nham",
+      "Băng và đá",
+      "Khí oxy"
+    ],
+    "correctAnswer": "Băng và đá",
+    "explanation": "Đáp án đúng: Chủ yếu gồm vô số hạt băng cùng vật liệu đá."
+  },
+  {
+    "id": "science-b04-080",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vệ tinh lớn nhất của Sao Thổ là gì?",
+    "answers": [
+      "Titan",
+      "Ganymede",
+      "Europa",
+      "Triton"
+    ],
+    "correctAnswer": "Titan",
+    "explanation": "Đáp án đúng: Titan."
+  },
+  {
+    "id": "science-b04-081",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Titan đặc biệt vì có đặc điểm nào?",
+    "answers": [
+      "Khí quyển dày",
+      "Có nhiệt độ cao hơn Mặt Trời",
+      "Không có khí quyển",
+      "Là ngôi sao"
+    ],
+    "correctAnswer": "Khí quyển dày",
+    "explanation": "Đáp án đúng: Titan có khí quyển dày, chủ yếu là nitơ."
+  },
+  {
+    "id": "science-b04-082",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Các hồ và biển trên bề mặt Titan chủ yếu chứa chất lỏng nào?",
+    "answers": [
+      "Nước nóng",
+      "Methane và ethane",
+      "Sắt nóng chảy",
+      "Oxy lỏng"
+    ],
+    "correctAnswer": "Methane và ethane",
+    "explanation": "Đáp án đúng: Methane và ethane lỏng."
+  },
+  {
+    "id": "science-b04-083",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Enceladus, vệ tinh của Sao Thổ, nổi tiếng với hiện tượng nào?",
+    "answers": [
+      "Vành đai riêng khổng lồ",
+      "Khí quyển dày hơn Trái Đất",
+      "Các vòi phun vật chất chứa hơi nước và hạt băng",
+      "Núi lửa sắt"
+    ],
+    "correctAnswer": "Các vòi phun vật chất chứa hơi nước và hạt băng",
+    "explanation": "Đáp án đúng: Các vòi phun từ vùng cực nam cho thấy khả năng có đại dương dưới bề mặt."
+  },
+  {
+    "id": "science-b04-084",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh thứ bảy tính từ Mặt Trời là gì?",
+    "answers": [
+      "Sao Thiên Vương",
+      "Sao Thổ",
+      "Sao Hải Vương",
+      "Sao Mộc"
+    ],
+    "correctAnswer": "Sao Thiên Vương",
+    "explanation": "Đáp án đúng: Sao Thiên Vương."
+  },
+  {
+    "id": "science-b04-085",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao Thiên Vương được William Herschel phát hiện vào năm nào?",
+    "answers": [
+      "1681",
+      "1981",
+      "1881",
+      "1781"
+    ],
+    "correctAnswer": "1781",
+    "explanation": "Đáp án đúng: 1781."
+  },
+  {
+    "id": "science-b04-086",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Điểm đặc biệt về trục quay của Sao Thiên Vương là gì?",
+    "answers": [
+      "Hoàn toàn không nghiêng",
+      "Luôn hướng về Trái Đất",
+      "Không tự quay",
+      "Nghiêng gần như nằm ngang"
+    ],
+    "correctAnswer": "Nghiêng gần như nằm ngang",
+    "explanation": "Đáp án đúng: Trục quay của Sao Thiên Vương nghiêng khoảng 98°."
+  },
+  {
+    "id": "science-b04-087",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Màu xanh lam-lục của Sao Thiên Vương chủ yếu liên quan đến khí nào?",
+    "answers": [
+      "Hydro nguyên chất",
+      "Methane",
+      "Carbon monoxide",
+      "Oxy"
+    ],
+    "correctAnswer": "Methane",
+    "explanation": "Đáp án đúng: Methane hấp thụ mạnh ánh sáng đỏ."
+  },
+  {
+    "id": "science-b04-088",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hành tinh thứ tám tính từ Mặt Trời là gì?",
+    "answers": [
+      "Sao Thiên Vương",
+      "Sao Thổ",
+      "Sao Hải Vương",
+      "Sao Mộc"
+    ],
+    "correctAnswer": "Sao Hải Vương",
+    "explanation": "Đáp án đúng: Sao Hải Vương."
+  },
+  {
+    "id": "science-b04-089",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao Hải Vương được phát hiện vào năm nào?",
+    "answers": [
+      "1846",
+      "1946",
+      "1746",
+      "1646"
+    ],
+    "correctAnswer": "1846",
+    "explanation": "Đáp án đúng: 1846."
+  },
+  {
+    "id": "science-b04-090",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao Hải Vương nổi tiếng với đặc điểm thời tiết nào?",
+    "answers": [
+      "Mưa nước liên tục như Trái Đất",
+      "Nhiệt độ bề mặt 1.000°C",
+      "Không có gió",
+      "Gió cực mạnh"
+    ],
+    "correctAnswer": "Gió cực mạnh",
+    "explanation": "Đáp án đúng: Sao Hải Vương có những luồng gió nhanh nhất được quan sát trong Hệ Mặt Trời."
+  },
+  {
+    "id": "science-b04-091",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vệ tinh lớn nhất của Sao Hải Vương là gì?",
+    "answers": [
+      "Ganymede",
+      "Titan",
+      "Triton",
+      "Europa"
+    ],
+    "correctAnswer": "Triton",
+    "explanation": "Đáp án đúng: Triton."
+  },
+  {
+    "id": "science-b04-092",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Điểm đặc biệt của quỹ đạo Triton quanh Sao Hải Vương là gì?",
+    "answers": [
+      "Không chuyển động",
+      "Quỹ đạo nằm trong khí quyển Trái Đất",
+      "Quay quanh Mặt Trời thay vì Sao Hải Vương",
+      "Chuyển động nghịch hành"
+    ],
+    "correctAnswer": "Chuyển động nghịch hành",
+    "explanation": "Đáp án đúng: Triton quay theo hướng ngược với chiều tự quay của Sao Hải Vương."
+  },
+  {
+    "id": "science-b04-093",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Pluto hiện được xếp vào loại thiên thể nào?",
+    "answers": [
+      "Hành tinh khí",
+      "Vệ tinh",
+      "Hành tinh lùn",
+      "Ngôi sao"
+    ],
+    "correctAnswer": "Hành tinh lùn",
+    "explanation": "Đáp án đúng: Hành tinh lùn."
+  },
+  {
+    "id": "science-b04-094",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Pluto được phát hiện vào năm nào?",
+    "answers": [
+      "1950",
+      "1970",
+      "1930",
+      "1830"
+    ],
+    "correctAnswer": "1930",
+    "explanation": "Đáp án đúng: 1930."
+  },
+  {
+    "id": "science-b04-095",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ai là người phát hiện Pluto?",
+    "answers": [
+      "Clyde Tombaugh",
+      "Edwin Hubble",
+      "Johannes Kepler",
+      "Galileo Galilei"
+    ],
+    "correctAnswer": "Clyde Tombaugh",
+    "explanation": "Đáp án đúng: Clyde Tombaugh."
+  },
+  {
+    "id": "science-b04-096",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Pluto được phân loại lại thành hành tinh lùn vào năm nào?",
+    "answers": [
+      "2016",
+      "2006",
+      "1996",
+      "1986"
+    ],
+    "correctAnswer": "2006",
+    "explanation": "Đáp án đúng: Năm 2006, Liên đoàn Thiên văn Quốc tế đưa ra định nghĩa chính thức về hành tinh."
+  },
+  {
+    "id": "science-b04-097",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vệ tinh lớn nhất của Pluto là gì?",
+    "answers": [
+      "Charon",
+      "Titan",
+      "Europa",
+      "Triton"
+    ],
+    "correctAnswer": "Charon",
+    "explanation": "Đáp án đúng: Charon."
+  },
+  {
+    "id": "science-b04-098",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Vành đai tiểu hành tinh chính nằm chủ yếu giữa hai hành tinh nào?",
+    "answers": [
+      "Sao Kim và Trái Đất",
+      "Trái Đất và Sao Hỏa",
+      "Sao Mộc và Sao Thổ",
+      "Sao Hỏa và Sao Mộc"
+    ],
+    "correctAnswer": "Sao Hỏa và Sao Mộc",
+    "explanation": "Đáp án đúng: Giữa quỹ đạo Sao Hỏa và Sao Mộc."
+  },
+  {
+    "id": "science-b04-099",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao chổi chủ yếu được cấu tạo từ những vật liệu nào?",
+    "answers": [
+      "Băng, bụi và đá",
+      "Khí oxy",
+      "Sắt nguyên chất",
+      "Dung nham"
+    ],
+    "correctAnswer": "Băng, bụi và đá",
+    "explanation": "Đáp án đúng: Sao chổi chứa nhiều loại băng cùng bụi và vật liệu đá."
+  },
+  {
+    "id": "science-b04-100",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tại sao đuôi sao chổi thường hướng ra xa Mặt Trời?",
+    "answers": [
+      "Do bức xạ và gió Mặt Trời tác động lên vật chất của sao chổi",
+      "Do Trái Đất hút đuôi",
+      "Do sao chổi bay lùi",
+      "Do Sao Mộc luôn hút đuôi"
+    ],
+    "correctAnswer": "Do bức xạ và gió Mặt Trời tác động lên vật chất của sao chổi",
+    "explanation": "Đáp án đúng: Áp suất bức xạ và gió Mặt Trời làm bụi và khí tạo thành các đuôi hướng ra xa Mặt Trời."
+  },
+  {
+    "id": "science-b04-101",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Meteoroid là gì?",
+    "answers": [
+      "Một thiên hà",
+      "Một hành tinh",
+      "Một ngôi sao",
+      "Một vật thể đá hoặc kim loại nhỏ chuyển động trong không gian"
+    ],
+    "correctAnswer": "Một vật thể đá hoặc kim loại nhỏ chuyển động trong không gian",
+    "explanation": "Đáp án đúng: Meteoroid là vật thể tự nhiên tương đối nhỏ chuyển động trong không gian."
+  },
+  {
+    "id": "science-b04-102",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Meteor là hiện tượng gì?",
+    "answers": [
+      "Một vệ tinh nhân tạo",
+      "Vệt sáng khi vật thể không gian đi vào khí quyển",
+      "Một loại thiên hà",
+      "Một hành tinh mới"
+    ],
+    "correctAnswer": "Vệt sáng khi vật thể không gian đi vào khí quyển",
+    "explanation": "Đáp án đúng: Meteor là hiện tượng phát sáng khi meteoroid đi vào khí quyển với tốc độ cao."
+  },
+  {
+    "id": "science-b04-103",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Meteorite là gì?",
+    "answers": [
+      "Phần vật thể từ không gian còn lại và rơi xuống mặt đất",
+      "Một ngôi sao đang hình thành",
+      "Một loại vệ tinh",
+      "Một hành tinh lùn"
+    ],
+    "correctAnswer": "Phần vật thể từ không gian còn lại và rơi xuống mặt đất",
+    "explanation": "Đáp án đúng: Phần vật thể sống sót qua khí quyển và chạm bề mặt được gọi là meteorite."
+  },
+  {
+    "id": "science-b04-104",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Tên gọi phổ biến 'sao băng' thực chất thường chỉ hiện tượng nào?",
+    "answers": [
+      "Meteor",
+      "Một vệ tinh",
+      "Một ngôi sao rơi",
+      "Một hành tinh"
+    ],
+    "correctAnswer": "Meteor",
+    "explanation": "Đáp án đúng: Sao băng không phải một ngôi sao rơi mà là hiện tượng meteor trong khí quyển."
+  },
+  {
+    "id": "science-b04-105",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Phần lớn meteoroid nhỏ bị phá hủy ở đâu?",
+    "answers": [
+      "Trong khí quyển Trái Đất",
+      "Trong lõi Trái Đất",
+      "Trong đại dương",
+      "Trên Mặt Trăng"
+    ],
+    "correctAnswer": "Trong khí quyển Trái Đất",
+    "explanation": "Đáp án đúng: Nhiệt và áp lực khi đi vào khí quyển khiến nhiều vật thể nhỏ bị phá hủy."
+  },
+  {
+    "id": "science-b04-106",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hố va chạm Barringer nổi tiếng nằm ở bang nào của Hoa Kỳ?",
+    "answers": [
+      "Arizona",
+      "Alaska",
+      "Florida",
+      "New York"
+    ],
+    "correctAnswer": "Arizona",
+    "explanation": "Đáp án đúng: Arizona. Hố này còn thường được gọi là Meteor Crater."
+  },
+  {
+    "id": "science-b04-107",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hố Chicxulub nằm gần khu vực nào?",
+    "answers": [
+      "Bán đảo Yucatán của Mexico",
+      "Nam Cực",
+      "Australia",
+      "Sa mạc Sahara"
+    ],
+    "correctAnswer": "Bán đảo Yucatán của Mexico",
+    "explanation": "Đáp án đúng: Hố Chicxulub nằm tại khu vực bán đảo Yucatán."
+  },
+  {
+    "id": "science-b04-108",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vụ va chạm Chicxulub xảy ra khoảng bao nhiêu triệu năm trước?",
+    "answers": [
+      "66 triệu năm",
+      "6 triệu năm",
+      "1 triệu năm",
+      "660 triệu năm"
+    ],
+    "correctAnswer": "66 triệu năm",
+    "explanation": "Đáp án đúng: Khoảng 66 triệu năm trước."
+  },
+  {
+    "id": "science-b04-109",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vụ va chạm Chicxulub có liên hệ mạnh với sự kiện nào?",
+    "answers": [
+      "Cuộc tuyệt chủng cuối kỷ Phấn Trắng",
+      "Sự hình thành Mặt Trời",
+      "Big Bang",
+      "Sự hình thành Mặt Trăng"
+    ],
+    "correctAnswer": "Cuộc tuyệt chủng cuối kỷ Phấn Trắng",
+    "explanation": "Đáp án đúng: Vụ va chạm là một nguyên nhân lớn của sự kiện tuyệt chủng khoảng 66 triệu năm trước."
+  },
+  {
+    "id": "science-b04-110",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Mưa sao băng thường xảy ra khi Trái Đất đi qua gì?",
+    "answers": [
+      "Một ngôi sao",
+      "Một hố đen",
+      "Khí quyển Sao Mộc",
+      "Dòng bụi và mảnh vụn trên quỹ đạo"
+    ],
+    "correctAnswer": "Dòng bụi và mảnh vụn trên quỹ đạo",
+    "explanation": "Đáp án đúng: Nhiều trận mưa sao băng xuất hiện khi Trái Đất đi qua dòng mảnh vụn do sao chổi để lại."
+  },
+  {
+    "id": "science-b04-111",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Sao chổi Halley có thể quan sát từ Trái Đất theo chu kỳ trung bình khoảng bao lâu?",
+    "answers": [
+      "Khoảng 500 năm",
+      "Khoảng 1 năm",
+      "Khoảng 10 năm",
+      "Khoảng 76 năm"
+    ],
+    "correctAnswer": "Khoảng 76 năm",
+    "explanation": "Đáp án đúng: Chu kỳ quỹ đạo của sao chổi Halley khoảng 75-76 năm."
+  },
+  {
+    "id": "science-b04-112",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao chổi Halley xuất hiện gần Mặt Trời lần gần đây nhất vào năm nào?",
+    "answers": [
+      "2010",
+      "2001",
+      "1986",
+      "1969"
+    ],
+    "correctAnswer": "1986",
+    "explanation": "Đáp án đúng: 1986."
+  },
+  {
+    "id": "science-b04-113",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao chổi Halley dự kiến trở lại vùng gần Mặt Trời vào khoảng năm nào?",
+    "answers": [
+      "2100",
+      "2061",
+      "2030",
+      "2050"
+    ],
+    "correctAnswer": "2061",
+    "explanation": "Đáp án đúng: Sao chổi Halley dự kiến đạt điểm cận nhật tiếp theo vào năm 2061."
+  },
+  {
+    "id": "science-b04-114",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tên sao chổi Halley được đặt theo nhà thiên văn nào?",
+    "answers": [
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Edwin Hubble",
+      "Edmond Halley"
+    ],
+    "correctAnswer": "Edmond Halley",
+    "explanation": "Đáp án đúng: Edmond Halley."
+  },
+  {
+    "id": "science-b04-115",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Khi sao chổi tiến gần Mặt Trời, băng trên nó có thể làm gì?",
+    "answers": [
+      "Ngừng chuyển động",
+      "Biến thành uranium",
+      "Thăng hoa và giải phóng khí, bụi",
+      "Biến thành ngôi sao"
+    ],
+    "correctAnswer": "Thăng hoa và giải phóng khí, bụi",
+    "explanation": "Đáp án đúng: Nhiệt Mặt Trời làm các chất dễ bay hơi thăng hoa, tạo coma và đuôi."
+  },
+  {
+    "id": "science-b04-116",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Coma của sao chổi là gì?",
+    "answers": [
+      "Đám khí và bụi bao quanh nhân",
+      "Lõi kim loại của hành tinh",
+      "Một hố đen",
+      "Một vệ tinh"
+    ],
+    "correctAnswer": "Đám khí và bụi bao quanh nhân",
+    "explanation": "Đáp án đúng: Coma hình thành quanh nhân sao chổi khi nó được Mặt Trời làm nóng."
+  },
+  {
+    "id": "science-b04-117",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vùng Kuiper nằm chủ yếu ở đâu?",
+    "answers": [
+      "Giữa Sao Kim và Trái Đất",
+      "Phía ngoài quỹ đạo Sao Hải Vương",
+      "Trong khí quyển Mặt Trời",
+      "Giữa Trái Đất và Sao Hỏa"
+    ],
+    "correctAnswer": "Phía ngoài quỹ đạo Sao Hải Vương",
+    "explanation": "Đáp án đúng: Vành đai Kuiper là vùng chứa nhiều vật thể băng giá phía ngoài Sao Hải Vương."
+  },
+  {
+    "id": "science-b04-118",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Đám mây Oort được cho là nguồn của nhiều loại sao chổi nào?",
+    "answers": [
+      "Sao chổi chu kỳ dài",
+      "Chỉ sao chổi chu kỳ một ngày",
+      "Vệ tinh nhân tạo",
+      "Tiểu hành tinh kim loại"
+    ],
+    "correctAnswer": "Sao chổi chu kỳ dài",
+    "explanation": "Đáp án đúng: Đám mây Oort giả thuyết nằm rất xa Mặt Trời và là nguồn của nhiều sao chổi chu kỳ dài."
+  },
+  {
+    "id": "science-b04-119",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Ngôi sao gần Trái Đất nhất là gì?",
+    "answers": [
+      "Mặt Trời",
+      "Betelgeuse",
+      "Proxima Centauri",
+      "Sirius"
+    ],
+    "correctAnswer": "Mặt Trời",
+    "explanation": "Đáp án đúng: Mặt Trời."
+  },
+  {
+    "id": "science-b04-120",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Ngôi sao gần Hệ Mặt Trời nhất ngoài Mặt Trời là gì?",
+    "answers": [
+      "Vega",
+      "Proxima Centauri",
+      "Betelgeuse",
+      "Sirius"
+    ],
+    "correctAnswer": "Proxima Centauri",
+    "explanation": "Đáp án đúng: Proxima Centauri."
+  },
+  {
+    "id": "science-b04-121",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Proxima Centauri cách Trái Đất khoảng bao nhiêu năm ánh sáng?",
+    "answers": [
+      "1 năm ánh sáng",
+      "4,24 năm ánh sáng",
+      "42 năm ánh sáng",
+      "100 năm ánh sáng"
+    ],
+    "correctAnswer": "4,24 năm ánh sáng",
+    "explanation": "Đáp án đúng: Khoảng 4,24 năm ánh sáng."
+  },
+  {
+    "id": "science-b04-122",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Ngôi sao phát sáng chủ yếu nhờ quá trình nào?",
+    "answers": [
+      "Nhiệt hạch",
+      "Đốt dầu",
+      "Đốt than",
+      "Phản xạ ánh sáng"
+    ],
+    "correctAnswer": "Nhiệt hạch",
+    "explanation": "Đáp án đúng: Phản ứng nhiệt hạch trong lõi giải phóng năng lượng."
+  },
+  {
+    "id": "science-b04-123",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ngôi sao màu xanh thường có nhiệt độ bề mặt như thế nào so với ngôi sao màu đỏ?",
+    "answers": [
+      "Không thể phát sáng",
+      "Thấp hơn",
+      "Luôn bằng nhau",
+      "Cao hơn"
+    ],
+    "correctAnswer": "Cao hơn",
+    "explanation": "Đáp án đúng: Các sao xanh nhìn chung có nhiệt độ bề mặt cao hơn các sao đỏ."
+  },
+  {
+    "id": "science-b04-124",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Mặt Trời hiện thuộc giai đoạn chính nào trong vòng đời sao?",
+    "answers": [
+      "Siêu tân tinh",
+      "Dãy chính",
+      "Sao lùn trắng",
+      "Sao neutron"
+    ],
+    "correctAnswer": "Dãy chính",
+    "explanation": "Đáp án đúng: Mặt Trời hiện là một ngôi sao dãy chính."
+  },
+  {
+    "id": "science-b04-125",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Mặt Trời thuộc lớp quang phổ nào?",
+    "answers": [
+      "O",
+      "G",
+      "B",
+      "M"
+    ],
+    "correctAnswer": "G",
+    "explanation": "Đáp án đúng: Mặt Trời là sao loại G, cụ thể khoảng G2V."
+  },
+  {
+    "id": "science-b04-126",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tuổi của Mặt Trời khoảng bao nhiêu?",
+    "answers": [
+      "460 triệu năm",
+      "100 triệu năm",
+      "13,8 tỷ năm",
+      "4,6 tỷ năm"
+    ],
+    "correctAnswer": "4,6 tỷ năm",
+    "explanation": "Đáp án đúng: Mặt Trời hình thành khoảng 4,6 tỷ năm trước."
+  },
+  {
+    "id": "science-b04-127",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Mặt Trời dự kiến còn ở giai đoạn dãy chính khoảng bao lâu nữa?",
+    "answers": [
+      "Khoảng 100 năm",
+      "Khoảng 5 tỷ năm",
+      "Khoảng 50 tỷ năm",
+      "Khoảng 1 triệu năm"
+    ],
+    "correctAnswer": "Khoảng 5 tỷ năm",
+    "explanation": "Đáp án đúng: Khoảng 5 tỷ năm nữa trước khi tiến hóa mạnh sang giai đoạn sao khổng lồ đỏ."
+  },
+  {
+    "id": "science-b04-128",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Sirius thường được biết đến là gì?",
+    "answers": [
+      "Hố đen gần nhất",
+      "Hành tinh lớn nhất",
+      "Ngôi sao sáng nhất trên bầu trời đêm nhìn từ Trái Đất",
+      "Thiên hà gần nhất"
+    ],
+    "correctAnswer": "Ngôi sao sáng nhất trên bầu trời đêm nhìn từ Trái Đất",
+    "explanation": "Đáp án đúng: Sirius có độ sáng biểu kiến lớn nhất trong các ngôi sao trên bầu trời đêm."
+  },
+  {
+    "id": "science-b04-129",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ngôi sao thường hình thành bên trong những đám mây lớn chứa khí và bụi gọi là gì?",
+    "answers": [
+      "Hố đen",
+      "Tinh vân",
+      "Vệ tinh",
+      "Tiểu hành tinh"
+    ],
+    "correctAnswer": "Tinh vân",
+    "explanation": "Đáp án đúng: Nhiều ngôi sao hình thành trong các đám mây phân tử thuộc tinh vân."
+  },
+  {
+    "id": "science-b04-130",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Protostar là gì?",
+    "answers": [
+      "Một ngôi sao đã chết",
+      "Tiền sao đang hình thành",
+      "Một hành tinh",
+      "Một thiên hà"
+    ],
+    "correctAnswer": "Tiền sao đang hình thành",
+    "explanation": "Đáp án đúng: Protostar là giai đoạn sớm của quá trình hình thành sao."
+  },
+  {
+    "id": "science-b04-131",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Điều gì khiến một đám mây khí có thể co lại để hình thành sao?",
+    "answers": [
+      "Lực hấp dẫn",
+      "Lực ma sát với Trái Đất",
+      "Ánh sáng Mặt Trăng",
+      "Thủy triều"
+    ],
+    "correctAnswer": "Lực hấp dẫn",
+    "explanation": "Đáp án đúng: Hấp dẫn kéo vật chất lại với nhau."
+  },
+  {
+    "id": "science-b04-132",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Khi nhiệt độ và áp suất trong lõi tiền sao đủ lớn, quá trình nào bắt đầu?",
+    "answers": [
+      "Nhiệt hạch hydro",
+      "Phân hạch uranium",
+      "Đốt than",
+      "Bay hơi toàn bộ"
+    ],
+    "correctAnswer": "Nhiệt hạch hydro",
+    "explanation": "Đáp án đúng: Nhiệt hạch hydro đánh dấu sự hình thành một ngôi sao dãy chính."
+  },
+  {
+    "id": "science-b04-133",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Điều gì quyết định mạnh đến vòng đời cuối cùng của một ngôi sao?",
+    "answers": [
+      "Tên của ngôi sao",
+      "Màu kính thiên văn",
+      "Khoảng cách tới Trái Đất",
+      "Khối lượng ban đầu"
+    ],
+    "correctAnswer": "Khối lượng ban đầu",
+    "explanation": "Đáp án đúng: Khối lượng là yếu tố rất quan trọng quyết định tốc độ tiến hóa và kết cục của sao."
+  },
+  {
+    "id": "science-b04-134",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Một ngôi sao có khối lượng tương tự Mặt Trời về sau sẽ phình ra thành gì?",
+    "answers": [
+      "Sao khổng lồ đỏ",
+      "Hố đen ngay lập tức",
+      "Hành tinh",
+      "Sao neutron"
+    ],
+    "correctAnswer": "Sao khổng lồ đỏ",
+    "explanation": "Đáp án đúng: Khi hydro trong lõi cạn dần, Mặt Trời sẽ tiến hóa thành sao khổng lồ đỏ."
+  },
+  {
+    "id": "science-b04-135",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sau giai đoạn khổng lồ đỏ, một ngôi sao giống Mặt Trời cuối cùng để lại lõi dạng gì?",
+    "answers": [
+      "Sao lùn trắng",
+      "Hố đen",
+      "Sao neutron",
+      "Hành tinh khí"
+    ],
+    "correctAnswer": "Sao lùn trắng",
+    "explanation": "Đáp án đúng: Lõi còn lại của sao khối lượng thấp và trung bình có thể trở thành sao lùn trắng."
+  },
+  {
+    "id": "science-b04-136",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao lùn trắng còn tiếp tục nhiệt hạch mạnh như sao dãy chính không?",
+    "answers": [
+      "Không",
+      "Chỉ ban đêm",
+      "Chỉ khi gần Trái Đất",
+      "Có"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Sao lùn trắng chủ yếu phát sáng nhờ lượng nhiệt còn lại."
+  },
+  {
+    "id": "science-b04-137",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "hard",
+    "question": "Giới hạn Chandrasekhar của sao lùn trắng xấp xỉ bao nhiêu lần khối lượng Mặt Trời?",
+    "answers": [
+      "100 lần",
+      "14 lần",
+      "0,01 lần",
+      "1,4 lần"
+    ],
+    "correctAnswer": "1,4 lần",
+    "explanation": "Đáp án đúng: Khoảng 1,4 khối lượng Mặt Trời."
+  },
+  {
+    "id": "science-b04-138",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Những ngôi sao có khối lượng lớn có thể kết thúc cuộc đời bằng vụ nổ gì?",
+    "answers": [
+      "Nguyệt thực",
+      "Mưa sao băng",
+      "Nhật thực",
+      "Siêu tân tinh"
+    ],
+    "correctAnswer": "Siêu tân tinh",
+    "explanation": "Đáp án đúng: Một số sao khối lượng lớn kết thúc bằng vụ nổ supernova."
+  },
+  {
+    "id": "science-b04-139",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Supernova trong tiếng Việt thường gọi là gì?",
+    "answers": [
+      "Hành tinh lùn",
+      "Tinh vân",
+      "Sao chổi",
+      "Siêu tân tinh"
+    ],
+    "correctAnswer": "Siêu tân tinh",
+    "explanation": "Đáp án đúng: Siêu tân tinh."
+  },
+  {
+    "id": "science-b04-140",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vụ nổ siêu tân tinh có thể giải phóng gì vào không gian?",
+    "answers": [
+      "Chỉ nước",
+      "Không có vật chất",
+      "Một lượng lớn năng lượng và các nguyên tố",
+      "Chỉ hydro"
+    ],
+    "correctAnswer": "Một lượng lớn năng lượng và các nguyên tố",
+    "explanation": "Đáp án đúng: Supernova góp phần phát tán nhiều nguyên tố vào môi trường liên sao."
+  },
+  {
+    "id": "science-b04-141",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Siêu tân tinh SN 1054 tạo ra tàn tích nổi tiếng nào?",
+    "answers": [
+      "Vành đai Kuiper",
+      "Andromeda",
+      "Tinh vân Con Cua",
+      "Tinh vân Orion"
+    ],
+    "correctAnswer": "Tinh vân Con Cua",
+    "explanation": "Đáp án đúng: Tinh vân Con Cua là tàn tích của vụ nổ được quan sát vào năm 1054."
+  },
+  {
+    "id": "science-b04-142",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ở trung tâm Tinh vân Con Cua có thiên thể nào?",
+    "answers": [
+      "Một pulsar",
+      "Một thiên hà",
+      "Một sao chổi",
+      "Một hành tinh"
+    ],
+    "correctAnswer": "Một pulsar",
+    "explanation": "Đáp án đúng: Crab Pulsar là một sao neutron quay nhanh."
+  },
+  {
+    "id": "science-b04-143",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao neutron có thể hình thành sau sự kiện nào?",
+    "answers": [
+      "Nhật thực",
+      "Mưa sao băng",
+      "Sao chổi đi qua",
+      "Sự sụp đổ lõi của một sao khối lượng lớn và vụ nổ siêu tân tinh"
+    ],
+    "correctAnswer": "Sự sụp đổ lõi của một sao khối lượng lớn và vụ nổ siêu tân tinh",
+    "explanation": "Đáp án đúng: Lõi còn lại của một số sao khối lượng lớn có thể trở thành sao neutron."
+  },
+  {
+    "id": "science-b04-144",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sao neutron có đặc điểm nổi bật nào?",
+    "answers": [
+      "Mật độ cực lớn",
+      "Lớn hơn toàn bộ thiên hà",
+      "Mật độ thấp hơn không khí",
+      "Không có lực hấp dẫn"
+    ],
+    "correctAnswer": "Mật độ cực lớn",
+    "explanation": "Đáp án đúng: Sao neutron chứa khối lượng cỡ một ngôi sao trong đường kính chỉ khoảng vài chục km."
+  },
+  {
+    "id": "science-b04-145",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Pulsar là loại thiên thể nào?",
+    "answers": [
+      "Sao neutron quay nhanh phát ra các chùm bức xạ",
+      "Hành tinh đá",
+      "Thiên hà xoắn ốc",
+      "Sao chổi"
+    ],
+    "correctAnswer": "Sao neutron quay nhanh phát ra các chùm bức xạ",
+    "explanation": "Đáp án đúng: Pulsar là sao neutron quay nhanh với các chùm bức xạ mạnh."
+  },
+  {
+    "id": "science-b04-146",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Pulsar đầu tiên được phát hiện vào năm nào?",
+    "answers": [
+      "2007",
+      "1947",
+      "1967",
+      "1867"
+    ],
+    "correctAnswer": "1967",
+    "explanation": "Đáp án đúng: Pulsar đầu tiên được phát hiện năm 1967."
+  },
+  {
+    "id": "science-b04-147",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Nhà thiên văn nào đóng vai trò quan trọng trong việc phát hiện pulsar đầu tiên?",
+    "answers": [
+      "Marie Curie",
+      "Jocelyn Bell Burnell",
+      "Edwin Hubble",
+      "Johannes Kepler"
+    ],
+    "correctAnswer": "Jocelyn Bell Burnell",
+    "explanation": "Đáp án đúng: Jocelyn Bell Burnell phát hiện tín hiệu pulsar khi còn là nghiên cứu sinh."
+  },
+  {
+    "id": "science-b04-148",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Magnetar là một loại sao neutron có đặc điểm gì?",
+    "answers": [
+      "Là một hành tinh",
+      "Có đại dương nước",
+      "Từ trường cực mạnh",
+      "Không có từ trường"
+    ],
+    "correctAnswer": "Từ trường cực mạnh",
+    "explanation": "Đáp án đúng: Magnetar là sao neutron có từ trường cực mạnh."
+  },
+  {
+    "id": "science-b04-149",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hố đen là vùng không gian có đặc điểm gì nổi bật?",
+    "answers": [
+      "Chỉ chứa nước",
+      "Không có lực hấp dẫn",
+      "Trọng lực mạnh đến mức ánh sáng bên trong chân trời sự kiện không thể thoát ra",
+      "Luôn có màu đen vì bị sơn đen"
+    ],
+    "correctAnswer": "Trọng lực mạnh đến mức ánh sáng bên trong chân trời sự kiện không thể thoát ra",
+    "explanation": "Đáp án đúng: Bên trong chân trời sự kiện, vận tốc thoát vượt quá tốc độ ánh sáng."
+  },
+  {
+    "id": "science-b04-150",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ranh giới mà sau khi vượt qua ánh sáng không thể thoát khỏi hố đen được gọi là gì?",
+    "answers": [
+      "Quang quyển",
+      "Vành đai Kuiper",
+      "Chân trời sự kiện",
+      "Tầng ozone"
+    ],
+    "correctAnswer": "Chân trời sự kiện",
+    "explanation": "Đáp án đúng: Event horizon hay chân trời sự kiện."
+  },
+  {
+    "id": "science-b04-151",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hố đen khối lượng sao thường hình thành từ đâu?",
+    "answers": [
+      "Mặt Trăng",
+      "Sự sụp đổ của lõi một số ngôi sao rất lớn",
+      "Một hành tinh đá",
+      "Sao chổi"
+    ],
+    "correctAnswer": "Sự sụp đổ của lõi một số ngôi sao rất lớn",
+    "explanation": "Đáp án đúng: Một số sao khối lượng lớn có thể để lại hố đen sau khi lõi sụp đổ."
+  },
+  {
+    "id": "science-b04-152",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hố đen siêu khối lượng thường được tìm thấy ở đâu?",
+    "answers": [
+      "Trung tâm nhiều thiên hà lớn",
+      "Trong các đại dương",
+      "Trong khí quyển Trái Đất",
+      "Trên bề mặt Mặt Trăng"
+    ],
+    "correctAnswer": "Trung tâm nhiều thiên hà lớn",
+    "explanation": "Đáp án đúng: Nhiều thiên hà lớn chứa hố đen siêu khối lượng ở trung tâm."
+  },
+  {
+    "id": "science-b04-153",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hố đen siêu khối lượng ở trung tâm Ngân Hà có tên là gì?",
+    "answers": [
+      "Proxima A",
+      "Sirius A",
+      "Sagittarius A*",
+      "Andromeda A"
+    ],
+    "correctAnswer": "Sagittarius A*",
+    "explanation": "Đáp án đúng: Sagittarius A*, thường viết Sgr A*."
+  },
+  {
+    "id": "science-b04-154",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sagittarius A* có khối lượng khoảng bao nhiêu lần Mặt Trời?",
+    "answers": [
+      "Khoảng 4 triệu lần",
+      "Khoảng 400 lần",
+      "Khoảng 4 tỷ lần",
+      "Khoảng 4 lần"
+    ],
+    "correctAnswer": "Khoảng 4 triệu lần",
+    "explanation": "Đáp án đúng: Khối lượng của Sagittarius A* vào khoảng bốn triệu khối lượng Mặt Trời."
+  },
+  {
+    "id": "science-b04-155",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Bức ảnh đầu tiên về bóng của một hố đen được công bố vào năm nào?",
+    "answers": [
+      "2009",
+      "2019",
+      "2022",
+      "1999"
+    ],
+    "correctAnswer": "2019",
+    "explanation": "Đáp án đúng: Năm 2019, Event Horizon Telescope công bố hình ảnh hố đen tại trung tâm M87."
+  },
+  {
+    "id": "science-b04-156",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hố đen trong bức ảnh lịch sử công bố năm 2019 nằm ở thiên hà nào?",
+    "answers": [
+      "Tam Giác",
+      "Andromeda",
+      "M87",
+      "Ngân Hà"
+    ],
+    "correctAnswer": "M87",
+    "explanation": "Đáp án đúng: Thiên hà Messier 87."
+  },
+  {
+    "id": "science-b04-157",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Kính thiên văn nào thực chất là mạng lưới toàn cầu tạo ra hình ảnh hố đen M87*?",
+    "answers": [
+      "Voyager",
+      "Hubble",
+      "Kepler",
+      "Event Horizon Telescope"
+    ],
+    "correctAnswer": "Event Horizon Telescope",
+    "explanation": "Đáp án đúng: Event Horizon Telescope sử dụng kỹ thuật giao thoa từ nhiều đài quan sát vô tuyến."
+  },
+  {
+    "id": "science-b04-158",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "hard",
+    "question": "Bức xạ lý thuyết liên quan đến hiệu ứng lượng tử gần hố đen mang tên nhà vật lý nào?",
+    "answers": [
+      "Stephen Hawking",
+      "Edwin Hubble",
+      "Isaac Newton",
+      "Galileo Galilei"
+    ],
+    "correctAnswer": "Stephen Hawking",
+    "explanation": "Đáp án đúng: Bức xạ Hawking được đặt theo Stephen Hawking."
+  },
+  {
+    "id": "science-b04-159",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Năm ánh sáng là đơn vị đo gì?",
+    "answers": [
+      "Thời gian",
+      "Khối lượng",
+      "Nhiệt độ",
+      "Khoảng cách"
+    ],
+    "correctAnswer": "Khoảng cách",
+    "explanation": "Đáp án đúng: Năm ánh sáng là khoảng cách ánh sáng truyền được trong một năm."
+  },
+  {
+    "id": "science-b04-160",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Một năm ánh sáng xấp xỉ bao nhiêu kilomet?",
+    "answers": [
+      "150 triệu km",
+      "9,46 nghìn tỷ km",
+      "9,46 triệu km",
+      "384.400 km"
+    ],
+    "correctAnswer": "9,46 nghìn tỷ km",
+    "explanation": "Đáp án đúng: Khoảng 9,46 nghìn tỷ kilomet."
+  },
+  {
+    "id": "science-b04-161",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Tốc độ ánh sáng trong chân không xấp xỉ bao nhiêu?",
+    "answers": [
+      "3.000 km/s",
+      "30.000 km/s",
+      "1.000 km/s",
+      "300.000 km/s"
+    ],
+    "correctAnswer": "300.000 km/s",
+    "explanation": "Đáp án đúng: Khoảng 299.792 km/s, thường làm tròn thành 300.000 km/s."
+  },
+  {
+    "id": "science-b04-162",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Nếu một ngôi sao cách chúng ta 100 năm ánh sáng, ánh sáng ta thấy hôm nay đã rời ngôi sao khoảng bao lâu trước?",
+    "answers": [
+      "10 năm",
+      "1.000 năm",
+      "1 năm",
+      "100 năm"
+    ],
+    "correctAnswer": "100 năm",
+    "explanation": "Đáp án đúng: Chúng ta quan sát ngôi sao như nó đã tồn tại khoảng 100 năm trước."
+  },
+  {
+    "id": "science-b04-163",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Tinh vân là gì?",
+    "answers": [
+      "Một vệ tinh",
+      "Một hố đen",
+      "Một hành tinh",
+      "Đám mây khí và bụi trong không gian"
+    ],
+    "correctAnswer": "Đám mây khí và bụi trong không gian",
+    "explanation": "Đáp án đúng: Tinh vân là các cấu trúc khí và bụi liên sao."
+  },
+  {
+    "id": "science-b04-164",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tinh vân Orion nổi tiếng vì là khu vực có hoạt động gì?",
+    "answers": [
+      "Tạo hố đen siêu khối lượng",
+      "Hình thành sao",
+      "Hình thành hành tinh duy nhất",
+      "Không có sao"
+    ],
+    "correctAnswer": "Hình thành sao",
+    "explanation": "Đáp án đúng: Orion Nebula là một vùng hình thành sao nổi tiếng."
+  },
+  {
+    "id": "science-b04-165",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tinh vân hành tinh có nhất thiết chứa hành tinh không?",
+    "answers": [
+      "Luôn có 8 hành tinh",
+      "Luôn có Trái Đất",
+      "Không",
+      "Có"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Tên gọi mang tính lịch sử; tinh vân hành tinh là lớp khí do một số sao già giải phóng."
+  },
+  {
+    "id": "science-b04-166",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tinh vân Con Cua thuộc loại nào?",
+    "answers": [
+      "Thiên hà xoắn ốc",
+      "Tàn tích siêu tân tinh",
+      "Sao chổi",
+      "Hành tinh"
+    ],
+    "correctAnswer": "Tàn tích siêu tân tinh",
+    "explanation": "Đáp án đúng: Crab Nebula là tàn tích của một vụ nổ siêu tân tinh."
+  },
+  {
+    "id": "science-b04-167",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Hệ Mặt Trời nằm trong thiên hà nào?",
+    "answers": [
+      "Sombrero",
+      "Andromeda",
+      "M87",
+      "Ngân Hà"
+    ],
+    "correctAnswer": "Ngân Hà",
+    "explanation": "Đáp án đúng: Milky Way hay Ngân Hà."
+  },
+  {
+    "id": "science-b04-168",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ngân Hà thuộc loại thiên hà nào?",
+    "answers": [
+      "Thiên hà elip",
+      "Thiên hà hình cầu hoàn hảo",
+      "Thiên hà xoắn ốc có thanh",
+      "Thiên hà không có sao"
+    ],
+    "correctAnswer": "Thiên hà xoắn ốc có thanh",
+    "explanation": "Đáp án đúng: Ngân Hà được phân loại là thiên hà xoắn ốc có thanh."
+  },
+  {
+    "id": "science-b04-169",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Đường kính đĩa sao chính của Ngân Hà vào cỡ nào?",
+    "answers": [
+      "Khoảng 100.000 năm ánh sáng",
+      "Khoảng 100 năm ánh sáng",
+      "Khoảng 1 năm ánh sáng",
+      "Khoảng 1 triệu km"
+    ],
+    "correctAnswer": "Khoảng 100.000 năm ánh sáng",
+    "explanation": "Đáp án đúng: Đĩa sao chính của Ngân Hà có kích thước vào cỡ 100.000 năm ánh sáng."
+  },
+  {
+    "id": "science-b04-170",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hệ Mặt Trời nằm ở khu vực nào của Ngân Hà?",
+    "answers": [
+      "Bên ngoài hoàn toàn Ngân Hà",
+      "Nhánh Andromeda",
+      "Nhánh Orion",
+      "Ngay trong hố đen trung tâm"
+    ],
+    "correctAnswer": "Nhánh Orion",
+    "explanation": "Đáp án đúng: Hệ Mặt Trời nằm trong vùng thường gọi là Orion Spur hoặc Local Arm."
+  },
+  {
+    "id": "science-b04-171",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Hệ Mặt Trời mất khoảng bao lâu để quay một vòng quanh tâm Ngân Hà?",
+    "answers": [
+      "Khoảng 230 triệu năm",
+      "Khoảng 1 triệu năm",
+      "Khoảng 10.000 năm",
+      "Khoảng 365 ngày"
+    ],
+    "correctAnswer": "Khoảng 230 triệu năm",
+    "explanation": "Đáp án đúng: Một vòng quỹ đạo của Mặt Trời quanh tâm Ngân Hà mất khoảng vài trăm triệu năm, thường ước tính khoảng 225-250 triệu năm."
+  },
+  {
+    "id": "science-b04-172",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Một vòng quay của Mặt Trời quanh tâm Ngân Hà đôi khi được gọi là gì?",
+    "answers": [
+      "Năm thiên hà",
+      "Ngày ánh sáng",
+      "Năm Mặt Trăng",
+      "Tháng Mặt Trời"
+    ],
+    "correctAnswer": "Năm thiên hà",
+    "explanation": "Đáp án đúng: Galactic year hay năm thiên hà."
+  },
+  {
+    "id": "science-b04-173",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Thiên hà là một hệ thống khổng lồ chứa chủ yếu những gì?",
+    "answers": [
+      "Sao, khí, bụi và vật chất tối liên kết bởi hấp dẫn",
+      "Chỉ một ngôi sao",
+      "Chỉ hố đen",
+      "Chỉ hành tinh"
+    ],
+    "correctAnswer": "Sao, khí, bụi và vật chất tối liên kết bởi hấp dẫn",
+    "explanation": "Đáp án đúng: Thiên hà là hệ thống hấp dẫn chứa sao và nhiều thành phần khác."
+  },
+  {
+    "id": "science-b04-174",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Ba dạng hình thái thiên hà phổ biến là xoắn ốc, elip và gì?",
+    "answers": [
+      "Hình vuông",
+      "Hình tam giác",
+      "Không đều",
+      "Hình ống"
+    ],
+    "correctAnswer": "Không đều",
+    "explanation": "Đáp án đúng: Thiên hà không đều."
+  },
+  {
+    "id": "science-b04-175",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Thiên hà Andromeda còn có tên trong danh mục Messier là gì?",
+    "answers": [
+      "M87",
+      "M31",
+      "M1",
+      "M42"
+    ],
+    "correctAnswer": "M31",
+    "explanation": "Đáp án đúng: Messier 31."
+  },
+  {
+    "id": "science-b04-176",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Andromeda cách Ngân Hà khoảng bao nhiêu?",
+    "answers": [
+      "Khoảng 100 năm ánh sáng",
+      "Khoảng 2,5 triệu năm ánh sáng",
+      "Khoảng 4 năm ánh sáng",
+      "Khoảng 50 triệu năm ánh sáng"
+    ],
+    "correctAnswer": "Khoảng 2,5 triệu năm ánh sáng",
+    "explanation": "Đáp án đúng: Khoảng 2,5 triệu năm ánh sáng."
+  },
+  {
+    "id": "science-b04-177",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Andromeda và Ngân Hà đang có xu hướng chuyển động như thế nào so với nhau?",
+    "answers": [
+      "Rời xa nhau cực nhanh",
+      "Không chịu hấp dẫn",
+      "Luôn đứng yên",
+      "Tiến lại gần nhau"
+    ],
+    "correctAnswer": "Tiến lại gần nhau",
+    "explanation": "Đáp án đúng: Hai thiên hà lớn đang tiến lại gần và dự kiến tương tác mạnh trong tương lai rất xa."
+  },
+  {
+    "id": "science-b04-178",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Ngân Hà và Andromeda thuộc nhóm thiên hà nào?",
+    "answers": [
+      "Nhóm Orion duy nhất",
+      "Nhóm Kuiper",
+      "Nhóm Mặt Trời",
+      "Nhóm Địa Phương"
+    ],
+    "correctAnswer": "Nhóm Địa Phương",
+    "explanation": "Đáp án đúng: Local Group hay Nhóm Địa Phương."
+  },
+  {
+    "id": "science-b04-179",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Thiên hà Tam Giác còn được gọi là gì?",
+    "answers": [
+      "M31",
+      "M1",
+      "M87",
+      "M33"
+    ],
+    "correctAnswer": "M33",
+    "explanation": "Đáp án đúng: Messier 33."
+  },
+  {
+    "id": "science-b04-180",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "M87 nổi tiếng vì chứa gì ở trung tâm?",
+    "answers": [
+      "Một hố đen siêu khối lượng",
+      "Trái Đất",
+      "Mặt Trăng",
+      "Sao chổi Halley"
+    ],
+    "correctAnswer": "Một hố đen siêu khối lượng",
+    "explanation": "Đáp án đúng: Hố đen M87* là mục tiêu của hình ảnh hố đen công bố năm 2019."
+  },
+  {
+    "id": "science-b04-181",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Edwin Hubble nổi tiếng với bằng chứng quan sát cho thấy điều gì về nhiều thiên hà xa?",
+    "answers": [
+      "Không tồn tại thiên hà khác",
+      "Tất cả đứng yên",
+      "Tất cả quay quanh Trái Đất",
+      "Chúng nhìn chung đang rời xa chúng ta"
+    ],
+    "correctAnswer": "Chúng nhìn chung đang rời xa chúng ta",
+    "explanation": "Đáp án đúng: Các quan sát khoảng cách và dịch chuyển đỏ góp phần thiết lập bức tranh vũ trụ đang giãn nở."
+  },
+  {
+    "id": "science-b04-182",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Dịch chuyển đỏ của ánh sáng từ thiên hà xa thường cho biết điều gì?",
+    "answers": [
+      "Thiên hà biến thành màu đỏ thật",
+      "Thiên hà mất toàn bộ sao",
+      "Ánh sáng dừng chuyển động",
+      "Bước sóng ánh sáng quan sát được bị kéo dài"
+    ],
+    "correctAnswer": "Bước sóng ánh sáng quan sát được bị kéo dài",
+    "explanation": "Đáp án đúng: Redshift là sự dịch chuyển phổ về phía bước sóng dài hơn."
+  },
+  {
+    "id": "science-b04-183",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Định luật Hubble-Lemaître liên hệ vận tốc lùi xa của thiên hà với đại lượng nào?",
+    "answers": [
+      "Khối lượng Trái Đất",
+      "Khoảng cách của thiên hà",
+      "Nhiệt độ Mặt Trời",
+      "Kích thước Mặt Trăng"
+    ],
+    "correctAnswer": "Khoảng cách của thiên hà",
+    "explanation": "Đáp án đúng: Ở quy mô lớn, thiên hà càng xa thường có vận tốc lùi xa do giãn nở vũ trụ càng lớn."
+  },
+  {
+    "id": "science-b04-184",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Sự giãn nở của vũ trụ có nghĩa đơn giản nhất là gì?",
+    "answers": [
+      "Khoảng cách giữa các cấu trúc không bị liên kết hấp dẫn ở quy mô lớn tăng theo thời gian",
+      "Trái Đất đang phình to",
+      "Mọi vật thể đều tự lớn lên",
+      "Mặt Trời đang bay khỏi Hệ Mặt Trời"
+    ],
+    "correctAnswer": "Khoảng cách giữa các cấu trúc không bị liên kết hấp dẫn ở quy mô lớn tăng theo thời gian",
+    "explanation": "Đáp án đúng: Không gian ở quy mô vũ trụ đang giãn nở."
+  },
+  {
+    "id": "science-b04-185",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "easy",
+    "question": "Mô hình khoa học chính mô tả vũ trụ sơ khai nóng và đậm đặc được gọi là gì?",
+    "answers": [
+      "Super Earth",
+      "Big Star",
+      "Solar Bang",
+      "Big Bang"
+    ],
+    "correctAnswer": "Big Bang",
+    "explanation": "Đáp án đúng: Mô hình Big Bang."
+  },
+  {
+    "id": "science-b04-186",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tuổi của vũ trụ được ước tính khoảng bao nhiêu?",
+    "answers": [
+      "13,8 tỷ năm",
+      "100 tỷ năm",
+      "1 tỷ năm",
+      "4,6 tỷ năm"
+    ],
+    "correctAnswer": "13,8 tỷ năm",
+    "explanation": "Đáp án đúng: Khoảng 13,8 tỷ năm."
+  },
+  {
+    "id": "science-b04-187",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Big Bang nên được hiểu gần đúng là gì?",
+    "answers": [
+      "Một quả bom nổ tại một vị trí trong không gian có sẵn",
+      "Mặt Trời phát nổ",
+      "Vũ trụ từng ở trạng thái rất nóng và đậm đặc rồi giãn nở",
+      "Hai hành tinh va chạm"
+    ],
+    "correctAnswer": "Vũ trụ từng ở trạng thái rất nóng và đậm đặc rồi giãn nở",
+    "explanation": "Đáp án đúng: Big Bang không đơn giản là một vụ nổ thông thường diễn ra tại một điểm trong không gian có sẵn."
+  },
+  {
+    "id": "science-b04-188",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Bức xạ nền vi sóng vũ trụ thường được viết tắt là gì?",
+    "answers": [
+      "ISS",
+      "CME",
+      "GPS",
+      "CMB"
+    ],
+    "correctAnswer": "CMB",
+    "explanation": "Đáp án đúng: Cosmic Microwave Background."
+  },
+  {
+    "id": "science-b04-189",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Bức xạ nền vi sóng vũ trụ được xem là gì?",
+    "answers": [
+      "Sóng radio của điện thoại",
+      "Ánh sáng từ đèn trên Trái Đất",
+      "Bức xạ chỉ từ Mặt Trời",
+      "Bức xạ còn lại từ vũ trụ sơ khai"
+    ],
+    "correctAnswer": "Bức xạ còn lại từ vũ trụ sơ khai",
+    "explanation": "Đáp án đúng: CMB là một trong những bằng chứng quan trọng hỗ trợ mô hình Big Bang."
+  },
+  {
+    "id": "science-b04-190",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Bức xạ nền vi sóng vũ trụ được Arno Penzias và Robert Wilson phát hiện vào năm nào?",
+    "answers": [
+      "1945",
+      "2005",
+      "1865",
+      "1965"
+    ],
+    "correctAnswer": "1965",
+    "explanation": "Đáp án đúng: Công trình công bố năm 1965 trở thành bằng chứng quan trọng cho mô hình vũ trụ nóng."
+  },
+  {
+    "id": "science-b04-191",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vật chất tối được gọi là 'tối' chủ yếu vì sao?",
+    "answers": [
+      "Nó chỉ tồn tại ban đêm",
+      "Nó không phát, hấp thụ hay phản xạ ánh sáng theo cách dễ quan sát trực tiếp",
+      "Nó nằm trong hố đen",
+      "Nó có màu đen"
+    ],
+    "correctAnswer": "Nó không phát, hấp thụ hay phản xạ ánh sáng theo cách dễ quan sát trực tiếp",
+    "explanation": "Đáp án đúng: Vật chất tối được suy ra chủ yếu thông qua tác động hấp dẫn."
+  },
+  {
+    "id": "science-b04-192",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Một bằng chứng quan trọng cho vật chất tối đến từ việc quan sát gì?",
+    "answers": [
+      "Thủy triều trên Trái Đất duy nhất",
+      "Chuyển động và hiệu ứng hấp dẫn trong thiên hà, cụm thiên hà",
+      "Màu của đại dương",
+      "Nhiệt độ cơ thể người"
+    ],
+    "correctAnswer": "Chuyển động và hiệu ứng hấp dẫn trong thiên hà, cụm thiên hà",
+    "explanation": "Đáp án đúng: Chuyển động của sao, thiên hà và thấu kính hấp dẫn cho thấy có nhiều khối lượng không nhìn thấy trực tiếp."
+  },
+  {
+    "id": "science-b04-193",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "hard",
+    "question": "Nhà thiên văn Vera Rubin nổi tiếng với các quan sát liên quan đến điều gì?",
+    "answers": [
+      "Bề mặt Sao Hỏa",
+      "Sao chổi Halley",
+      "Đường cong quay của thiên hà",
+      "Mặt Trăng"
+    ],
+    "correctAnswer": "Đường cong quay của thiên hà",
+    "explanation": "Đáp án đúng: Các quan sát của Vera Rubin và cộng sự cung cấp bằng chứng mạnh cho sự tồn tại của vật chất tối trong thiên hà."
+  },
+  {
+    "id": "science-b04-194",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vật chất thông thường mà con người, hành tinh và ngôi sao cấu tạo nên chiếm phần lớn vũ trụ không?",
+    "answers": [
+      "Chiếm chính xác 90%",
+      "Có",
+      "Chiếm 100%",
+      "Không"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Vật chất thông thường chỉ chiếm một phần nhỏ tổng thành phần năng lượng-vật chất của vũ trụ theo mô hình hiện đại."
+  },
+  {
+    "id": "science-b04-195",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Năng lượng tối được đưa ra để giải thích hiện tượng nào?",
+    "answers": [
+      "Núi lửa",
+      "Thủy triều",
+      "Ngày và đêm",
+      "Sự giãn nở tăng tốc của vũ trụ"
+    ],
+    "correctAnswer": "Sự giãn nở tăng tốc của vũ trụ",
+    "explanation": "Đáp án đúng: Năng lượng tối là tên gọi cho thành phần chưa hiểu rõ liên quan đến sự giãn nở tăng tốc."
+  },
+  {
+    "id": "science-b04-196",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Bằng chứng quan trọng về sự giãn nở tăng tốc của vũ trụ được công bố vào cuối thập niên nào?",
+    "answers": [
+      "2010",
+      "1930",
+      "1990",
+      "1960"
+    ],
+    "correctAnswer": "1990",
+    "explanation": "Đáp án đúng: Cuối thập niên 1990, các quan sát siêu tân tinh loại Ia cho thấy sự giãn nở đang tăng tốc."
+  },
+  {
+    "id": "science-b04-197",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Theo mô hình vũ trụ học hiện đại, thành phần chiếm tỷ lệ lớn nhất trong tổng mật độ năng lượng của vũ trụ là gì?",
+    "answers": [
+      "Năng lượng tối",
+      "Các hành tinh",
+      "Các ngôi sao",
+      "Hố đen"
+    ],
+    "correctAnswer": "Năng lượng tối",
+    "explanation": "Đáp án đúng: Năng lượng tối được ước tính chiếm khoảng hai phần ba tổng mật độ năng lượng của vũ trụ."
+  },
+  {
+    "id": "science-b04-198",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Vũ trụ quan sát được có đường kính xấp xỉ bao nhiêu?",
+    "answers": [
+      "2,5 triệu năm ánh sáng",
+      "13,8 tỷ năm ánh sáng",
+      "Khoảng 93 tỷ năm ánh sáng",
+      "100.000 năm ánh sáng"
+    ],
+    "correctAnswer": "Khoảng 93 tỷ năm ánh sáng",
+    "explanation": "Đáp án đúng: Đường kính vũ trụ quan sát được hiện vào khoảng 93 tỷ năm ánh sáng do không gian đã giãn nở trong thời gian ánh sáng truyền tới chúng ta."
+  },
+  {
+    "id": "science-b04-199",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Tại sao bán kính vũ trụ quan sát được lớn hơn 13,8 tỷ năm ánh sáng dù tuổi vũ trụ khoảng 13,8 tỷ năm?",
+    "answers": [
+      "Vì Trái Đất nằm ngoài vũ trụ",
+      "Vì tuổi vũ trụ bị tính bằng kilomet",
+      "Vì không gian đã giãn nở trong thời gian ánh sáng truyền tới chúng ta",
+      "Vì ánh sáng nhanh hơn tốc độ ánh sáng"
+    ],
+    "correctAnswer": "Vì không gian đã giãn nở trong thời gian ánh sáng truyền tới chúng ta",
+    "explanation": "Đáp án đúng: Khoảng cách hiện tại tới các vùng phát ánh sáng cổ xưa đã tăng lên do sự giãn nở của không gian."
+  },
+  {
+    "id": "science-b04-200",
+    "category": "science",
+    "topic": "space",
+    "difficulty": "medium",
+    "question": "Thứ tự quy mô nào sau đây đúng từ nhỏ đến lớn?",
+    "answers": [
+      "Hệ Mặt Trời → Trái Đất → Ngân Hà → Mặt Trăng",
+      "Ngân Hà → Trái Đất → Hệ Mặt Trời → Vũ trụ",
+      "Trái Đất → Hệ Mặt Trời → Ngân Hà → Nhóm Địa Phương → Vũ trụ quan sát được",
+      "Vũ trụ → Ngân Hà → Hệ Mặt Trời → Trái Đất"
+    ],
+    "correctAnswer": "Trái Đất → Hệ Mặt Trời → Ngân Hà → Nhóm Địa Phương → Vũ trụ quan sát được",
+    "explanation": "Đáp án đúng: Trái Đất nằm trong Hệ Mặt Trời; Hệ Mặt Trời nằm trong Ngân Hà; Ngân Hà thuộc Nhóm Địa Phương và tất cả đều nằm trong vũ trụ quan sát được."
+  }
+]

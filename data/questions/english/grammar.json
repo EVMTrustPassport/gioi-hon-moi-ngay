@@ -1,0 +1,7016 @@
+[
+  {
+    "id": "english-grammar-001",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"I ___ a student.\"",
+    "answers": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "correctAnswer": "am"
+  },
+  {
+    "id": "english-grammar-002",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"She ___ my friend.\"",
+    "answers": [
+      "am",
+      "are",
+      "is",
+      "be"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-003",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"They ___ at home.\"",
+    "answers": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "correctAnswer": "are"
+  },
+  {
+    "id": "english-grammar-004",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"He ___ tired.\"",
+    "answers": [
+      "are",
+      "am",
+      "be",
+      "is"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-005",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"We ___ ready.\"",
+    "answers": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "correctAnswer": "are"
+  },
+  {
+    "id": "english-grammar-006",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I is happy.",
+      "I am happy.",
+      "I are happy.",
+      "I be happy."
+    ],
+    "correctAnswer": "I am happy."
+  },
+  {
+    "id": "english-grammar-007",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She are busy.",
+      "She be busy.",
+      "She is busy.",
+      "She am busy."
+    ],
+    "correctAnswer": "She is busy."
+  },
+  {
+    "id": "english-grammar-008",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn dạng phủ định đúng của \"He is busy.\"",
+    "answers": [
+      "He not is busy.",
+      "He is not busy.",
+      "He does not busy.",
+      "He are not busy."
+    ],
+    "correctAnswer": "He is not busy."
+  },
+  {
+    "id": "english-grammar-009",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Are you tired?",
+      "You are tired?",
+      "Do you tired?",
+      "Is you tired?"
+    ],
+    "correctAnswer": "Are you tired?"
+  },
+  {
+    "id": "english-grammar-010",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"___ she your sister?\"",
+    "answers": [
+      "Are",
+      "Do",
+      "Is",
+      "Am"
+    ],
+    "correctAnswer": "Is"
+  },
+  {
+    "id": "english-grammar-011",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn đại từ đúng thay cho \"Tom\":",
+    "answers": [
+      "She",
+      "They",
+      "He",
+      "It"
+    ],
+    "correctAnswer": "He"
+  },
+  {
+    "id": "english-grammar-012",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn đại từ đúng thay cho \"Anna\":",
+    "answers": [
+      "He",
+      "She",
+      "It",
+      "We"
+    ],
+    "correctAnswer": "She"
+  },
+  {
+    "id": "english-grammar-013",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn đại từ đúng thay cho \"Tom and Anna\":",
+    "answers": [
+      "They",
+      "We",
+      "He",
+      "She"
+    ],
+    "correctAnswer": "They"
+  },
+  {
+    "id": "english-grammar-014",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"___ am from Vietnam.\"",
+    "answers": [
+      "He",
+      "I",
+      "They",
+      "She"
+    ],
+    "correctAnswer": "I"
+  },
+  {
+    "id": "english-grammar-015",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"This is my dog. ___ is very friendly.\"",
+    "answers": [
+      "He",
+      "They",
+      "It",
+      "We"
+    ],
+    "correctAnswer": "It"
+  },
+  {
+    "id": "english-grammar-016",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"I ___ to work every day.\"",
+    "answers": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "correctAnswer": "go"
+  },
+  {
+    "id": "english-grammar-017",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"She ___ to school every day.\"",
+    "answers": [
+      "go",
+      "going",
+      "goes",
+      "gone"
+    ],
+    "correctAnswer": "goes"
+  },
+  {
+    "id": "english-grammar-018",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"They ___ football on Sundays.\"",
+    "answers": [
+      "plays",
+      "play",
+      "playing",
+      "played"
+    ],
+    "correctAnswer": "play"
+  },
+  {
+    "id": "english-grammar-019",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"He ___ coffee every morning.\"",
+    "answers": [
+      "drink",
+      "drinking",
+      "drinks",
+      "drank"
+    ],
+    "correctAnswer": "drinks"
+  },
+  {
+    "id": "english-grammar-020",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She work every day.",
+      "She works every day.",
+      "She working every day.",
+      "She worked every day."
+    ],
+    "correctAnswer": "She works every day."
+  },
+  {
+    "id": "english-grammar-021",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"My father ___ TV every evening.\"",
+    "answers": [
+      "watch",
+      "watches",
+      "watching",
+      "watched"
+    ],
+    "correctAnswer": "watches"
+  },
+  {
+    "id": "english-grammar-022",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"We ___ English at school.\"",
+    "answers": [
+      "studies",
+      "study",
+      "studying",
+      "studied"
+    ],
+    "correctAnswer": "study"
+  },
+  {
+    "id": "english-grammar-023",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"John ___ in London.\"",
+    "answers": [
+      "live",
+      "lives",
+      "living",
+      "lived"
+    ],
+    "correctAnswer": "lives"
+  },
+  {
+    "id": "english-grammar-024",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"Dogs ___ meat.\"",
+    "answers": [
+      "likes",
+      "like",
+      "liking",
+      "liked"
+    ],
+    "correctAnswer": "like"
+  },
+  {
+    "id": "english-grammar-025",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"My sister ___ very fast.\"",
+    "answers": [
+      "run",
+      "runs",
+      "running",
+      "ran"
+    ],
+    "correctAnswer": "runs"
+  },
+  {
+    "id": "english-grammar-026",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"___ you like coffee?\"",
+    "answers": [
+      "Does",
+      "Do",
+      "Are",
+      "Is"
+    ],
+    "correctAnswer": "Do"
+  },
+  {
+    "id": "english-grammar-027",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"___ she work here?\"",
+    "answers": [
+      "Do",
+      "Does",
+      "Is",
+      "Are"
+    ],
+    "correctAnswer": "Does"
+  },
+  {
+    "id": "english-grammar-028",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Does he likes pizza?",
+      "Does he like pizza?",
+      "Do he like pizza?",
+      "Is he like pizza?"
+    ],
+    "correctAnswer": "Does he like pizza?"
+  },
+  {
+    "id": "english-grammar-029",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I does not like tea.",
+      "I do not like tea.",
+      "I not like tea.",
+      "I am not like tea."
+    ],
+    "correctAnswer": "I do not like tea."
+  },
+  {
+    "id": "english-grammar-030",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "She do not work here.",
+      "She does not works here.",
+      "She does not work here.",
+      "She not work here."
+    ],
+    "correctAnswer": "She does not work here."
+  },
+  {
+    "id": "english-grammar-031",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He ___ not understand.\"",
+    "answers": [
+      "do",
+      "does",
+      "is",
+      "are"
+    ],
+    "correctAnswer": "does"
+  },
+  {
+    "id": "english-grammar-032",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ not live here.\"",
+    "answers": [
+      "does",
+      "are",
+      "do",
+      "is"
+    ],
+    "correctAnswer": "do"
+  },
+  {
+    "id": "english-grammar-033",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Does she speak English?\" — Chọn câu trả lời đúng:",
+    "answers": [
+      "Yes, she does.",
+      "Yes, she do.",
+      "Yes, she is.",
+      "Yes, she speaks."
+    ],
+    "correctAnswer": "Yes, she does."
+  },
+  {
+    "id": "english-grammar-034",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Do they work here?\" — Chọn câu trả lời phủ định đúng:",
+    "answers": [
+      "No, they doesn't.",
+      "No, they aren't.",
+      "No, they don't.",
+      "No, they not."
+    ],
+    "correctAnswer": "No, they don't."
+  },
+  {
+    "id": "english-grammar-035",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Where does he lives?",
+      "Where do he live?",
+      "Where does he live?",
+      "Where he does live?"
+    ],
+    "correctAnswer": "Where does he live?"
+  },
+  {
+    "id": "english-grammar-036",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"I ___ a car.\"",
+    "answers": [
+      "has",
+      "have",
+      "having",
+      "had"
+    ],
+    "correctAnswer": "have"
+  },
+  {
+    "id": "english-grammar-037",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"She ___ two brothers.\"",
+    "answers": [
+      "have",
+      "has",
+      "having",
+      "had"
+    ],
+    "correctAnswer": "has"
+  },
+  {
+    "id": "english-grammar-038",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"They ___ a new house.\"",
+    "answers": [
+      "has",
+      "having",
+      "have",
+      "had"
+    ],
+    "correctAnswer": "have"
+  },
+  {
+    "id": "english-grammar-039",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"My dog ___ a long tail.\"",
+    "answers": [
+      "have",
+      "has",
+      "having",
+      "had"
+    ],
+    "correctAnswer": "has"
+  },
+  {
+    "id": "english-grammar-040",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He have a phone.",
+      "He has a phone.",
+      "He having a phone.",
+      "He haves a phone."
+    ],
+    "correctAnswer": "He has a phone."
+  },
+  {
+    "id": "english-grammar-041",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Does she have a car?",
+      "Does she has a car?",
+      "Do she have a car?",
+      "Has she a car do?"
+    ],
+    "correctAnswer": "Does she have a car?"
+  },
+  {
+    "id": "english-grammar-042",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "He doesn't has a car.",
+      "He don't have a car.",
+      "He doesn't have a car.",
+      "He not has a car."
+    ],
+    "correctAnswer": "He doesn't have a car."
+  },
+  {
+    "id": "english-grammar-043",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"I am ___ now.\"",
+    "answers": [
+      "work",
+      "works",
+      "working",
+      "worked"
+    ],
+    "correctAnswer": "working"
+  },
+  {
+    "id": "english-grammar-044",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"She is ___ TV.\"",
+    "answers": [
+      "watch",
+      "watches",
+      "watched",
+      "watching"
+    ],
+    "correctAnswer": "watching"
+  },
+  {
+    "id": "english-grammar-045",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"They are ___ football.\"",
+    "answers": [
+      "playing",
+      "play",
+      "plays",
+      "played"
+    ],
+    "correctAnswer": "playing"
+  },
+  {
+    "id": "english-grammar-046",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He is sleep.",
+      "He sleeping.",
+      "He is sleeping.",
+      "He are sleeping."
+    ],
+    "correctAnswer": "He is sleeping."
+  },
+  {
+    "id": "english-grammar-047",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"We ___ waiting for you.\"",
+    "answers": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "correctAnswer": "are"
+  },
+  {
+    "id": "english-grammar-048",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"Tom ___ eating lunch.\"",
+    "answers": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-049",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "What are you doing?",
+      "What you are doing?",
+      "What do you doing?",
+      "What is you doing?"
+    ],
+    "correctAnswer": "What are you doing?"
+  },
+  {
+    "id": "english-grammar-050",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "She isn't working.",
+      "She doesn't working.",
+      "She not working.",
+      "She don't work now."
+    ],
+    "correctAnswer": "She isn't working."
+  },
+  {
+    "id": "english-grammar-051",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Are they coming?\" — Chọn câu trả lời đúng:",
+    "answers": [
+      "Yes, they do.",
+      "Yes, they are.",
+      "Yes, they is.",
+      "Yes, they coming."
+    ],
+    "correctAnswer": "Yes, they are."
+  },
+  {
+    "id": "english-grammar-052",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Câu nào diễn tả hành động đang xảy ra ngay lúc nói?",
+    "answers": [
+      "I work every day.",
+      "I am working now.",
+      "I worked yesterday.",
+      "I will work tomorrow."
+    ],
+    "correctAnswer": "I am working now."
+  },
+  {
+    "id": "english-grammar-053",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"There ___ a book on the table.\"",
+    "answers": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-054",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"There ___ two cars outside.\"",
+    "answers": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "correctAnswer": "are"
+  },
+  {
+    "id": "english-grammar-055",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "There is three people.",
+      "There are three people.",
+      "There am three people.",
+      "There be three people."
+    ],
+    "correctAnswer": "There are three people."
+  },
+  {
+    "id": "english-grammar-056",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "There are a problem.",
+      "There is a problem.",
+      "There have a problem.",
+      "There be a problem."
+    ],
+    "correctAnswer": "There is a problem."
+  },
+  {
+    "id": "english-grammar-057",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Is there a bathroom?",
+      "There is a bathroom?",
+      "Does there a bathroom?",
+      "Are there a bathroom?"
+    ],
+    "correctAnswer": "Is there a bathroom?"
+  },
+  {
+    "id": "english-grammar-058",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Is there any shops?",
+      "Are there any shops?",
+      "Do there any shops?",
+      "There are any shops?"
+    ],
+    "correctAnswer": "Are there any shops?"
+  },
+  {
+    "id": "english-grammar-059",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn từ đúng: \"I ___ swim.\"",
+    "answers": [
+      "can",
+      "cans",
+      "can to",
+      "am can"
+    ],
+    "correctAnswer": "can"
+  },
+  {
+    "id": "english-grammar-060",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She can sings.",
+      "She can singing.",
+      "She can sing.",
+      "She cans sing."
+    ],
+    "correctAnswer": "She can sing."
+  },
+  {
+    "id": "english-grammar-061",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I don't can drive.",
+      "I cannot drive.",
+      "I can not to drive.",
+      "I am not can drive."
+    ],
+    "correctAnswer": "I cannot drive."
+  },
+  {
+    "id": "english-grammar-062",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Can you help me?\" — Chọn câu trả lời đúng:",
+    "answers": [
+      "Yes, I can.",
+      "Yes, I do.",
+      "Yes, I am.",
+      "Yes, I help."
+    ],
+    "correctAnswer": "Yes, I can."
+  },
+  {
+    "id": "english-grammar-063",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Sau \"can\" động từ thường ở dạng nào?",
+    "answers": [
+      "Nguyên mẫu không to",
+      "Thêm -s",
+      "Thêm -ing",
+      "Quá khứ"
+    ],
+    "correctAnswer": "Nguyên mẫu không to"
+  },
+  {
+    "id": "english-grammar-064",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Can she drives?",
+      "Can she drive?",
+      "Does she can drive?",
+      "Can she driving?"
+    ],
+    "correctAnswer": "Can she drive?"
+  },
+  {
+    "id": "english-grammar-065",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I have ___ money.\"",
+    "answers": [
+      "some",
+      "any",
+      "many",
+      "a"
+    ],
+    "correctAnswer": "some"
+  },
+  {
+    "id": "english-grammar-066",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"Do you have ___ questions?\"",
+    "answers": [
+      "some",
+      "any",
+      "much",
+      "a"
+    ],
+    "correctAnswer": "any"
+  },
+  {
+    "id": "english-grammar-067",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"There are ___ apples on the table.\"",
+    "answers": [
+      "any",
+      "some",
+      "much",
+      "a"
+    ],
+    "correctAnswer": "some"
+  },
+  {
+    "id": "english-grammar-068",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"There isn't ___ milk.\"",
+    "answers": [
+      "some",
+      "many",
+      "any",
+      "few"
+    ],
+    "correctAnswer": "any"
+  },
+  {
+    "id": "english-grammar-069",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu tự nhiên nhất khi mời ai đó:",
+    "answers": [
+      "Would you like some coffee?",
+      "Would you like any coffee?",
+      "Would you like many coffee?",
+      "Would you like a coffee any?"
+    ],
+    "correctAnswer": "Would you like some coffee?"
+  },
+  {
+    "id": "english-grammar-070",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"How ___ people are there?\"",
+    "answers": [
+      "much",
+      "many",
+      "some",
+      "little"
+    ],
+    "correctAnswer": "many"
+  },
+  {
+    "id": "english-grammar-071",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"How ___ money do you have?\"",
+    "answers": [
+      "many",
+      "few",
+      "much",
+      "several"
+    ],
+    "correctAnswer": "much"
+  },
+  {
+    "id": "english-grammar-072",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Many\" thường dùng với loại danh từ nào?",
+    "answers": [
+      "Danh từ đếm được số nhiều",
+      "Danh từ không đếm được",
+      "Động từ",
+      "Tính từ"
+    ],
+    "correctAnswer": "Danh từ đếm được số nhiều"
+  },
+  {
+    "id": "english-grammar-073",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Much\" thường dùng với loại danh từ nào?",
+    "answers": [
+      "Danh từ không đếm được",
+      "Danh từ đếm được số nhiều",
+      "Đại từ nhân xưng",
+      "Động từ"
+    ],
+    "correctAnswer": "Danh từ không đếm được"
+  },
+  {
+    "id": "english-grammar-074",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"There are ___ cars here.\"",
+    "answers": [
+      "much",
+      "many",
+      "little",
+      "a"
+    ],
+    "correctAnswer": "many"
+  },
+  {
+    "id": "english-grammar-075",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I don't have ___ time.\"",
+    "answers": [
+      "many",
+      "few",
+      "much",
+      "several"
+    ],
+    "correctAnswer": "much"
+  },
+  {
+    "id": "english-grammar-076",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"This is ___ car.\"",
+    "answers": [
+      "an",
+      "a",
+      "some",
+      "any"
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": "english-grammar-077",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She is ___ engineer.\"",
+    "answers": [
+      "a",
+      "an",
+      "the some",
+      "any"
+    ],
+    "correctAnswer": "an"
+  },
+  {
+    "id": "english-grammar-078",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ate ___ apple.\"",
+    "answers": [
+      "a",
+      "the some",
+      "an",
+      "any"
+    ],
+    "correctAnswer": "an"
+  },
+  {
+    "id": "english-grammar-079",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He bought ___ phone.\"",
+    "answers": [
+      "an",
+      "any",
+      "a",
+      "some"
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": "english-grammar-080",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She is a doctor.",
+      "She is doctor.",
+      "She is an doctor.",
+      "She are a doctor."
+    ],
+    "correctAnswer": "She is a doctor."
+  },
+  {
+    "id": "english-grammar-081",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền giới từ: \"___ Monday\"",
+    "answers": [
+      "in",
+      "at",
+      "on",
+      "for"
+    ],
+    "correctAnswer": "on"
+  },
+  {
+    "id": "english-grammar-082",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền giới từ: \"___ 7 o'clock\"",
+    "answers": [
+      "on",
+      "at",
+      "in",
+      "from"
+    ],
+    "correctAnswer": "at"
+  },
+  {
+    "id": "english-grammar-083",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền giới từ: \"___ the morning\"",
+    "answers": [
+      "on",
+      "at",
+      "in",
+      "to"
+    ],
+    "correctAnswer": "in"
+  },
+  {
+    "id": "english-grammar-084",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền giới từ: \"___ 2026\"",
+    "answers": [
+      "in",
+      "on",
+      "at",
+      "to"
+    ],
+    "correctAnswer": "in"
+  },
+  {
+    "id": "english-grammar-085",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền giới từ: \"___ night\"",
+    "answers": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "correctAnswer": "at"
+  },
+  {
+    "id": "english-grammar-086",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I work on Monday.",
+      "I work at Monday.",
+      "I work in Monday.",
+      "I work for Monday."
+    ],
+    "correctAnswer": "I work on Monday."
+  },
+  {
+    "id": "english-grammar-087",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"The book is ___ the table.\"",
+    "answers": [
+      "on",
+      "at",
+      "to",
+      "from"
+    ],
+    "correctAnswer": "on"
+  },
+  {
+    "id": "english-grammar-088",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"The keys are ___ the bag.\"",
+    "answers": [
+      "on",
+      "in",
+      "at",
+      "from"
+    ],
+    "correctAnswer": "in"
+  },
+  {
+    "id": "english-grammar-089",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She is waiting ___ the bus stop.\"",
+    "answers": [
+      "on",
+      "in",
+      "at",
+      "to"
+    ],
+    "correctAnswer": "at"
+  },
+  {
+    "id": "english-grammar-090",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The cat is ___ the table.\" nếu con mèo ở phía dưới bàn.",
+    "answers": [
+      "above",
+      "under",
+      "between",
+      "next"
+    ],
+    "correctAnswer": "under"
+  },
+  {
+    "id": "english-grammar-091",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The bank is ___ the hotel and the restaurant.\"",
+    "answers": [
+      "behind",
+      "under",
+      "between",
+      "above"
+    ],
+    "correctAnswer": "between"
+  },
+  {
+    "id": "english-grammar-092",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The pharmacy is ___ to the supermarket.\"",
+    "answers": [
+      "next",
+      "under",
+      "between",
+      "inside"
+    ],
+    "correctAnswer": "next"
+  },
+  {
+    "id": "english-grammar-093",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The car is ___ the house.\" nếu chiếc xe ở phía trước ngôi nhà.",
+    "answers": [
+      "behind",
+      "in front of",
+      "under",
+      "between"
+    ],
+    "correctAnswer": "in front of"
+  },
+  {
+    "id": "english-grammar-094",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The garden is ___ the house.\" nếu khu vườn ở phía sau nhà.",
+    "answers": [
+      "above",
+      "behind",
+      "between",
+      "in front of"
+    ],
+    "correctAnswer": "behind"
+  },
+  {
+    "id": "english-grammar-095",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I always drink coffee in the morning.",
+      "I drink always coffee in the morning.",
+      "Always I drink coffee in the morning.",
+      "I drink coffee always in the morning."
+    ],
+    "correctAnswer": "I always drink coffee in the morning."
+  },
+  {
+    "id": "english-grammar-096",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"She ___ goes to the gym. She goes five times a week.\"",
+    "answers": [
+      "never",
+      "rarely",
+      "often",
+      "not"
+    ],
+    "correctAnswer": "often"
+  },
+  {
+    "id": "english-grammar-097",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I ___ eat meat. I am vegetarian.\"",
+    "answers": [
+      "always",
+      "often",
+      "never",
+      "usually"
+    ],
+    "correctAnswer": "never"
+  },
+  {
+    "id": "english-grammar-098",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Trong câu với động từ \"to be\", trạng từ tần suất thường đứng ở đâu?",
+    "answers": [
+      "Sau động từ to be",
+      "Trước chủ ngữ",
+      "Cuối câu bắt buộc",
+      "Sau tân ngữ"
+    ],
+    "correctAnswer": "Sau động từ to be"
+  },
+  {
+    "id": "english-grammar-099",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She always is late.",
+      "She is always late.",
+      "Always she is late.",
+      "She is late always."
+    ],
+    "correctAnswer": "She is always late."
+  },
+  {
+    "id": "english-grammar-100",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He usually goes to work by bus.",
+      "He goes usually to work by bus.",
+      "Usually he goes work by bus.",
+      "He usually go to work by bus."
+    ],
+    "correctAnswer": "He usually goes to work by bus."
+  },
+  {
+    "id": "english-grammar-101",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ tired yesterday.\"",
+    "answers": [
+      "were",
+      "was",
+      "am",
+      "is"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-102",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She ___ at home last night.\"",
+    "answers": [
+      "were",
+      "is",
+      "was",
+      "are"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-103",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ very busy yesterday.\"",
+    "answers": [
+      "was",
+      "were",
+      "are",
+      "is"
+    ],
+    "correctAnswer": "were"
+  },
+  {
+    "id": "english-grammar-104",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"We ___ at school yesterday.\"",
+    "answers": [
+      "were",
+      "was",
+      "is",
+      "am"
+    ],
+    "correctAnswer": "were"
+  },
+  {
+    "id": "english-grammar-105",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He ___ sick last week.\"",
+    "answers": [
+      "were",
+      "was",
+      "are",
+      "be"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-106",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "They was happy.",
+      "They were happy.",
+      "They is happy yesterday.",
+      "They be happy yesterday."
+    ],
+    "correctAnswer": "They were happy."
+  },
+  {
+    "id": "english-grammar-107",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "She wasn't at work.",
+      "She weren't at work.",
+      "She didn't was at work.",
+      "She not was at work."
+    ],
+    "correctAnswer": "She wasn't at work."
+  },
+  {
+    "id": "english-grammar-108",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "We wasn't ready.",
+      "We weren't ready.",
+      "We didn't were ready.",
+      "We not were ready."
+    ],
+    "correctAnswer": "We weren't ready."
+  },
+  {
+    "id": "english-grammar-109",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Was she at home?",
+      "Did she was at home?",
+      "She was at home?",
+      "Were she at home?"
+    ],
+    "correctAnswer": "Was she at home?"
+  },
+  {
+    "id": "english-grammar-110",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Was they tired?",
+      "Did they were tired?",
+      "Were they tired?",
+      "They were tired?"
+    ],
+    "correctAnswer": "Were they tired?"
+  },
+  {
+    "id": "english-grammar-111",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ TV last night.\"",
+    "answers": [
+      "watch",
+      "watched",
+      "watching",
+      "watches"
+    ],
+    "correctAnswer": "watched"
+  },
+  {
+    "id": "english-grammar-112",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She ___ her room yesterday.\"",
+    "answers": [
+      "clean",
+      "cleans",
+      "cleaned",
+      "cleaning"
+    ],
+    "correctAnswer": "cleaned"
+  },
+  {
+    "id": "english-grammar-113",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ football yesterday.\"",
+    "answers": [
+      "played",
+      "play",
+      "plays",
+      "playing"
+    ],
+    "correctAnswer": "played"
+  },
+  {
+    "id": "english-grammar-114",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He ___ me last night.\"",
+    "answers": [
+      "call",
+      "calls",
+      "calling",
+      "called"
+    ],
+    "correctAnswer": "called"
+  },
+  {
+    "id": "english-grammar-115",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"We ___ in Hanoi last year.\"",
+    "answers": [
+      "lived",
+      "live",
+      "lives",
+      "living"
+    ],
+    "correctAnswer": "lived"
+  },
+  {
+    "id": "english-grammar-116",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Từ nào thường là dấu hiệu của quá khứ đơn?",
+    "answers": [
+      "tomorrow",
+      "yesterday",
+      "now",
+      "next week"
+    ],
+    "correctAnswer": "yesterday"
+  },
+  {
+    "id": "english-grammar-117",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Cụm \"last week\" thường đi với thì nào?",
+    "answers": [
+      "Quá khứ đơn",
+      "Hiện tại tiếp diễn",
+      "Tương lai đơn",
+      "Hiện tại đơn"
+    ],
+    "correctAnswer": "Quá khứ đơn"
+  },
+  {
+    "id": "english-grammar-118",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She visit her grandmother yesterday.",
+      "She visited her grandmother yesterday.",
+      "She visits her grandmother yesterday.",
+      "She visiting her grandmother yesterday."
+    ],
+    "correctAnswer": "She visited her grandmother yesterday."
+  },
+  {
+    "id": "english-grammar-119",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"___ you work yesterday?\"",
+    "answers": [
+      "Do",
+      "Does",
+      "Did",
+      "Were"
+    ],
+    "correctAnswer": "Did"
+  },
+  {
+    "id": "english-grammar-120",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"___ she call you?\"",
+    "answers": [
+      "Does",
+      "Did",
+      "Was",
+      "Do"
+    ],
+    "correctAnswer": "Did"
+  },
+  {
+    "id": "english-grammar-121",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"did\", động từ chính dùng dạng nào?",
+    "answers": [
+      "Nguyên mẫu",
+      "Quá khứ",
+      "Thêm -ing",
+      "Thêm -s"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-122",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Did you went there?",
+      "Did you go there?",
+      "Did you gone there?",
+      "Did you going there?"
+    ],
+    "correctAnswer": "Did you go there?"
+  },
+  {
+    "id": "english-grammar-123",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Did she called you?",
+      "Did she calls you?",
+      "Did she call you?",
+      "Does she called you?"
+    ],
+    "correctAnswer": "Did she call you?"
+  },
+  {
+    "id": "english-grammar-124",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I didn't went.",
+      "I didn't go.",
+      "I don't went.",
+      "I wasn't go."
+    ],
+    "correctAnswer": "I didn't go."
+  },
+  {
+    "id": "english-grammar-125",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "She didn't called me.",
+      "She doesn't called me.",
+      "She didn't call me.",
+      "She not called me."
+    ],
+    "correctAnswer": "She didn't call me."
+  },
+  {
+    "id": "english-grammar-126",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Did you see him?\" — Chọn câu trả lời đúng:",
+    "answers": [
+      "Yes, I did.",
+      "Yes, I do.",
+      "Yes, I was.",
+      "Yes, I saw."
+    ],
+    "correctAnswer": "Yes, I did."
+  },
+  {
+    "id": "english-grammar-127",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Did she come?\" — Chọn câu trả lời phủ định đúng:",
+    "answers": [
+      "No, she doesn't.",
+      "No, she wasn't.",
+      "No, she didn't.",
+      "No, she not."
+    ],
+    "correctAnswer": "No, she didn't."
+  },
+  {
+    "id": "english-grammar-128",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Where did you went?",
+      "Where you did go?",
+      "Where did you go?",
+      "Where do you went?"
+    ],
+    "correctAnswer": "Where did you go?"
+  },
+  {
+    "id": "english-grammar-129",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"go\" là gì?",
+    "answers": [
+      "goed",
+      "gone",
+      "went",
+      "going"
+    ],
+    "correctAnswer": "went"
+  },
+  {
+    "id": "english-grammar-130",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"see\" là gì?",
+    "answers": [
+      "saw",
+      "seen",
+      "seed",
+      "seeing"
+    ],
+    "correctAnswer": "saw"
+  },
+  {
+    "id": "english-grammar-131",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"eat\" là gì?",
+    "answers": [
+      "eated",
+      "eaten",
+      "ate",
+      "eating"
+    ],
+    "correctAnswer": "ate"
+  },
+  {
+    "id": "english-grammar-132",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"come\" là gì?",
+    "answers": [
+      "comed",
+      "came",
+      "come",
+      "coming"
+    ],
+    "correctAnswer": "came"
+  },
+  {
+    "id": "english-grammar-133",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"buy\" là gì?",
+    "answers": [
+      "buyed",
+      "bought",
+      "brought",
+      "buying"
+    ],
+    "correctAnswer": "bought"
+  },
+  {
+    "id": "english-grammar-134",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"take\" là gì?",
+    "answers": [
+      "taked",
+      "taken",
+      "took",
+      "taking"
+    ],
+    "correctAnswer": "took"
+  },
+  {
+    "id": "english-grammar-135",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"give\" là gì?",
+    "answers": [
+      "gave",
+      "given",
+      "gived",
+      "giving"
+    ],
+    "correctAnswer": "gave"
+  },
+  {
+    "id": "english-grammar-136",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"make\" là gì?",
+    "answers": [
+      "maked",
+      "made",
+      "making",
+      "make"
+    ],
+    "correctAnswer": "made"
+  },
+  {
+    "id": "english-grammar-137",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"have\" là gì?",
+    "answers": [
+      "haved",
+      "has",
+      "had",
+      "having"
+    ],
+    "correctAnswer": "had"
+  },
+  {
+    "id": "english-grammar-138",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"get\" là gì?",
+    "answers": [
+      "getted",
+      "got",
+      "gotten",
+      "getting"
+    ],
+    "correctAnswer": "got"
+  },
+  {
+    "id": "english-grammar-139",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"know\" là gì?",
+    "answers": [
+      "knowed",
+      "known",
+      "knew",
+      "knowing"
+    ],
+    "correctAnswer": "knew"
+  },
+  {
+    "id": "english-grammar-140",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I ___ him yesterday.\"",
+    "answers": [
+      "see",
+      "seen",
+      "saw",
+      "seeing"
+    ],
+    "correctAnswer": "saw"
+  },
+  {
+    "id": "english-grammar-141",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"We ___ dinner at 7 p.m. yesterday.\"",
+    "answers": [
+      "eat",
+      "ate",
+      "eaten",
+      "eating"
+    ],
+    "correctAnswer": "ate"
+  },
+  {
+    "id": "english-grammar-142",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"She ___ a new phone last week.\"",
+    "answers": [
+      "buy",
+      "buyed",
+      "bought",
+      "buying"
+    ],
+    "correctAnswer": "bought"
+  },
+  {
+    "id": "english-grammar-143",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"He ___ home late last night.\"",
+    "answers": [
+      "come",
+      "came",
+      "comes",
+      "coming"
+    ],
+    "correctAnswer": "came"
+  },
+  {
+    "id": "english-grammar-144",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"They ___ a taxi to the airport.\"",
+    "answers": [
+      "take",
+      "taken",
+      "took",
+      "taking"
+    ],
+    "correctAnswer": "took"
+  },
+  {
+    "id": "english-grammar-145",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ call you tomorrow.\"",
+    "answers": [
+      "will",
+      "did",
+      "am",
+      "have"
+    ],
+    "correctAnswer": "will"
+  },
+  {
+    "id": "english-grammar-146",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"will\", động từ dùng dạng nào?",
+    "answers": [
+      "Nguyên mẫu",
+      "Quá khứ",
+      "Thêm -ing",
+      "Thêm -s"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-147",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She will comes tomorrow.",
+      "She will coming tomorrow.",
+      "She will come tomorrow.",
+      "She will came tomorrow."
+    ],
+    "correctAnswer": "She will come tomorrow."
+  },
+  {
+    "id": "english-grammar-148",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I will not go.",
+      "I don't will go.",
+      "I will not going.",
+      "I won't to go."
+    ],
+    "correctAnswer": "I will not go."
+  },
+  {
+    "id": "english-grammar-149",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Won't\" là dạng viết tắt của:",
+    "answers": [
+      "will not",
+      "would not",
+      "was not",
+      "were not"
+    ],
+    "correctAnswer": "will not"
+  },
+  {
+    "id": "english-grammar-150",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Will you come?",
+      "Do you will come?",
+      "Will you coming?",
+      "Are you will come?"
+    ],
+    "correctAnswer": "Will you come?"
+  },
+  {
+    "id": "english-grammar-151",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Will you help me?\" — Chọn câu trả lời đúng:",
+    "answers": [
+      "Yes, I will.",
+      "Yes, I do.",
+      "Yes, I am.",
+      "Yes, I did."
+    ],
+    "correctAnswer": "Yes, I will."
+  },
+  {
+    "id": "english-grammar-152",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I think it ___ rain tomorrow.\"",
+    "answers": [
+      "will",
+      "did",
+      "does",
+      "was"
+    ],
+    "correctAnswer": "will"
+  },
+  {
+    "id": "english-grammar-153",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I think you will like it.",
+      "I think you will likes it.",
+      "I think you will liked it.",
+      "I think you will liking it."
+    ],
+    "correctAnswer": "I think you will like it."
+  },
+  {
+    "id": "english-grammar-154",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Từ nào thường chỉ thời gian tương lai?",
+    "answers": [
+      "yesterday",
+      "last night",
+      "tomorrow",
+      "ago"
+    ],
+    "correctAnswer": "tomorrow"
+  },
+  {
+    "id": "english-grammar-155",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I am going to ___ a new car.\"",
+    "answers": [
+      "bought",
+      "buy",
+      "buying",
+      "buys"
+    ],
+    "correctAnswer": "buy"
+  },
+  {
+    "id": "english-grammar-156",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She is going to travel.",
+      "She is going travel.",
+      "She going to travel.",
+      "She is going to traveled."
+    ],
+    "correctAnswer": "She is going to travel."
+  },
+  {
+    "id": "english-grammar-157",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ going to move next month.\"",
+    "answers": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "correctAnswer": "are"
+  },
+  {
+    "id": "english-grammar-158",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He ___ going to cook dinner.\"",
+    "answers": [
+      "are",
+      "am",
+      "is",
+      "be"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-159",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Be going to\" thường được dùng để nói về:",
+    "answers": [
+      "Kế hoạch hoặc dự định tương lai",
+      "Thói quen trong quá khứ",
+      "Hành động đang xảy ra trong quá khứ",
+      "Sự thật luôn đúng"
+    ],
+    "correctAnswer": "Kế hoạch hoặc dự định tương lai"
+  },
+  {
+    "id": "english-grammar-160",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Are you going to travel?",
+      "Do you going to travel?",
+      "Are you going travel?",
+      "Will you going to travel?"
+    ],
+    "correctAnswer": "Are you going to travel?"
+  },
+  {
+    "id": "english-grammar-161",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I'm not going to buy it.",
+      "I don't going to buy it.",
+      "I'm not going buy it.",
+      "I not going to buy it."
+    ],
+    "correctAnswer": "I'm not going to buy it."
+  },
+  {
+    "id": "english-grammar-162",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"Look at those clouds! It ___ going to rain.\"",
+    "answers": [
+      "are",
+      "is",
+      "does",
+      "will be to"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-163",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"You ___ drink more water.\"",
+    "answers": [
+      "should",
+      "shoulds",
+      "should to",
+      "are should"
+    ],
+    "correctAnswer": "should"
+  },
+  {
+    "id": "english-grammar-164",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"should\", động từ dùng dạng nào?",
+    "answers": [
+      "Nguyên mẫu",
+      "Thêm -s",
+      "Thêm -ing",
+      "Quá khứ"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-165",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "You should rest.",
+      "You should rests.",
+      "You should to rest.",
+      "You should resting."
+    ],
+    "correctAnswer": "You should rest."
+  },
+  {
+    "id": "english-grammar-166",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "You shouldn't smoke.",
+      "You don't should smoke.",
+      "You shouldn't to smoke.",
+      "You should not smoking."
+    ],
+    "correctAnswer": "You shouldn't smoke."
+  },
+  {
+    "id": "english-grammar-167",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Should\" thường được dùng để:",
+    "answers": [
+      "Đưa ra lời khuyên",
+      "Mô tả quá khứ",
+      "Nói tuổi",
+      "Nói tên"
+    ],
+    "correctAnswer": "Đưa ra lời khuyên"
+  },
+  {
+    "id": "english-grammar-168",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Should I call him?",
+      "Do I should call him?",
+      "Should I to call him?",
+      "Should I calling him?"
+    ],
+    "correctAnswer": "Should I call him?"
+  },
+  {
+    "id": "english-grammar-169",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"You ___ wear a seat belt.\"",
+    "answers": [
+      "must",
+      "musts",
+      "must to",
+      "are must"
+    ],
+    "correctAnswer": "must"
+  },
+  {
+    "id": "english-grammar-170",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"must\", động từ dùng dạng nào?",
+    "answers": [
+      "Nguyên mẫu",
+      "Thêm -s",
+      "Thêm -ing",
+      "Quá khứ"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-171",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "You must stop.",
+      "You must to stop.",
+      "You must stops.",
+      "You must stopping."
+    ],
+    "correctAnswer": "You must stop."
+  },
+  {
+    "id": "english-grammar-172",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"You must not park here.\" nghĩa là:",
+    "answers": [
+      "Bạn không được đỗ xe ở đây.",
+      "Bạn không cần đỗ xe ở đây.",
+      "Bạn nên đỗ xe ở đây.",
+      "Bạn có thể đỗ xe ở đây."
+    ],
+    "correctAnswer": "Bạn không được đỗ xe ở đây."
+  },
+  {
+    "id": "english-grammar-173",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ to work tomorrow.\"",
+    "answers": [
+      "have",
+      "has",
+      "having",
+      "had to"
+    ],
+    "correctAnswer": "have"
+  },
+  {
+    "id": "english-grammar-174",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She ___ to get up early.\"",
+    "answers": [
+      "have",
+      "has",
+      "having",
+      "have got"
+    ],
+    "correctAnswer": "has"
+  },
+  {
+    "id": "english-grammar-175",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He has to work today.",
+      "He have to work today.",
+      "He has work today.",
+      "He has to works today."
+    ],
+    "correctAnswer": "He has to work today."
+  },
+  {
+    "id": "english-grammar-176",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"You don't have to come.\" nghĩa là:",
+    "answers": [
+      "Bạn không cần phải đến.",
+      "Bạn không được đến.",
+      "Bạn bắt buộc phải đến.",
+      "Bạn đã không đến."
+    ],
+    "correctAnswer": "Bạn không cần phải đến."
+  },
+  {
+    "id": "english-grammar-177",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I could swim when I was five.",
+      "I could swam when I was five.",
+      "I could to swim when I was five.",
+      "I could swimming when I was five."
+    ],
+    "correctAnswer": "I could swim when I was five."
+  },
+  {
+    "id": "english-grammar-178",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Could\" có thể dùng để nói về:",
+    "answers": [
+      "Khả năng trong quá khứ",
+      "Danh từ số nhiều",
+      "Sở hữu",
+      "Mạo từ"
+    ],
+    "correctAnswer": "Khả năng trong quá khứ"
+  },
+  {
+    "id": "english-grammar-179",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn lời yêu cầu lịch sự đúng:",
+    "answers": [
+      "Could you help me?",
+      "Could you helped me?",
+      "Could you to help me?",
+      "Do could you help me?"
+    ],
+    "correctAnswer": "Could you help me?"
+  },
+  {
+    "id": "english-grammar-180",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She couldn't come yesterday.",
+      "She couldn't came yesterday.",
+      "She didn't could come yesterday.",
+      "She couldn't to come yesterday."
+    ],
+    "correctAnswer": "She couldn't come yesterday."
+  },
+  {
+    "id": "english-grammar-181",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I would like some coffee.",
+      "I would likes some coffee.",
+      "I would to like some coffee.",
+      "I would liking some coffee."
+    ],
+    "correctAnswer": "I would like some coffee."
+  },
+  {
+    "id": "english-grammar-182",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Would you like some tea?\" được dùng để:",
+    "answers": [
+      "Mời ai đó dùng trà",
+      "Hỏi tuổi",
+      "Hỏi đường",
+      "Ra lệnh"
+    ],
+    "correctAnswer": "Mời ai đó dùng trà"
+  },
+  {
+    "id": "english-grammar-183",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Would you like to come with us?",
+      "Would you like come with us?",
+      "Would you like coming with us?",
+      "Do you would like to come with us?"
+    ],
+    "correctAnswer": "Would you like to come with us?"
+  },
+  {
+    "id": "english-grammar-184",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"I'd like a coffee.\" Trong câu này \"I'd\" là viết tắt của:",
+    "answers": [
+      "I would",
+      "I did",
+      "I had only",
+      "I do"
+    ],
+    "correctAnswer": "I would"
+  },
+  {
+    "id": "english-grammar-185",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh hơn của \"tall\" là:",
+    "answers": [
+      "more tall",
+      "tallest",
+      "taller",
+      "talling"
+    ],
+    "correctAnswer": "taller"
+  },
+  {
+    "id": "english-grammar-186",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh hơn của \"small\" là:",
+    "answers": [
+      "smaller",
+      "more small",
+      "smallest",
+      "smallier"
+    ],
+    "correctAnswer": "smaller"
+  },
+  {
+    "id": "english-grammar-187",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh hơn của \"fast\" là:",
+    "answers": [
+      "fastest",
+      "more fast",
+      "faster",
+      "fastly"
+    ],
+    "correctAnswer": "faster"
+  },
+  {
+    "id": "english-grammar-188",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh hơn của \"beautiful\" là:",
+    "answers": [
+      "beautifuller",
+      "more beautiful",
+      "beautifulest",
+      "most beautiful"
+    ],
+    "correctAnswer": "more beautiful"
+  },
+  {
+    "id": "english-grammar-189",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh hơn của \"expensive\" là:",
+    "answers": [
+      "expensiver",
+      "more expensive",
+      "most expensive",
+      "expensivest"
+    ],
+    "correctAnswer": "more expensive"
+  },
+  {
+    "id": "english-grammar-190",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh hơn của \"good\" là:",
+    "answers": [
+      "gooder",
+      "more good",
+      "better",
+      "best"
+    ],
+    "correctAnswer": "better"
+  },
+  {
+    "id": "english-grammar-191",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh hơn của \"bad\" là:",
+    "answers": [
+      "badder",
+      "worse",
+      "worst",
+      "more bad"
+    ],
+    "correctAnswer": "worse"
+  },
+  {
+    "id": "english-grammar-192",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Tom is taller than John.",
+      "Tom is taller that John.",
+      "Tom is more tall than John.",
+      "Tom taller than John."
+    ],
+    "correctAnswer": "Tom is taller than John."
+  },
+  {
+    "id": "english-grammar-193",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh nhất của \"tall\" là:",
+    "answers": [
+      "taller",
+      "the tallest",
+      "more tall",
+      "most tall"
+    ],
+    "correctAnswer": "the tallest"
+  },
+  {
+    "id": "english-grammar-194",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh nhất của \"small\" là:",
+    "answers": [
+      "the smallest",
+      "the smaller",
+      "the most small",
+      "smallier"
+    ],
+    "correctAnswer": "the smallest"
+  },
+  {
+    "id": "english-grammar-195",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh nhất của \"beautiful\" là:",
+    "answers": [
+      "the beautifulest",
+      "the more beautiful",
+      "the most beautiful",
+      "the beautifuller"
+    ],
+    "correctAnswer": "the most beautiful"
+  },
+  {
+    "id": "english-grammar-196",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh nhất của \"good\" là:",
+    "answers": [
+      "the goodest",
+      "the better",
+      "the best",
+      "the most good"
+    ],
+    "correctAnswer": "the best"
+  },
+  {
+    "id": "english-grammar-197",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh nhất của \"bad\" là:",
+    "answers": [
+      "the baddest",
+      "the worse",
+      "the worst",
+      "the most bad"
+    ],
+    "correctAnswer": "the worst"
+  },
+  {
+    "id": "english-grammar-198",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "This is the cheapest hotel in town.",
+      "This is the cheaper hotel in town.",
+      "This is cheapest hotel in town.",
+      "This is the most cheap hotel in town."
+    ],
+    "correctAnswer": "This is the cheapest hotel in town."
+  },
+  {
+    "id": "english-grammar-199",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She is the most intelligent student in the class.",
+      "She is the more intelligent student in the class.",
+      "She is most intelligent than the class.",
+      "She is intelligentest student in the class."
+    ],
+    "correctAnswer": "She is the most intelligent student in the class."
+  },
+  {
+    "id": "english-grammar-200",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "This car is better than that one.",
+      "This car is more better than that one.",
+      "This car is best than that one.",
+      "This car better that one."
+    ],
+    "correctAnswer": "This car is better than that one."
+  },
+  {
+    "id": "english-grammar-101",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ tired yesterday.\"",
+    "answers": [
+      "were",
+      "was",
+      "am",
+      "is"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-102",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She ___ at home last night.\"",
+    "answers": [
+      "were",
+      "is",
+      "was",
+      "are"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-103",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ very busy yesterday.\"",
+    "answers": [
+      "was",
+      "were",
+      "are",
+      "is"
+    ],
+    "correctAnswer": "were"
+  },
+  {
+    "id": "english-grammar-104",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"We ___ at school yesterday.\"",
+    "answers": [
+      "were",
+      "was",
+      "is",
+      "am"
+    ],
+    "correctAnswer": "were"
+  },
+  {
+    "id": "english-grammar-105",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He ___ sick last week.\"",
+    "answers": [
+      "were",
+      "was",
+      "are",
+      "be"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-106",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "They was happy.",
+      "They were happy.",
+      "They is happy yesterday.",
+      "They be happy yesterday."
+    ],
+    "correctAnswer": "They were happy."
+  },
+  {
+    "id": "english-grammar-107",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "She wasn't at work.",
+      "She weren't at work.",
+      "She didn't was at work.",
+      "She not was at work."
+    ],
+    "correctAnswer": "She wasn't at work."
+  },
+  {
+    "id": "english-grammar-108",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "We wasn't ready.",
+      "We weren't ready.",
+      "We didn't were ready.",
+      "We not were ready."
+    ],
+    "correctAnswer": "We weren't ready."
+  },
+  {
+    "id": "english-grammar-109",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Was she at home?",
+      "Did she was at home?",
+      "She was at home?",
+      "Were she at home?"
+    ],
+    "correctAnswer": "Was she at home?"
+  },
+  {
+    "id": "english-grammar-110",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Was they tired?",
+      "Did they were tired?",
+      "Were they tired?",
+      "They were tired?"
+    ],
+    "correctAnswer": "Were they tired?"
+  },
+  {
+    "id": "english-grammar-111",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ TV last night.\"",
+    "answers": [
+      "watch",
+      "watched",
+      "watching",
+      "watches"
+    ],
+    "correctAnswer": "watched"
+  },
+  {
+    "id": "english-grammar-112",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She ___ her room yesterday.\"",
+    "answers": [
+      "clean",
+      "cleans",
+      "cleaned",
+      "cleaning"
+    ],
+    "correctAnswer": "cleaned"
+  },
+  {
+    "id": "english-grammar-113",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ football yesterday.\"",
+    "answers": [
+      "played",
+      "play",
+      "plays",
+      "playing"
+    ],
+    "correctAnswer": "played"
+  },
+  {
+    "id": "english-grammar-114",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He ___ me last night.\"",
+    "answers": [
+      "call",
+      "calls",
+      "calling",
+      "called"
+    ],
+    "correctAnswer": "called"
+  },
+  {
+    "id": "english-grammar-115",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"We ___ in Hanoi last year.\"",
+    "answers": [
+      "lived",
+      "live",
+      "lives",
+      "living"
+    ],
+    "correctAnswer": "lived"
+  },
+  {
+    "id": "english-grammar-116",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Từ nào thường là dấu hiệu của quá khứ đơn?",
+    "answers": [
+      "tomorrow",
+      "yesterday",
+      "now",
+      "next week"
+    ],
+    "correctAnswer": "yesterday"
+  },
+  {
+    "id": "english-grammar-117",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Cụm \"last week\" thường đi với thì nào?",
+    "answers": [
+      "Quá khứ đơn",
+      "Hiện tại tiếp diễn",
+      "Tương lai đơn",
+      "Hiện tại đơn"
+    ],
+    "correctAnswer": "Quá khứ đơn"
+  },
+  {
+    "id": "english-grammar-118",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She visit her grandmother yesterday.",
+      "She visited her grandmother yesterday.",
+      "She visits her grandmother yesterday.",
+      "She visiting her grandmother yesterday."
+    ],
+    "correctAnswer": "She visited her grandmother yesterday."
+  },
+  {
+    "id": "english-grammar-119",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"___ you work yesterday?\"",
+    "answers": [
+      "Do",
+      "Does",
+      "Did",
+      "Were"
+    ],
+    "correctAnswer": "Did"
+  },
+  {
+    "id": "english-grammar-120",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"___ she call you?\"",
+    "answers": [
+      "Does",
+      "Did",
+      "Was",
+      "Do"
+    ],
+    "correctAnswer": "Did"
+  },
+  {
+    "id": "english-grammar-121",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"did\", động từ chính dùng dạng nào?",
+    "answers": [
+      "Nguyên mẫu",
+      "Quá khứ",
+      "Thêm -ing",
+      "Thêm -s"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-122",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Did you went there?",
+      "Did you go there?",
+      "Did you gone there?",
+      "Did you going there?"
+    ],
+    "correctAnswer": "Did you go there?"
+  },
+  {
+    "id": "english-grammar-123",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Did she called you?",
+      "Did she calls you?",
+      "Did she call you?",
+      "Does she called you?"
+    ],
+    "correctAnswer": "Did she call you?"
+  },
+  {
+    "id": "english-grammar-124",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I didn't went.",
+      "I didn't go.",
+      "I don't went.",
+      "I wasn't go."
+    ],
+    "correctAnswer": "I didn't go."
+  },
+  {
+    "id": "english-grammar-125",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "She didn't called me.",
+      "She doesn't called me.",
+      "She didn't call me.",
+      "She not called me."
+    ],
+    "correctAnswer": "She didn't call me."
+  },
+  {
+    "id": "english-grammar-126",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Did you see him?\" — Chọn câu trả lời đúng:",
+    "answers": [
+      "Yes, I did.",
+      "Yes, I do.",
+      "Yes, I was.",
+      "Yes, I saw."
+    ],
+    "correctAnswer": "Yes, I did."
+  },
+  {
+    "id": "english-grammar-127",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Did she come?\" — Chọn câu trả lời phủ định đúng:",
+    "answers": [
+      "No, she doesn't.",
+      "No, she wasn't.",
+      "No, she didn't.",
+      "No, she not."
+    ],
+    "correctAnswer": "No, she didn't."
+  },
+  {
+    "id": "english-grammar-128",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Where did you went?",
+      "Where you did go?",
+      "Where did you go?",
+      "Where do you went?"
+    ],
+    "correctAnswer": "Where did you go?"
+  },
+  {
+    "id": "english-grammar-129",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"go\" là gì?",
+    "answers": [
+      "goed",
+      "gone",
+      "went",
+      "going"
+    ],
+    "correctAnswer": "went"
+  },
+  {
+    "id": "english-grammar-130",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"see\" là gì?",
+    "answers": [
+      "saw",
+      "seen",
+      "seed",
+      "seeing"
+    ],
+    "correctAnswer": "saw"
+  },
+  {
+    "id": "english-grammar-131",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"eat\" là gì?",
+    "answers": [
+      "eated",
+      "eaten",
+      "ate",
+      "eating"
+    ],
+    "correctAnswer": "ate"
+  },
+  {
+    "id": "english-grammar-132",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"come\" là gì?",
+    "answers": [
+      "comed",
+      "came",
+      "come",
+      "coming"
+    ],
+    "correctAnswer": "came"
+  },
+  {
+    "id": "english-grammar-133",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"buy\" là gì?",
+    "answers": [
+      "buyed",
+      "bought",
+      "brought",
+      "buying"
+    ],
+    "correctAnswer": "bought"
+  },
+  {
+    "id": "english-grammar-134",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"take\" là gì?",
+    "answers": [
+      "taked",
+      "taken",
+      "took",
+      "taking"
+    ],
+    "correctAnswer": "took"
+  },
+  {
+    "id": "english-grammar-135",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"give\" là gì?",
+    "answers": [
+      "gave",
+      "given",
+      "gived",
+      "giving"
+    ],
+    "correctAnswer": "gave"
+  },
+  {
+    "id": "english-grammar-136",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"make\" là gì?",
+    "answers": [
+      "maked",
+      "made",
+      "making",
+      "make"
+    ],
+    "correctAnswer": "made"
+  },
+  {
+    "id": "english-grammar-137",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"have\" là gì?",
+    "answers": [
+      "haved",
+      "has",
+      "had",
+      "having"
+    ],
+    "correctAnswer": "had"
+  },
+  {
+    "id": "english-grammar-138",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"get\" là gì?",
+    "answers": [
+      "getted",
+      "got",
+      "gotten",
+      "getting"
+    ],
+    "correctAnswer": "got"
+  },
+  {
+    "id": "english-grammar-139",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Quá khứ của \"know\" là gì?",
+    "answers": [
+      "knowed",
+      "known",
+      "knew",
+      "knowing"
+    ],
+    "correctAnswer": "knew"
+  },
+  {
+    "id": "english-grammar-140",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I ___ him yesterday.\"",
+    "answers": [
+      "see",
+      "seen",
+      "saw",
+      "seeing"
+    ],
+    "correctAnswer": "saw"
+  },
+  {
+    "id": "english-grammar-141",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"We ___ dinner at 7 p.m. yesterday.\"",
+    "answers": [
+      "eat",
+      "ate",
+      "eaten",
+      "eating"
+    ],
+    "correctAnswer": "ate"
+  },
+  {
+    "id": "english-grammar-142",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"She ___ a new phone last week.\"",
+    "answers": [
+      "buy",
+      "buyed",
+      "bought",
+      "buying"
+    ],
+    "correctAnswer": "bought"
+  },
+  {
+    "id": "english-grammar-143",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"He ___ home late last night.\"",
+    "answers": [
+      "come",
+      "came",
+      "comes",
+      "coming"
+    ],
+    "correctAnswer": "came"
+  },
+  {
+    "id": "english-grammar-144",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"They ___ a taxi to the airport.\"",
+    "answers": [
+      "take",
+      "taken",
+      "took",
+      "taking"
+    ],
+    "correctAnswer": "took"
+  },
+  {
+    "id": "english-grammar-145",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ call you tomorrow.\"",
+    "answers": [
+      "will",
+      "did",
+      "am",
+      "have"
+    ],
+    "correctAnswer": "will"
+  },
+  {
+    "id": "english-grammar-146",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"will\", động từ dùng dạng nào?",
+    "answers": [
+      "Nguyên mẫu",
+      "Quá khứ",
+      "Thêm -ing",
+      "Thêm -s"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-147",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She will comes tomorrow.",
+      "She will coming tomorrow.",
+      "She will come tomorrow.",
+      "She will came tomorrow."
+    ],
+    "correctAnswer": "She will come tomorrow."
+  },
+  {
+    "id": "english-grammar-148",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I will not go.",
+      "I don't will go.",
+      "I will not going.",
+      "I won't to go."
+    ],
+    "correctAnswer": "I will not go."
+  },
+  {
+    "id": "english-grammar-149",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Won't\" là dạng viết tắt của:",
+    "answers": [
+      "will not",
+      "would not",
+      "was not",
+      "were not"
+    ],
+    "correctAnswer": "will not"
+  },
+  {
+    "id": "english-grammar-150",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Will you come?",
+      "Do you will come?",
+      "Will you coming?",
+      "Are you will come?"
+    ],
+    "correctAnswer": "Will you come?"
+  },
+  {
+    "id": "english-grammar-151",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Will you help me?\" — Chọn câu trả lời đúng:",
+    "answers": [
+      "Yes, I will.",
+      "Yes, I do.",
+      "Yes, I am.",
+      "Yes, I did."
+    ],
+    "correctAnswer": "Yes, I will."
+  },
+  {
+    "id": "english-grammar-152",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I think it ___ rain tomorrow.\"",
+    "answers": [
+      "will",
+      "did",
+      "does",
+      "was"
+    ],
+    "correctAnswer": "will"
+  },
+  {
+    "id": "english-grammar-153",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I think you will like it.",
+      "I think you will likes it.",
+      "I think you will liked it.",
+      "I think you will liking it."
+    ],
+    "correctAnswer": "I think you will like it."
+  },
+  {
+    "id": "english-grammar-154",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Từ nào thường chỉ thời gian tương lai?",
+    "answers": [
+      "yesterday",
+      "last night",
+      "tomorrow",
+      "ago"
+    ],
+    "correctAnswer": "tomorrow"
+  },
+  {
+    "id": "english-grammar-155",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I am going to ___ a new car.\"",
+    "answers": [
+      "bought",
+      "buy",
+      "buying",
+      "buys"
+    ],
+    "correctAnswer": "buy"
+  },
+  {
+    "id": "english-grammar-156",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She is going to travel.",
+      "She is going travel.",
+      "She going to travel.",
+      "She is going to traveled."
+    ],
+    "correctAnswer": "She is going to travel."
+  },
+  {
+    "id": "english-grammar-157",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ going to move next month.\"",
+    "answers": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "correctAnswer": "are"
+  },
+  {
+    "id": "english-grammar-158",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He ___ going to cook dinner.\"",
+    "answers": [
+      "are",
+      "am",
+      "is",
+      "be"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-159",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Be going to\" thường được dùng để nói về:",
+    "answers": [
+      "Kế hoạch hoặc dự định tương lai",
+      "Thói quen trong quá khứ",
+      "Hành động đang xảy ra trong quá khứ",
+      "Sự thật luôn đúng"
+    ],
+    "correctAnswer": "Kế hoạch hoặc dự định tương lai"
+  },
+  {
+    "id": "english-grammar-160",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Are you going to travel?",
+      "Do you going to travel?",
+      "Are you going travel?",
+      "Will you going to travel?"
+    ],
+    "correctAnswer": "Are you going to travel?"
+  },
+  {
+    "id": "english-grammar-161",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I'm not going to buy it.",
+      "I don't going to buy it.",
+      "I'm not going buy it.",
+      "I not going to buy it."
+    ],
+    "correctAnswer": "I'm not going to buy it."
+  },
+  {
+    "id": "english-grammar-162",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"Look at those clouds! It ___ going to rain.\"",
+    "answers": [
+      "are",
+      "is",
+      "does",
+      "will be to"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-163",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"You ___ drink more water.\"",
+    "answers": [
+      "should",
+      "shoulds",
+      "should to",
+      "are should"
+    ],
+    "correctAnswer": "should"
+  },
+  {
+    "id": "english-grammar-164",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"should\", động từ dùng dạng nào?",
+    "answers": [
+      "Nguyên mẫu",
+      "Thêm -s",
+      "Thêm -ing",
+      "Quá khứ"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-165",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "You should rest.",
+      "You should rests.",
+      "You should to rest.",
+      "You should resting."
+    ],
+    "correctAnswer": "You should rest."
+  },
+  {
+    "id": "english-grammar-166",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "You shouldn't smoke.",
+      "You don't should smoke.",
+      "You shouldn't to smoke.",
+      "You should not smoking."
+    ],
+    "correctAnswer": "You shouldn't smoke."
+  },
+  {
+    "id": "english-grammar-167",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Should\" thường được dùng để:",
+    "answers": [
+      "Đưa ra lời khuyên",
+      "Mô tả quá khứ",
+      "Nói tuổi",
+      "Nói tên"
+    ],
+    "correctAnswer": "Đưa ra lời khuyên"
+  },
+  {
+    "id": "english-grammar-168",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Should I call him?",
+      "Do I should call him?",
+      "Should I to call him?",
+      "Should I calling him?"
+    ],
+    "correctAnswer": "Should I call him?"
+  },
+  {
+    "id": "english-grammar-169",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"You ___ wear a seat belt.\"",
+    "answers": [
+      "must",
+      "musts",
+      "must to",
+      "are must"
+    ],
+    "correctAnswer": "must"
+  },
+  {
+    "id": "english-grammar-170",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"must\", động từ dùng dạng nào?",
+    "answers": [
+      "Nguyên mẫu",
+      "Thêm -s",
+      "Thêm -ing",
+      "Quá khứ"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-171",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "You must stop.",
+      "You must to stop.",
+      "You must stops.",
+      "You must stopping."
+    ],
+    "correctAnswer": "You must stop."
+  },
+  {
+    "id": "english-grammar-172",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"You must not park here.\" nghĩa là:",
+    "answers": [
+      "Bạn không được đỗ xe ở đây.",
+      "Bạn không cần đỗ xe ở đây.",
+      "Bạn nên đỗ xe ở đây.",
+      "Bạn có thể đỗ xe ở đây."
+    ],
+    "correctAnswer": "Bạn không được đỗ xe ở đây."
+  },
+  {
+    "id": "english-grammar-173",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ to work tomorrow.\"",
+    "answers": [
+      "have",
+      "has",
+      "having",
+      "had to"
+    ],
+    "correctAnswer": "have"
+  },
+  {
+    "id": "english-grammar-174",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She ___ to get up early.\"",
+    "answers": [
+      "have",
+      "has",
+      "having",
+      "have got"
+    ],
+    "correctAnswer": "has"
+  },
+  {
+    "id": "english-grammar-175",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He has to work today.",
+      "He have to work today.",
+      "He has work today.",
+      "He has to works today."
+    ],
+    "correctAnswer": "He has to work today."
+  },
+  {
+    "id": "english-grammar-176",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"You don't have to come.\" nghĩa là:",
+    "answers": [
+      "Bạn không cần phải đến.",
+      "Bạn không được đến.",
+      "Bạn bắt buộc phải đến.",
+      "Bạn đã không đến."
+    ],
+    "correctAnswer": "Bạn không cần phải đến."
+  },
+  {
+    "id": "english-grammar-177",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I could swim when I was five.",
+      "I could swam when I was five.",
+      "I could to swim when I was five.",
+      "I could swimming when I was five."
+    ],
+    "correctAnswer": "I could swim when I was five."
+  },
+  {
+    "id": "english-grammar-178",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Could\" có thể dùng để nói về:",
+    "answers": [
+      "Khả năng trong quá khứ",
+      "Danh từ số nhiều",
+      "Sở hữu",
+      "Mạo từ"
+    ],
+    "correctAnswer": "Khả năng trong quá khứ"
+  },
+  {
+    "id": "english-grammar-179",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn lời yêu cầu lịch sự đúng:",
+    "answers": [
+      "Could you help me?",
+      "Could you helped me?",
+      "Could you to help me?",
+      "Do could you help me?"
+    ],
+    "correctAnswer": "Could you help me?"
+  },
+  {
+    "id": "english-grammar-180",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She couldn't come yesterday.",
+      "She couldn't came yesterday.",
+      "She didn't could come yesterday.",
+      "She couldn't to come yesterday."
+    ],
+    "correctAnswer": "She couldn't come yesterday."
+  },
+  {
+    "id": "english-grammar-181",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I would like some coffee.",
+      "I would likes some coffee.",
+      "I would to like some coffee.",
+      "I would liking some coffee."
+    ],
+    "correctAnswer": "I would like some coffee."
+  },
+  {
+    "id": "english-grammar-182",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Would you like some tea?\" được dùng để:",
+    "answers": [
+      "Mời ai đó dùng trà",
+      "Hỏi tuổi",
+      "Hỏi đường",
+      "Ra lệnh"
+    ],
+    "correctAnswer": "Mời ai đó dùng trà"
+  },
+  {
+    "id": "english-grammar-183",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Would you like to come with us?",
+      "Would you like come with us?",
+      "Would you like coming with us?",
+      "Do you would like to come with us?"
+    ],
+    "correctAnswer": "Would you like to come with us?"
+  },
+  {
+    "id": "english-grammar-184",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"I'd like a coffee.\" Trong câu này \"I'd\" là viết tắt của:",
+    "answers": [
+      "I would",
+      "I did",
+      "I had only",
+      "I do"
+    ],
+    "correctAnswer": "I would"
+  },
+  {
+    "id": "english-grammar-185",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh hơn của \"tall\" là:",
+    "answers": [
+      "more tall",
+      "tallest",
+      "taller",
+      "talling"
+    ],
+    "correctAnswer": "taller"
+  },
+  {
+    "id": "english-grammar-186",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh hơn của \"small\" là:",
+    "answers": [
+      "smaller",
+      "more small",
+      "smallest",
+      "smallier"
+    ],
+    "correctAnswer": "smaller"
+  },
+  {
+    "id": "english-grammar-187",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh hơn của \"fast\" là:",
+    "answers": [
+      "fastest",
+      "more fast",
+      "faster",
+      "fastly"
+    ],
+    "correctAnswer": "faster"
+  },
+  {
+    "id": "english-grammar-188",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh hơn của \"beautiful\" là:",
+    "answers": [
+      "beautifuller",
+      "more beautiful",
+      "beautifulest",
+      "most beautiful"
+    ],
+    "correctAnswer": "more beautiful"
+  },
+  {
+    "id": "english-grammar-189",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh hơn của \"expensive\" là:",
+    "answers": [
+      "expensiver",
+      "more expensive",
+      "most expensive",
+      "expensivest"
+    ],
+    "correctAnswer": "more expensive"
+  },
+  {
+    "id": "english-grammar-190",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh hơn của \"good\" là:",
+    "answers": [
+      "gooder",
+      "more good",
+      "better",
+      "best"
+    ],
+    "correctAnswer": "better"
+  },
+  {
+    "id": "english-grammar-191",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh hơn của \"bad\" là:",
+    "answers": [
+      "badder",
+      "worse",
+      "worst",
+      "more bad"
+    ],
+    "correctAnswer": "worse"
+  },
+  {
+    "id": "english-grammar-192",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Tom is taller than John.",
+      "Tom is taller that John.",
+      "Tom is more tall than John.",
+      "Tom taller than John."
+    ],
+    "correctAnswer": "Tom is taller than John."
+  },
+  {
+    "id": "english-grammar-193",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh nhất của \"tall\" là:",
+    "answers": [
+      "taller",
+      "the tallest",
+      "more tall",
+      "most tall"
+    ],
+    "correctAnswer": "the tallest"
+  },
+  {
+    "id": "english-grammar-194",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng so sánh nhất của \"small\" là:",
+    "answers": [
+      "the smallest",
+      "the smaller",
+      "the most small",
+      "smallier"
+    ],
+    "correctAnswer": "the smallest"
+  },
+  {
+    "id": "english-grammar-195",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh nhất của \"beautiful\" là:",
+    "answers": [
+      "the beautifulest",
+      "the more beautiful",
+      "the most beautiful",
+      "the beautifuller"
+    ],
+    "correctAnswer": "the most beautiful"
+  },
+  {
+    "id": "english-grammar-196",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh nhất của \"good\" là:",
+    "answers": [
+      "the goodest",
+      "the better",
+      "the best",
+      "the most good"
+    ],
+    "correctAnswer": "the best"
+  },
+  {
+    "id": "english-grammar-197",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Dạng so sánh nhất của \"bad\" là:",
+    "answers": [
+      "the baddest",
+      "the worse",
+      "the worst",
+      "the most bad"
+    ],
+    "correctAnswer": "the worst"
+  },
+  {
+    "id": "english-grammar-198",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "This is the cheapest hotel in town.",
+      "This is the cheaper hotel in town.",
+      "This is cheapest hotel in town.",
+      "This is the most cheap hotel in town."
+    ],
+    "correctAnswer": "This is the cheapest hotel in town."
+  },
+  {
+    "id": "english-grammar-199",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She is the most intelligent student in the class.",
+      "She is the more intelligent student in the class.",
+      "She is most intelligent than the class.",
+      "She is intelligentest student in the class."
+    ],
+    "correctAnswer": "She is the most intelligent student in the class."
+  },
+  {
+    "id": "english-grammar-200",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "This car is better than that one.",
+      "This car is more better than that one.",
+      "This car is best than that one.",
+      "This car better that one."
+    ],
+    "correctAnswer": "This car is better than that one."
+  },
+  {
+    "id": "english-grammar-201",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ watching TV at 8 p.m. last night.\"",
+    "answers": [
+      "am",
+      "was",
+      "were",
+      "did"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-202",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ playing football when it started to rain.\"",
+    "answers": [
+      "was",
+      "were",
+      "are",
+      "did"
+    ],
+    "correctAnswer": "were"
+  },
+  {
+    "id": "english-grammar-203",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She was cooking dinner.",
+      "She was cook dinner.",
+      "She were cooking dinner.",
+      "She was cooked dinner."
+    ],
+    "correctAnswer": "She was cooking dinner."
+  },
+  {
+    "id": "english-grammar-204",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Cấu trúc cơ bản của quá khứ tiếp diễn là:",
+    "answers": [
+      "was/were + V-ing",
+      "did + V-ing",
+      "was/were + V2",
+      "have + V3"
+    ],
+    "correctAnswer": "was/were + V-ing"
+  },
+  {
+    "id": "english-grammar-205",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"He ___ sleeping when I called.\"",
+    "answers": [
+      "were",
+      "was",
+      "did",
+      "has"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-206",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "We were having dinner when he arrived.",
+      "We was having dinner when he arrived.",
+      "We were have dinner when he arrived.",
+      "We did having dinner when he arrived."
+    ],
+    "correctAnswer": "We were having dinner when he arrived."
+  },
+  {
+    "id": "english-grammar-207",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I wasn't sleeping.",
+      "I didn't sleeping.",
+      "I wasn't sleep.",
+      "I not was sleeping."
+    ],
+    "correctAnswer": "I wasn't sleeping."
+  },
+  {
+    "id": "english-grammar-208",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Were you working at 9 p.m.?",
+      "Did you working at 9 p.m.?",
+      "Was you working at 9 p.m.?",
+      "Were you work at 9 p.m.?"
+    ],
+    "correctAnswer": "Were you working at 9 p.m.?"
+  },
+  {
+    "id": "english-grammar-209",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"While I ___ driving, my phone rang.\"",
+    "answers": [
+      "am",
+      "was",
+      "did",
+      "have"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-210",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "While she was studying, her brother was watching TV.",
+      "While she studied, her brother watching TV.",
+      "While she was study, her brother was watch TV.",
+      "While she studying, her brother watched TV."
+    ],
+    "correctAnswer": "While she was studying, her brother was watching TV."
+  },
+  {
+    "id": "english-grammar-211",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"What ___ you doing when I called?\"",
+    "answers": [
+      "was",
+      "were",
+      "did",
+      "are"
+    ],
+    "correctAnswer": "were"
+  },
+  {
+    "id": "english-grammar-212",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Câu nào mô tả một hành động đang diễn ra thì hành động khác xen vào?",
+    "answers": [
+      "I was sleeping when the phone rang.",
+      "I sleep every night.",
+      "I will sleep tonight.",
+      "I have slept for eight hours."
+    ],
+    "correctAnswer": "I was sleeping when the phone rang."
+  },
+  {
+    "id": "english-grammar-213",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Cấu trúc cơ bản của hiện tại hoàn thành là:",
+    "answers": [
+      "have/has + V3",
+      "have/has + V-ing",
+      "did + V",
+      "was/were + V-ing"
+    ],
+    "correctAnswer": "have/has + V3"
+  },
+  {
+    "id": "english-grammar-214",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I ___ finished my homework.\"",
+    "answers": [
+      "have",
+      "has",
+      "did",
+      "was"
+    ],
+    "correctAnswer": "have"
+  },
+  {
+    "id": "english-grammar-215",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She ___ finished her homework.\"",
+    "answers": [
+      "have",
+      "has",
+      "is",
+      "did"
+    ],
+    "correctAnswer": "has"
+  },
+  {
+    "id": "english-grammar-216",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"They ___ arrived.\"",
+    "answers": [
+      "has",
+      "have",
+      "were",
+      "did"
+    ],
+    "correctAnswer": "have"
+  },
+  {
+    "id": "english-grammar-217",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He has eaten breakfast.",
+      "He have eaten breakfast.",
+      "He has ate breakfast.",
+      "He has eating breakfast."
+    ],
+    "correctAnswer": "He has eaten breakfast."
+  },
+  {
+    "id": "english-grammar-218",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng V3 của \"go\" là:",
+    "answers": [
+      "went",
+      "gone",
+      "goed",
+      "going"
+    ],
+    "correctAnswer": "gone"
+  },
+  {
+    "id": "english-grammar-219",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng V3 của \"see\" là:",
+    "answers": [
+      "saw",
+      "seen",
+      "seed",
+      "seeing"
+    ],
+    "correctAnswer": "seen"
+  },
+  {
+    "id": "english-grammar-220",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Dạng V3 của \"eat\" là:",
+    "answers": [
+      "ate",
+      "eaten",
+      "eated",
+      "eating"
+    ],
+    "correctAnswer": "eaten"
+  },
+  {
+    "id": "english-grammar-221",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I haven't finished yet.",
+      "I don't have finished yet.",
+      "I haven't finish yet.",
+      "I didn't finished yet."
+    ],
+    "correctAnswer": "I haven't finished yet."
+  },
+  {
+    "id": "english-grammar-222",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "She hasn't called me.",
+      "She haven't called me.",
+      "She doesn't has called me.",
+      "She hasn't call me."
+    ],
+    "correctAnswer": "She hasn't called me."
+  },
+  {
+    "id": "english-grammar-223",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Have you finished?",
+      "Do you have finished?",
+      "Did you finished?",
+      "Have you finish?"
+    ],
+    "correctAnswer": "Have you finished?"
+  },
+  {
+    "id": "english-grammar-224",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Has she arrived?",
+      "Have she arrived?",
+      "Does she has arrived?",
+      "Has she arrive?"
+    ],
+    "correctAnswer": "Has she arrived?"
+  },
+  {
+    "id": "english-grammar-225",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Have you seen this movie?\" — Chọn câu trả lời đúng:",
+    "answers": [
+      "Yes, I have.",
+      "Yes, I did.",
+      "Yes, I do.",
+      "Yes, I seen."
+    ],
+    "correctAnswer": "Yes, I have."
+  },
+  {
+    "id": "english-grammar-226",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Since\" thường được dùng với:",
+    "answers": [
+      "Một mốc thời gian",
+      "Một khoảng thời gian",
+      "Một địa điểm",
+      "Một số lượng"
+    ],
+    "correctAnswer": "Một mốc thời gian"
+  },
+  {
+    "id": "english-grammar-227",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"For\" trong hiện tại hoàn thành thường dùng với:",
+    "answers": [
+      "Một khoảng thời gian",
+      "Một mốc thời gian",
+      "Một địa điểm",
+      "Một người"
+    ],
+    "correctAnswer": "Một khoảng thời gian"
+  },
+  {
+    "id": "english-grammar-228",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I have lived here ___ 2020.\"",
+    "answers": [
+      "for",
+      "since",
+      "during",
+      "from"
+    ],
+    "correctAnswer": "since"
+  },
+  {
+    "id": "english-grammar-229",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"I have lived here ___ five years.\"",
+    "answers": [
+      "since",
+      "for",
+      "from",
+      "at"
+    ],
+    "correctAnswer": "for"
+  },
+  {
+    "id": "english-grammar-230",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She has worked here ___ Monday.\"",
+    "answers": [
+      "for",
+      "since",
+      "during",
+      "by"
+    ],
+    "correctAnswer": "since"
+  },
+  {
+    "id": "english-grammar-231",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"We have known each other ___ ten years.\"",
+    "answers": [
+      "since",
+      "for",
+      "at",
+      "from"
+    ],
+    "correctAnswer": "for"
+  },
+  {
+    "id": "english-grammar-232",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I have been here since 8 a.m.",
+      "I have been here for 8 a.m.",
+      "I am here since 8 a.m.",
+      "I have been here since three hours."
+    ],
+    "correctAnswer": "I have been here since 8 a.m."
+  },
+  {
+    "id": "english-grammar-233",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She has studied English for three years.",
+      "She has studied English since three years.",
+      "She study English for three years.",
+      "She has study English for three years."
+    ],
+    "correctAnswer": "She has studied English for three years."
+  },
+  {
+    "id": "english-grammar-234",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Ever\" trong câu \"Have you ever...?\" thường có nghĩa là:",
+    "answers": [
+      "Từng",
+      "Không bao giờ",
+      "Vừa mới",
+      "Vẫn chưa"
+    ],
+    "correctAnswer": "Từng"
+  },
+  {
+    "id": "english-grammar-235",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Never\" nghĩa là:",
+    "answers": [
+      "Không bao giờ",
+      "Luôn luôn",
+      "Đã rồi",
+      "Vừa mới"
+    ],
+    "correctAnswer": "Không bao giờ"
+  },
+  {
+    "id": "english-grammar-236",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Have you ever been to Japan?",
+      "Did you ever been to Japan?",
+      "Have you ever went to Japan?",
+      "Have you been ever Japan?"
+    ],
+    "correctAnswer": "Have you ever been to Japan?"
+  },
+  {
+    "id": "english-grammar-237",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I have never seen snow.",
+      "I haven't never seen snow.",
+      "I have never saw snow.",
+      "I never have see snow."
+    ],
+    "correctAnswer": "I have never seen snow."
+  },
+  {
+    "id": "english-grammar-238",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"Have you ___ tried sushi?\"",
+    "answers": [
+      "ever",
+      "never",
+      "yet not",
+      "ago"
+    ],
+    "correctAnswer": "ever"
+  },
+  {
+    "id": "english-grammar-239",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Already\" thường có nghĩa là:",
+    "answers": [
+      "Đã... rồi",
+      "Chưa",
+      "Không bao giờ",
+      "Ngày mai"
+    ],
+    "correctAnswer": "Đã... rồi"
+  },
+  {
+    "id": "english-grammar-240",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Yet\" trong câu phủ định hiện tại hoàn thành thường có nghĩa là:",
+    "answers": [
+      "Chưa",
+      "Đã rồi",
+      "Luôn luôn",
+      "Từng"
+    ],
+    "correctAnswer": "Chưa"
+  },
+  {
+    "id": "english-grammar-241",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Just\" trong hiện tại hoàn thành thường có nghĩa là:",
+    "answers": [
+      "Vừa mới",
+      "Ngày mai",
+      "Không bao giờ",
+      "Thường xuyên"
+    ],
+    "correctAnswer": "Vừa mới"
+  },
+  {
+    "id": "english-grammar-242",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I have already finished.",
+      "I already have finish.",
+      "I have already finish.",
+      "I did already finished."
+    ],
+    "correctAnswer": "I have already finished."
+  },
+  {
+    "id": "english-grammar-243",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She hasn't arrived yet.",
+      "She hasn't yet arrive.",
+      "She didn't arrived yet.",
+      "She hasn't arrived already not."
+    ],
+    "correctAnswer": "She hasn't arrived yet."
+  },
+  {
+    "id": "english-grammar-244",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Have you finished yet?",
+      "Did you finished yet?",
+      "Have you finish yet?",
+      "Do you have finish yet?"
+    ],
+    "correctAnswer": "Have you finished yet?"
+  },
+  {
+    "id": "english-grammar-245",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He has just left.",
+      "He just has leave.",
+      "He has just leave.",
+      "He did just left."
+    ],
+    "correctAnswer": "He has just left."
+  },
+  {
+    "id": "english-grammar-246",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Câu điều kiện loại 0 thường dùng để nói về:",
+    "answers": [
+      "Sự thật hoặc quy luật chung",
+      "Một điều không thể trong quá khứ",
+      "Một kế hoạch chắc chắn",
+      "Một hành động đang diễn ra"
+    ],
+    "correctAnswer": "Sự thật hoặc quy luật chung"
+  },
+  {
+    "id": "english-grammar-247",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "If you heat ice, it melts.",
+      "If you heat ice, it will melted.",
+      "If you heated ice, it melts.",
+      "If you heat ice, it melting."
+    ],
+    "correctAnswer": "If you heat ice, it melts."
+  },
+  {
+    "id": "english-grammar-248",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"If you don't water plants, they ___.\"",
+    "answers": [
+      "die",
+      "will died",
+      "died always",
+      "dying"
+    ],
+    "correctAnswer": "die"
+  },
+  {
+    "id": "english-grammar-249",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Câu điều kiện loại 1 thường nói về:",
+    "answers": [
+      "Khả năng có thể xảy ra trong tương lai",
+      "Một sự thật trong quá khứ",
+      "Điều hoàn toàn không thể",
+      "Một thói quen đã kết thúc"
+    ],
+    "correctAnswer": "Khả năng có thể xảy ra trong tương lai"
+  },
+  {
+    "id": "english-grammar-250",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "If it rains, I will stay home.",
+      "If it will rain, I stay home.",
+      "If it rains, I stayed home.",
+      "If it raining, I will stay home."
+    ],
+    "correctAnswer": "If it rains, I will stay home."
+  },
+  {
+    "id": "english-grammar-251",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"If you study hard, you ___ pass the exam.\"",
+    "answers": [
+      "will",
+      "would",
+      "did",
+      "were"
+    ],
+    "correctAnswer": "will"
+  },
+  {
+    "id": "english-grammar-252",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"If she ___ early, we will go together.\"",
+    "answers": [
+      "come",
+      "comes",
+      "will come",
+      "came"
+    ],
+    "correctAnswer": "comes"
+  },
+  {
+    "id": "english-grammar-253",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "If I see him, I will tell him.",
+      "If I will see him, I tell him.",
+      "If I saw him, I will told him.",
+      "If I see him, I would told him."
+    ],
+    "correctAnswer": "If I see him, I will tell him."
+  },
+  {
+    "id": "english-grammar-254",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"We will miss the bus if we ___ now.\"",
+    "answers": [
+      "don't leave",
+      "won't leave",
+      "didn't leave",
+      "not leaving"
+    ],
+    "correctAnswer": "don't leave"
+  },
+  {
+    "id": "english-grammar-255",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Câu điều kiện loại 2 thường nói về:",
+    "answers": [
+      "Tình huống giả định hoặc khó xảy ra ở hiện tại/tương lai",
+      "Sự thật hiển nhiên",
+      "Một hành động đã hoàn thành",
+      "Một thói quen hàng ngày"
+    ],
+    "correctAnswer": "Tình huống giả định hoặc khó xảy ra ở hiện tại/tương lai"
+  },
+  {
+    "id": "english-grammar-256",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "If I had more money, I would travel more.",
+      "If I have more money, I would traveled more.",
+      "If I had more money, I will travel more.",
+      "If I would have money, I traveled more."
+    ],
+    "correctAnswer": "If I had more money, I would travel more."
+  },
+  {
+    "id": "english-grammar-257",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"If I ___ you, I would accept the offer.\"",
+    "answers": [
+      "am",
+      "was",
+      "were",
+      "will be"
+    ],
+    "correctAnswer": "were"
+  },
+  {
+    "id": "english-grammar-258",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"If she knew the answer, she ___ tell us.\"",
+    "answers": [
+      "will",
+      "would",
+      "does",
+      "did"
+    ],
+    "correctAnswer": "would"
+  },
+  {
+    "id": "english-grammar-259",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "If I were rich, I would buy a big house.",
+      "If I was rich, I will buy a big house.",
+      "If I am rich, I would bought a big house.",
+      "If I were rich, I would bought a big house."
+    ],
+    "correctAnswer": "If I were rich, I would buy a big house."
+  },
+  {
+    "id": "english-grammar-260",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Điền từ: \"What would you do if you ___ a million dollars?\"",
+    "answers": [
+      "win",
+      "won",
+      "will win",
+      "winning"
+    ],
+    "correctAnswer": "won"
+  },
+  {
+    "id": "english-grammar-261",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Cấu trúc cơ bản của câu bị động là:",
+    "answers": [
+      "be + V3",
+      "do + V3",
+      "have + V-ing",
+      "will + V2"
+    ],
+    "correctAnswer": "be + V3"
+  },
+  {
+    "id": "english-grammar-262",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu bị động đúng:",
+    "answers": [
+      "English is spoken here.",
+      "English is speak here.",
+      "English speaks here.",
+      "English is speaking here."
+    ],
+    "correctAnswer": "English is spoken here."
+  },
+  {
+    "id": "english-grammar-263",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"People speak English around the world.\" Câu bị động đúng là:",
+    "answers": [
+      "English is spoken around the world.",
+      "English speaks around the world.",
+      "English was speak around the world.",
+      "English is spoke around the world."
+    ],
+    "correctAnswer": "English is spoken around the world."
+  },
+  {
+    "id": "english-grammar-264",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"These cars ___ made in Japan.\"",
+    "answers": [
+      "is",
+      "are",
+      "do",
+      "have"
+    ],
+    "correctAnswer": "are"
+  },
+  {
+    "id": "english-grammar-265",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"This phone ___ made in China.\"",
+    "answers": [
+      "are",
+      "is",
+      "do",
+      "have"
+    ],
+    "correctAnswer": "is"
+  },
+  {
+    "id": "english-grammar-266",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"They clean the room every day.\" Câu bị động đúng là:",
+    "answers": [
+      "The room is cleaned every day.",
+      "The room cleans every day.",
+      "The room is clean every day by them doing.",
+      "The room cleaned every day."
+    ],
+    "correctAnswer": "The room is cleaned every day."
+  },
+  {
+    "id": "english-grammar-267",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Someone stole my bike yesterday.\" Câu bị động đúng là:",
+    "answers": [
+      "My bike was stolen yesterday.",
+      "My bike is stolen yesterday.",
+      "My bike was stole yesterday.",
+      "My bike stolen yesterday."
+    ],
+    "correctAnswer": "My bike was stolen yesterday."
+  },
+  {
+    "id": "english-grammar-268",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The building ___ built in 1990.\"",
+    "answers": [
+      "is",
+      "was",
+      "were",
+      "did"
+    ],
+    "correctAnswer": "was"
+  },
+  {
+    "id": "english-grammar-269",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The windows ___ broken last night.\"",
+    "answers": [
+      "was",
+      "were",
+      "did",
+      "have"
+    ],
+    "correctAnswer": "were"
+  },
+  {
+    "id": "english-grammar-270",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "\"They will finish the project tomorrow.\" Câu bị động đúng là:",
+    "answers": [
+      "The project will be finished tomorrow.",
+      "The project will finished tomorrow.",
+      "The project will be finish tomorrow.",
+      "The project is will finished tomorrow."
+    ],
+    "correctAnswer": "The project will be finished tomorrow."
+  },
+  {
+    "id": "english-grammar-271",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Điền từ: \"The package will ___ delivered tomorrow.\"",
+    "answers": [
+      "be",
+      "is",
+      "been",
+      "being"
+    ],
+    "correctAnswer": "be"
+  },
+  {
+    "id": "english-grammar-272",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "\"Someone has stolen my phone.\" Câu bị động đúng là:",
+    "answers": [
+      "My phone has been stolen.",
+      "My phone has stolen.",
+      "My phone was been stolen.",
+      "My phone has been stole."
+    ],
+    "correctAnswer": "My phone has been stolen."
+  },
+  {
+    "id": "english-grammar-273",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I want to go home.",
+      "I want go home.",
+      "I want going home.",
+      "I want to going home."
+    ],
+    "correctAnswer": "I want to go home."
+  },
+  {
+    "id": "english-grammar-274",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"want\" thường dùng cấu trúc nào?",
+    "answers": [
+      "to + V",
+      "V-ing bắt buộc",
+      "V2",
+      "V3"
+    ],
+    "correctAnswer": "to + V"
+  },
+  {
+    "id": "english-grammar-275",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She wants ___ learn English.\"",
+    "answers": [
+      "to",
+      "for",
+      "at",
+      "by"
+    ],
+    "correctAnswer": "to"
+  },
+  {
+    "id": "english-grammar-276",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "They decided to leave.",
+      "They decided leave.",
+      "They decided leaving to.",
+      "They decided to leaving."
+    ],
+    "correctAnswer": "They decided to leave."
+  },
+  {
+    "id": "english-grammar-277",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I need ___ buy some food.\"",
+    "answers": [
+      "to",
+      "for",
+      "at",
+      "with"
+    ],
+    "correctAnswer": "to"
+  },
+  {
+    "id": "english-grammar-278",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He hopes to find a new job.",
+      "He hopes finding a new job to.",
+      "He hopes find to a new job.",
+      "He hopes to finding a new job."
+    ],
+    "correctAnswer": "He hopes to find a new job."
+  },
+  {
+    "id": "english-grammar-279",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"We plan ___ travel next month.\"",
+    "answers": [
+      "to",
+      "for",
+      "at",
+      "by"
+    ],
+    "correctAnswer": "to"
+  },
+  {
+    "id": "english-grammar-280",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She agreed to help me.",
+      "She agreed help me.",
+      "She agreed helping me to.",
+      "She agreed to helping me."
+    ],
+    "correctAnswer": "She agreed to help me."
+  },
+  {
+    "id": "english-grammar-281",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Sau \"enjoy\" thường dùng dạng động từ nào?",
+    "answers": [
+      "V-ing",
+      "to + V bắt buộc",
+      "V2",
+      "V3"
+    ],
+    "correctAnswer": "V-ing"
+  },
+  {
+    "id": "english-grammar-282",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I enjoy reading.",
+      "I enjoy to read.",
+      "I enjoy read.",
+      "I enjoy to reading."
+    ],
+    "correctAnswer": "I enjoy reading."
+  },
+  {
+    "id": "english-grammar-283",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Điền từ: \"She enjoys ___ music.\"",
+    "answers": [
+      "listen",
+      "listening to",
+      "to listening",
+      "listened"
+    ],
+    "correctAnswer": "listening to"
+  },
+  {
+    "id": "english-grammar-284",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Sau \"finish\" thường dùng:",
+    "answers": [
+      "V-ing",
+      "to + V bắt buộc",
+      "V2",
+      "will + V"
+    ],
+    "correctAnswer": "V-ing"
+  },
+  {
+    "id": "english-grammar-285",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I finished cleaning the room.",
+      "I finished to clean the room.",
+      "I finished clean the room.",
+      "I finished cleaned the room."
+    ],
+    "correctAnswer": "I finished cleaning the room."
+  },
+  {
+    "id": "english-grammar-286",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He avoids driving at night.",
+      "He avoids to drive at night.",
+      "He avoids drive at night.",
+      "He avoids drove at night."
+    ],
+    "correctAnswer": "He avoids driving at night."
+  },
+  {
+    "id": "english-grammar-287",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"Would you mind ___ the window?\"",
+    "answers": [
+      "opening",
+      "to open",
+      "open",
+      "opened"
+    ],
+    "correctAnswer": "opening"
+  },
+  {
+    "id": "english-grammar-288",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She suggested going by taxi.",
+      "She suggested to go by taxi.",
+      "She suggested go by taxi.",
+      "She suggested went by taxi."
+    ],
+    "correctAnswer": "She suggested going by taxi."
+  },
+  {
+    "id": "english-grammar-289",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I like swimming.",
+      "I like swim.",
+      "I like to swimming.",
+      "I liking swim."
+    ],
+    "correctAnswer": "I like swimming."
+  },
+  {
+    "id": "english-grammar-290",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She loves cooking.",
+      "She loves cook.",
+      "She love cooking.",
+      "She loves to cooking."
+    ],
+    "correctAnswer": "She loves cooking."
+  },
+  {
+    "id": "english-grammar-291",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He hates waiting.",
+      "He hates wait.",
+      "He hates to waiting.",
+      "He hate waiting."
+    ],
+    "correctAnswer": "He hates waiting."
+  },
+  {
+    "id": "english-grammar-292",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Câu nào đúng về sở thích?",
+    "answers": [
+      "I like listening to music.",
+      "I like listen music.",
+      "I like listening music to.",
+      "I likes to listening music."
+    ],
+    "correctAnswer": "I like listening to music."
+  },
+  {
+    "id": "english-grammar-293",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I've known him for five years.",
+      "I know him since five years.",
+      "I've knew him for five years.",
+      "I've known him since five years."
+    ],
+    "correctAnswer": "I've known him for five years."
+  },
+  {
+    "id": "english-grammar-294",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Have you ever eaten Korean food?",
+      "Did you ever eaten Korean food?",
+      "Have you ever ate Korean food?",
+      "Have you ever eat Korean food?"
+    ],
+    "correctAnswer": "Have you ever eaten Korean food?"
+  },
+  {
+    "id": "english-grammar-295",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I haven't seen her yet.",
+      "I didn't seen her yet.",
+      "I haven't saw her yet.",
+      "I don't have seen her yet."
+    ],
+    "correctAnswer": "I haven't seen her yet."
+  },
+  {
+    "id": "english-grammar-296",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "If you're tired, you should rest.",
+      "If you're tired, you should rested.",
+      "If you're tired, you should to rest.",
+      "If you're tired, you should resting."
+    ],
+    "correctAnswer": "If you're tired, you should rest."
+  },
+  {
+    "id": "english-grammar-297",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "The food is prepared every morning.",
+      "The food prepares every morning by someone.",
+      "The food is prepare every morning.",
+      "The food was preparing every morning."
+    ],
+    "correctAnswer": "The food is prepared every morning."
+  },
+  {
+    "id": "english-grammar-298",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "If I had enough time, I would learn another language.",
+      "If I have enough time, I would learned another language.",
+      "If I had enough time, I will learned another language.",
+      "If I would have enough time, I learn another language."
+    ],
+    "correctAnswer": "If I had enough time, I would learn another language."
+  },
+  {
+    "id": "english-grammar-299",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "The meeting has already started.",
+      "The meeting has already start.",
+      "The meeting already has starting.",
+      "The meeting did already started."
+    ],
+    "correctAnswer": "The meeting has already started."
+  },
+  {
+    "id": "english-grammar-300",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "While I was driving home, I saw an accident.",
+      "While I drove home, I was saw an accident.",
+      "While I was drive home, I saw an accident.",
+      "While I driving home, I seen an accident."
+    ],
+    "correctAnswer": "While I was driving home, I saw an accident."
+  },
+  {
+    "id": "english-grammar-300",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "While I was driving home, I saw an accident.",
+      "While I drove home, I was saw an accident.",
+      "While I was drive home, I saw an accident.",
+      "While I driving home, I seen an accident."
+    ],
+    "correctAnswer": "While I was driving home, I saw an accident."
+  },
+  {
+    "id": "english-grammar-301",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Cấu trúc cơ bản của thì quá khứ hoàn thành là:",
+    "answers": [
+      "had + V3",
+      "have + V3",
+      "was + V-ing",
+      "did + V"
+    ],
+    "correctAnswer": "had + V3"
+  },
+  {
+    "id": "english-grammar-302",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I ___ finished dinner before he arrived.\"",
+    "answers": [
+      "have",
+      "was",
+      "had",
+      "did"
+    ],
+    "correctAnswer": "had"
+  },
+  {
+    "id": "english-grammar-303",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She has left before I arrived.",
+      "She had left before I arrived.",
+      "She had leave before I arrived.",
+      "She did left before I arrived."
+    ],
+    "correctAnswer": "She had left before I arrived."
+  },
+  {
+    "id": "english-grammar-304",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"When we arrived, the movie ___ already started.\"",
+    "answers": [
+      "has",
+      "was",
+      "did",
+      "had"
+    ],
+    "correctAnswer": "had"
+  },
+  {
+    "id": "english-grammar-305",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Quá khứ hoàn thành thường dùng để diễn tả:",
+    "answers": [
+      "Hành động đang xảy ra hiện tại",
+      "Hành động xảy ra trước một hành động khác trong quá khứ",
+      "Kế hoạch tương lai",
+      "Thói quen hàng ngày"
+    ],
+    "correctAnswer": "Hành động xảy ra trước một hành động khác trong quá khứ"
+  },
+  {
+    "id": "english-grammar-306",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I hadn't seen him before.",
+      "I didn't had seen him before.",
+      "I hadn't saw him before.",
+      "I haven't saw him before."
+    ],
+    "correctAnswer": "I hadn't seen him before."
+  },
+  {
+    "id": "english-grammar-307",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Did you had seen her before?",
+      "Have you saw her before?",
+      "Had you seen her before?",
+      "Had you saw her before?"
+    ],
+    "correctAnswer": "Had you seen her before?"
+  },
+  {
+    "id": "english-grammar-308",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "By the time I arrive, they had went home.",
+      "By the time I arrived, they had gone home.",
+      "By the time I arrived, they have gone home.",
+      "By the time I had arrived, they went home before."
+    ],
+    "correctAnswer": "By the time I arrived, they had gone home."
+  },
+  {
+    "id": "english-grammar-309",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Cấu trúc hiện tại hoàn thành tiếp diễn là:",
+    "answers": [
+      "have/has + V3",
+      "have/has been + V-ing",
+      "had been + V-ing",
+      "am/is/are + V-ing"
+    ],
+    "correctAnswer": "have/has been + V-ing"
+  },
+  {
+    "id": "english-grammar-310",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I ___ been waiting for an hour.\"",
+    "answers": [
+      "has",
+      "had",
+      "have",
+      "am"
+    ],
+    "correctAnswer": "have"
+  },
+  {
+    "id": "english-grammar-311",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"She ___ been working all day.\"",
+    "answers": [
+      "have",
+      "has",
+      "is",
+      "was"
+    ],
+    "correctAnswer": "has"
+  },
+  {
+    "id": "english-grammar-312",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "They have studying for three hours.",
+      "They have been studying for three hours.",
+      "They have been study for three hours.",
+      "They are been studying for three hours."
+    ],
+    "correctAnswer": "They have been studying for three hours."
+  },
+  {
+    "id": "english-grammar-313",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"How long have you been ___ English?\"",
+    "answers": [
+      "study",
+      "studied",
+      "studies",
+      "studying"
+    ],
+    "correctAnswer": "studying"
+  },
+  {
+    "id": "english-grammar-314",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "It has been raining since this morning.",
+      "It has raining since this morning.",
+      "It has been rained since this morning.",
+      "It is been raining since this morning."
+    ],
+    "correctAnswer": "It has been raining since this morning."
+  },
+  {
+    "id": "english-grammar-315",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Used to + V\" thường diễn tả:",
+    "answers": [
+      "Hành động đang xảy ra",
+      "Thói quen hoặc trạng thái trong quá khứ không còn đúng",
+      "Kế hoạch tương lai",
+      "Khả năng hiện tại"
+    ],
+    "correctAnswer": "Thói quen hoặc trạng thái trong quá khứ không còn đúng"
+  },
+  {
+    "id": "english-grammar-316",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I used to played football.",
+      "I use to playing football.",
+      "I used to play football.",
+      "I used play to football."
+    ],
+    "correctAnswer": "I used to play football."
+  },
+  {
+    "id": "english-grammar-317",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"She used to ___ here.\"",
+    "answers": [
+      "lived",
+      "living",
+      "live",
+      "lives"
+    ],
+    "correctAnswer": "live"
+  },
+  {
+    "id": "english-grammar-318",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"I used to smoke.\" có nghĩa gần nhất là:",
+    "answers": [
+      "Tôi đang hút thuốc.",
+      "Trước đây tôi từng hút thuốc.",
+      "Tôi sẽ hút thuốc.",
+      "Tôi chưa từng hút thuốc."
+    ],
+    "correctAnswer": "Trước đây tôi từng hút thuốc."
+  },
+  {
+    "id": "english-grammar-319",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu phủ định đúng:",
+    "answers": [
+      "I didn't used to like coffee.",
+      "I wasn't use to like coffee.",
+      "I don't used to like coffee.",
+      "I didn't use to like coffee."
+    ],
+    "correctAnswer": "I didn't use to like coffee."
+  },
+  {
+    "id": "english-grammar-320",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu hỏi đúng:",
+    "answers": [
+      "Did you used to live here?",
+      "Did you use to live here?",
+      "Were you use to live here?",
+      "Do you used to live here?"
+    ],
+    "correctAnswer": "Did you use to live here?"
+  },
+  {
+    "id": "english-grammar-321",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Who\" trong mệnh đề quan hệ thường dùng cho:",
+    "answers": [
+      "Đồ vật",
+      "Địa điểm",
+      "Người",
+      "Thời gian"
+    ],
+    "correctAnswer": "Người"
+  },
+  {
+    "id": "english-grammar-322",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Which\" trong mệnh đề quan hệ thường dùng cho:",
+    "answers": [
+      "Vật hoặc sự việc",
+      "Chỉ người",
+      "Chỉ thời gian",
+      "Chỉ sở hữu"
+    ],
+    "correctAnswer": "Vật hoặc sự việc"
+  },
+  {
+    "id": "english-grammar-323",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Where\" trong mệnh đề quan hệ thường liên quan đến:",
+    "answers": [
+      "Người",
+      "Sở hữu",
+      "Địa điểm",
+      "Số lượng"
+    ],
+    "correctAnswer": "Địa điểm"
+  },
+  {
+    "id": "english-grammar-324",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn từ đúng: \"The man ___ lives next door is a doctor.\"",
+    "answers": [
+      "which",
+      "who",
+      "where",
+      "when"
+    ],
+    "correctAnswer": "who"
+  },
+  {
+    "id": "english-grammar-325",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn từ đúng: \"This is the phone ___ I bought yesterday.\"",
+    "answers": [
+      "who",
+      "where",
+      "whose",
+      "which"
+    ],
+    "correctAnswer": "which"
+  },
+  {
+    "id": "english-grammar-326",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn từ đúng: \"This is the restaurant ___ we had dinner.\"",
+    "answers": [
+      "who",
+      "which",
+      "where",
+      "whose"
+    ],
+    "correctAnswer": "where"
+  },
+  {
+    "id": "english-grammar-327",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Whose\" được dùng để chỉ:",
+    "answers": [
+      "Địa điểm",
+      "Thời gian",
+      "Số lượng",
+      "Sở hữu"
+    ],
+    "correctAnswer": "Sở hữu"
+  },
+  {
+    "id": "english-grammar-328",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The girl ___ father is a teacher lives here.\"",
+    "answers": [
+      "who",
+      "whose",
+      "which",
+      "where"
+    ],
+    "correctAnswer": "whose"
+  },
+  {
+    "id": "english-grammar-329",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "The woman which called you is my sister.",
+      "The woman who called you is my sister.",
+      "The woman where called you is my sister.",
+      "The woman whose called you is my sister."
+    ],
+    "correctAnswer": "The woman who called you is my sister."
+  },
+  {
+    "id": "english-grammar-330",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "That's the hotel who we stayed.",
+      "That's the hotel whose we stayed.",
+      "That's the hotel where we stayed.",
+      "That's the hotel where we stayed in there."
+    ],
+    "correctAnswer": "That's the hotel where we stayed."
+  },
+  {
+    "id": "english-grammar-331",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Tom nói: \"I am tired.\" Câu tường thuật đúng là:",
+    "answers": [
+      "Tom said that he was tired.",
+      "Tom said that I am tired.",
+      "Tom says he tired.",
+      "Tom said that he is tired yesterday."
+    ],
+    "correctAnswer": "Tom said that he was tired."
+  },
+  {
+    "id": "english-grammar-332",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "She said: \"I like coffee.\" Câu tường thuật đúng là:",
+    "answers": [
+      "She said that I like coffee.",
+      "She said she liking coffee.",
+      "She said that she liked coffee.",
+      "She said that she likes coffee yesterday."
+    ],
+    "correctAnswer": "She said that she liked coffee."
+  },
+  {
+    "id": "english-grammar-333",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "He said: \"I will call you.\" Câu tường thuật thường đổi \"will\" thành:",
+    "answers": [
+      "could",
+      "would",
+      "should",
+      "did"
+    ],
+    "correctAnswer": "would"
+  },
+  {
+    "id": "english-grammar-334",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Trong câu tường thuật, \"can\" thường đổi thành:",
+    "answers": [
+      "would",
+      "must",
+      "could",
+      "did"
+    ],
+    "correctAnswer": "could"
+  },
+  {
+    "id": "english-grammar-335",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "She said: \"I can swim.\" Chọn câu tường thuật đúng:",
+    "answers": [
+      "She said that she can swam.",
+      "She said that she could swam.",
+      "She said that she could swim.",
+      "She said she swimming."
+    ],
+    "correctAnswer": "She said that she could swim."
+  },
+  {
+    "id": "english-grammar-336",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "He said: \"I have finished.\" Câu tường thuật đúng là:",
+    "answers": [
+      "He said that he has finish.",
+      "He said that he had finished.",
+      "He said that he had finish.",
+      "He said that he finished have."
+    ],
+    "correctAnswer": "He said that he had finished."
+  },
+  {
+    "id": "english-grammar-337",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "\"I saw her yesterday,\" he said. Chọn câu tường thuật đúng:",
+    "answers": [
+      "He said that he saw her tomorrow.",
+      "He said that he has seen her yesterday.",
+      "He said that he had seen her the day before.",
+      "He said that he had saw her the day before."
+    ],
+    "correctAnswer": "He said that he had seen her the day before."
+  },
+  {
+    "id": "english-grammar-338",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "\"Where do you live?\" she asked me. Chọn câu đúng:",
+    "answers": [
+      "She asked me where did I live.",
+      "She asked me where I lived.",
+      "She asked me where do I live.",
+      "She asked where I did lived."
+    ],
+    "correctAnswer": "She asked me where I lived."
+  },
+  {
+    "id": "english-grammar-339",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền câu hỏi đuôi: \"You are tired, ___?\"",
+    "answers": [
+      "are you",
+      "don't you",
+      "aren't you",
+      "isn't you"
+    ],
+    "correctAnswer": "aren't you"
+  },
+  {
+    "id": "english-grammar-340",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền câu hỏi đuôi: \"She is a teacher, ___?\"",
+    "answers": [
+      "is she",
+      "doesn't she",
+      "aren't she",
+      "isn't she"
+    ],
+    "correctAnswer": "isn't she"
+  },
+  {
+    "id": "english-grammar-341",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền câu hỏi đuôi: \"They aren't here, ___?\"",
+    "answers": [
+      "aren't they",
+      "do they",
+      "is they",
+      "are they"
+    ],
+    "correctAnswer": "are they"
+  },
+  {
+    "id": "english-grammar-342",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền câu hỏi đuôi: \"You like coffee, ___?\"",
+    "answers": [
+      "aren't you",
+      "do you",
+      "don't you",
+      "didn't you"
+    ],
+    "correctAnswer": "don't you"
+  },
+  {
+    "id": "english-grammar-343",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền câu hỏi đuôi: \"He doesn't work here, ___?\"",
+    "answers": [
+      "doesn't he",
+      "is he",
+      "does he",
+      "did he"
+    ],
+    "correctAnswer": "does he"
+  },
+  {
+    "id": "english-grammar-344",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền câu hỏi đuôi: \"She went home, ___?\"",
+    "answers": [
+      "doesn't she",
+      "wasn't she",
+      "did she",
+      "didn't she"
+    ],
+    "correctAnswer": "didn't she"
+  },
+  {
+    "id": "english-grammar-345",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền câu hỏi đuôi: \"You can swim, ___?\"",
+    "answers": [
+      "don't you",
+      "can you",
+      "aren't you",
+      "can't you"
+    ],
+    "correctAnswer": "can't you"
+  },
+  {
+    "id": "english-grammar-346",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Điền câu hỏi đuôi: \"He won't come, ___?\"",
+    "answers": [
+      "won't he",
+      "does he",
+      "will he",
+      "would he"
+    ],
+    "correctAnswer": "will he"
+  },
+  {
+    "id": "english-grammar-347",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Too expensive\" nghĩa là:",
+    "answers": [
+      "Đủ rẻ",
+      "Quá đắt",
+      "Rất rẻ",
+      "Không đắt"
+    ],
+    "correctAnswer": "Quá đắt"
+  },
+  {
+    "id": "english-grammar-348",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Good enough\" nghĩa là:",
+    "answers": [
+      "Quá tốt",
+      "Không tốt",
+      "Tốt nhất",
+      "Đủ tốt"
+    ],
+    "correctAnswer": "Đủ tốt"
+  },
+  {
+    "id": "english-grammar-349",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "This bag is enough heavy.",
+      "This bag is too heavy.",
+      "This bag is heavy too much.",
+      "This bag too is heavy."
+    ],
+    "correctAnswer": "This bag is too heavy."
+  },
+  {
+    "id": "english-grammar-350",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He is enough old to drive.",
+      "He enough is old to drive.",
+      "He is old enough to drive.",
+      "He is old to enough drive."
+    ],
+    "correctAnswer": "He is old enough to drive."
+  },
+  {
+    "id": "english-grammar-351",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The coffee is ___ hot to drink.\"",
+    "answers": [
+      "enough",
+      "such",
+      "too",
+      "many"
+    ],
+    "correctAnswer": "too"
+  },
+  {
+    "id": "english-grammar-352",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"We don't have ___ money to buy it.\"",
+    "answers": [
+      "too",
+      "such",
+      "many",
+      "enough"
+    ],
+    "correctAnswer": "enough"
+  },
+  {
+    "id": "english-grammar-353",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "It's too late calling him.",
+      "It's enough late to call him.",
+      "It's too late to call him.",
+      "It's late too call him."
+    ],
+    "correctAnswer": "It's too late to call him."
+  },
+  {
+    "id": "english-grammar-354",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She isn't enough strong to lift it.",
+      "She isn't strong enough to lift it.",
+      "She doesn't strong enough lift it.",
+      "She isn't strong to enough lift it."
+    ],
+    "correctAnswer": "She isn't strong enough to lift it."
+  },
+  {
+    "id": "english-grammar-355",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"The movie was ___ good.\"",
+    "answers": [
+      "such",
+      "such a",
+      "too much",
+      "so"
+    ],
+    "correctAnswer": "so"
+  },
+  {
+    "id": "english-grammar-356",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"It was ___ good movie.\"",
+    "answers": [
+      "so",
+      "such",
+      "such a",
+      "enough"
+    ],
+    "correctAnswer": "such a"
+  },
+  {
+    "id": "english-grammar-357",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She is such friendly.",
+      "She is so friendly.",
+      "She so is friendly.",
+      "She is such a friendly."
+    ],
+    "correctAnswer": "She is so friendly."
+  },
+  {
+    "id": "english-grammar-358",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "He is so a nice person.",
+      "He is such nice person.",
+      "He is such a nice person.",
+      "He such is a nice person."
+    ],
+    "correctAnswer": "He is such a nice person."
+  },
+  {
+    "id": "english-grammar-359",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Điền từ: \"It was ___ cold that we stayed inside.\"",
+    "answers": [
+      "such",
+      "so",
+      "enough",
+      "such a"
+    ],
+    "correctAnswer": "so"
+  },
+  {
+    "id": "english-grammar-360",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Điền từ: \"It was ___ beautiful day that we went to the beach.\"",
+    "answers": [
+      "so",
+      "too",
+      "such a",
+      "enough"
+    ],
+    "correctAnswer": "such a"
+  },
+  {
+    "id": "english-grammar-361",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Because\" thường đứng trước:",
+    "answers": [
+      "Một danh từ đơn lẻ bắt buộc",
+      "Một mệnh đề",
+      "Một giới từ",
+      "Một con số"
+    ],
+    "correctAnswer": "Một mệnh đề"
+  },
+  {
+    "id": "english-grammar-362",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "\"Because of\" thường đứng trước:",
+    "answers": [
+      "Một mệnh đề đầy đủ bắt buộc",
+      "Động từ chia thì",
+      "Danh từ hoặc cụm danh từ",
+      "Trợ động từ"
+    ],
+    "correctAnswer": "Danh từ hoặc cụm danh từ"
+  },
+  {
+    "id": "english-grammar-363",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "We stayed home because of it was raining.",
+      "We stayed home because it was raining.",
+      "We stayed home because raining it.",
+      "We stayed home because was raining."
+    ],
+    "correctAnswer": "We stayed home because it was raining."
+  },
+  {
+    "id": "english-grammar-364",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "The game was canceled because of it rained.",
+      "The game was canceled because the rain.",
+      "The game was canceled because of the rain.",
+      "The game canceled because of was rain."
+    ],
+    "correctAnswer": "The game was canceled because of the rain."
+  },
+  {
+    "id": "english-grammar-365",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I was late ___ the traffic.\"",
+    "answers": [
+      "because",
+      "although",
+      "because of",
+      "so"
+    ],
+    "correctAnswer": "because of"
+  },
+  {
+    "id": "english-grammar-366",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I went home early ___ I was tired.\"",
+    "answers": [
+      "because of",
+      "because",
+      "despite",
+      "such"
+    ],
+    "correctAnswer": "because"
+  },
+  {
+    "id": "english-grammar-367",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Although\" thường có nghĩa là:",
+    "answers": [
+      "Bởi vì",
+      "Do đó",
+      "Mặc dù",
+      "Nếu"
+    ],
+    "correctAnswer": "Mặc dù"
+  },
+  {
+    "id": "english-grammar-368",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"Despite\" thường có nghĩa là:",
+    "answers": [
+      "Bởi vì",
+      "Vì vậy",
+      "Cho đến khi",
+      "Mặc dù/Bất chấp"
+    ],
+    "correctAnswer": "Mặc dù/Bất chấp"
+  },
+  {
+    "id": "english-grammar-369",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Although the rain, we went out.",
+      "Although it was raining, we went out.",
+      "Although of it was raining, we went out.",
+      "Although was raining, we went out."
+    ],
+    "correctAnswer": "Although it was raining, we went out."
+  },
+  {
+    "id": "english-grammar-370",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Despite it was raining, we went out.",
+      "Despite of the rain, we went out.",
+      "Despite the rain, we went out.",
+      "Despite was raining, we went out."
+    ],
+    "correctAnswer": "Despite the rain, we went out."
+  },
+  {
+    "id": "english-grammar-371",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Điền từ: \"___ he was tired, he continued working.\"",
+    "answers": [
+      "Because of",
+      "Despite",
+      "So",
+      "Although"
+    ],
+    "correctAnswer": "Although"
+  },
+  {
+    "id": "english-grammar-372",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Điền từ: \"___ being tired, he continued working.\"",
+    "answers": [
+      "Although",
+      "Because",
+      "Despite",
+      "So"
+    ],
+    "correctAnswer": "Despite"
+  },
+  {
+    "id": "english-grammar-373",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"I wish I had more money.\" diễn tả:",
+    "answers": [
+      "Một sự thật chắc chắn",
+      "Một mong muốn trái với hiện tại",
+      "Một kế hoạch đã hoàn thành",
+      "Một mệnh lệnh"
+    ],
+    "correctAnswer": "Một mong muốn trái với hiện tại"
+  },
+  {
+    "id": "english-grammar-374",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I wish I am taller.",
+      "I wish I were taller.",
+      "I wish I will taller.",
+      "I wish I be taller."
+    ],
+    "correctAnswer": "I wish I were taller."
+  },
+  {
+    "id": "english-grammar-375",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"I wish I ___ speak English better.\"",
+    "answers": [
+      "can",
+      "will",
+      "could",
+      "am"
+    ],
+    "correctAnswer": "could"
+  },
+  {
+    "id": "english-grammar-376",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She wishes she has more free time.",
+      "She wishes she will have more free time.",
+      "She wishes she had more free time.",
+      "She wishes she having more free time."
+    ],
+    "correctAnswer": "She wishes she had more free time."
+  },
+  {
+    "id": "english-grammar-377",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "\"I wish I had studied harder.\" nói về:",
+    "answers": [
+      "Kế hoạch tương lai",
+      "Thói quen hiện tại",
+      "Sự tiếc nuối về quá khứ",
+      "Khả năng chắc chắn"
+    ],
+    "correctAnswer": "Sự tiếc nuối về quá khứ"
+  },
+  {
+    "id": "english-grammar-378",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I wish I didn't said that.",
+      "I wish I haven't said that.",
+      "I wish I hadn't said that.",
+      "I wish I hadn't say that."
+    ],
+    "correctAnswer": "I wish I hadn't said that."
+  },
+  {
+    "id": "english-grammar-379",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn cách hỏi lịch sự đúng:",
+    "answers": [
+      "Could you helped me?",
+      "Could you helping me?",
+      "Could you help me?",
+      "Do could you help me?"
+    ],
+    "correctAnswer": "Could you help me?"
+  },
+  {
+    "id": "english-grammar-380",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn cách mời đúng:",
+    "answers": [
+      "Would you like drink some coffee?",
+      "Would you like some coffee?",
+      "Would you likes some coffee?",
+      "Do you would like coffee?"
+    ],
+    "correctAnswer": "Would you like some coffee?"
+  },
+  {
+    "id": "english-grammar-381",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "easy",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I'd like order.",
+      "I'd like to order.",
+      "I'd like ordering.",
+      "I'd to like order."
+    ],
+    "correctAnswer": "I'd like to order."
+  },
+  {
+    "id": "english-grammar-382",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn cách xin phép đúng:",
+    "answers": [
+      "May I coming in?",
+      "May I came in?",
+      "May I come in?",
+      "Do may I come in?"
+    ],
+    "correctAnswer": "May I come in?"
+  },
+  {
+    "id": "english-grammar-383",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Would you mind to open the door?",
+      "Would you mind opening the door?",
+      "Would you mind open the door?",
+      "Would you mind opened the door?"
+    ],
+    "correctAnswer": "Would you mind opening the door?"
+  },
+  {
+    "id": "english-grammar-384",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"How about ___ a taxi?\"",
+    "answers": [
+      "take",
+      "to take",
+      "taking",
+      "took"
+    ],
+    "correctAnswer": "taking"
+  },
+  {
+    "id": "english-grammar-385",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Điền từ: \"Why don't we ___ at home?\"",
+    "answers": [
+      "stayed",
+      "staying",
+      "to stay",
+      "stay"
+    ],
+    "correctAnswer": "stay"
+  },
+  {
+    "id": "english-grammar-386",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "Let's to go out tonight.",
+      "Let's go out tonight.",
+      "Let's going out tonight.",
+      "Let's went out tonight."
+    ],
+    "correctAnswer": "Let's go out tonight."
+  },
+  {
+    "id": "english-grammar-387",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Sau \"Let's\" động từ dùng dạng:",
+    "answers": [
+      "V-ing",
+      "Nguyên mẫu",
+      "V2",
+      "to + V"
+    ],
+    "correctAnswer": "Nguyên mẫu"
+  },
+  {
+    "id": "english-grammar-388",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "You'd better to leave now.",
+      "You'd better leaving now.",
+      "You'd better leave now.",
+      "You'd better left now."
+    ],
+    "correctAnswer": "You'd better leave now."
+  },
+  {
+    "id": "english-grammar-389",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"You'd better...\" thường được dùng để:",
+    "answers": [
+      "Nói về quá khứ hoàn thành",
+      "Đưa ra lời khuyên khá mạnh",
+      "Hỏi tên",
+      "Diễn tả sở hữu"
+    ],
+    "correctAnswer": "Đưa ra lời khuyên khá mạnh"
+  },
+  {
+    "id": "english-grammar-390",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I'd rather to stay home.",
+      "I'd rather stay home.",
+      "I'd rather staying home.",
+      "I'd rather stayed home."
+    ],
+    "correctAnswer": "I'd rather stay home."
+  },
+  {
+    "id": "english-grammar-391",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "\"I'd rather stay home.\" có nghĩa gần nhất là:",
+    "answers": [
+      "Tôi phải ở nhà.",
+      "Tôi thích ở nhà hơn.",
+      "Tôi từng ở nhà.",
+      "Tôi không thể ở nhà."
+    ],
+    "correctAnswer": "Tôi thích ở nhà hơn."
+  },
+  {
+    "id": "english-grammar-392",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "It's time go.",
+      "It's time going.",
+      "It's time to go.",
+      "It's time went."
+    ],
+    "correctAnswer": "It's time to go."
+  },
+  {
+    "id": "english-grammar-393",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I'm looking forward to see you.",
+      "I'm looking forward seeing you.",
+      "I'm looking forward to seeing you.",
+      "I'm looking forward to saw you."
+    ],
+    "correctAnswer": "I'm looking forward to seeing you."
+  },
+  {
+    "id": "english-grammar-394",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Sau \"look forward to\" động từ thường dùng dạng:",
+    "answers": [
+      "Nguyên mẫu",
+      "V2",
+      "to + V",
+      "V-ing"
+    ],
+    "correctAnswer": "V-ing"
+  },
+  {
+    "id": "english-grammar-395",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I'm interested to learning English.",
+      "I'm interested in learning English.",
+      "I'm interested in learn English.",
+      "I'm interested learning English to."
+    ],
+    "correctAnswer": "I'm interested in learning English."
+  },
+  {
+    "id": "english-grammar-396",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "medium",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "She's good at cook.",
+      "She's good to cooking.",
+      "She's good at cooking.",
+      "She's good at cooked."
+    ],
+    "correctAnswer": "She's good at cooking."
+  },
+  {
+    "id": "english-grammar-397",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "I'm used to get up early.",
+      "I'm used to getting up early.",
+      "I'm used to got up early.",
+      "I'm use to getting up early."
+    ],
+    "correctAnswer": "I'm used to getting up early."
+  },
+  {
+    "id": "english-grammar-398",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "\"I'm used to getting up early.\" có nghĩa là:",
+    "answers": [
+      "Trước đây tôi thường dậy sớm nhưng giờ không còn.",
+      "Tôi đã quen với việc dậy sớm.",
+      "Tôi sẽ dậy sớm.",
+      "Tôi muốn dậy sớm."
+    ],
+    "correctAnswer": "Tôi đã quen với việc dậy sớm."
+  },
+  {
+    "id": "english-grammar-399",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "It took me two hours finishing the work.",
+      "It took me two hours finish the work.",
+      "It took me two hours to finish the work.",
+      "It taken me two hours to finished the work."
+    ],
+    "correctAnswer": "It took me two hours to finish the work."
+  },
+  {
+    "id": "english-grammar-400",
+    "category": "english",
+    "topic": "grammar",
+    "difficulty": "hard",
+    "question": "Chọn câu đúng:",
+    "answers": [
+      "The more you practice, you become better.",
+      "More you practice, the better you becoming.",
+      "The more you practice, the better you become.",
+      "The more you practiced, the more better you become."
+    ],
+    "correctAnswer": "The more you practice, the better you become."
+  }
+]

@@ -1,0 +1,5186 @@
+[
+  {
+    "id": "math-theory-fractions-equivalent",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalence",
+    "difficulty": "easy",
+    "question": "Hai phân số được gọi là bằng nhau khi nào?",
+    "answers": [
+      "Khi chúng biểu diễn cùng một giá trị",
+      "Khi có cùng tử số",
+      "Khi có cùng mẫu số",
+      "Khi tổng tử và mẫu bằng nhau"
+    ],
+    "correctAnswer": "Khi chúng biểu diễn cùng một giá trị",
+    "explanation": "Hai phân số bằng nhau nếu chúng biểu diễn cùng một số."
+  },
+  {
+    "id": "math-theory-fractions-denominator-zero",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-denominator-rule",
+    "difficulty": "easy",
+    "question": "Mẫu số của một phân số có được bằng 0 không?",
+    "answers": [
+      "Có, trong mọi trường hợp",
+      "Chỉ khi tử số bằng 1",
+      "Chỉ với phân số âm",
+      "Không"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Phép chia cho 0 không được xác định nên mẫu số phải khác 0."
+  },
+  {
+    "id": "math-theory-fractions-reciprocal",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-reciprocal",
+    "difficulty": "easy",
+    "question": "Số nghịch đảo của a/b với a và b khác 0 là gì?",
+    "answers": [
+      "b/a",
+      "-a/b",
+      "a+b",
+      "a-b"
+    ],
+    "correctAnswer": "b/a",
+    "explanation": "Hai số nghịch đảo có tích bằng 1."
+  },
+  {
+    "id": "math-theory-fractions-add-same-denominator",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-addition-rule",
+    "difficulty": "easy",
+    "question": "Khi cộng hai phân số cùng mẫu, ta thực hiện thế nào?",
+    "answers": [
+      "Cộng cả tử và mẫu",
+      "Nhân các tử số",
+      "Giữ tử và cộng mẫu",
+      "Cộng các tử số và giữ nguyên mẫu số"
+    ],
+    "correctAnswer": "Cộng các tử số và giữ nguyên mẫu số",
+    "explanation": "Với cùng mẫu b: a/b + c/b = (a+c)/b."
+  },
+  {
+    "id": "math-theory-fractions-division-rule",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-division-rule",
+    "difficulty": "medium",
+    "question": "Muốn chia một phân số cho một phân số khác 0, ta làm gì?",
+    "answers": [
+      "Nhân phân số thứ nhất với nghịch đảo của phân số thứ hai",
+      "Nhân trực tiếp hai phân số",
+      "Cộng hai phân số",
+      "Đảo cả hai rồi cộng"
+    ],
+    "correctAnswer": "Nhân phân số thứ nhất với nghịch đảo của phân số thứ hai",
+    "explanation": "a/b : c/d = a/b × d/c, với c khác 0."
+  },
+  {
+    "id": "math-fraction-add-same-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "hard",
+    "question": "1/5 + 4/5 bằng bao nhiêu?",
+    "answers": [
+      "5/10",
+      "3/5",
+      "6/5",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/5."
+  },
+  {
+    "id": "math-fraction-add-same-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/6 + 2/6 bằng bao nhiêu?",
+    "answers": [
+      "1/2",
+      "3/12",
+      "1/6",
+      "2/3"
+    ],
+    "correctAnswer": "1/2",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/6."
+  },
+  {
+    "id": "math-fraction-add-same-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/7 + 3/7 bằng bao nhiêu?",
+    "answers": [
+      "5/7",
+      "4/7",
+      "4/14",
+      "2/7"
+    ],
+    "correctAnswer": "4/7",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 3)/7."
+  },
+  {
+    "id": "math-fraction-add-same-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/8 + 4/8 bằng bao nhiêu?",
+    "answers": [
+      "3/8",
+      "3/4",
+      "5/8",
+      "5/16"
+    ],
+    "correctAnswer": "5/8",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/8."
+  },
+  {
+    "id": "math-fraction-add-same-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/9 + 2/9 bằng bao nhiêu?",
+    "answers": [
+      "3/18",
+      "1/9",
+      "4/9",
+      "1/3"
+    ],
+    "correctAnswer": "1/3",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/9."
+  },
+  {
+    "id": "math-fraction-add-same-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "hard",
+    "question": "1/10 + 3/10 bằng bao nhiêu?",
+    "answers": [
+      "1/2",
+      "2/5",
+      "4/20",
+      "1/5"
+    ],
+    "correctAnswer": "2/5",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 3)/10."
+  },
+  {
+    "id": "math-fraction-add-same-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/11 + 4/11 bằng bao nhiêu?",
+    "answers": [
+      "5/11",
+      "5/22",
+      "3/11",
+      "6/11"
+    ],
+    "correctAnswer": "5/11",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/11."
+  },
+  {
+    "id": "math-fraction-add-same-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/12 + 2/12 bằng bao nhiêu?",
+    "answers": [
+      "3/24",
+      "1/12",
+      "1/3",
+      "1/4"
+    ],
+    "correctAnswer": "1/4",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/12."
+  },
+  {
+    "id": "math-fraction-add-same-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/13 + 3/13 bằng bao nhiêu?",
+    "answers": [
+      "2/13",
+      "5/13",
+      "4/13",
+      "4/26"
+    ],
+    "correctAnswer": "4/13",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 3)/13."
+  },
+  {
+    "id": "math-fraction-add-same-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/14 + 4/14 bằng bao nhiêu?",
+    "answers": [
+      "3/7",
+      "5/14",
+      "5/28",
+      "3/14"
+    ],
+    "correctAnswer": "5/14",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/14."
+  },
+  {
+    "id": "math-fraction-add-same-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "hard",
+    "question": "1/15 + 2/15 bằng bao nhiêu?",
+    "answers": [
+      "1/5",
+      "3/30",
+      "1/15",
+      "4/15"
+    ],
+    "correctAnswer": "1/5",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/15."
+  },
+  {
+    "id": "math-fraction-add-same-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/16 + 3/16 bằng bao nhiêu?",
+    "answers": [
+      "4/32",
+      "1/8",
+      "5/16",
+      "1/4"
+    ],
+    "correctAnswer": "1/4",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 3)/16."
+  },
+  {
+    "id": "math-fraction-add-same-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/17 + 4/17 bằng bao nhiêu?",
+    "answers": [
+      "3/17",
+      "6/17",
+      "5/17",
+      "5/34"
+    ],
+    "correctAnswer": "5/17",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/17."
+  },
+  {
+    "id": "math-fraction-add-same-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/18 + 2/18 bằng bao nhiêu?",
+    "answers": [
+      "2/9",
+      "1/6",
+      "3/36",
+      "1/18"
+    ],
+    "correctAnswer": "1/6",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/18."
+  },
+  {
+    "id": "math-fraction-add-same-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/19 + 3/19 bằng bao nhiêu?",
+    "answers": [
+      "4/19",
+      "4/38",
+      "2/19",
+      "5/19"
+    ],
+    "correctAnswer": "4/19",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 3)/19."
+  },
+  {
+    "id": "math-fraction-add-same-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "hard",
+    "question": "1/20 + 4/20 bằng bao nhiêu?",
+    "answers": [
+      "1/4",
+      "5/40",
+      "3/20",
+      "3/10"
+    ],
+    "correctAnswer": "1/4",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/20."
+  },
+  {
+    "id": "math-fraction-add-same-21",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/21 + 2/21 bằng bao nhiêu?",
+    "answers": [
+      "4/21",
+      "1/7",
+      "3/42",
+      "1/21"
+    ],
+    "correctAnswer": "1/7",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/21."
+  },
+  {
+    "id": "math-fraction-add-same-22",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/22 + 3/22 bằng bao nhiêu?",
+    "answers": [
+      "1/11",
+      "5/22",
+      "2/11",
+      "4/44"
+    ],
+    "correctAnswer": "2/11",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 3)/22."
+  },
+  {
+    "id": "math-fraction-add-same-23",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/23 + 4/23 bằng bao nhiêu?",
+    "answers": [
+      "5/46",
+      "3/23",
+      "6/23",
+      "5/23"
+    ],
+    "correctAnswer": "5/23",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/23."
+  },
+  {
+    "id": "math-fraction-add-same-24",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/24 + 2/24 bằng bao nhiêu?",
+    "answers": [
+      "1/8",
+      "3/48",
+      "1/24",
+      "1/6"
+    ],
+    "correctAnswer": "1/8",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/24."
+  },
+  {
+    "id": "math-fraction-add-same-25",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "hard",
+    "question": "1/25 + 3/25 bằng bao nhiêu?",
+    "answers": [
+      "1/5",
+      "4/25",
+      "4/50",
+      "2/25"
+    ],
+    "correctAnswer": "4/25",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 3)/25."
+  },
+  {
+    "id": "math-fraction-add-same-26",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/26 + 4/26 bằng bao nhiêu?",
+    "answers": [
+      "3/26",
+      "3/13",
+      "5/26",
+      "5/52"
+    ],
+    "correctAnswer": "5/26",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/26."
+  },
+  {
+    "id": "math-fraction-add-same-27",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/27 + 2/27 bằng bao nhiêu?",
+    "answers": [
+      "3/54",
+      "1/27",
+      "4/27",
+      "1/9"
+    ],
+    "correctAnswer": "1/9",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/27."
+  },
+  {
+    "id": "math-fraction-add-same-28",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "easy",
+    "question": "1/28 + 3/28 bằng bao nhiêu?",
+    "answers": [
+      "1/7",
+      "4/56",
+      "1/14",
+      "5/28"
+    ],
+    "correctAnswer": "1/7",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 3)/28."
+  },
+  {
+    "id": "math-fraction-add-same-29",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "medium",
+    "question": "1/29 + 4/29 bằng bao nhiêu?",
+    "answers": [
+      "6/29",
+      "5/29",
+      "5/58",
+      "3/29"
+    ],
+    "correctAnswer": "5/29",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 4)/29."
+  },
+  {
+    "id": "math-fraction-add-same-30",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-same-denominator",
+    "difficulty": "hard",
+    "question": "1/30 + 2/30 bằng bao nhiêu?",
+    "answers": [
+      "3/60",
+      "1/30",
+      "2/15",
+      "1/10"
+    ],
+    "correctAnswer": "1/10",
+    "explanation": "Cùng mẫu số nên cộng tử: (1 + 2)/30."
+  },
+  {
+    "id": "math-fraction-subtract-same-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "5/6 − 1/6 bằng bao nhiêu?",
+    "answers": [
+      "5/6",
+      "2/3",
+      "4/12",
+      "1"
+    ],
+    "correctAnswer": "2/3",
+    "explanation": "Cùng mẫu số nên trừ tử số: (5 − 1)/6."
+  },
+  {
+    "id": "math-fraction-subtract-same-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "6/7 − 2/7 bằng bao nhiêu?",
+    "answers": [
+      "4/7",
+      "4/14",
+      "8/7",
+      "5/7"
+    ],
+    "correctAnswer": "4/7",
+    "explanation": "Cùng mẫu số nên trừ tử số: (6 − 2)/7."
+  },
+  {
+    "id": "math-fraction-subtract-same-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "7/8 − 3/8 bằng bao nhiêu?",
+    "answers": [
+      "4/16",
+      "5/4",
+      "5/8",
+      "1/2"
+    ],
+    "correctAnswer": "1/2",
+    "explanation": "Cùng mẫu số nên trừ tử số: (7 − 3)/8."
+  },
+  {
+    "id": "math-fraction-subtract-same-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "8/9 − 1/9 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "8/9",
+      "7/9",
+      "7/18"
+    ],
+    "correctAnswer": "7/9",
+    "explanation": "Cùng mẫu số nên trừ tử số: (8 − 1)/9."
+  },
+  {
+    "id": "math-fraction-subtract-same-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "hard",
+    "question": "9/10 − 2/10 bằng bao nhiêu?",
+    "answers": [
+      "11/10",
+      "4/5",
+      "7/10",
+      "7/20"
+    ],
+    "correctAnswer": "7/10",
+    "explanation": "Cùng mẫu số nên trừ tử số: (9 − 2)/10."
+  },
+  {
+    "id": "math-fraction-subtract-same-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "10/11 − 3/11 bằng bao nhiêu?",
+    "answers": [
+      "7/22",
+      "13/11",
+      "8/11",
+      "7/11"
+    ],
+    "correctAnswer": "7/11",
+    "explanation": "Cùng mẫu số nên trừ tử số: (10 − 3)/11."
+  },
+  {
+    "id": "math-fraction-subtract-same-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "11/12 − 1/12 bằng bao nhiêu?",
+    "answers": [
+      "5/6",
+      "10/24",
+      "1",
+      "11/12"
+    ],
+    "correctAnswer": "5/6",
+    "explanation": "Cùng mẫu số nên trừ tử số: (11 − 1)/12."
+  },
+  {
+    "id": "math-fraction-subtract-same-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "12/13 − 2/13 bằng bao nhiêu?",
+    "answers": [
+      "11/13",
+      "10/13",
+      "10/26",
+      "14/13"
+    ],
+    "correctAnswer": "10/13",
+    "explanation": "Cùng mẫu số nên trừ tử số: (12 − 2)/13."
+  },
+  {
+    "id": "math-fraction-subtract-same-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "13/14 − 3/14 bằng bao nhiêu?",
+    "answers": [
+      "8/7",
+      "11/14",
+      "5/7",
+      "10/28"
+    ],
+    "correctAnswer": "5/7",
+    "explanation": "Cùng mẫu số nên trừ tử số: (13 − 3)/14."
+  },
+  {
+    "id": "math-fraction-subtract-same-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "hard",
+    "question": "14/15 − 1/15 bằng bao nhiêu?",
+    "answers": [
+      "13/30",
+      "1",
+      "14/15",
+      "13/15"
+    ],
+    "correctAnswer": "13/15",
+    "explanation": "Cùng mẫu số nên trừ tử số: (14 − 1)/15."
+  },
+  {
+    "id": "math-fraction-subtract-same-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "15/16 − 2/16 bằng bao nhiêu?",
+    "answers": [
+      "13/16",
+      "13/32",
+      "17/16",
+      "7/8"
+    ],
+    "correctAnswer": "13/16",
+    "explanation": "Cùng mẫu số nên trừ tử số: (15 − 2)/16."
+  },
+  {
+    "id": "math-fraction-subtract-same-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "16/17 − 3/17 bằng bao nhiêu?",
+    "answers": [
+      "14/17",
+      "13/17",
+      "13/34",
+      "19/17"
+    ],
+    "correctAnswer": "13/17",
+    "explanation": "Cùng mẫu số nên trừ tử số: (16 − 3)/17."
+  },
+  {
+    "id": "math-fraction-subtract-same-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "17/18 − 1/18 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "17/18",
+      "8/9",
+      "16/36"
+    ],
+    "correctAnswer": "8/9",
+    "explanation": "Cùng mẫu số nên trừ tử số: (17 − 1)/18."
+  },
+  {
+    "id": "math-fraction-subtract-same-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "18/19 − 2/19 bằng bao nhiêu?",
+    "answers": [
+      "16/38",
+      "20/19",
+      "17/19",
+      "16/19"
+    ],
+    "correctAnswer": "16/19",
+    "explanation": "Cùng mẫu số nên trừ tử số: (18 − 2)/19."
+  },
+  {
+    "id": "math-fraction-subtract-same-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "hard",
+    "question": "19/20 − 3/20 bằng bao nhiêu?",
+    "answers": [
+      "16/40",
+      "11/10",
+      "17/20",
+      "4/5"
+    ],
+    "correctAnswer": "4/5",
+    "explanation": "Cùng mẫu số nên trừ tử số: (19 − 3)/20."
+  },
+  {
+    "id": "math-fraction-subtract-same-21",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "20/21 − 1/21 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "20/21",
+      "19/21",
+      "19/42"
+    ],
+    "correctAnswer": "19/21",
+    "explanation": "Cùng mẫu số nên trừ tử số: (20 − 1)/21."
+  },
+  {
+    "id": "math-fraction-subtract-same-22",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "21/22 − 2/22 bằng bao nhiêu?",
+    "answers": [
+      "10/11",
+      "19/22",
+      "19/44",
+      "23/22"
+    ],
+    "correctAnswer": "19/22",
+    "explanation": "Cùng mẫu số nên trừ tử số: (21 − 2)/22."
+  },
+  {
+    "id": "math-fraction-subtract-same-23",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "22/23 − 3/23 bằng bao nhiêu?",
+    "answers": [
+      "19/23",
+      "19/46",
+      "25/23",
+      "20/23"
+    ],
+    "correctAnswer": "19/23",
+    "explanation": "Cùng mẫu số nên trừ tử số: (22 − 3)/23."
+  },
+  {
+    "id": "math-fraction-subtract-same-24",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "23/24 − 1/24 bằng bao nhiêu?",
+    "answers": [
+      "22/48",
+      "1",
+      "23/24",
+      "11/12"
+    ],
+    "correctAnswer": "11/12",
+    "explanation": "Cùng mẫu số nên trừ tử số: (23 − 1)/24."
+  },
+  {
+    "id": "math-fraction-subtract-same-25",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "hard",
+    "question": "24/25 − 2/25 bằng bao nhiêu?",
+    "answers": [
+      "26/25",
+      "23/25",
+      "22/25",
+      "22/50"
+    ],
+    "correctAnswer": "22/25",
+    "explanation": "Cùng mẫu số nên trừ tử số: (24 − 2)/25."
+  },
+  {
+    "id": "math-fraction-subtract-same-26",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "25/26 − 3/26 bằng bao nhiêu?",
+    "answers": [
+      "23/26",
+      "11/13",
+      "22/52",
+      "14/13"
+    ],
+    "correctAnswer": "11/13",
+    "explanation": "Cùng mẫu số nên trừ tử số: (25 − 3)/26."
+  },
+  {
+    "id": "math-fraction-subtract-same-27",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "26/27 − 1/27 bằng bao nhiêu?",
+    "answers": [
+      "25/27",
+      "25/54",
+      "1",
+      "26/27"
+    ],
+    "correctAnswer": "25/27",
+    "explanation": "Cùng mẫu số nên trừ tử số: (26 − 1)/27."
+  },
+  {
+    "id": "math-fraction-subtract-same-28",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "medium",
+    "question": "27/28 − 2/28 bằng bao nhiêu?",
+    "answers": [
+      "25/56",
+      "29/28",
+      "13/14",
+      "25/28"
+    ],
+    "correctAnswer": "25/28",
+    "explanation": "Cùng mẫu số nên trừ tử số: (27 − 2)/28."
+  },
+  {
+    "id": "math-fraction-subtract-same-29",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "easy",
+    "question": "28/29 − 3/29 bằng bao nhiêu?",
+    "answers": [
+      "31/29",
+      "26/29",
+      "25/29",
+      "25/58"
+    ],
+    "correctAnswer": "25/29",
+    "explanation": "Cùng mẫu số nên trừ tử số: (28 − 3)/29."
+  },
+  {
+    "id": "math-fraction-subtract-same-30",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-same-denominator",
+    "difficulty": "hard",
+    "question": "29/30 − 1/30 bằng bao nhiêu?",
+    "answers": [
+      "14/15",
+      "28/60",
+      "1",
+      "29/30"
+    ],
+    "correctAnswer": "14/15",
+    "explanation": "Cùng mẫu số nên trừ tử số: (29 − 1)/30."
+  },
+  {
+    "id": "math-fraction-add-different-2-4-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "easy",
+    "question": "1/4 + 1/5 bằng bao nhiêu?",
+    "answers": [
+      "1/9",
+      "1/10",
+      "9/20",
+      "2/9"
+    ],
+    "correctAnswer": "9/20",
+    "explanation": "Quy đồng mẫu số 20, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-3-5-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "medium",
+    "question": "1/5 + 1/6 bằng bao nhiêu?",
+    "answers": [
+      "1/15",
+      "11/30",
+      "2/11",
+      "1/11"
+    ],
+    "correctAnswer": "11/30",
+    "explanation": "Quy đồng mẫu số 30, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-4-6-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "easy",
+    "question": "1/6 + 1/7 bằng bao nhiêu?",
+    "answers": [
+      "13/42",
+      "2/13",
+      "1/13",
+      "1/21"
+    ],
+    "correctAnswer": "13/42",
+    "explanation": "Quy đồng mẫu số 42, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-5-2-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "medium",
+    "question": "1/2 + 1/3 bằng bao nhiêu?",
+    "answers": [
+      "1/3",
+      "5/6",
+      "2/5",
+      "1/5"
+    ],
+    "correctAnswer": "5/6",
+    "explanation": "Quy đồng mẫu số 6, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-6-3-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "hard",
+    "question": "1/3 + 1/4 bằng bao nhiêu?",
+    "answers": [
+      "7/12",
+      "2/7",
+      "1/7",
+      "1/6"
+    ],
+    "correctAnswer": "7/12",
+    "explanation": "Quy đồng mẫu số 12, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-7-4-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "medium",
+    "question": "1/4 + 1/5 bằng bao nhiêu?",
+    "answers": [
+      "2/9",
+      "1/9",
+      "1/10",
+      "9/20"
+    ],
+    "correctAnswer": "9/20",
+    "explanation": "Quy đồng mẫu số 20, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-8-5-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "easy",
+    "question": "1/5 + 1/6 bằng bao nhiêu?",
+    "answers": [
+      "1/11",
+      "1/15",
+      "11/30",
+      "2/11"
+    ],
+    "correctAnswer": "11/30",
+    "explanation": "Quy đồng mẫu số 30, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-9-6-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "medium",
+    "question": "1/6 + 1/7 bằng bao nhiêu?",
+    "answers": [
+      "1/21",
+      "13/42",
+      "2/13",
+      "1/13"
+    ],
+    "correctAnswer": "13/42",
+    "explanation": "Quy đồng mẫu số 42, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-10-2-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "easy",
+    "question": "1/2 + 1/3 bằng bao nhiêu?",
+    "answers": [
+      "1/3",
+      "5/6",
+      "2/5",
+      "1/5"
+    ],
+    "correctAnswer": "5/6",
+    "explanation": "Quy đồng mẫu số 6, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-11-3-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "hard",
+    "question": "1/3 + 1/4 bằng bao nhiêu?",
+    "answers": [
+      "1/7",
+      "1/6",
+      "7/12",
+      "2/7"
+    ],
+    "correctAnswer": "7/12",
+    "explanation": "Quy đồng mẫu số 12, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-12-4-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "easy",
+    "question": "1/4 + 1/5 bằng bao nhiêu?",
+    "answers": [
+      "2/9",
+      "1/9",
+      "1/10",
+      "9/20"
+    ],
+    "correctAnswer": "9/20",
+    "explanation": "Quy đồng mẫu số 20, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-13-5-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "medium",
+    "question": "1/5 + 1/6 bằng bao nhiêu?",
+    "answers": [
+      "11/30",
+      "2/11",
+      "1/11",
+      "1/15"
+    ],
+    "correctAnswer": "11/30",
+    "explanation": "Quy đồng mẫu số 30, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-14-6-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "easy",
+    "question": "1/6 + 1/7 bằng bao nhiêu?",
+    "answers": [
+      "1/21",
+      "13/42",
+      "2/13",
+      "1/13"
+    ],
+    "correctAnswer": "13/42",
+    "explanation": "Quy đồng mẫu số 42, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-15-2-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "medium",
+    "question": "1/2 + 1/3 bằng bao nhiêu?",
+    "answers": [
+      "5/6",
+      "2/5",
+      "1/5",
+      "1/3"
+    ],
+    "correctAnswer": "5/6",
+    "explanation": "Quy đồng mẫu số 6, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-16-3-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "hard",
+    "question": "1/3 + 1/4 bằng bao nhiêu?",
+    "answers": [
+      "1/6",
+      "7/12",
+      "2/7",
+      "1/7"
+    ],
+    "correctAnswer": "7/12",
+    "explanation": "Quy đồng mẫu số 12, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-17-4-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "medium",
+    "question": "1/4 + 1/5 bằng bao nhiêu?",
+    "answers": [
+      "1/9",
+      "1/10",
+      "9/20",
+      "2/9"
+    ],
+    "correctAnswer": "9/20",
+    "explanation": "Quy đồng mẫu số 20, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-18-5-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "easy",
+    "question": "1/5 + 1/6 bằng bao nhiêu?",
+    "answers": [
+      "2/11",
+      "1/11",
+      "1/15",
+      "11/30"
+    ],
+    "correctAnswer": "11/30",
+    "explanation": "Quy đồng mẫu số 30, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-19-6-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "medium",
+    "question": "1/6 + 1/7 bằng bao nhiêu?",
+    "answers": [
+      "13/42",
+      "2/13",
+      "1/13",
+      "1/21"
+    ],
+    "correctAnswer": "13/42",
+    "explanation": "Quy đồng mẫu số 42, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-add-different-20-2-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-add-different-denominator",
+    "difficulty": "easy",
+    "question": "1/2 + 1/3 bằng bao nhiêu?",
+    "answers": [
+      "5/6",
+      "2/5",
+      "1/5",
+      "1/3"
+    ],
+    "correctAnswer": "5/6",
+    "explanation": "Quy đồng mẫu số 6, sau đó cộng hai phân số."
+  },
+  {
+    "id": "math-fraction-subtract-different-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "hard",
+    "question": "1/3 − 1/4 bằng bao nhiêu?",
+    "answers": [
+      "2/12",
+      "1/12",
+      "0",
+      "1/7"
+    ],
+    "correctAnswer": "1/12",
+    "explanation": "Quy đồng: 1/3 − 1/4 = (4 − 3)/12 = 1/12."
+  },
+  {
+    "id": "math-fraction-subtract-different-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "easy",
+    "question": "1/4 − 1/5 bằng bao nhiêu?",
+    "answers": [
+      "1/9",
+      "2/20",
+      "1/20",
+      "0"
+    ],
+    "correctAnswer": "1/20",
+    "explanation": "Quy đồng: 1/4 − 1/5 = (5 − 4)/20 = 1/20."
+  },
+  {
+    "id": "math-fraction-subtract-different-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "medium",
+    "question": "1/5 − 1/6 bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "1/11",
+      "2/30",
+      "1/30"
+    ],
+    "correctAnswer": "1/30",
+    "explanation": "Quy đồng: 1/5 − 1/6 = (6 − 5)/30 = 1/30."
+  },
+  {
+    "id": "math-fraction-subtract-different-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "easy",
+    "question": "1/6 − 1/7 bằng bao nhiêu?",
+    "answers": [
+      "1/42",
+      "0",
+      "1/13",
+      "2/42"
+    ],
+    "correctAnswer": "1/42",
+    "explanation": "Quy đồng: 1/6 − 1/7 = (7 − 6)/42 = 1/42."
+  },
+  {
+    "id": "math-fraction-subtract-different-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "medium",
+    "question": "1/7 − 1/8 bằng bao nhiêu?",
+    "answers": [
+      "2/56",
+      "1/56",
+      "0",
+      "1/15"
+    ],
+    "correctAnswer": "1/56",
+    "explanation": "Quy đồng: 1/7 − 1/8 = (8 − 7)/56 = 1/56."
+  },
+  {
+    "id": "math-fraction-subtract-different-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "hard",
+    "question": "1/8 − 1/9 bằng bao nhiêu?",
+    "answers": [
+      "1/17",
+      "2/72",
+      "1/72",
+      "0"
+    ],
+    "correctAnswer": "1/72",
+    "explanation": "Quy đồng: 1/8 − 1/9 = (9 − 8)/72 = 1/72."
+  },
+  {
+    "id": "math-fraction-subtract-different-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "medium",
+    "question": "1/9 − 1/10 bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "1/19",
+      "2/90",
+      "1/90"
+    ],
+    "correctAnswer": "1/90",
+    "explanation": "Quy đồng: 1/9 − 1/10 = (10 − 9)/90 = 1/90."
+  },
+  {
+    "id": "math-fraction-subtract-different-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "easy",
+    "question": "1/10 − 1/11 bằng bao nhiêu?",
+    "answers": [
+      "2/110",
+      "1/110",
+      "0",
+      "1/21"
+    ],
+    "correctAnswer": "1/110",
+    "explanation": "Quy đồng: 1/10 − 1/11 = (11 − 10)/110 = 1/110."
+  },
+  {
+    "id": "math-fraction-subtract-different-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "medium",
+    "question": "1/11 − 1/12 bằng bao nhiêu?",
+    "answers": [
+      "1/132",
+      "0",
+      "1/23",
+      "2/132"
+    ],
+    "correctAnswer": "1/132",
+    "explanation": "Quy đồng: 1/11 − 1/12 = (12 − 11)/132 = 1/132."
+  },
+  {
+    "id": "math-fraction-subtract-different-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "easy",
+    "question": "1/12 − 1/13 bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "1/25",
+      "2/156",
+      "1/156"
+    ],
+    "correctAnswer": "1/156",
+    "explanation": "Quy đồng: 1/12 − 1/13 = (13 − 12)/156 = 1/156."
+  },
+  {
+    "id": "math-fraction-subtract-different-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "hard",
+    "question": "1/13 − 1/14 bằng bao nhiêu?",
+    "answers": [
+      "1/27",
+      "2/182",
+      "1/182",
+      "0"
+    ],
+    "correctAnswer": "1/182",
+    "explanation": "Quy đồng: 1/13 − 1/14 = (14 − 13)/182 = 1/182."
+  },
+  {
+    "id": "math-fraction-subtract-different-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "easy",
+    "question": "1/14 − 1/15 bằng bao nhiêu?",
+    "answers": [
+      "2/210",
+      "1/210",
+      "0",
+      "1/29"
+    ],
+    "correctAnswer": "1/210",
+    "explanation": "Quy đồng: 1/14 − 1/15 = (15 − 14)/210 = 1/210."
+  },
+  {
+    "id": "math-fraction-subtract-different-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "medium",
+    "question": "1/15 − 1/16 bằng bao nhiêu?",
+    "answers": [
+      "1/240",
+      "0",
+      "1/31",
+      "2/240"
+    ],
+    "correctAnswer": "1/240",
+    "explanation": "Quy đồng: 1/15 − 1/16 = (16 − 15)/240 = 1/240."
+  },
+  {
+    "id": "math-fraction-subtract-different-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "easy",
+    "question": "1/16 − 1/17 bằng bao nhiêu?",
+    "answers": [
+      "0",
+      "1/33",
+      "2/272",
+      "1/272"
+    ],
+    "correctAnswer": "1/272",
+    "explanation": "Quy đồng: 1/16 − 1/17 = (17 − 16)/272 = 1/272."
+  },
+  {
+    "id": "math-fraction-subtract-different-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "medium",
+    "question": "1/17 − 1/18 bằng bao nhiêu?",
+    "answers": [
+      "1/35",
+      "2/306",
+      "1/306",
+      "0"
+    ],
+    "correctAnswer": "1/306",
+    "explanation": "Quy đồng: 1/17 − 1/18 = (18 − 17)/306 = 1/306."
+  },
+  {
+    "id": "math-fraction-subtract-different-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "hard",
+    "question": "1/18 − 1/19 bằng bao nhiêu?",
+    "answers": [
+      "2/342",
+      "1/342",
+      "0",
+      "1/37"
+    ],
+    "correctAnswer": "1/342",
+    "explanation": "Quy đồng: 1/18 − 1/19 = (19 − 18)/342 = 1/342."
+  },
+  {
+    "id": "math-fraction-subtract-different-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "medium",
+    "question": "1/19 − 1/20 bằng bao nhiêu?",
+    "answers": [
+      "1/380",
+      "0",
+      "1/39",
+      "2/380"
+    ],
+    "correctAnswer": "1/380",
+    "explanation": "Quy đồng: 1/19 − 1/20 = (20 − 19)/380 = 1/380."
+  },
+  {
+    "id": "math-fraction-subtract-different-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-subtract-different-denominator",
+    "difficulty": "easy",
+    "question": "1/20 − 1/21 bằng bao nhiêu?",
+    "answers": [
+      "1/420",
+      "0",
+      "1/41",
+      "2/420"
+    ],
+    "correctAnswer": "1/420",
+    "explanation": "Quy đồng: 1/20 − 1/21 = (21 − 20)/420 = 1/420."
+  },
+  {
+    "id": "math-fraction-multiply-2",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "medium",
+    "question": "2/3 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "2/9",
+      "1/2",
+      "2/3",
+      "2"
+    ],
+    "correctAnswer": "2/9",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "easy",
+    "question": "3/4 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "9/4",
+      "1/4",
+      "4/7",
+      "3/4"
+    ],
+    "correctAnswer": "1/4",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "hard",
+    "question": "4/5 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "4/5",
+      "12/5",
+      "4/15",
+      "5/8"
+    ],
+    "correctAnswer": "4/15",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "easy",
+    "question": "5/6 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "2/3",
+      "5/6",
+      "5/2",
+      "5/18"
+    ],
+    "correctAnswer": "5/18",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "medium",
+    "question": "6/7 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "2/7",
+      "7/10",
+      "6/7",
+      "18/7"
+    ],
+    "correctAnswer": "2/7",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "easy",
+    "question": "7/8 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "21/8",
+      "7/24",
+      "8/11",
+      "7/8"
+    ],
+    "correctAnswer": "7/24",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "medium",
+    "question": "8/9 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "8/9",
+      "8/3",
+      "8/27",
+      "3/4"
+    ],
+    "correctAnswer": "8/27",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "hard",
+    "question": "9/10 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "10/13",
+      "9/10",
+      "27/10",
+      "3/10"
+    ],
+    "correctAnswer": "3/10",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "medium",
+    "question": "10/11 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "30/11",
+      "10/33",
+      "11/14",
+      "10/11"
+    ],
+    "correctAnswer": "10/33",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "easy",
+    "question": "11/12 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "11/36",
+      "4/5",
+      "11/12",
+      "11/4"
+    ],
+    "correctAnswer": "11/36",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "medium",
+    "question": "12/13 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "13/16",
+      "12/13",
+      "36/13",
+      "4/13"
+    ],
+    "correctAnswer": "4/13",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "easy",
+    "question": "13/14 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "13/14",
+      "39/14",
+      "13/42",
+      "14/17"
+    ],
+    "correctAnswer": "13/42",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "hard",
+    "question": "14/15 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "14/5",
+      "14/45",
+      "5/6",
+      "14/15"
+    ],
+    "correctAnswer": "14/45",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "easy",
+    "question": "15/16 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "5/16",
+      "16/19",
+      "15/16",
+      "45/16"
+    ],
+    "correctAnswer": "5/16",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "medium",
+    "question": "16/17 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "17/20",
+      "16/17",
+      "48/17",
+      "16/51"
+    ],
+    "correctAnswer": "16/51",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "easy",
+    "question": "17/18 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "17/18",
+      "17/6",
+      "17/54",
+      "6/7"
+    ],
+    "correctAnswer": "17/54",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "medium",
+    "question": "18/19 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "54/19",
+      "6/19",
+      "19/22",
+      "18/19"
+    ],
+    "correctAnswer": "6/19",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "hard",
+    "question": "19/20 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "19/60",
+      "20/23",
+      "19/20",
+      "57/20"
+    ],
+    "correctAnswer": "19/60",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-multiply-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-multiply",
+    "difficulty": "medium",
+    "question": "20/21 × 1/3 bằng bao nhiêu?",
+    "answers": [
+      "20/63",
+      "7/8",
+      "20/21",
+      "20/7"
+    ],
+    "correctAnswer": "20/63",
+    "explanation": "Nhân tử với tử, mẫu với mẫu rồi rút gọn."
+  },
+  {
+    "id": "math-fraction-divide-2",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "easy",
+    "question": "2/4 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "1/4",
+      "1/2",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "medium",
+    "question": "3/5 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "3/5",
+      "1",
+      "6/5",
+      "3/10"
+    ],
+    "correctAnswer": "6/5",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "easy",
+    "question": "4/6 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "4/3",
+      "1/3",
+      "2/3"
+    ],
+    "correctAnswer": "4/3",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "hard",
+    "question": "5/7 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "10/7",
+      "5/14",
+      "5/7",
+      "1"
+    ],
+    "correctAnswer": "10/7",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "easy",
+    "question": "6/8 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "3/8",
+      "3/4",
+      "1",
+      "3/2"
+    ],
+    "correctAnswer": "3/2",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "medium",
+    "question": "7/9 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "7/9",
+      "1",
+      "14/9",
+      "7/18"
+    ],
+    "correctAnswer": "14/9",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "easy",
+    "question": "8/10 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "8/5",
+      "2/5",
+      "4/5"
+    ],
+    "correctAnswer": "8/5",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "medium",
+    "question": "9/11 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "18/11",
+      "9/22",
+      "9/11",
+      "1"
+    ],
+    "correctAnswer": "18/11",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "hard",
+    "question": "10/12 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "5/3",
+      "5/12",
+      "5/6",
+      "1"
+    ],
+    "correctAnswer": "5/3",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "medium",
+    "question": "11/13 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "22/13",
+      "11/26",
+      "11/13"
+    ],
+    "correctAnswer": "22/13",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "easy",
+    "question": "12/14 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "6/7",
+      "1",
+      "12/7",
+      "3/7"
+    ],
+    "correctAnswer": "12/7",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "medium",
+    "question": "13/15 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "13/30",
+      "13/15",
+      "1",
+      "26/15"
+    ],
+    "correctAnswer": "26/15",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "easy",
+    "question": "14/16 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "7/4",
+      "7/16",
+      "7/8",
+      "1"
+    ],
+    "correctAnswer": "7/4",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "hard",
+    "question": "15/17 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "30/17",
+      "15/34",
+      "15/17"
+    ],
+    "correctAnswer": "30/17",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "easy",
+    "question": "16/18 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "8/9",
+      "1",
+      "16/9",
+      "4/9"
+    ],
+    "correctAnswer": "16/9",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "medium",
+    "question": "17/19 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "17/38",
+      "17/19",
+      "1",
+      "34/19"
+    ],
+    "correctAnswer": "34/19",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "easy",
+    "question": "18/20 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "9/5",
+      "9/20",
+      "9/10",
+      "1"
+    ],
+    "correctAnswer": "9/5",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "medium",
+    "question": "19/21 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "38/21",
+      "19/42",
+      "19/21"
+    ],
+    "correctAnswer": "38/21",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-divide-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-divide",
+    "difficulty": "hard",
+    "question": "20/22 ÷ 1/2 bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "20/11",
+      "5/11",
+      "10/11"
+    ],
+    "correctAnswer": "20/11",
+    "explanation": "Chia cho 1/2 tương đương nhân với 2."
+  },
+  {
+    "id": "math-fraction-simplify-2",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 6/10.",
+    "answers": [
+      "5/3",
+      "3/5",
+      "2/5",
+      "3/4"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 2, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 9/15.",
+    "answers": [
+      "3/5",
+      "2/5",
+      "3/4",
+      "5/3"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 3, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 12/20.",
+    "answers": [
+      "2/5",
+      "3/4",
+      "5/3",
+      "3/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 4, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 15/25.",
+    "answers": [
+      "3/4",
+      "5/3",
+      "3/5",
+      "2/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 5, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "hard",
+    "question": "Rút gọn phân số 18/30.",
+    "answers": [
+      "5/3",
+      "3/5",
+      "2/5",
+      "3/4"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 6, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 21/35.",
+    "answers": [
+      "3/5",
+      "2/5",
+      "3/4",
+      "5/3"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 7, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 24/40.",
+    "answers": [
+      "2/5",
+      "3/4",
+      "5/3",
+      "3/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 8, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 27/45.",
+    "answers": [
+      "3/4",
+      "5/3",
+      "3/5",
+      "2/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 9, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 30/50.",
+    "answers": [
+      "3/4",
+      "5/3",
+      "3/5",
+      "2/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 10, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "hard",
+    "question": "Rút gọn phân số 33/55.",
+    "answers": [
+      "2/5",
+      "3/4",
+      "5/3",
+      "3/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 11, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 36/60.",
+    "answers": [
+      "3/5",
+      "2/5",
+      "3/4",
+      "5/3"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 12, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 39/65.",
+    "answers": [
+      "5/3",
+      "3/5",
+      "2/5",
+      "3/4"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 13, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 42/70.",
+    "answers": [
+      "3/4",
+      "5/3",
+      "3/5",
+      "2/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 14, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 45/75.",
+    "answers": [
+      "2/5",
+      "3/4",
+      "5/3",
+      "3/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 15, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "hard",
+    "question": "Rút gọn phân số 48/80.",
+    "answers": [
+      "3/5",
+      "2/5",
+      "3/4",
+      "5/3"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 16, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 51/85.",
+    "answers": [
+      "5/3",
+      "3/5",
+      "2/5",
+      "3/4"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 17, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 54/90.",
+    "answers": [
+      "3/4",
+      "5/3",
+      "3/5",
+      "2/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 18, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 57/95.",
+    "answers": [
+      "2/5",
+      "3/4",
+      "5/3",
+      "3/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 19, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 60/100.",
+    "answers": [
+      "2/5",
+      "3/4",
+      "5/3",
+      "3/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 20, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-21",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "hard",
+    "question": "Rút gọn phân số 63/105.",
+    "answers": [
+      "3/4",
+      "5/3",
+      "3/5",
+      "2/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 21, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-22",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 66/110.",
+    "answers": [
+      "5/3",
+      "3/5",
+      "2/5",
+      "3/4"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 22, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-23",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 69/115.",
+    "answers": [
+      "3/5",
+      "2/5",
+      "3/4",
+      "5/3"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 23, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-24",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "medium",
+    "question": "Rút gọn phân số 72/120.",
+    "answers": [
+      "2/5",
+      "3/4",
+      "5/3",
+      "3/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 24, được 3/5."
+  },
+  {
+    "id": "math-fraction-simplify-25",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-simplify",
+    "difficulty": "easy",
+    "question": "Rút gọn phân số 75/125.",
+    "answers": [
+      "3/4",
+      "5/3",
+      "3/5",
+      "2/5"
+    ],
+    "correctAnswer": "3/5",
+    "explanation": "Chia cả tử và mẫu cho 25, được 3/5."
+  },
+  {
+    "id": "math-fraction-equivalent-2",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "hard",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "4/6",
+      "4/7",
+      "4/5",
+      "6/4"
+    ],
+    "correctAnswer": "4/6",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 2."
+  },
+  {
+    "id": "math-fraction-equivalent-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "easy",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "9/6",
+      "6/9",
+      "6/10",
+      "5/6"
+    ],
+    "correctAnswer": "6/9",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 3."
+  },
+  {
+    "id": "math-fraction-equivalent-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "medium",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "6/7",
+      "12/8",
+      "8/12",
+      "8/13"
+    ],
+    "correctAnswer": "8/12",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 4."
+  },
+  {
+    "id": "math-fraction-equivalent-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "easy",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "10/16",
+      "7/8",
+      "15/10",
+      "10/15"
+    ],
+    "correctAnswer": "10/15",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 5."
+  },
+  {
+    "id": "math-fraction-equivalent-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "medium",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "12/18",
+      "12/19",
+      "8/9",
+      "18/12"
+    ],
+    "correctAnswer": "12/18",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 6."
+  },
+  {
+    "id": "math-fraction-equivalent-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "hard",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "21/14",
+      "14/21",
+      "14/22",
+      "9/10"
+    ],
+    "correctAnswer": "14/21",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 7."
+  },
+  {
+    "id": "math-fraction-equivalent-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "medium",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "10/11",
+      "24/16",
+      "16/24",
+      "16/25"
+    ],
+    "correctAnswer": "16/24",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 8."
+  },
+  {
+    "id": "math-fraction-equivalent-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "easy",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "18/28",
+      "11/12",
+      "27/18",
+      "18/27"
+    ],
+    "correctAnswer": "18/27",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 9."
+  },
+  {
+    "id": "math-fraction-equivalent-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "medium",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "30/20",
+      "20/30",
+      "20/31",
+      "12/13"
+    ],
+    "correctAnswer": "20/30",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 10."
+  },
+  {
+    "id": "math-fraction-equivalent-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "easy",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "22/33",
+      "22/34",
+      "13/14",
+      "33/22"
+    ],
+    "correctAnswer": "22/33",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 11."
+  },
+  {
+    "id": "math-fraction-equivalent-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "hard",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "24/37",
+      "14/15",
+      "36/24",
+      "24/36"
+    ],
+    "correctAnswer": "24/36",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 12."
+  },
+  {
+    "id": "math-fraction-equivalent-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "easy",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "15/16",
+      "39/26",
+      "26/39",
+      "26/40"
+    ],
+    "correctAnswer": "26/39",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 13."
+  },
+  {
+    "id": "math-fraction-equivalent-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "medium",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "42/28",
+      "28/42",
+      "28/43",
+      "16/17"
+    ],
+    "correctAnswer": "28/42",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 14."
+  },
+  {
+    "id": "math-fraction-equivalent-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "easy",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "30/45",
+      "30/46",
+      "17/18",
+      "45/30"
+    ],
+    "correctAnswer": "30/45",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 15."
+  },
+  {
+    "id": "math-fraction-equivalent-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "medium",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "32/49",
+      "18/19",
+      "48/32",
+      "32/48"
+    ],
+    "correctAnswer": "32/48",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 16."
+  },
+  {
+    "id": "math-fraction-equivalent-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "hard",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "19/20",
+      "51/34",
+      "34/51",
+      "34/52"
+    ],
+    "correctAnswer": "34/51",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 17."
+  },
+  {
+    "id": "math-fraction-equivalent-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "medium",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "54/36",
+      "36/54",
+      "36/55",
+      "20/21"
+    ],
+    "correctAnswer": "36/54",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 18."
+  },
+  {
+    "id": "math-fraction-equivalent-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "easy",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "38/57",
+      "38/58",
+      "21/22",
+      "57/38"
+    ],
+    "correctAnswer": "38/57",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 19."
+  },
+  {
+    "id": "math-fraction-equivalent-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-equivalent",
+    "difficulty": "medium",
+    "question": "Phân số nào bằng 2/3?",
+    "answers": [
+      "40/60",
+      "40/61",
+      "22/23",
+      "60/40"
+    ],
+    "correctAnswer": "40/60",
+    "explanation": "Nhân cả tử và mẫu của 2/3 với 20."
+  },
+  {
+    "id": "math-fraction-compare-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/4 hay 1/5?",
+    "answers": [
+      "Không thể so sánh",
+      "1/4",
+      "1/5",
+      "Hai phân số bằng nhau"
+    ],
+    "correctAnswer": "1/4",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "hard",
+    "question": "Phân số nào lớn hơn: 1/5 hay 1/6?",
+    "answers": [
+      "1/5",
+      "1/6",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh"
+    ],
+    "correctAnswer": "1/5",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/6 hay 1/7?",
+    "answers": [
+      "1/7",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/6"
+    ],
+    "correctAnswer": "1/6",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/7 hay 1/8?",
+    "answers": [
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/7",
+      "1/8"
+    ],
+    "correctAnswer": "1/7",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/8 hay 1/9?",
+    "answers": [
+      "Không thể so sánh",
+      "1/8",
+      "1/9",
+      "Hai phân số bằng nhau"
+    ],
+    "correctAnswer": "1/8",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/9 hay 1/10?",
+    "answers": [
+      "1/9",
+      "1/10",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh"
+    ],
+    "correctAnswer": "1/9",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "hard",
+    "question": "Phân số nào lớn hơn: 1/10 hay 1/11?",
+    "answers": [
+      "1/10",
+      "1/11",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh"
+    ],
+    "correctAnswer": "1/10",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/11 hay 1/12?",
+    "answers": [
+      "Không thể so sánh",
+      "1/11",
+      "1/12",
+      "Hai phân số bằng nhau"
+    ],
+    "correctAnswer": "1/11",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/12 hay 1/13?",
+    "answers": [
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/12",
+      "1/13"
+    ],
+    "correctAnswer": "1/12",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/13 hay 1/14?",
+    "answers": [
+      "1/14",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/13"
+    ],
+    "correctAnswer": "1/13",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/14 hay 1/15?",
+    "answers": [
+      "1/14",
+      "1/15",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh"
+    ],
+    "correctAnswer": "1/14",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "hard",
+    "question": "Phân số nào lớn hơn: 1/15 hay 1/16?",
+    "answers": [
+      "Không thể so sánh",
+      "1/15",
+      "1/16",
+      "Hai phân số bằng nhau"
+    ],
+    "correctAnswer": "1/15",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/16 hay 1/17?",
+    "answers": [
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/16",
+      "1/17"
+    ],
+    "correctAnswer": "1/16",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/17 hay 1/18?",
+    "answers": [
+      "1/18",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/17"
+    ],
+    "correctAnswer": "1/17",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/18 hay 1/19?",
+    "answers": [
+      "1/18",
+      "1/19",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh"
+    ],
+    "correctAnswer": "1/18",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/19 hay 1/20?",
+    "answers": [
+      "Không thể so sánh",
+      "1/19",
+      "1/20",
+      "Hai phân số bằng nhau"
+    ],
+    "correctAnswer": "1/19",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "hard",
+    "question": "Phân số nào lớn hơn: 1/20 hay 1/21?",
+    "answers": [
+      "Không thể so sánh",
+      "1/20",
+      "1/21",
+      "Hai phân số bằng nhau"
+    ],
+    "correctAnswer": "1/20",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-21",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/21 hay 1/22?",
+    "answers": [
+      "1/21",
+      "1/22",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh"
+    ],
+    "correctAnswer": "1/21",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-22",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/22 hay 1/23?",
+    "answers": [
+      "1/23",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/22"
+    ],
+    "correctAnswer": "1/22",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-23",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/23 hay 1/24?",
+    "answers": [
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/23",
+      "1/24"
+    ],
+    "correctAnswer": "1/23",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-24",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/24 hay 1/25?",
+    "answers": [
+      "Không thể so sánh",
+      "1/24",
+      "1/25",
+      "Hai phân số bằng nhau"
+    ],
+    "correctAnswer": "1/24",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-25",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "hard",
+    "question": "Phân số nào lớn hơn: 1/25 hay 1/26?",
+    "answers": [
+      "1/25",
+      "1/26",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh"
+    ],
+    "correctAnswer": "1/25",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-26",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/26 hay 1/27?",
+    "answers": [
+      "1/27",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/26"
+    ],
+    "correctAnswer": "1/26",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-27",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/27 hay 1/28?",
+    "answers": [
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/27",
+      "1/28"
+    ],
+    "correctAnswer": "1/27",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-28",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "easy",
+    "question": "Phân số nào lớn hơn: 1/28 hay 1/29?",
+    "answers": [
+      "Không thể so sánh",
+      "1/28",
+      "1/29",
+      "Hai phân số bằng nhau"
+    ],
+    "correctAnswer": "1/28",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-29",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "medium",
+    "question": "Phân số nào lớn hơn: 1/29 hay 1/30?",
+    "answers": [
+      "1/29",
+      "1/30",
+      "Hai phân số bằng nhau",
+      "Không thể so sánh"
+    ],
+    "correctAnswer": "1/29",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-compare-30",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-compare",
+    "difficulty": "hard",
+    "question": "Phân số nào lớn hơn: 1/30 hay 1/31?",
+    "answers": [
+      "Hai phân số bằng nhau",
+      "Không thể so sánh",
+      "1/30",
+      "1/31"
+    ],
+    "correctAnswer": "1/30",
+    "explanation": "Hai phân số có cùng tử dương 1; mẫu nhỏ hơn thì phân số lớn hơn."
+  },
+  {
+    "id": "math-fraction-of-number-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "medium",
+    "question": "1/2 của 20 bằng bao nhiêu?",
+    "answers": [
+      "40",
+      "20",
+      "18",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "20 × 1/2 = 10."
+  },
+  {
+    "id": "math-fraction-of-number-30",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "easy",
+    "question": "1/2 của 30 bằng bao nhiêu?",
+    "answers": [
+      "15",
+      "60",
+      "25",
+      "28"
+    ],
+    "correctAnswer": "15",
+    "explanation": "30 × 1/2 = 15."
+  },
+  {
+    "id": "math-fraction-of-number-40",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "medium",
+    "question": "1/2 của 40 bằng bao nhiêu?",
+    "answers": [
+      "38",
+      "20",
+      "80",
+      "30"
+    ],
+    "correctAnswer": "20",
+    "explanation": "40 × 1/2 = 20."
+  },
+  {
+    "id": "math-fraction-of-number-50",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "easy",
+    "question": "1/2 của 50 bằng bao nhiêu?",
+    "answers": [
+      "35",
+      "48",
+      "25",
+      "100"
+    ],
+    "correctAnswer": "25",
+    "explanation": "50 × 1/2 = 25."
+  },
+  {
+    "id": "math-fraction-of-number-60",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "hard",
+    "question": "1/2 của 60 bằng bao nhiêu?",
+    "answers": [
+      "120",
+      "40",
+      "58",
+      "30"
+    ],
+    "correctAnswer": "30",
+    "explanation": "60 × 1/2 = 30."
+  },
+  {
+    "id": "math-fraction-of-number-70",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "easy",
+    "question": "1/2 của 70 bằng bao nhiêu?",
+    "answers": [
+      "35",
+      "140",
+      "45",
+      "68"
+    ],
+    "correctAnswer": "35",
+    "explanation": "70 × 1/2 = 35."
+  },
+  {
+    "id": "math-fraction-of-number-80",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "medium",
+    "question": "1/2 của 80 bằng bao nhiêu?",
+    "answers": [
+      "78",
+      "40",
+      "160",
+      "50"
+    ],
+    "correctAnswer": "40",
+    "explanation": "80 × 1/2 = 40."
+  },
+  {
+    "id": "math-fraction-of-number-90",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "easy",
+    "question": "1/2 của 90 bằng bao nhiêu?",
+    "answers": [
+      "55",
+      "88",
+      "45",
+      "180"
+    ],
+    "correctAnswer": "45",
+    "explanation": "90 × 1/2 = 45."
+  },
+  {
+    "id": "math-fraction-of-number-100",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "medium",
+    "question": "1/2 của 100 bằng bao nhiêu?",
+    "answers": [
+      "60",
+      "98",
+      "50",
+      "200"
+    ],
+    "correctAnswer": "50",
+    "explanation": "100 × 1/2 = 50."
+  },
+  {
+    "id": "math-fraction-of-number-110",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "hard",
+    "question": "1/2 của 110 bằng bao nhiêu?",
+    "answers": [
+      "108",
+      "55",
+      "220",
+      "65"
+    ],
+    "correctAnswer": "55",
+    "explanation": "110 × 1/2 = 55."
+  },
+  {
+    "id": "math-fraction-of-number-120",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "medium",
+    "question": "1/2 của 120 bằng bao nhiêu?",
+    "answers": [
+      "60",
+      "240",
+      "70",
+      "118"
+    ],
+    "correctAnswer": "60",
+    "explanation": "120 × 1/2 = 60."
+  },
+  {
+    "id": "math-fraction-of-number-130",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "easy",
+    "question": "1/2 của 130 bằng bao nhiêu?",
+    "answers": [
+      "260",
+      "75",
+      "128",
+      "65"
+    ],
+    "correctAnswer": "65",
+    "explanation": "130 × 1/2 = 65."
+  },
+  {
+    "id": "math-fraction-of-number-140",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "medium",
+    "question": "1/2 của 140 bằng bao nhiêu?",
+    "answers": [
+      "80",
+      "138",
+      "70",
+      "280"
+    ],
+    "correctAnswer": "70",
+    "explanation": "140 × 1/2 = 70."
+  },
+  {
+    "id": "math-fraction-of-number-150",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "easy",
+    "question": "1/2 của 150 bằng bao nhiêu?",
+    "answers": [
+      "148",
+      "75",
+      "300",
+      "85"
+    ],
+    "correctAnswer": "75",
+    "explanation": "150 × 1/2 = 75."
+  },
+  {
+    "id": "math-fraction-of-number-160",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "hard",
+    "question": "1/2 của 160 bằng bao nhiêu?",
+    "answers": [
+      "80",
+      "320",
+      "90",
+      "158"
+    ],
+    "correctAnswer": "80",
+    "explanation": "160 × 1/2 = 80."
+  },
+  {
+    "id": "math-fraction-of-number-170",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "easy",
+    "question": "1/2 của 170 bằng bao nhiêu?",
+    "answers": [
+      "340",
+      "95",
+      "168",
+      "85"
+    ],
+    "correctAnswer": "85",
+    "explanation": "170 × 1/2 = 85."
+  },
+  {
+    "id": "math-fraction-of-number-180",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "medium",
+    "question": "1/2 của 180 bằng bao nhiêu?",
+    "answers": [
+      "100",
+      "178",
+      "90",
+      "360"
+    ],
+    "correctAnswer": "90",
+    "explanation": "180 × 1/2 = 90."
+  },
+  {
+    "id": "math-fraction-of-number-190",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "easy",
+    "question": "1/2 của 190 bằng bao nhiêu?",
+    "answers": [
+      "188",
+      "95",
+      "380",
+      "105"
+    ],
+    "correctAnswer": "95",
+    "explanation": "190 × 1/2 = 95."
+  },
+  {
+    "id": "math-fraction-of-number-200",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-of-number",
+    "difficulty": "medium",
+    "question": "1/2 của 200 bằng bao nhiêu?",
+    "answers": [
+      "198",
+      "100",
+      "400",
+      "110"
+    ],
+    "correctAnswer": "100",
+    "explanation": "200 × 1/2 = 100."
+  },
+  {
+    "id": "math-fraction-find-whole-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "hard",
+    "question": "1/2 của một số bằng 10. Số đó là bao nhiêu?",
+    "answers": [
+      "30",
+      "20",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Số cần tìm = 10 × 2 = 20."
+  },
+  {
+    "id": "math-fraction-find-whole-30",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "medium",
+    "question": "1/2 của một số bằng 15. Số đó là bao nhiêu?",
+    "answers": [
+      "17",
+      "40",
+      "30",
+      "15"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Số cần tìm = 15 × 2 = 30."
+  },
+  {
+    "id": "math-fraction-find-whole-40",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "easy",
+    "question": "1/2 của một số bằng 20. Số đó là bao nhiêu?",
+    "answers": [
+      "20",
+      "22",
+      "50",
+      "40"
+    ],
+    "correctAnswer": "40",
+    "explanation": "Số cần tìm = 20 × 2 = 40."
+  },
+  {
+    "id": "math-fraction-find-whole-50",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "medium",
+    "question": "1/2 của một số bằng 25. Số đó là bao nhiêu?",
+    "answers": [
+      "50",
+      "25",
+      "27",
+      "60"
+    ],
+    "correctAnswer": "50",
+    "explanation": "Số cần tìm = 25 × 2 = 50."
+  },
+  {
+    "id": "math-fraction-find-whole-60",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "easy",
+    "question": "1/2 của một số bằng 30. Số đó là bao nhiêu?",
+    "answers": [
+      "70",
+      "60",
+      "30",
+      "32"
+    ],
+    "correctAnswer": "60",
+    "explanation": "Số cần tìm = 30 × 2 = 60."
+  },
+  {
+    "id": "math-fraction-find-whole-70",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "hard",
+    "question": "1/2 của một số bằng 35. Số đó là bao nhiêu?",
+    "answers": [
+      "37",
+      "80",
+      "70",
+      "35"
+    ],
+    "correctAnswer": "70",
+    "explanation": "Số cần tìm = 35 × 2 = 70."
+  },
+  {
+    "id": "math-fraction-find-whole-80",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "easy",
+    "question": "1/2 của một số bằng 40. Số đó là bao nhiêu?",
+    "answers": [
+      "40",
+      "42",
+      "90",
+      "80"
+    ],
+    "correctAnswer": "80",
+    "explanation": "Số cần tìm = 40 × 2 = 80."
+  },
+  {
+    "id": "math-fraction-find-whole-90",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "medium",
+    "question": "1/2 của một số bằng 45. Số đó là bao nhiêu?",
+    "answers": [
+      "90",
+      "45",
+      "47",
+      "100"
+    ],
+    "correctAnswer": "90",
+    "explanation": "Số cần tìm = 45 × 2 = 90."
+  },
+  {
+    "id": "math-fraction-find-whole-100",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "easy",
+    "question": "1/2 của một số bằng 50. Số đó là bao nhiêu?",
+    "answers": [
+      "100",
+      "50",
+      "52",
+      "110"
+    ],
+    "correctAnswer": "100",
+    "explanation": "Số cần tìm = 50 × 2 = 100."
+  },
+  {
+    "id": "math-fraction-find-whole-110",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "medium",
+    "question": "1/2 của một số bằng 55. Số đó là bao nhiêu?",
+    "answers": [
+      "55",
+      "57",
+      "120",
+      "110"
+    ],
+    "correctAnswer": "110",
+    "explanation": "Số cần tìm = 55 × 2 = 110."
+  },
+  {
+    "id": "math-fraction-find-whole-120",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "hard",
+    "question": "1/2 của một số bằng 60. Số đó là bao nhiêu?",
+    "answers": [
+      "62",
+      "130",
+      "120",
+      "60"
+    ],
+    "correctAnswer": "120",
+    "explanation": "Số cần tìm = 60 × 2 = 120."
+  },
+  {
+    "id": "math-fraction-find-whole-130",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "medium",
+    "question": "1/2 của một số bằng 65. Số đó là bao nhiêu?",
+    "answers": [
+      "140",
+      "130",
+      "65",
+      "67"
+    ],
+    "correctAnswer": "130",
+    "explanation": "Số cần tìm = 65 × 2 = 130."
+  },
+  {
+    "id": "math-fraction-find-whole-140",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "easy",
+    "question": "1/2 của một số bằng 70. Số đó là bao nhiêu?",
+    "answers": [
+      "140",
+      "70",
+      "72",
+      "150"
+    ],
+    "correctAnswer": "140",
+    "explanation": "Số cần tìm = 70 × 2 = 140."
+  },
+  {
+    "id": "math-fraction-find-whole-150",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "medium",
+    "question": "1/2 của một số bằng 75. Số đó là bao nhiêu?",
+    "answers": [
+      "75",
+      "77",
+      "160",
+      "150"
+    ],
+    "correctAnswer": "150",
+    "explanation": "Số cần tìm = 75 × 2 = 150."
+  },
+  {
+    "id": "math-fraction-find-whole-160",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "easy",
+    "question": "1/2 của một số bằng 80. Số đó là bao nhiêu?",
+    "answers": [
+      "82",
+      "170",
+      "160",
+      "80"
+    ],
+    "correctAnswer": "160",
+    "explanation": "Số cần tìm = 80 × 2 = 160."
+  },
+  {
+    "id": "math-fraction-find-whole-170",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "hard",
+    "question": "1/2 của một số bằng 85. Số đó là bao nhiêu?",
+    "answers": [
+      "180",
+      "170",
+      "85",
+      "87"
+    ],
+    "correctAnswer": "170",
+    "explanation": "Số cần tìm = 85 × 2 = 170."
+  },
+  {
+    "id": "math-fraction-find-whole-180",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "easy",
+    "question": "1/2 của một số bằng 90. Số đó là bao nhiêu?",
+    "answers": [
+      "180",
+      "90",
+      "92",
+      "190"
+    ],
+    "correctAnswer": "180",
+    "explanation": "Số cần tìm = 90 × 2 = 180."
+  },
+  {
+    "id": "math-fraction-find-whole-190",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "medium",
+    "question": "1/2 của một số bằng 95. Số đó là bao nhiêu?",
+    "answers": [
+      "95",
+      "97",
+      "200",
+      "190"
+    ],
+    "correctAnswer": "190",
+    "explanation": "Số cần tìm = 95 × 2 = 190."
+  },
+  {
+    "id": "math-fraction-find-whole-200",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-whole",
+    "difficulty": "easy",
+    "question": "1/2 của một số bằng 100. Số đó là bao nhiêu?",
+    "answers": [
+      "100",
+      "102",
+      "210",
+      "200"
+    ],
+    "correctAnswer": "200",
+    "explanation": "Số cần tìm = 100 × 2 = 200."
+  },
+  {
+    "id": "math-fraction-remaining-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "medium",
+    "question": "Một hộp có 20 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "15",
+      "11",
+      "10",
+      "20"
+    ],
+    "correctAnswer": "10",
+    "explanation": "An lấy 10 viên, nên còn 10 viên."
+  },
+  {
+    "id": "math-fraction-remaining-30",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "hard",
+    "question": "Một hộp có 30 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "25",
+      "15",
+      "30",
+      "20"
+    ],
+    "correctAnswer": "15",
+    "explanation": "An lấy 15 viên, nên còn 15 viên."
+  },
+  {
+    "id": "math-fraction-remaining-40",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "medium",
+    "question": "Một hộp có 40 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "20",
+      "40",
+      "25",
+      "35"
+    ],
+    "correctAnswer": "20",
+    "explanation": "An lấy 20 viên, nên còn 20 viên."
+  },
+  {
+    "id": "math-fraction-remaining-50",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "easy",
+    "question": "Một hộp có 50 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "50",
+      "30",
+      "45",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "explanation": "An lấy 25 viên, nên còn 25 viên."
+  },
+  {
+    "id": "math-fraction-remaining-60",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "medium",
+    "question": "Một hộp có 60 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "35",
+      "55",
+      "30",
+      "60"
+    ],
+    "correctAnswer": "30",
+    "explanation": "An lấy 30 viên, nên còn 30 viên."
+  },
+  {
+    "id": "math-fraction-remaining-70",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "easy",
+    "question": "Một hộp có 70 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "65",
+      "35",
+      "70",
+      "40"
+    ],
+    "correctAnswer": "35",
+    "explanation": "An lấy 35 viên, nên còn 35 viên."
+  },
+  {
+    "id": "math-fraction-remaining-80",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "hard",
+    "question": "Một hộp có 80 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "40",
+      "80",
+      "45",
+      "75"
+    ],
+    "correctAnswer": "40",
+    "explanation": "An lấy 40 viên, nên còn 40 viên."
+  },
+  {
+    "id": "math-fraction-remaining-90",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "easy",
+    "question": "Một hộp có 90 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "90",
+      "50",
+      "85",
+      "45"
+    ],
+    "correctAnswer": "45",
+    "explanation": "An lấy 45 viên, nên còn 45 viên."
+  },
+  {
+    "id": "math-fraction-remaining-100",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "medium",
+    "question": "Một hộp có 100 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "95",
+      "50",
+      "100",
+      "55"
+    ],
+    "correctAnswer": "50",
+    "explanation": "An lấy 50 viên, nên còn 50 viên."
+  },
+  {
+    "id": "math-fraction-remaining-110",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "easy",
+    "question": "Một hộp có 110 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "60",
+      "105",
+      "55",
+      "110"
+    ],
+    "correctAnswer": "55",
+    "explanation": "An lấy 55 viên, nên còn 55 viên."
+  },
+  {
+    "id": "math-fraction-remaining-120",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "medium",
+    "question": "Một hộp có 120 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "120",
+      "65",
+      "115",
+      "60"
+    ],
+    "correctAnswer": "60",
+    "explanation": "An lấy 60 viên, nên còn 60 viên."
+  },
+  {
+    "id": "math-fraction-remaining-130",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "hard",
+    "question": "Một hộp có 130 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "65",
+      "130",
+      "70",
+      "125"
+    ],
+    "correctAnswer": "65",
+    "explanation": "An lấy 65 viên, nên còn 65 viên."
+  },
+  {
+    "id": "math-fraction-remaining-140",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "medium",
+    "question": "Một hộp có 140 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "135",
+      "70",
+      "140",
+      "75"
+    ],
+    "correctAnswer": "70",
+    "explanation": "An lấy 70 viên, nên còn 70 viên."
+  },
+  {
+    "id": "math-fraction-remaining-150",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "easy",
+    "question": "Một hộp có 150 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "80",
+      "145",
+      "75",
+      "150"
+    ],
+    "correctAnswer": "75",
+    "explanation": "An lấy 75 viên, nên còn 75 viên."
+  },
+  {
+    "id": "math-fraction-remaining-160",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "medium",
+    "question": "Một hộp có 160 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "160",
+      "85",
+      "155",
+      "80"
+    ],
+    "correctAnswer": "80",
+    "explanation": "An lấy 80 viên, nên còn 80 viên."
+  },
+  {
+    "id": "math-fraction-remaining-170",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "easy",
+    "question": "Một hộp có 170 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "85",
+      "170",
+      "90",
+      "165"
+    ],
+    "correctAnswer": "85",
+    "explanation": "An lấy 85 viên, nên còn 85 viên."
+  },
+  {
+    "id": "math-fraction-remaining-180",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "hard",
+    "question": "Một hộp có 180 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "175",
+      "90",
+      "180",
+      "95"
+    ],
+    "correctAnswer": "90",
+    "explanation": "An lấy 90 viên, nên còn 90 viên."
+  },
+  {
+    "id": "math-fraction-remaining-190",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "easy",
+    "question": "Một hộp có 190 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "100",
+      "185",
+      "95",
+      "190"
+    ],
+    "correctAnswer": "95",
+    "explanation": "An lấy 95 viên, nên còn 95 viên."
+  },
+  {
+    "id": "math-fraction-remaining-200",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-remaining",
+    "difficulty": "medium",
+    "question": "Một hộp có 200 viên bi. An lấy 1/2 số bi. Hộp còn lại bao nhiêu viên?",
+    "answers": [
+      "105",
+      "195",
+      "100",
+      "200"
+    ],
+    "correctAnswer": "100",
+    "explanation": "An lấy 100 viên, nên còn 100 viên."
+  },
+  {
+    "id": "math-fraction-integer-2",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 2?",
+    "answers": [
+      "6/3",
+      "2/3",
+      "5/3",
+      "3/2"
+    ],
+    "correctAnswer": "6/3",
+    "explanation": "6/3 = 2."
+  },
+  {
+    "id": "math-fraction-integer-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 3?",
+    "answers": [
+      "10 /3",
+      "9/3",
+      "3/3",
+      "6/3"
+    ],
+    "correctAnswer": "9/3",
+    "explanation": "9/3 = 3."
+  },
+  {
+    "id": "math-fraction-integer-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "hard",
+    "question": "Phân số nào có giá trị bằng số nguyên 4?",
+    "answers": [
+      "7/3",
+      "3/4",
+      "12/3",
+      "4/3"
+    ],
+    "correctAnswer": "12/3",
+    "explanation": "12/3 = 4."
+  },
+  {
+    "id": "math-fraction-integer-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 5?",
+    "answers": [
+      "5/3",
+      "8/3",
+      "3/5",
+      "15/3"
+    ],
+    "correctAnswer": "15/3",
+    "explanation": "15/3 = 5."
+  },
+  {
+    "id": "math-fraction-integer-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 6?",
+    "answers": [
+      "18/3",
+      "6/3",
+      "9/3",
+      "3/6"
+    ],
+    "correctAnswer": "18/3",
+    "explanation": "18/3 = 6."
+  },
+  {
+    "id": "math-fraction-integer-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 7?",
+    "answers": [
+      "3/7",
+      "21/3",
+      "7/3",
+      "10/3"
+    ],
+    "correctAnswer": "21/3",
+    "explanation": "21/3 = 7."
+  },
+  {
+    "id": "math-fraction-integer-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 8?",
+    "answers": [
+      "11/3",
+      "3/8",
+      "24/3",
+      "8/3"
+    ],
+    "correctAnswer": "24/3",
+    "explanation": "24/3 = 8."
+  },
+  {
+    "id": "math-fraction-integer-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "hard",
+    "question": "Phân số nào có giá trị bằng số nguyên 9?",
+    "answers": [
+      "9/3",
+      "12/3",
+      "3/9",
+      "27/3"
+    ],
+    "correctAnswer": "27/3",
+    "explanation": "27/3 = 9."
+  },
+  {
+    "id": "math-fraction-integer-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 10?",
+    "answers": [
+      "3/10",
+      "30/3",
+      "10/3",
+      "13/3"
+    ],
+    "correctAnswer": "30/3",
+    "explanation": "30/3 = 10."
+  },
+  {
+    "id": "math-fraction-integer-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 11?",
+    "answers": [
+      "33/3",
+      "11/3",
+      "14/3",
+      "3/11"
+    ],
+    "correctAnswer": "33/3",
+    "explanation": "33/3 = 11."
+  },
+  {
+    "id": "math-fraction-integer-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 12?",
+    "answers": [
+      "12/3",
+      "15/3",
+      "3/12",
+      "36/3"
+    ],
+    "correctAnswer": "36/3",
+    "explanation": "36/3 = 12."
+  },
+  {
+    "id": "math-fraction-integer-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 13?",
+    "answers": [
+      "16/3",
+      "3/13",
+      "39/3",
+      "13/3"
+    ],
+    "correctAnswer": "39/3",
+    "explanation": "39/3 = 13."
+  },
+  {
+    "id": "math-fraction-integer-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "hard",
+    "question": "Phân số nào có giá trị bằng số nguyên 14?",
+    "answers": [
+      "3/14",
+      "42/3",
+      "14/3",
+      "17/3"
+    ],
+    "correctAnswer": "42/3",
+    "explanation": "42/3 = 14."
+  },
+  {
+    "id": "math-fraction-integer-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 15?",
+    "answers": [
+      "45/3",
+      "15/3",
+      "18/3",
+      "3/15"
+    ],
+    "correctAnswer": "45/3",
+    "explanation": "45/3 = 15."
+  },
+  {
+    "id": "math-fraction-integer-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 16?",
+    "answers": [
+      "16/3",
+      "19/3",
+      "3/16",
+      "48/3"
+    ],
+    "correctAnswer": "48/3",
+    "explanation": "48/3 = 16."
+  },
+  {
+    "id": "math-fraction-integer-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 17?",
+    "answers": [
+      "20/3",
+      "3/17",
+      "51/3",
+      "17/3"
+    ],
+    "correctAnswer": "51/3",
+    "explanation": "51/3 = 17."
+  },
+  {
+    "id": "math-fraction-integer-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 18?",
+    "answers": [
+      "3/18",
+      "54/3",
+      "18/3",
+      "21/3"
+    ],
+    "correctAnswer": "54/3",
+    "explanation": "54/3 = 18."
+  },
+  {
+    "id": "math-fraction-integer-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "hard",
+    "question": "Phân số nào có giá trị bằng số nguyên 19?",
+    "answers": [
+      "57/3",
+      "19/3",
+      "22/3",
+      "3/19"
+    ],
+    "correctAnswer": "57/3",
+    "explanation": "57/3 = 19."
+  },
+  {
+    "id": "math-fraction-integer-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 20?",
+    "answers": [
+      "60/3",
+      "20/3",
+      "23/3",
+      "3/20"
+    ],
+    "correctAnswer": "60/3",
+    "explanation": "60/3 = 20."
+  },
+  {
+    "id": "math-fraction-integer-21",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 21?",
+    "answers": [
+      "3/21",
+      "63/3",
+      "21/3",
+      "24/3"
+    ],
+    "correctAnswer": "63/3",
+    "explanation": "63/3 = 21."
+  },
+  {
+    "id": "math-fraction-integer-22",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 22?",
+    "answers": [
+      "25/3",
+      "3/22",
+      "66/3",
+      "22/3"
+    ],
+    "correctAnswer": "66/3",
+    "explanation": "66/3 = 22."
+  },
+  {
+    "id": "math-fraction-integer-23",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 23?",
+    "answers": [
+      "23/3",
+      "26/3",
+      "3/23",
+      "69/3"
+    ],
+    "correctAnswer": "69/3",
+    "explanation": "69/3 = 23."
+  },
+  {
+    "id": "math-fraction-integer-24",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "hard",
+    "question": "Phân số nào có giá trị bằng số nguyên 24?",
+    "answers": [
+      "72/3",
+      "24/3",
+      "27/3",
+      "3/24"
+    ],
+    "correctAnswer": "72/3",
+    "explanation": "72/3 = 24."
+  },
+  {
+    "id": "math-fraction-integer-25",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 25?",
+    "answers": [
+      "3/25",
+      "75/3",
+      "25/3",
+      "28/3"
+    ],
+    "correctAnswer": "75/3",
+    "explanation": "75/3 = 25."
+  },
+  {
+    "id": "math-fraction-integer-26",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 26?",
+    "answers": [
+      "29/3",
+      "3/26",
+      "78/3",
+      "26/3"
+    ],
+    "correctAnswer": "78/3",
+    "explanation": "78/3 = 26."
+  },
+  {
+    "id": "math-fraction-integer-27",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "medium",
+    "question": "Phân số nào có giá trị bằng số nguyên 27?",
+    "answers": [
+      "27/3",
+      "30/3",
+      "3/27",
+      "81/3"
+    ],
+    "correctAnswer": "81/3",
+    "explanation": "81/3 = 27."
+  },
+  {
+    "id": "math-fraction-integer-28",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 28?",
+    "answers": [
+      "84/3",
+      "28/3",
+      "31/3",
+      "3/28"
+    ],
+    "correctAnswer": "84/3",
+    "explanation": "84/3 = 28."
+  },
+  {
+    "id": "math-fraction-integer-29",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "hard",
+    "question": "Phân số nào có giá trị bằng số nguyên 29?",
+    "answers": [
+      "3/29",
+      "87/3",
+      "29/3",
+      "32/3"
+    ],
+    "correctAnswer": "87/3",
+    "explanation": "87/3 = 29."
+  },
+  {
+    "id": "math-fraction-integer-30",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-integer-form",
+    "difficulty": "easy",
+    "question": "Phân số nào có giá trị bằng số nguyên 30?",
+    "answers": [
+      "30/3",
+      "33/3",
+      "3/30",
+      "90/3"
+    ],
+    "correctAnswer": "90/3",
+    "explanation": "90/3 = 30."
+  },
+  {
+    "id": "math-fraction-find-numerator-2",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để □/7 = 4/14.",
+    "answers": [
+      "4",
+      "7",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Phân số bên phải rút gọn được 2/7."
+  },
+  {
+    "id": "math-fraction-find-numerator-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để □/8 = 6/16.",
+    "answers": [
+      "8",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Phân số bên phải rút gọn được 3/8."
+  },
+  {
+    "id": "math-fraction-find-numerator-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để □/9 = 8/18.",
+    "answers": [
+      "5",
+      "4",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Phân số bên phải rút gọn được 4/9."
+  },
+  {
+    "id": "math-fraction-find-numerator-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "hard",
+    "question": "Điền số vào □ để □/10 = 10/20.",
+    "answers": [
+      "5",
+      "10",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Phân số bên phải rút gọn được 5/10."
+  },
+  {
+    "id": "math-fraction-find-numerator-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để □/11 = 12/22.",
+    "answers": [
+      "12",
+      "11",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Phân số bên phải rút gọn được 6/11."
+  },
+  {
+    "id": "math-fraction-find-numerator-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để □/12 = 14/24.",
+    "answers": [
+      "12",
+      "8",
+      "7",
+      "14"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Phân số bên phải rút gọn được 7/12."
+  },
+  {
+    "id": "math-fraction-find-numerator-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để □/13 = 16/26.",
+    "answers": [
+      "9",
+      "8",
+      "16",
+      "13"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Phân số bên phải rút gọn được 8/13."
+  },
+  {
+    "id": "math-fraction-find-numerator-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để □/14 = 18/28.",
+    "answers": [
+      "9",
+      "18",
+      "14",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "Phân số bên phải rút gọn được 9/14."
+  },
+  {
+    "id": "math-fraction-find-numerator-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "hard",
+    "question": "Điền số vào □ để □/15 = 20/30.",
+    "answers": [
+      "10",
+      "20",
+      "15",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Phân số bên phải rút gọn được 10/15."
+  },
+  {
+    "id": "math-fraction-find-numerator-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để □/16 = 22/32.",
+    "answers": [
+      "12",
+      "11",
+      "22",
+      "16"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Phân số bên phải rút gọn được 11/16."
+  },
+  {
+    "id": "math-fraction-find-numerator-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để □/17 = 24/34.",
+    "answers": [
+      "17",
+      "13",
+      "12",
+      "24"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Phân số bên phải rút gọn được 12/17."
+  },
+  {
+    "id": "math-fraction-find-numerator-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để □/18 = 26/36.",
+    "answers": [
+      "26",
+      "18",
+      "14",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "Phân số bên phải rút gọn được 13/18."
+  },
+  {
+    "id": "math-fraction-find-numerator-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để □/19 = 28/38.",
+    "answers": [
+      "14",
+      "28",
+      "19",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Phân số bên phải rút gọn được 14/19."
+  },
+  {
+    "id": "math-fraction-find-numerator-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "hard",
+    "question": "Điền số vào □ để □/20 = 30/40.",
+    "answers": [
+      "16",
+      "15",
+      "30",
+      "20"
+    ],
+    "correctAnswer": "15",
+    "explanation": "Phân số bên phải rút gọn được 15/20."
+  },
+  {
+    "id": "math-fraction-find-numerator-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để □/21 = 32/42.",
+    "answers": [
+      "21",
+      "17",
+      "16",
+      "32"
+    ],
+    "correctAnswer": "16",
+    "explanation": "Phân số bên phải rút gọn được 16/21."
+  },
+  {
+    "id": "math-fraction-find-numerator-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để □/22 = 34/44.",
+    "answers": [
+      "34",
+      "22",
+      "18",
+      "17"
+    ],
+    "correctAnswer": "17",
+    "explanation": "Phân số bên phải rút gọn được 17/22."
+  },
+  {
+    "id": "math-fraction-find-numerator-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để □/23 = 36/46.",
+    "answers": [
+      "18",
+      "36",
+      "23",
+      "19"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Phân số bên phải rút gọn được 18/23."
+  },
+  {
+    "id": "math-fraction-find-numerator-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để □/24 = 38/48.",
+    "answers": [
+      "20",
+      "19",
+      "38",
+      "24"
+    ],
+    "correctAnswer": "19",
+    "explanation": "Phân số bên phải rút gọn được 19/24."
+  },
+  {
+    "id": "math-fraction-find-numerator-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-numerator",
+    "difficulty": "hard",
+    "question": "Điền số vào □ để □/25 = 40/50.",
+    "answers": [
+      "21",
+      "20",
+      "40",
+      "25"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Phân số bên phải rút gọn được 20/25."
+  },
+  {
+    "id": "math-fraction-find-denominator-3",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để 2/□ = 4/6.",
+    "answers": [
+      "6",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "4/6 rút gọn bằng 2/3."
+  },
+  {
+    "id": "math-fraction-find-denominator-4",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để 2/□ = 4/8.",
+    "answers": [
+      "4",
+      "8",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "4/8 rút gọn bằng 2/4."
+  },
+  {
+    "id": "math-fraction-find-denominator-5",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để 2/□ = 4/10.",
+    "answers": [
+      "2",
+      "5",
+      "10",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "4/10 rút gọn bằng 2/5."
+  },
+  {
+    "id": "math-fraction-find-denominator-6",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để 2/□ = 4/12.",
+    "answers": [
+      "7",
+      "2",
+      "6",
+      "12"
+    ],
+    "correctAnswer": "6",
+    "explanation": "4/12 rút gọn bằng 2/6."
+  },
+  {
+    "id": "math-fraction-find-denominator-7",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "hard",
+    "question": "Điền số vào □ để 2/□ = 4/14.",
+    "answers": [
+      "14",
+      "8",
+      "2",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "4/14 rút gọn bằng 2/7."
+  },
+  {
+    "id": "math-fraction-find-denominator-8",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để 2/□ = 4/16.",
+    "answers": [
+      "8",
+      "16",
+      "9",
+      "2"
+    ],
+    "correctAnswer": "8",
+    "explanation": "4/16 rút gọn bằng 2/8."
+  },
+  {
+    "id": "math-fraction-find-denominator-9",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để 2/□ = 4/18.",
+    "answers": [
+      "2",
+      "9",
+      "18",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "4/18 rút gọn bằng 2/9."
+  },
+  {
+    "id": "math-fraction-find-denominator-10",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để 2/□ = 4/20.",
+    "answers": [
+      "20",
+      "11",
+      "2",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "4/20 rút gọn bằng 2/10."
+  },
+  {
+    "id": "math-fraction-find-denominator-11",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để 2/□ = 4/22.",
+    "answers": [
+      "12",
+      "2",
+      "11",
+      "22"
+    ],
+    "correctAnswer": "11",
+    "explanation": "4/22 rút gọn bằng 2/11."
+  },
+  {
+    "id": "math-fraction-find-denominator-12",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "hard",
+    "question": "Điền số vào □ để 2/□ = 4/24.",
+    "answers": [
+      "2",
+      "12",
+      "24",
+      "13"
+    ],
+    "correctAnswer": "12",
+    "explanation": "4/24 rút gọn bằng 2/12."
+  },
+  {
+    "id": "math-fraction-find-denominator-13",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để 2/□ = 4/26.",
+    "answers": [
+      "13",
+      "26",
+      "14",
+      "2"
+    ],
+    "correctAnswer": "13",
+    "explanation": "4/26 rút gọn bằng 2/13."
+  },
+  {
+    "id": "math-fraction-find-denominator-14",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để 2/□ = 4/28.",
+    "answers": [
+      "28",
+      "15",
+      "2",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "4/28 rút gọn bằng 2/14."
+  },
+  {
+    "id": "math-fraction-find-denominator-15",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để 2/□ = 4/30.",
+    "answers": [
+      "16",
+      "2",
+      "15",
+      "30"
+    ],
+    "correctAnswer": "15",
+    "explanation": "4/30 rút gọn bằng 2/15."
+  },
+  {
+    "id": "math-fraction-find-denominator-16",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để 2/□ = 4/32.",
+    "answers": [
+      "2",
+      "16",
+      "32",
+      "17"
+    ],
+    "correctAnswer": "16",
+    "explanation": "4/32 rút gọn bằng 2/16."
+  },
+  {
+    "id": "math-fraction-find-denominator-17",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "hard",
+    "question": "Điền số vào □ để 2/□ = 4/34.",
+    "answers": [
+      "17",
+      "34",
+      "18",
+      "2"
+    ],
+    "correctAnswer": "17",
+    "explanation": "4/34 rút gọn bằng 2/17."
+  },
+  {
+    "id": "math-fraction-find-denominator-18",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để 2/□ = 4/36.",
+    "answers": [
+      "36",
+      "19",
+      "2",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "4/36 rút gọn bằng 2/18."
+  },
+  {
+    "id": "math-fraction-find-denominator-19",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "easy",
+    "question": "Điền số vào □ để 2/□ = 4/38.",
+    "answers": [
+      "20",
+      "2",
+      "19",
+      "38"
+    ],
+    "correctAnswer": "19",
+    "explanation": "4/38 rút gọn bằng 2/19."
+  },
+  {
+    "id": "math-fraction-find-denominator-20",
+    "category": "math",
+    "topic": "fractions",
+    "questionType": "fraction-find-denominator",
+    "difficulty": "medium",
+    "question": "Điền số vào □ để 2/□ = 4/40.",
+    "answers": [
+      "21",
+      "2",
+      "20",
+      "40"
+    ],
+    "correctAnswer": "20",
+    "explanation": "4/40 rút gọn bằng 2/20."
+  }
+]

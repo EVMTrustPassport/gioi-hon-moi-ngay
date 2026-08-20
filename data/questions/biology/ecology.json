@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "biology-b06-001",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Tiến hóa sinh học được hiểu là gì?",
+    "answers": [
+      "Sự lớn lên của một cá thể",
+      "Sự thay đổi nhiệt độ cơ thể",
+      "Sự thay đổi các đặc điểm di truyền của quần thể qua nhiều thế hệ",
+      "Sự di chuyển của một sinh vật"
+    ],
+    "correctAnswer": "Sự thay đổi các đặc điểm di truyền của quần thể qua nhiều thế hệ",
+    "explanation": "Đáp án đúng: Sự thay đổi các đặc điểm di truyền của quần thể qua nhiều thế hệ. Tiến hóa xảy ra ở cấp độ quần thể và có thể dẫn tới sự thích nghi, phân hóa quần thể và hình thành loài mới."
+  },
+  {
+    "id": "biology-b06-002",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Nhà tự nhiên học nào nổi tiếng với học thuyết tiến hóa bằng chọn lọc tự nhiên?",
+    "answers": [
+      "Gregor Mendel",
+      "Robert Hooke",
+      "Charles Darwin",
+      "Louis Pasteur"
+    ],
+    "correctAnswer": "Charles Darwin",
+    "explanation": "Đáp án đúng: Charles Darwin. Ông đã xây dựng một trong những nền tảng quan trọng nhất của sinh học tiến hóa khi giải thích sự thích nghi và biến đổi của sinh vật thông qua chọn lọc tự nhiên."
+  },
+  {
+    "id": "biology-b06-003",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Tác phẩm nổi tiếng được Charles Darwin xuất bản năm 1859 là gì?",
+    "answers": [
+      "Cấu trúc DNA",
+      "Nguồn gốc các loài",
+      "Nguyên lý di truyền",
+      "Lý thuyết tế bào"
+    ],
+    "correctAnswer": "Nguồn gốc các loài",
+    "explanation": "Đáp án đúng: Nguồn gốc các loài. Tác phẩm năm 1859 của Charles Darwin trình bày hệ thống lập luận về sự tiến hóa và vai trò của chọn lọc tự nhiên."
+  },
+  {
+    "id": "biology-b06-004",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Theo Darwin, trong tự nhiên các cá thể thuộc cùng một loài có hoàn toàn giống nhau không?",
+    "answers": [
+      "Chỉ con đực có biến dị",
+      "Có, chúng luôn giống hệt nhau",
+      "Không, giữa các cá thể tồn tại biến dị",
+      "Chỉ con cái có biến dị"
+    ],
+    "correctAnswer": "Không, giữa các cá thể tồn tại biến dị",
+    "explanation": "Đáp án đúng: Không, giữa các cá thể tồn tại biến dị. Sự khác biệt giữa các cá thể là một điều kiện quan trọng để chọn lọc tự nhiên có thể tác động."
+  },
+  {
+    "id": "biology-b06-005",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Chọn lọc tự nhiên tác động trực tiếp lên đặc điểm nào của cá thể?",
+    "answers": [
+      "Tên của quần thể",
+      "Tên khoa học",
+      "Số thứ tự của cá thể",
+      "Kiểu hình"
+    ],
+    "correctAnswer": "Kiểu hình",
+    "explanation": "Đáp án đúng: Kiểu hình. Môi trường tác động đến những đặc điểm được biểu hiện của cá thể; qua sự khác biệt về sống sót và sinh sản, tần số allele trong quần thể có thể thay đổi."
+  },
+  {
+    "id": "biology-b06-006",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Để một đặc điểm có thể đáp ứng với chọn lọc tự nhiên qua các thế hệ, điều kiện quan trọng là gì?",
+    "answers": [
+      "Đặc điểm phải luôn có lợi tuyệt đối",
+      "Đặc điểm phải có thành phần có thể di truyền",
+      "Đặc điểm phải xuất hiện do luyện tập",
+      "Đặc điểm phải giống nhau ở mọi cá thể"
+    ],
+    "correctAnswer": "Đặc điểm phải có thành phần có thể di truyền",
+    "explanation": "Đáp án đúng: Đặc điểm phải có thành phần có thể di truyền. Nếu sự khác biệt có cơ sở di truyền, những cá thể sinh sản thành công hơn có thể truyền các biến thể liên quan cho thế hệ sau."
+  },
+  {
+    "id": "biology-b06-007",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Trong sinh học tiến hóa, 'fitness' thường liên quan nhất đến điều gì?",
+    "answers": [
+      "Kích thước cơ thể lớn nhất",
+      "Khả năng đóng góp gene cho thế hệ sau",
+      "Sức mạnh cơ bắp tuyệt đối",
+      "Tuổi thọ dài nhất trong mọi trường hợp"
+    ],
+    "correctAnswer": "Khả năng đóng góp gene cho thế hệ sau",
+    "explanation": "Đáp án đúng: Khả năng đóng góp gene cho thế hệ sau. Fitness tiến hóa phản ánh thành công sinh sản tương đối chứ không đơn thuần là sức mạnh hoặc tuổi thọ."
+  },
+  {
+    "id": "biology-b06-008",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Chọn lọc tự nhiên có tạo ra biến dị di truyền mới một cách có chủ đích không?",
+    "answers": [
+      "Có, mọi biến dị đều do chọn lọc tạo ra",
+      "Có, luôn tạo đúng biến dị sinh vật cần",
+      "Không",
+      "Có, môi trường trực tiếp thiết kế gene"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Đột biến và các quá trình di truyền tạo ra biến dị; chọn lọc tự nhiên làm thay đổi mức độ phổ biến của các biến thể dựa trên ảnh hưởng của chúng tới khả năng sống sót và sinh sản."
+  },
+  {
+    "id": "biology-b06-009",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Nguồn cơ bản tạo ra allele mới trong quần thể là gì?",
+    "answers": [
+      "Tiêu hóa",
+      "Đột biến",
+      "Hô hấp",
+      "Chọn lọc tự nhiên"
+    ],
+    "correctAnswer": "Đột biến",
+    "explanation": "Đáp án đúng: Đột biến. Những thay đổi trong DNA có thể tạo ra allele mới, cung cấp nguồn nguyên liệu di truyền cho tiến hóa."
+  },
+  {
+    "id": "biology-b06-010",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sinh sản hữu tính góp phần tạo biến dị tổ hợp thông qua quá trình nào?",
+    "answers": [
+      "Chỉ tiêu hóa",
+      "Chỉ hô hấp",
+      "Chỉ nguyên phân",
+      "Giảm phân và thụ tinh"
+    ],
+    "correctAnswer": "Giảm phân và thụ tinh",
+    "explanation": "Đáp án đúng: Giảm phân và thụ tinh. Sự phân li độc lập, tái tổ hợp và kết hợp ngẫu nhiên của giao tử tạo nên nhiều tổ hợp allele khác nhau."
+  },
+  {
+    "id": "biology-b06-011",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Nếu một đặc điểm di truyền giúp cá thể sinh sản thành công hơn trong một môi trường nhất định, điều gì có thể xảy ra qua nhiều thế hệ?",
+    "answers": [
+      "DNA của quần thể ngừng biến đổi",
+      "Đặc điểm đó chắc chắn biến mất",
+      "Mọi cá thể lập tức có đặc điểm đó",
+      "Đặc điểm đó có xu hướng trở nên phổ biến hơn"
+    ],
+    "correctAnswer": "Đặc điểm đó có xu hướng trở nên phổ biến hơn",
+    "explanation": "Đáp án đúng: Đặc điểm đó có xu hướng trở nên phổ biến hơn. Cá thể mang biến thể có lợi có thể để lại nhiều hậu duệ hơn, khiến các allele liên quan tăng tần số."
+  },
+  {
+    "id": "biology-b06-012",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Chọn lọc tự nhiên xảy ra ở đâu?",
+    "answers": [
+      "Chỉ ở động vật",
+      "Trong các quần thể sinh vật",
+      "Chỉ ở thực vật",
+      "Chỉ trong phòng thí nghiệm"
+    ],
+    "correctAnswer": "Trong các quần thể sinh vật",
+    "explanation": "Đáp án đúng: Trong các quần thể sinh vật. Chọn lọc tự nhiên có thể xảy ra ở nhiều nhóm sinh vật, từ vi sinh vật đến thực vật và động vật."
+  },
+  {
+    "id": "biology-b06-013",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Môi trường thay đổi có thể ảnh hưởng thế nào đến giá trị thích nghi của một đặc điểm?",
+    "answers": [
+      "Mọi đặc điểm đều lập tức biến mất",
+      "Mọi đặc điểm đều luôn có lợi",
+      "Không bao giờ ảnh hưởng",
+      "Một đặc điểm từng có lợi có thể trở nên bất lợi hoặc ngược lại"
+    ],
+    "correctAnswer": "Một đặc điểm từng có lợi có thể trở nên bất lợi hoặc ngược lại",
+    "explanation": "Đáp án đúng: Một đặc điểm từng có lợi có thể trở nên bất lợi hoặc ngược lại. Giá trị thích nghi phụ thuộc vào điều kiện môi trường và bối cảnh sinh thái."
+  },
+  {
+    "id": "biology-b06-014",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Chọn lọc định hướng thường làm thay đổi quần thể theo cách nào?",
+    "answers": [
+      "Không làm thay đổi tần số allele",
+      "Ưu thế một phía của phân bố kiểu hình",
+      "Luôn loại bỏ mọi biến dị",
+      "Chỉ giữ chính xác kiểu hình trung gian"
+    ],
+    "correctAnswer": "Ưu thế một phía của phân bố kiểu hình",
+    "explanation": "Đáp án đúng: Ưu thế một phía của phân bố kiểu hình. Chọn lọc định hướng ưu tiên các cá thể ở một phía của phổ biến dị, khiến giá trị trung bình có thể dịch chuyển."
+  },
+  {
+    "id": "biology-b06-015",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Chọn lọc ổn định thường ưu tiên nhóm cá thể nào?",
+    "answers": [
+      "Mọi cá thể đều bị loại",
+      "Cá thể có kiểu hình trung gian",
+      "Chỉ cá thể có kiểu hình cực tiểu",
+      "Chỉ cá thể có kiểu hình cực đại"
+    ],
+    "correctAnswer": "Cá thể có kiểu hình trung gian",
+    "explanation": "Đáp án đúng: Cá thể có kiểu hình trung gian. Chọn lọc ổn định thường chống lại các kiểu hình cực đoan và duy trì giá trị trung bình tương đối ổn định."
+  },
+  {
+    "id": "biology-b06-016",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Chọn lọc phân hóa có xu hướng ưu tiên kiểu hình nào?",
+    "answers": [
+      "Các kiểu hình ở hai phía cực đoan hơn kiểu hình trung gian",
+      "Mọi kiểu hình hoàn toàn như nhau",
+      "Chỉ cá thể không sinh sản",
+      "Chỉ kiểu hình trung gian"
+    ],
+    "correctAnswer": "Các kiểu hình ở hai phía cực đoan hơn kiểu hình trung gian",
+    "explanation": "Đáp án đúng: Các kiểu hình ở hai phía cực đoan hơn kiểu hình trung gian. Trong một số điều kiện, kiểu hình trung gian có fitness thấp hơn hai dạng ở hai phía."
+  },
+  {
+    "id": "biology-b06-017",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Kháng thuốc kháng sinh ở vi khuẩn là ví dụ rõ ràng về quá trình nào?",
+    "answers": [
+      "Tiến hóa bằng chọn lọc tự nhiên",
+      "Quang hợp",
+      "Nguyên phân của người",
+      "Tiêu hóa ngoại bào"
+    ],
+    "correctAnswer": "Tiến hóa bằng chọn lọc tự nhiên",
+    "explanation": "Đáp án đúng: Tiến hóa bằng chọn lọc tự nhiên. Khi kháng sinh tạo áp lực chọn lọc, những vi khuẩn có biến thể giúp kháng thuốc có thể sống sót và sinh sản tốt hơn."
+  },
+  {
+    "id": "biology-b06-018",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Kháng sinh có chủ động làm vi khuẩn tạo đúng đột biến kháng thuốc mà chúng cần không?",
+    "answers": [
+      "Có, nhưng chỉ ở virus",
+      "Có, luôn luôn",
+      "Không",
+      "Có, vì kháng sinh thiết kế DNA mới"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Các biến thể kháng thuốc có thể đã tồn tại hoặc phát sinh do quá trình biến đổi di truyền; kháng sinh tạo áp lực chọn lọc làm các biến thể kháng thuốc tăng tỷ lệ."
+  },
+  {
+    "id": "biology-b06-019",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Việc sử dụng kháng sinh không hợp lý có thể góp phần vào vấn đề nào?",
+    "answers": [
+      "Loại bỏ hoàn toàn mọi đột biến",
+      "Biến mọi vi khuẩn thành virus",
+      "Gia tăng chọn lọc vi khuẩn kháng thuốc",
+      "Ngăn vi khuẩn tiến hóa vĩnh viễn"
+    ],
+    "correctAnswer": "Gia tăng chọn lọc vi khuẩn kháng thuốc",
+    "explanation": "Đáp án đúng: Gia tăng chọn lọc vi khuẩn kháng thuốc. Việc sử dụng kháng sinh không phù hợp tạo áp lực chọn lọc, giúp những dòng kháng thuốc có lợi thế tương đối."
+  },
+  {
+    "id": "biology-b06-020",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự kháng thuốc trừ sâu ở quần thể côn trùng có thể hình thành theo cơ chế tương tự hiện tượng nào?",
+    "answers": [
+      "Kháng kháng sinh ở vi khuẩn",
+      "Tiêu hóa thức ăn",
+      "Đông máu ở người",
+      "Quang hợp ở cây"
+    ],
+    "correctAnswer": "Kháng kháng sinh ở vi khuẩn",
+    "explanation": "Đáp án đúng: Kháng kháng sinh ở vi khuẩn. Thuốc trừ sâu tạo áp lực chọn lọc, khiến các cá thể mang biến thể kháng thuốc có khả năng sống sót và truyền các allele liên quan."
+  },
+  {
+    "id": "biology-b06-021",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Thích nghi trong sinh học tiến hóa là gì?",
+    "answers": [
+      "Mọi đặc điểm của sinh vật đều hoàn hảo",
+      "Đặc điểm di truyền làm tăng khả năng sống sót hoặc sinh sản trong môi trường nhất định",
+      "Mọi hành vi học được",
+      "Mọi thay đổi xảy ra trong đời cá thể"
+    ],
+    "correctAnswer": "Đặc điểm di truyền làm tăng khả năng sống sót hoặc sinh sản trong môi trường nhất định",
+    "explanation": "Đáp án đúng: Đặc điểm di truyền làm tăng khả năng sống sót hoặc sinh sản trong môi trường nhất định. Thích nghi là kết quả quan trọng của quá trình chọn lọc tự nhiên."
+  },
+  {
+    "id": "biology-b06-022",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Bộ lông trắng của nhiều động vật sống trong môi trường tuyết có thể mang lại lợi ích nào?",
+    "answers": [
+      "Làm mất toàn bộ nhiệt cơ thể",
+      "Loại bỏ nhu cầu thức ăn",
+      "Làm chúng không cần sinh sản",
+      "Giúp ngụy trang"
+    ],
+    "correctAnswer": "Giúp ngụy trang",
+    "explanation": "Đáp án đúng: Giúp ngụy trang. Màu sắc gần với môi trường có thể làm giảm khả năng bị phát hiện bởi kẻ săn mồi hoặc con mồi."
+  },
+  {
+    "id": "biology-b06-023",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Lớp mỡ dày dưới da của nhiều động vật vùng lạnh có thể có vai trò thích nghi nào?",
+    "answers": [
+      "Ngăn hoàn toàn hô hấp",
+      "Thay thế hệ tuần hoàn",
+      "Giảm mất nhiệt",
+      "Tăng mất nhiệt tối đa"
+    ],
+    "correctAnswer": "Giảm mất nhiệt",
+    "explanation": "Đáp án đúng: Giảm mất nhiệt. Lớp mỡ dưới da có khả năng cách nhiệt, giúp nhiều loài động vật duy trì nhiệt độ cơ thể trong môi trường lạnh."
+  },
+  {
+    "id": "biology-b06-024",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Gai của nhiều loài xương rồng có thể giúp cây thích nghi với môi trường khô hạn bằng cách nào?",
+    "answers": [
+      "Giảm diện tích bề mặt và hạn chế mất nước",
+      "Ngăn hoàn toàn quang hợp",
+      "Làm cây không cần nước",
+      "Tăng diện tích lá rất lớn"
+    ],
+    "correctAnswer": "Giảm diện tích bề mặt và hạn chế mất nước",
+    "explanation": "Đáp án đúng: Giảm diện tích bề mặt và hạn chế mất nước. Lá biến đổi thành gai là một trong nhiều đặc điểm giúp xương rồng thích nghi với điều kiện khô hạn."
+  },
+  {
+    "id": "biology-b06-025",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Thân mọng nước của xương rồng có lợi ích quan trọng nào?",
+    "answers": [
+      "Thay thế rễ",
+      "Tạo máu",
+      "Loại bỏ hoàn toàn quang hợp",
+      "Dự trữ nước"
+    ],
+    "correctAnswer": "Dự trữ nước",
+    "explanation": "Đáp án đúng: Dự trữ nước. Mô mọng nước giúp nhiều loài thực vật sống ở vùng khô hạn tích trữ nước trong thời gian có nguồn cung."
+  },
+  {
+    "id": "biology-b06-026",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hình dạng cơ thể thuôn của cá là một thích nghi giúp ích chủ yếu cho hoạt động nào?",
+    "answers": [
+      "Di chuyển trong nước",
+      "Bay trong không khí",
+      "Leo cây",
+      "Sống trên sa mạc"
+    ],
+    "correctAnswer": "Di chuyển trong nước",
+    "explanation": "Đáp án đúng: Di chuyển trong nước. Hình dạng thuôn giúp giảm lực cản của nước và hỗ trợ khả năng bơi."
+  },
+  {
+    "id": "biology-b06-027",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Bàn chân có màng của vịt hỗ trợ chủ yếu cho hoạt động nào?",
+    "answers": [
+      "Bay bằng chân",
+      "Quang hợp",
+      "Bơi",
+      "Đào đá"
+    ],
+    "correctAnswer": "Bơi",
+    "explanation": "Đáp án đúng: Bơi. Màng giữa các ngón làm tăng diện tích chân tác động lên nước, hỗ trợ vịt di chuyển hiệu quả hơn khi bơi."
+  },
+  {
+    "id": "biology-b06-028",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Mỏ của các loài chim khác nhau có thể có hình dạng khác nhau chủ yếu liên quan tới yếu tố nào?",
+    "answers": [
+      "Số lượng nhiễm sắc thể trong mọi trường hợp",
+      "Nguồn thức ăn và cách kiếm ăn",
+      "Tên của loài",
+      "Màu của bầu trời"
+    ],
+    "correctAnswer": "Nguồn thức ăn và cách kiếm ăn",
+    "explanation": "Đáp án đúng: Nguồn thức ăn và cách kiếm ăn. Hình dạng mỏ có thể chịu tác động của chọn lọc tự nhiên tùy theo loại thức ăn và phương thức khai thác thức ăn."
+  },
+  {
+    "id": "biology-b06-029",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Một đặc điểm thích nghi có nhất thiết phải hoàn hảo tuyệt đối không?",
+    "answers": [
+      "Có, mọi sinh vật đều thích nghi hoàn hảo",
+      "Không",
+      "Có",
+      "Có, nếu do chọn lọc tự nhiên"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Tiến hóa hoạt động trên biến dị sẵn có và chịu nhiều ràng buộc lịch sử, di truyền và sinh thái; thích nghi không đồng nghĩa với sự hoàn hảo tuyệt đối."
+  },
+  {
+    "id": "biology-b06-030",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Tại sao một đặc điểm thích nghi tốt trong môi trường này có thể không có lợi trong môi trường khác?",
+    "answers": [
+      "Mọi môi trường đều hoàn toàn giống nhau",
+      "Gene ngừng tồn tại khi đổi môi trường",
+      "Giá trị thích nghi phụ thuộc điều kiện môi trường",
+      "Chọn lọc tự nhiên chỉ hoạt động ở một nơi"
+    ],
+    "correctAnswer": "Giá trị thích nghi phụ thuộc điều kiện môi trường",
+    "explanation": "Đáp án đúng: Giá trị thích nghi phụ thuộc điều kiện môi trường. Một đặc điểm mang lại lợi thế trong hoàn cảnh này có thể trung tính hoặc bất lợi khi điều kiện sinh thái thay đổi."
+  },
+  {
+    "id": "biology-b06-031",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Chọn lọc nhân tạo là quá trình nào?",
+    "answers": [
+      "Con người lựa chọn cá thể có đặc điểm mong muốn để sinh sản",
+      "Mọi sinh vật tự thay đổi gene theo ý muốn",
+      "Loại bỏ hoàn toàn sinh sản hữu tính",
+      "Thiên nhiên lựa chọn mà không có tác động của con người"
+    ],
+    "correctAnswer": "Con người lựa chọn cá thể có đặc điểm mong muốn để sinh sản",
+    "explanation": "Đáp án đúng: Con người lựa chọn cá thể có đặc điểm mong muốn để sinh sản. Qua nhiều thế hệ, phương pháp này có thể tạo ra giống cây trồng và vật nuôi với những đặc điểm nổi bật."
+  },
+  {
+    "id": "biology-b06-032",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Việc con người chọn những con bò cho nhiều sữa để làm giống là ví dụ của gì?",
+    "answers": [
+      "Quang hợp",
+      "Chọn lọc tự nhiên thuần túy",
+      "Cộng sinh",
+      "Chọn lọc nhân tạo"
+    ],
+    "correctAnswer": "Chọn lọc nhân tạo",
+    "explanation": "Đáp án đúng: Chọn lọc nhân tạo. Con người chủ động lựa chọn cá thể mang đặc điểm mong muốn để tăng khả năng đặc điểm đó xuất hiện ở thế hệ sau."
+  },
+  {
+    "id": "biology-b06-033",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự đa dạng rất lớn giữa các giống chó nhà là bằng chứng rõ về sức mạnh của quá trình nào?",
+    "answers": [
+      "Hô hấp tế bào",
+      "Phân giải protein",
+      "Quang hợp",
+      "Chọn lọc nhân tạo"
+    ],
+    "correctAnswer": "Chọn lọc nhân tạo",
+    "explanation": "Đáp án đúng: Chọn lọc nhân tạo. Qua nhiều thế hệ, con người đã chọn các đặc điểm khác nhau về kích thước, hình dạng, hành vi và chức năng để tạo nên nhiều giống chó."
+  },
+  {
+    "id": "biology-b06-034",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Điểm khác biệt quan trọng giữa chọn lọc nhân tạo và chọn lọc tự nhiên là gì?",
+    "answers": [
+      "Chọn lọc nhân tạo không liên quan di truyền",
+      "Chọn lọc tự nhiên không liên quan đến sinh sản",
+      "Chọn lọc tự nhiên chỉ xảy ra trong phòng thí nghiệm",
+      "Chọn lọc nhân tạo do con người định hướng đặc điểm được lựa chọn"
+    ],
+    "correctAnswer": "Chọn lọc nhân tạo do con người định hướng đặc điểm được lựa chọn",
+    "explanation": "Đáp án đúng: Chọn lọc nhân tạo do con người định hướng đặc điểm được lựa chọn. Trong chọn lọc tự nhiên, sự khác biệt về thành công sinh sản xuất phát từ tương tác giữa sinh vật và môi trường."
+  },
+  {
+    "id": "biology-b06-035",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Trong sinh học tiến hóa, đơn vị thường được xem là trực tiếp tiến hóa qua các thế hệ là gì?",
+    "answers": [
+      "Một tế bào đơn lẻ của cơ thể",
+      "Quần thể",
+      "Một cơ quan",
+      "Một protein"
+    ],
+    "correctAnswer": "Quần thể",
+    "explanation": "Đáp án đúng: Quần thể. Cá thể có thể sống sót hoặc sinh sản khác nhau, nhưng tiến hóa được nhận biết qua sự thay đổi thành phần di truyền của quần thể qua các thế hệ."
+  },
+  {
+    "id": "biology-b06-036",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Tần số allele mô tả điều gì?",
+    "answers": [
+      "Tỷ lệ của một allele trong vốn gene của quần thể",
+      "Khối lượng trung bình của tế bào",
+      "Số cơ quan trong cơ thể",
+      "Tuổi trung bình của cá thể"
+    ],
+    "correctAnswer": "Tỷ lệ của một allele trong vốn gene của quần thể",
+    "explanation": "Đáp án đúng: Tỷ lệ của một allele trong vốn gene của quần thể. Sự thay đổi tần số allele qua các thế hệ là một cách quan trọng để mô tả tiến hóa."
+  },
+  {
+    "id": "biology-b06-037",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Vốn gene của một quần thể là gì?",
+    "answers": [
+      "Toàn bộ các allele có trong quần thể",
+      "Chỉ các allele trội",
+      "Chỉ các allele lặn",
+      "Chỉ DNA của cá thể lớn nhất"
+    ],
+    "correctAnswer": "Toàn bộ các allele có trong quần thể",
+    "explanation": "Đáp án đúng: Toàn bộ các allele có trong quần thể. Vốn gene phản ánh nguồn biến dị di truyền mà quần thể đang sở hữu."
+  },
+  {
+    "id": "biology-b06-038",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Nếu tần số của một allele thay đổi từ thế hệ này sang thế hệ khác, điều đó có thể được xem là gì?",
+    "answers": [
+      "Quá trình tiêu hóa",
+      "Sự biến mất của DNA",
+      "Bằng chứng quần thể không thay đổi",
+      "Một biểu hiện của tiến hóa ở cấp quần thể"
+    ],
+    "correctAnswer": "Một biểu hiện của tiến hóa ở cấp quần thể",
+    "explanation": "Đáp án đúng: Một biểu hiện của tiến hóa ở cấp quần thể. Tiến hóa vi mô thường được mô tả bằng sự thay đổi tần số allele qua thời gian."
+  },
+  {
+    "id": "biology-b06-039",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Phiêu bạt di truyền là sự thay đổi tần số allele chủ yếu do yếu tố nào?",
+    "answers": [
+      "Quang hợp",
+      "Mọi allele đều có fitness bằng 0",
+      "Ngẫu nhiên",
+      "Chọn lọc có chủ đích của sinh vật"
+    ],
+    "correctAnswer": "Ngẫu nhiên",
+    "explanation": "Đáp án đúng: Ngẫu nhiên. Phiêu bạt di truyền là sự dao động tần số allele do các sự kiện ngẫu nhiên trong quá trình sinh sản và tồn tại của quần thể."
+  },
+  {
+    "id": "biology-b06-040",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Phiêu bạt di truyền thường có tác động mạnh hơn ở quần thể nào?",
+    "answers": [
+      "Quần thể cực lớn",
+      "Chỉ quần thể thực vật",
+      "Quần thể nhỏ",
+      "Chỉ quần thể vi khuẩn"
+    ],
+    "correctAnswer": "Quần thể nhỏ",
+    "explanation": "Đáp án đúng: Quần thể nhỏ. Trong quần thể nhỏ, các sự kiện ngẫu nhiên có thể làm tần số allele thay đổi mạnh hơn từ thế hệ này sang thế hệ khác."
+  },
+  {
+    "id": "biology-b06-041",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Hiệu ứng thắt cổ chai xảy ra khi nào?",
+    "answers": [
+      "Mọi cá thể di cư vào quần thể",
+      "Kích thước quần thể giảm mạnh trong thời gian ngắn",
+      "Quần thể tăng kích thước vô hạn",
+      "Không có cá thể nào chết"
+    ],
+    "correctAnswer": "Kích thước quần thể giảm mạnh trong thời gian ngắn",
+    "explanation": "Đáp án đúng: Kích thước quần thể giảm mạnh trong thời gian ngắn. Những cá thể sống sót có thể chỉ mang một phần biến dị di truyền của quần thể ban đầu."
+  },
+  {
+    "id": "biology-b06-042",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Một hậu quả thường gặp của hiệu ứng thắt cổ chai là gì?",
+    "answers": [
+      "Luôn tăng gấp đôi mọi allele",
+      "Giảm đa dạng di truyền",
+      "Ngăn hoàn toàn phiêu bạt di truyền",
+      "Tạo ra tất cả allele mới"
+    ],
+    "correctAnswer": "Giảm đa dạng di truyền",
+    "explanation": "Đáp án đúng: Giảm đa dạng di truyền. Khi chỉ một phần nhỏ quần thể sống sót, nhiều allele hiếm có thể bị mất hoàn toàn do ngẫu nhiên."
+  },
+  {
+    "id": "biology-b06-043",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Hiệu ứng người sáng lập xảy ra khi nào?",
+    "answers": [
+      "Một nhóm nhỏ cá thể thiết lập quần thể mới",
+      "Một cá thể biến thành loài mới ngay lập tức",
+      "Mọi quần thể trên thế giới hợp nhất",
+      "Toàn bộ quần thể ngừng sinh sản"
+    ],
+    "correctAnswer": "Một nhóm nhỏ cá thể thiết lập quần thể mới",
+    "explanation": "Đáp án đúng: Một nhóm nhỏ cá thể thiết lập quần thể mới. Tần số allele của nhóm sáng lập có thể khác đáng kể so với quần thể nguồn chỉ do lấy mẫu ngẫu nhiên."
+  },
+  {
+    "id": "biology-b06-044",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Dòng gene là gì?",
+    "answers": [
+      "Sự lưu thông của máu",
+      "Sự truyền xung thần kinh",
+      "Sự chuyển glucose vào tế bào",
+      "Sự di chuyển allele giữa các quần thể"
+    ],
+    "correctAnswer": "Sự di chuyển allele giữa các quần thể",
+    "explanation": "Đáp án đúng: Sự di chuyển allele giữa các quần thể. Dòng gene thường xảy ra khi cá thể hoặc giao tử di chuyển giữa các quần thể và tham gia sinh sản."
+  },
+  {
+    "id": "biology-b06-045",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Dòng gene giữa hai quần thể thường có xu hướng nào?",
+    "answers": [
+      "Làm giảm sự khác biệt di truyền giữa chúng",
+      "Xóa toàn bộ DNA",
+      "Ngăn mọi sinh sản",
+      "Luôn làm chúng khác nhau hơn"
+    ],
+    "correctAnswer": "Làm giảm sự khác biệt di truyền giữa chúng",
+    "explanation": "Đáp án đúng: Làm giảm sự khác biệt di truyền giữa chúng. Việc trao đổi allele có thể khiến thành phần di truyền của các quần thể trở nên giống nhau hơn."
+  },
+  {
+    "id": "biology-b06-046",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hạt phấn được gió mang từ quần thể cây này sang quần thể cây khác và tham gia thụ tinh là ví dụ của gì?",
+    "answers": [
+      "Đa bội hóa",
+      "Dòng gene",
+      "Đột biến điểm",
+      "Phiêu bạt di truyền bắt buộc"
+    ],
+    "correctAnswer": "Dòng gene",
+    "explanation": "Đáp án đúng: Dòng gene. Giao tử mang allele từ một quần thể sang quần thể khác có thể làm thay đổi thành phần di truyền của quần thể nhận."
+  },
+  {
+    "id": "biology-b06-047",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Giao phối không ngẫu nhiên xảy ra khi nào?",
+    "answers": [
+      "Mọi cá thể có xác suất giao phối hoàn toàn như nhau",
+      "Mọi giao tử đều giống nhau",
+      "Không có cá thể nào sinh sản",
+      "Khả năng giao phối giữa các cá thể phụ thuộc vào đặc điểm của chúng"
+    ],
+    "correctAnswer": "Khả năng giao phối giữa các cá thể phụ thuộc vào đặc điểm của chúng",
+    "explanation": "Đáp án đúng: Khả năng giao phối giữa các cá thể phụ thuộc vào đặc điểm của chúng. Việc lựa chọn bạn tình có thể làm thay đổi tần số kiểu gene và ảnh hưởng tới quá trình tiến hóa."
+  },
+  {
+    "id": "biology-b06-048",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Chọn lọc giới tính liên quan trực tiếp nhất tới yếu tố nào?",
+    "answers": [
+      "Khả năng tạo glucose của động vật",
+      "Khả năng giành được bạn tình và sinh sản",
+      "Số lượng ribosome",
+      "Khả năng quang hợp"
+    ],
+    "correctAnswer": "Khả năng giành được bạn tình và sinh sản",
+    "explanation": "Đáp án đúng: Khả năng giành được bạn tình và sinh sản. Những đặc điểm giúp cá thể cạnh tranh bạn tình hoặc hấp dẫn bạn tình có thể được chọn lọc qua nhiều thế hệ."
+  },
+  {
+    "id": "biology-b06-049",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Bộ lông sặc sỡ của chim công đực thường được dùng làm ví dụ cho quá trình nào?",
+    "answers": [
+      "Chọn lọc giới tính",
+      "Đa bội hóa",
+      "Phiêu bạt di truyền duy nhất",
+      "Sinh sản vô tính"
+    ],
+    "correctAnswer": "Chọn lọc giới tính",
+    "explanation": "Đáp án đúng: Chọn lọc giới tính. Những đặc điểm nổi bật có thể được duy trì nếu chúng làm tăng khả năng thu hút bạn tình và thành công sinh sản."
+  },
+  {
+    "id": "biology-b06-050",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Bốn cơ chế quan trọng có thể trực tiếp làm thay đổi tần số allele của quần thể gồm những cơ chế nào?",
+    "answers": [
+      "Đột biến, chọn lọc tự nhiên, phiêu bạt di truyền và dòng gene",
+      "Hô hấp, tiêu hóa, bài tiết và tuần hoàn",
+      "Nguyên phân, quang hợp, tiêu hóa và bài tiết",
+      "Dịch mã, hô hấp, tuần hoàn và vận động"
+    ],
+    "correctAnswer": "Đột biến, chọn lọc tự nhiên, phiêu bạt di truyền và dòng gene",
+    "explanation": "Đáp án đúng: Đột biến, chọn lọc tự nhiên, phiêu bạt di truyền và dòng gene. Đây là những cơ chế nền tảng làm thay đổi thành phần di truyền của quần thể và thúc đẩy quá trình tiến hóa."
+  },
+  {
+    "id": "biology-b06-051",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Hóa thạch là gì?",
+    "answers": [
+      "Di tích hoặc dấu vết của sinh vật sống trong quá khứ được bảo tồn",
+      "Chỉ là đá có hình dạng đặc biệt",
+      "Sinh vật đang sống",
+      "Một dạng tế bào"
+    ],
+    "correctAnswer": "Di tích hoặc dấu vết của sinh vật sống trong quá khứ được bảo tồn",
+    "explanation": "Đáp án đúng: Di tích hoặc dấu vết của sinh vật sống trong quá khứ được bảo tồn. Hóa thạch cung cấp bằng chứng trực tiếp quan trọng về lịch sử sự sống trên Trái Đất."
+  },
+  {
+    "id": "biology-b06-052",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Hóa thạch thường được tìm thấy nhiều trong loại đá nào?",
+    "answers": [
+      "Kim cương tinh khiết",
+      "Đá magma nóng chảy",
+      "Đá trầm tích",
+      "Magma trong lòng đất"
+    ],
+    "correctAnswer": "Đá trầm tích",
+    "explanation": "Đáp án đúng: Đá trầm tích. Trầm tích có thể chôn vùi xác hoặc dấu vết sinh vật và bảo tồn chúng trong thời gian rất dài."
+  },
+  {
+    "id": "biology-b06-053",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hóa thạch giúp các nhà khoa học nghiên cứu điều gì?",
+    "answers": [
+      "Các dạng sống từng tồn tại và sự thay đổi của chúng qua thời gian",
+      "Chỉ thời tiết hiện tại",
+      "Chỉ cấu tạo nguyên tử",
+      "Chỉ chuyển động của hành tinh"
+    ],
+    "correctAnswer": "Các dạng sống từng tồn tại và sự thay đổi của chúng qua thời gian",
+    "explanation": "Đáp án đúng: Các dạng sống từng tồn tại và sự thay đổi của chúng qua thời gian. Hồ sơ hóa thạch cho thấy nhiều nhóm sinh vật xuất hiện, biến đổi và tuyệt chủng trong lịch sử Trái Đất."
+  },
+  {
+    "id": "biology-b06-054",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Theo nguyên tắc chồng lớp trong một chuỗi địa tầng không bị đảo lộn, lớp đá nằm sâu hơn thường có đặc điểm nào?",
+    "answers": [
+      "Luôn có cùng tuổi với lớp trên",
+      "Trẻ hơn mọi lớp phía trên",
+      "Cổ hơn lớp nằm phía trên",
+      "Không thể chứa hóa thạch"
+    ],
+    "correctAnswer": "Cổ hơn lớp nằm phía trên",
+    "explanation": "Đáp án đúng: Cổ hơn lớp nằm phía trên. Trong điều kiện địa tầng không bị xáo trộn, các lớp trầm tích thường được hình thành tuần tự từ dưới lên trên."
+  },
+  {
+    "id": "biology-b06-055",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Phương pháp xác định tuổi tương đối của hóa thạch chủ yếu cho biết điều gì?",
+    "answers": [
+      "Khối lượng của sinh vật khi còn sống",
+      "Hóa thạch nào cổ hơn hoặc trẻ hơn hóa thạch khác",
+      "Trình tự DNA hoàn chỉnh",
+      "Tuổi chính xác đến từng giây"
+    ],
+    "correctAnswer": "Hóa thạch nào cổ hơn hoặc trẻ hơn hóa thạch khác",
+    "explanation": "Đáp án đúng: Hóa thạch nào cổ hơn hoặc trẻ hơn hóa thạch khác. Tuổi tương đối thường được suy ra từ vị trí địa tầng và mối quan hệ giữa các lớp đá."
+  },
+  {
+    "id": "biology-b06-056",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Phương pháp định tuổi bằng đồng vị phóng xạ dựa trên đặc điểm nào?",
+    "answers": [
+      "Kích thước của sinh vật",
+      "Số lượng tế bào còn lại",
+      "Màu sắc của hóa thạch",
+      "Tốc độ phân rã đặc trưng của các đồng vị phóng xạ"
+    ],
+    "correctAnswer": "Tốc độ phân rã đặc trưng của các đồng vị phóng xạ",
+    "explanation": "Đáp án đúng: Tốc độ phân rã đặc trưng của các đồng vị phóng xạ. Tỷ lệ giữa đồng vị mẹ và sản phẩm phân rã có thể được dùng để ước tính tuổi của mẫu thích hợp."
+  },
+  {
+    "id": "biology-b06-057",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Chu kỳ bán rã của một đồng vị phóng xạ là gì?",
+    "answers": [
+      "Thời gian để toàn bộ nguyên tử biến mất",
+      "Thời gian để một nửa lượng đồng vị phóng xạ ban đầu phân rã",
+      "Tuổi tối đa của mọi hóa thạch",
+      "Thời gian một tế bào nguyên phân"
+    ],
+    "correctAnswer": "Thời gian để một nửa lượng đồng vị phóng xạ ban đầu phân rã",
+    "explanation": "Đáp án đúng: Thời gian để một nửa lượng đồng vị phóng xạ ban đầu phân rã. Chu kỳ bán rã là đại lượng quan trọng trong nhiều phương pháp định tuổi phóng xạ."
+  },
+  {
+    "id": "biology-b06-058",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Carbon-14 đặc biệt hữu ích để định tuổi loại mẫu nào?",
+    "answers": [
+      "Đá cổ hàng tỷ năm trong mọi trường hợp",
+      "Lõi kim loại của Trái Đất",
+      "Vật chất hữu cơ tương đối trẻ",
+      "Mọi hóa thạch bất kể tuổi"
+    ],
+    "correctAnswer": "Vật chất hữu cơ tương đối trẻ",
+    "explanation": "Đáp án đúng: Vật chất hữu cơ tương đối trẻ. Carbon-14 có chu kỳ bán rã khoảng 5.730 năm nên thường phù hợp với các mẫu hữu cơ có tuổi đến khoảng vài chục nghìn năm."
+  },
+  {
+    "id": "biology-b06-059",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hồ sơ hóa thạch có hoàn chỉnh tuyệt đối về mọi sinh vật từng sống không?",
+    "answers": [
+      "Có",
+      "Không",
+      "Chỉ hoàn chỉnh với thực vật",
+      "Chỉ hoàn chỉnh với động vật"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Quá trình hình thành hóa thạch đòi hỏi những điều kiện nhất định nên phần lớn sinh vật chết đi không trở thành hóa thạch."
+  },
+  {
+    "id": "biology-b06-060",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sinh vật có bộ phận cứng như xương, răng hoặc vỏ thường có khả năng để lại hóa thạch thế nào so với sinh vật hoàn toàn mềm?",
+    "answers": [
+      "Cao hơn",
+      "Không bao giờ hóa thạch",
+      "Hoàn toàn bằng nhau",
+      "Thấp hơn trong mọi trường hợp"
+    ],
+    "correctAnswer": "Cao hơn",
+    "explanation": "Đáp án đúng: Cao hơn. Các cấu trúc cứng thường chống phân hủy tốt hơn và dễ được bảo tồn trong trầm tích."
+  },
+  {
+    "id": "biology-b06-061",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hóa thạch chuyển tiếp có ý nghĩa gì đối với nghiên cứu tiến hóa?",
+    "answers": [
+      "Chứng minh sinh vật không bao giờ thay đổi",
+      "Không cung cấp thông tin tiến hóa",
+      "Có thể mang tổ hợp đặc điểm của các nhóm tổ tiên và nhóm hậu duệ",
+      "Luôn là tổ tiên trực tiếp của mọi loài hiện đại"
+    ],
+    "correctAnswer": "Có thể mang tổ hợp đặc điểm của các nhóm tổ tiên và nhóm hậu duệ",
+    "explanation": "Đáp án đúng: Có thể mang tổ hợp đặc điểm của các nhóm tổ tiên và nhóm hậu duệ. Những hóa thạch này giúp tái dựng các giai đoạn chuyển đổi trong lịch sử tiến hóa."
+  },
+  {
+    "id": "biology-b06-062",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Archaeopteryx nổi tiếng vì hóa thạch của nó có sự kết hợp đặc điểm của những nhóm nào?",
+    "answers": [
+      "Khủng long chân thú và chim",
+      "Cá và động vật có vú",
+      "Lưỡng cư và côn trùng",
+      "Thực vật và động vật"
+    ],
+    "correctAnswer": "Khủng long chân thú và chim",
+    "explanation": "Đáp án đúng: Khủng long chân thú và chim. Archaeopteryx có lông vũ và cánh nhưng đồng thời mang nhiều đặc điểm xương giống các khủng long chân thú."
+  },
+  {
+    "id": "biology-b06-063",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Tiktaalik thường được nhắc tới trong nghiên cứu quá trình chuyển đổi tiến hóa nào?",
+    "answers": [
+      "Từ động vật có vú thành cá",
+      "Từ chim thành côn trùng",
+      "Từ thực vật thành động vật",
+      "Từ cá có vây thùy tới các động vật có xương sống bốn chi đầu tiên"
+    ],
+    "correctAnswer": "Từ cá có vây thùy tới các động vật có xương sống bốn chi đầu tiên",
+    "explanation": "Đáp án đúng: Từ cá có vây thùy tới các động vật có xương sống bốn chi đầu tiên. Tiktaalik mang cả nhiều đặc điểm giống cá và các đặc điểm liên quan đến tổ tiên của động vật bốn chi."
+  },
+  {
+    "id": "biology-b06-064",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Các hóa thạch cá voi cổ đại có chân sau phát triển hơn cá voi hiện đại cung cấp bằng chứng cho điều gì?",
+    "answers": [
+      "Cá voi có nguồn gốc trực tiếp từ cá hiện đại",
+      "Cá voi chưa từng tiến hóa",
+      "Tổ tiên cá voi từng là động vật có vú sống trên cạn",
+      "Cá voi không phải động vật có vú"
+    ],
+    "correctAnswer": "Tổ tiên cá voi từng là động vật có vú sống trên cạn",
+    "explanation": "Đáp án đúng: Tổ tiên cá voi từng là động vật có vú sống trên cạn. Hồ sơ hóa thạch cho thấy nhiều giai đoạn chuyển đổi từ động vật có vú trên cạn sang các dạng ngày càng thích nghi với môi trường nước."
+  },
+  {
+    "id": "biology-b06-065",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Cơ quan tương đồng là những cơ quan có đặc điểm cơ bản nào?",
+    "answers": [
+      "Luôn giống hệt nhau về hình dạng",
+      "Có chức năng giống nhau nhưng chắc chắn không có quan hệ nguồn gốc",
+      "Có nguồn gốc cấu trúc chung nhưng có thể thực hiện chức năng khác nhau",
+      "Chỉ tồn tại ở một loài"
+    ],
+    "correctAnswer": "Có nguồn gốc cấu trúc chung nhưng có thể thực hiện chức năng khác nhau",
+    "explanation": "Đáp án đúng: Có nguồn gốc cấu trúc chung nhưng có thể thực hiện chức năng khác nhau. Cơ quan tương đồng là bằng chứng quan trọng về tổ tiên chung."
+  },
+  {
+    "id": "biology-b06-066",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Chi trước của người, cánh dơi và vây trước của cá voi là ví dụ điển hình của gì?",
+    "answers": [
+      "Đa bội",
+      "Cơ quan tương đồng",
+      "Đột biến gene",
+      "Cơ quan tương tự hoàn toàn"
+    ],
+    "correctAnswer": "Cơ quan tương đồng",
+    "explanation": "Đáp án đúng: Cơ quan tương đồng. Chúng có cùng mô hình xương cơ bản của chi trước động vật bốn chi nhưng đã được biến đổi để thực hiện những chức năng khác nhau."
+  },
+  {
+    "id": "biology-b06-067",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự tồn tại của cơ quan tương đồng ở nhiều loài khác nhau ủng hộ mạnh nhất cho nhận định nào?",
+    "answers": [
+      "Mọi sinh vật có kích thước giống nhau",
+      "Các loài có thể có tổ tiên chung",
+      "Mọi loài có chức năng giống nhau",
+      "Các loài được hình thành hoàn toàn độc lập"
+    ],
+    "correctAnswer": "Các loài có thể có tổ tiên chung",
+    "explanation": "Đáp án đúng: Các loài có thể có tổ tiên chung. Cùng một cấu trúc nền tảng được biến đổi theo các hướng khác nhau là dấu hiệu của sự kế thừa từ tổ tiên."
+  },
+  {
+    "id": "biology-b06-068",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Cơ quan tương tự là những cơ quan có đặc điểm nào?",
+    "answers": [
+      "Luôn có nguồn gốc hoàn toàn giống nhau",
+      "Có chức năng tương tự nhưng nguồn gốc tiến hóa khác nhau",
+      "Chỉ xuất hiện ở cùng một loài",
+      "Không có chức năng"
+    ],
+    "correctAnswer": "Có chức năng tương tự nhưng nguồn gốc tiến hóa khác nhau",
+    "explanation": "Đáp án đúng: Có chức năng tương tự nhưng nguồn gốc tiến hóa khác nhau. Những cấu trúc này thường hình thành khi các nhóm sinh vật khác nhau thích nghi với những áp lực môi trường tương tự."
+  },
+  {
+    "id": "biology-b06-069",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Cánh chim và cánh côn trùng xét như cơ quan dùng để bay là ví dụ điển hình của gì?",
+    "answers": [
+      "Cơ quan thoái hóa",
+      "Đột biến lệch bội",
+      "Cơ quan tương đồng hoàn toàn về nguồn gốc",
+      "Cơ quan tương tự"
+    ],
+    "correctAnswer": "Cơ quan tương tự",
+    "explanation": "Đáp án đúng: Cơ quan tương tự. Cả hai đều phục vụ hoạt động bay nhưng có nguồn gốc cấu trúc và lịch sử tiến hóa khác nhau."
+  },
+  {
+    "id": "biology-b06-070",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự xuất hiện độc lập của những đặc điểm tương tự ở các nhóm sinh vật không gần nhau được gọi là gì?",
+    "answers": [
+      "Phiên mã",
+      "Tiến hóa hội tụ",
+      "Tiến hóa phân kỳ",
+      "Giảm phân"
+    ],
+    "correctAnswer": "Tiến hóa hội tụ",
+    "explanation": "Đáp án đúng: Tiến hóa hội tụ. Các áp lực chọn lọc tương tự có thể làm những nhóm không gần nhau tiến hóa các giải pháp chức năng giống nhau."
+  },
+  {
+    "id": "biology-b06-071",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hình dạng cơ thể thuôn tương tự giữa cá mập và cá heo là ví dụ của hiện tượng nào?",
+    "answers": [
+      "Phiêu bạt di truyền duy nhất",
+      "Đa bội",
+      "Đồng trội",
+      "Tiến hóa hội tụ"
+    ],
+    "correctAnswer": "Tiến hóa hội tụ",
+    "explanation": "Đáp án đúng: Tiến hóa hội tụ. Cá mập là cá còn cá heo là động vật có vú, nhưng cả hai đã tiến hóa hình dạng cơ thể phù hợp với việc di chuyển hiệu quả trong nước."
+  },
+  {
+    "id": "biology-b06-072",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Tiến hóa phân kỳ xảy ra khi nào?",
+    "answers": [
+      "Các nhóm có chung tổ tiên tích lũy những đặc điểm khác nhau",
+      "Hai cá thể trở thành một cá thể",
+      "DNA ngừng biến đổi",
+      "Các loài không họ hàng trở nên giống nhau do môi trường"
+    ],
+    "correctAnswer": "Các nhóm có chung tổ tiên tích lũy những đặc điểm khác nhau",
+    "explanation": "Đáp án đúng: Các nhóm có chung tổ tiên tích lũy những đặc điểm khác nhau. Những áp lực chọn lọc và môi trường khác nhau có thể làm các dòng tiến hóa ngày càng phân hóa."
+  },
+  {
+    "id": "biology-b06-073",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Cơ quan tương đồng thường gắn chặt với kiểu tiến hóa nào?",
+    "answers": [
+      "Tiến hóa phân kỳ",
+      "Tiến hóa hội tụ duy nhất",
+      "Không liên quan tiến hóa",
+      "Đa bội hóa bắt buộc"
+    ],
+    "correctAnswer": "Tiến hóa phân kỳ",
+    "explanation": "Đáp án đúng: Tiến hóa phân kỳ. Các cấu trúc có nguồn gốc chung được biến đổi theo những hướng khác nhau khi các dòng tiến hóa thích nghi với các chức năng hoặc môi trường khác nhau."
+  },
+  {
+    "id": "biology-b06-074",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Cơ quan thoái hóa là gì?",
+    "answers": [
+      "Cơ quan mới xuất hiện trong một ngày",
+      "Cấu trúc còn lại từ tổ tiên nhưng đã giảm hoặc thay đổi chức năng",
+      "Cơ quan luôn không chứa tế bào",
+      "Cơ quan chỉ tồn tại ở thực vật"
+    ],
+    "correctAnswer": "Cấu trúc còn lại từ tổ tiên nhưng đã giảm hoặc thay đổi chức năng",
+    "explanation": "Đáp án đúng: Cấu trúc còn lại từ tổ tiên nhưng đã giảm hoặc thay đổi chức năng. Cơ quan thoái hóa có thể cung cấp thông tin về lịch sử tiến hóa của một loài."
+  },
+  {
+    "id": "biology-b06-075",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Xương chậu nhỏ còn lại ở cá voi hiện đại là bằng chứng liên quan đến điều gì?",
+    "answers": [
+      "Cá voi là cá thật sự",
+      "Cá voi có nguồn gốc từ chim",
+      "Tổ tiên cá voi từng có chi sau phát triển hơn",
+      "Cá voi không có tổ tiên"
+    ],
+    "correctAnswer": "Tổ tiên cá voi từng có chi sau phát triển hơn",
+    "explanation": "Đáp án đúng: Tổ tiên cá voi từng có chi sau phát triển hơn. Các xương chậu và cấu trúc chi sau giảm mạnh ở cá voi hiện đại phản ánh nguồn gốc từ tổ tiên động vật có vú sống trên cạn."
+  },
+  {
+    "id": "biology-b06-076",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Một số loài rắn còn giữ các xương nhỏ liên quan đến chi sau của tổ tiên. Đây là ví dụ của gì?",
+    "answers": [
+      "Đa bội",
+      "Gene trội",
+      "Cơ quan tương tự dùng để bay",
+      "Cấu trúc thoái hóa"
+    ],
+    "correctAnswer": "Cấu trúc thoái hóa",
+    "explanation": "Đáp án đúng: Cấu trúc thoái hóa. Những phần xương còn lại là dấu vết của tổ tiên từng có chi phát triển hơn."
+  },
+  {
+    "id": "biology-b06-077",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Phôi sinh học so sánh có thể cung cấp bằng chứng cho điều gì?",
+    "answers": [
+      "Chỉ tốc độ chạy",
+      "Chỉ lượng thức ăn sinh vật cần",
+      "Quan hệ tiến hóa giữa các nhóm sinh vật",
+      "Chỉ tuổi của một cá thể"
+    ],
+    "correctAnswer": "Quan hệ tiến hóa giữa các nhóm sinh vật",
+    "explanation": "Đáp án đúng: Quan hệ tiến hóa giữa các nhóm sinh vật. Những điểm tương đồng trong quá trình phát triển phôi có thể phản ánh các chương trình phát triển được kế thừa từ tổ tiên chung."
+  },
+  {
+    "id": "biology-b06-078",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Phôi của nhiều động vật có xương sống có một số đặc điểm phát triển tương đồng ở giai đoạn sớm. Điều này gợi ý điều gì?",
+    "answers": [
+      "Chúng chia sẻ một phần lịch sử tiến hóa chung",
+      "Mọi loài trưởng thành đều giống nhau",
+      "Tiến hóa không xảy ra",
+      "Mọi phôi đều trở thành cùng một loài"
+    ],
+    "correctAnswer": "Chúng chia sẻ một phần lịch sử tiến hóa chung",
+    "explanation": "Đáp án đúng: Chúng chia sẻ một phần lịch sử tiến hóa chung. Các cơ chế phát triển tương đồng có thể được bảo tồn từ tổ tiên chung dù cơ thể trưởng thành rất khác nhau."
+  },
+  {
+    "id": "biology-b06-079",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Việc hầu hết sinh vật sử dụng DNA làm vật chất di truyền cung cấp bằng chứng cho điều gì?",
+    "answers": [
+      "DNA không thay đổi",
+      "Nguồn gốc chung sâu xa của sự sống",
+      "Mọi sinh vật có cùng số nhiễm sắc thể",
+      "Mọi sinh vật là cùng một loài"
+    ],
+    "correctAnswer": "Nguồn gốc chung sâu xa của sự sống",
+    "explanation": "Đáp án đúng: Nguồn gốc chung sâu xa của sự sống. Sự thống nhất trong cơ chế lưu trữ và truyền thông tin di truyền là một bằng chứng mạnh về quan hệ tiến hóa giữa các sinh vật."
+  },
+  {
+    "id": "biology-b06-080",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Mã di truyền gần như thống nhất ở phần lớn sinh vật cho thấy điều gì?",
+    "answers": [
+      "Mọi sinh vật có gene giống hệt nhau",
+      "Các dạng sống có quan hệ nguồn gốc chung",
+      "Mọi sinh vật có cùng kiểu hình",
+      "Mọi sinh vật tạo cùng một protein"
+    ],
+    "correctAnswer": "Các dạng sống có quan hệ nguồn gốc chung",
+    "explanation": "Đáp án đúng: Các dạng sống có quan hệ nguồn gốc chung. Việc các codon có ý nghĩa tương tự trong phần lớn sinh vật phản ánh sự bảo tồn sâu sắc của hệ thống di truyền."
+  },
+  {
+    "id": "biology-b06-081",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Khi so sánh hai loài, trình tự DNA càng giống nhau thường gợi ý điều gì?",
+    "answers": [
+      "Hai loài có cùng kích thước",
+      "Hai loài có cùng môi trường sống",
+      "Hai loài chắc chắn là cùng một cá thể",
+      "Quan hệ tiến hóa có xu hướng gần hơn"
+    ],
+    "correctAnswer": "Quan hệ tiến hóa có xu hướng gần hơn",
+    "explanation": "Đáp án đúng: Quan hệ tiến hóa có xu hướng gần hơn. Các loài có tổ tiên chung gần đây thường tích lũy ít khác biệt trình tự hơn so với các loài đã phân tách từ lâu."
+  },
+  {
+    "id": "biology-b06-082",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Ngoài DNA, các nhà khoa học có thể so sánh đại phân tử nào để nghiên cứu quan hệ tiến hóa?",
+    "answers": [
+      "Oxy phân tử duy nhất",
+      "Muối ăn",
+      "Protein",
+      "Nước"
+    ],
+    "correctAnswer": "Protein",
+    "explanation": "Đáp án đúng: Protein. Trình tự amino acid của các protein tương đồng có thể được so sánh để suy luận mức độ quan hệ giữa các loài."
+  },
+  {
+    "id": "biology-b06-083",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Cytochrome c từng được sử dụng rộng rãi trong nghiên cứu tiến hóa vì lý do nào?",
+    "answers": [
+      "Nó là một nhiễm sắc thể",
+      "Protein này hiện diện ở nhiều sinh vật và trình tự có thể được so sánh",
+      "Nó không chứa amino acid",
+      "Nó chỉ tồn tại ở người"
+    ],
+    "correctAnswer": "Protein này hiện diện ở nhiều sinh vật và trình tự có thể được so sánh",
+    "explanation": "Đáp án đúng: Protein này hiện diện ở nhiều sinh vật và trình tự có thể được so sánh. Mức độ khác biệt trong trình tự protein có thể cung cấp thông tin về khoảng cách tiến hóa."
+  },
+  {
+    "id": "biology-b06-084",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Gene tương đồng ở các loài khác nhau thường được sử dụng để làm gì?",
+    "answers": [
+      "Tái dựng quan hệ phát sinh chủng loại",
+      "Tạo hóa thạch",
+      "Xác định khối lượng cơ thể trực tiếp",
+      "Đo huyết áp"
+    ],
+    "correctAnswer": "Tái dựng quan hệ phát sinh chủng loại",
+    "explanation": "Đáp án đúng: Tái dựng quan hệ phát sinh chủng loại. So sánh trình tự của các gene tương đồng giúp các nhà khoa học ước tính mức độ quan hệ giữa các dòng tiến hóa."
+  },
+  {
+    "id": "biology-b06-085",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Khái niệm tổ tiên chung có nghĩa là gì?",
+    "answers": [
+      "Hai loài hiện đại sinh trực tiếp ra nhau",
+      "Mọi cá thể có cùng bố mẹ",
+      "Mọi loài xuất hiện cùng lúc",
+      "Hai hay nhiều dòng sinh vật bắt nguồn từ một quần thể tổ tiên trong quá khứ"
+    ],
+    "correctAnswer": "Hai hay nhiều dòng sinh vật bắt nguồn từ một quần thể tổ tiên trong quá khứ",
+    "explanation": "Đáp án đúng: Hai hay nhiều dòng sinh vật bắt nguồn từ một quần thể tổ tiên trong quá khứ. Tổ tiên chung không nhất thiết giống hoàn toàn với bất kỳ loài hiện đại nào."
+  },
+  {
+    "id": "biology-b06-086",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Con người hiện đại có tiến hóa từ những loài khỉ hiện đại đang sống ngày nay không?",
+    "answers": [
+      "Có, trực tiếp từ khỉ đột hiện đại",
+      "Không, con người và các loài linh trưởng hiện đại có các tổ tiên chung trong quá khứ",
+      "Có, mọi loài khỉ đều biến thành người",
+      "Có, trực tiếp từ tinh tinh hiện đại"
+    ],
+    "correctAnswer": "Không, con người và các loài linh trưởng hiện đại có các tổ tiên chung trong quá khứ",
+    "explanation": "Đáp án đúng: Không, con người và các loài linh trưởng hiện đại có các tổ tiên chung trong quá khứ. Các dòng tiến hóa đã phân nhánh và tiếp tục tiến hóa độc lập sau khi tách khỏi tổ tiên chung."
+  },
+  {
+    "id": "biology-b06-087",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Con người có quan hệ tiến hóa gần nhất với nhóm linh trưởng hiện đại nào?",
+    "answers": [
+      "Khỉ đầu chó",
+      "Vượn cáo",
+      "Khỉ đuôi sóc",
+      "Tinh tinh và bonobo"
+    ],
+    "correctAnswer": "Tinh tinh và bonobo",
+    "explanation": "Đáp án đúng: Tinh tinh và bonobo. Dữ liệu phân tử và giải phẫu cho thấy người, tinh tinh và bonobo chia sẻ tổ tiên chung gần hơn so với các nhóm linh trưởng hiện đại khác."
+  },
+  {
+    "id": "biology-b06-088",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Khi nói người và tinh tinh có tổ tiên chung, điều đó có nghĩa gì?",
+    "answers": [
+      "Người hiện đại sinh ra tinh tinh",
+      "Tinh tinh hiện đại biến thành người hiện đại",
+      "Hai loài có DNA hoàn toàn giống nhau",
+      "Hai dòng tiến hóa tách ra từ một quần thể tổ tiên trong quá khứ"
+    ],
+    "correctAnswer": "Hai dòng tiến hóa tách ra từ một quần thể tổ tiên trong quá khứ",
+    "explanation": "Đáp án đúng: Hai dòng tiến hóa tách ra từ một quần thể tổ tiên trong quá khứ. Sau sự phân tách, mỗi dòng tiếp tục tích lũy những thay đổi tiến hóa riêng."
+  },
+  {
+    "id": "biology-b06-089",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Cây phát sinh chủng loại được sử dụng để biểu diễn điều gì?",
+    "answers": [
+      "Số tế bào của một cơ thể",
+      "Lượng thức ăn của động vật",
+      "Chiều cao của cây",
+      "Quan hệ tiến hóa giữa các nhóm sinh vật"
+    ],
+    "correctAnswer": "Quan hệ tiến hóa giữa các nhóm sinh vật",
+    "explanation": "Đáp án đúng: Quan hệ tiến hóa giữa các nhóm sinh vật. Cây phát sinh chủng loại là mô hình biểu diễn giả thuyết về lịch sử phân nhánh của các dòng tiến hóa."
+  },
+  {
+    "id": "biology-b06-090",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Một điểm phân nhánh trên cây phát sinh chủng loại thường đại diện cho điều gì?",
+    "answers": [
+      "Một đột biến chắc chắn duy nhất",
+      "Một lần tuyệt chủng bắt buộc",
+      "Tổ tiên chung của các dòng phân nhánh từ điểm đó",
+      "Một cá thể duy nhất đang sống"
+    ],
+    "correctAnswer": "Tổ tiên chung của các dòng phân nhánh từ điểm đó",
+    "explanation": "Đáp án đúng: Tổ tiên chung của các dòng phân nhánh từ điểm đó. Điểm phân nhánh biểu thị sự phân tách của một dòng tổ tiên thành các dòng hậu duệ."
+  },
+  {
+    "id": "biology-b06-091",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hai nhóm chia sẻ tổ tiên chung gần đây hơn thường có quan hệ như thế nào?",
+    "answers": [
+      "Không có quan hệ",
+      "Gần nhau hơn về mặt tiến hóa",
+      "Chắc chắn giống hệt nhau",
+      "Xa nhau hơn trong mọi trường hợp"
+    ],
+    "correctAnswer": "Gần nhau hơn về mặt tiến hóa",
+    "explanation": "Đáp án đúng: Gần nhau hơn về mặt tiến hóa. Mức độ họ hàng trên cây phát sinh được xác định chủ yếu bởi mức độ gần của tổ tiên chung."
+  },
+  {
+    "id": "biology-b06-092",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Trên cây phát sinh chủng loại, vị trí hai loài nằm gần nhau trên trang giấy có luôn chứng minh chúng gần nhau về tiến hóa không?",
+    "answers": [
+      "Có, nếu tên hai loài gần nhau",
+      "Không, phải xét các điểm phân nhánh và tổ tiên chung",
+      "Có, luôn luôn",
+      "Có, chỉ cần đo khoảng cách bằng thước"
+    ],
+    "correctAnswer": "Không, phải xét các điểm phân nhánh và tổ tiên chung",
+    "explanation": "Đáp án đúng: Không, phải xét các điểm phân nhánh và tổ tiên chung. Các nhánh có thể được xoay quanh nút mà không làm thay đổi quan hệ tiến hóa được biểu diễn."
+  },
+  {
+    "id": "biology-b06-093",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Nhóm gồm một tổ tiên chung và tất cả hậu duệ của tổ tiên đó được gọi là gì?",
+    "answers": [
+      "Một cá thể",
+      "Nhóm đơn ngành",
+      "Một allele",
+      "Nhóm không có quan hệ"
+    ],
+    "correctAnswer": "Nhóm đơn ngành",
+    "explanation": "Đáp án đúng: Nhóm đơn ngành. Trong phân loại phát sinh, một clade hay nhóm đơn ngành bao gồm tổ tiên chung và toàn bộ các dòng hậu duệ của nó."
+  },
+  {
+    "id": "biology-b06-094",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Cladistics chủ yếu phân nhóm sinh vật dựa trên yếu tố nào?",
+    "answers": [
+      "Chỉ nơi sinh sống",
+      "Chỉ kích thước cơ thể",
+      "Các đặc điểm dẫn xuất chung và quan hệ tổ tiên",
+      "Chỉ màu sắc"
+    ],
+    "correctAnswer": "Các đặc điểm dẫn xuất chung và quan hệ tổ tiên",
+    "explanation": "Đáp án đúng: Các đặc điểm dẫn xuất chung và quan hệ tổ tiên. Phương pháp cladistics tìm cách xây dựng các nhóm phản ánh lịch sử phân nhánh tiến hóa."
+  },
+  {
+    "id": "biology-b06-095",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Đặc điểm dẫn xuất chung có giá trị trong xây dựng cây phát sinh vì sao?",
+    "answers": [
+      "Nó chỉ cho biết tuổi cá thể",
+      "Nó chứng minh mọi loài giống hệt nhau",
+      "Nó có thể cho thấy các nhóm cùng thừa hưởng đặc điểm từ một tổ tiên chung gần hơn",
+      "Nó không liên quan tới lịch sử tiến hóa"
+    ],
+    "correctAnswer": "Nó có thể cho thấy các nhóm cùng thừa hưởng đặc điểm từ một tổ tiên chung gần hơn",
+    "explanation": "Đáp án đúng: Nó có thể cho thấy các nhóm cùng thừa hưởng đặc điểm từ một tổ tiên chung gần hơn. Các đặc điểm dẫn xuất chung giúp nhận diện những nhánh tiến hóa có quan hệ gần."
+  },
+  {
+    "id": "biology-b06-096",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Ngày nay, dữ liệu nào thường được kết hợp với giải phẫu và hóa thạch để xây dựng cây tiến hóa?",
+    "answers": [
+      "Trình tự DNA và protein",
+      "Chỉ cân nặng",
+      "Chỉ màu sắc môi trường",
+      "Chỉ nhiệt độ cơ thể"
+    ],
+    "correctAnswer": "Trình tự DNA và protein",
+    "explanation": "Đáp án đúng: Trình tự DNA và protein. Dữ liệu phân tử cung cấp lượng thông tin rất lớn để so sánh quan hệ giữa các sinh vật."
+  },
+  {
+    "id": "biology-b06-097",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Nếu dữ liệu DNA mới cho thấy một giả thuyết quan hệ tiến hóa cũ không phù hợp, các nhà khoa học nên làm gì?",
+    "answers": [
+      "Đánh giá lại và có thể chỉnh sửa cây phát sinh",
+      "Kết luận DNA không liên quan tiến hóa",
+      "Giữ nguyên giả thuyết cũ trong mọi trường hợp",
+      "Bỏ qua dữ liệu mới"
+    ],
+    "correctAnswer": "Đánh giá lại và có thể chỉnh sửa cây phát sinh",
+    "explanation": "Đáp án đúng: Đánh giá lại và có thể chỉnh sửa cây phát sinh. Cây phát sinh là giả thuyết khoa học và có thể được cập nhật khi xuất hiện bằng chứng tốt hơn."
+  },
+  {
+    "id": "biology-b06-098",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Đồng hồ phân tử dựa trên ý tưởng cơ bản nào?",
+    "answers": [
+      "DNA không bao giờ đột biến",
+      "Protein luôn giữ nguyên tuyệt đối",
+      "Một số thay đổi phân tử có thể tích lũy theo thời gian với tốc độ có thể ước tính",
+      "Mọi gene biến đổi với tốc độ hoàn toàn giống nhau"
+    ],
+    "correctAnswer": "Một số thay đổi phân tử có thể tích lũy theo thời gian với tốc độ có thể ước tính",
+    "explanation": "Đáp án đúng: Một số thay đổi phân tử có thể tích lũy theo thời gian với tốc độ có thể ước tính. Khi được hiệu chỉnh bằng hóa thạch hoặc các mốc độc lập, dữ liệu này có thể hỗ trợ ước tính thời điểm phân tách giữa các dòng tiến hóa."
+  },
+  {
+    "id": "biology-b06-099",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Tại sao không nên dựa vào duy nhất một đặc điểm hình thái để xác định quan hệ tiến hóa?",
+    "answers": [
+      "DNA không liên quan đến tiến hóa",
+      "Mọi loài đều có hình thái giống nhau",
+      "Tiến hóa hội tụ có thể làm các loài không gần nhau xuất hiện đặc điểm giống nhau",
+      "Hình thái không bao giờ di truyền"
+    ],
+    "correctAnswer": "Tiến hóa hội tụ có thể làm các loài không gần nhau xuất hiện đặc điểm giống nhau",
+    "explanation": "Đáp án đúng: Tiến hóa hội tụ có thể làm các loài không gần nhau xuất hiện đặc điểm giống nhau. Vì vậy, các nhà khoa học thường kết hợp nhiều nguồn bằng chứng như giải phẫu, hóa thạch và dữ liệu phân tử."
+  },
+  {
+    "id": "biology-b06-100",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Nguồn bằng chứng nào cung cấp cái nhìn toàn diện nhất khi nghiên cứu lịch sử tiến hóa của sinh vật?",
+    "answers": [
+      "Chỉ quan sát màu sắc",
+      "Chỉ dựa vào kích thước cơ thể",
+      "Chỉ sử dụng một hóa thạch",
+      "Kết hợp hóa thạch, giải phẫu, phôi sinh học, địa sinh học và dữ liệu phân tử"
+    ],
+    "correctAnswer": "Kết hợp hóa thạch, giải phẫu, phôi sinh học, địa sinh học và dữ liệu phân tử",
+    "explanation": "Đáp án đúng: Kết hợp hóa thạch, giải phẫu, phôi sinh học, địa sinh học và dữ liệu phân tử. Nhiều nguồn bằng chứng độc lập cùng hội tụ giúp xây dựng các giả thuyết tiến hóa đáng tin cậy hơn."
+  },
+  {
+    "id": "biology-b06-101",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Theo khái niệm loài sinh học, các cá thể thuộc cùng một loài thường có khả năng nào?",
+    "answers": [
+      "Luôn sống ở cùng một địa điểm",
+      "Giao phối với nhau và sinh ra con có khả năng sinh sản",
+      "Luôn có hình dạng hoàn toàn giống nhau",
+      "Không bao giờ có biến dị"
+    ],
+    "correctAnswer": "Giao phối với nhau và sinh ra con có khả năng sinh sản",
+    "explanation": "Đáp án đúng: Giao phối với nhau và sinh ra con có khả năng sinh sản. Khái niệm loài sinh học nhấn mạnh khả năng trao đổi gene trong quần thể và sự cách ly sinh sản với các nhóm khác."
+  },
+  {
+    "id": "biology-b06-102",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Cách ly sinh sản giữa hai quần thể có ý nghĩa tiến hóa quan trọng nào?",
+    "answers": [
+      "Làm mọi cá thể trở nên giống nhau",
+      "Ngăn hoàn toàn đột biến",
+      "Làm hai quần thể lập tức tuyệt chủng",
+      "Hạn chế hoặc ngăn cản dòng gene giữa hai quần thể"
+    ],
+    "correctAnswer": "Hạn chế hoặc ngăn cản dòng gene giữa hai quần thể",
+    "explanation": "Đáp án đúng: Hạn chế hoặc ngăn cản dòng gene giữa hai quần thể. Khi trao đổi gene bị hạn chế lâu dài, các quần thể có thể tích lũy khác biệt và tiến tới hình thành các loài riêng biệt."
+  },
+  {
+    "id": "biology-b06-103",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hình thành loài là quá trình nào?",
+    "answers": [
+      "Một dòng tiến hóa phân tách thành hai hoặc nhiều loài riêng biệt",
+      "Một sinh vật thay đổi màu sắc tạm thời",
+      "Một tế bào phân chia thành hai tế bào",
+      "Một cá thể lớn lên thành cá thể trưởng thành"
+    ],
+    "correctAnswer": "Một dòng tiến hóa phân tách thành hai hoặc nhiều loài riêng biệt",
+    "explanation": "Đáp án đúng: Một dòng tiến hóa phân tách thành hai hoặc nhiều loài riêng biệt. Quá trình này thường liên quan đến sự phân hóa di truyền và sự hình thành cách ly sinh sản."
+  },
+  {
+    "id": "biology-b06-104",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Cách ly địa lý xảy ra khi nào?",
+    "answers": [
+      "Các quần thể bị ngăn cách bởi những rào cản địa lý",
+      "Hai quần thể sống hoàn toàn cùng một nơi",
+      "Không có rào cản nào tồn tại",
+      "Mọi cá thể đều giao phối với nhau"
+    ],
+    "correctAnswer": "Các quần thể bị ngăn cách bởi những rào cản địa lý",
+    "explanation": "Đáp án đúng: Các quần thể bị ngăn cách bởi những rào cản địa lý. Núi, sông, biển, sa mạc hoặc khoảng cách lớn có thể hạn chế sự di chuyển và trao đổi gene."
+  },
+  {
+    "id": "biology-b06-105",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Một dãy núi mới hình thành chia một quần thể động vật thành hai nhóm biệt lập. Đây là ví dụ của gì?",
+    "answers": [
+      "Sinh sản vô tính",
+      "Chọn lọc nhân tạo",
+      "Cách ly địa lý",
+      "Đồng trội"
+    ],
+    "correctAnswer": "Cách ly địa lý",
+    "explanation": "Đáp án đúng: Cách ly địa lý. Rào cản vật lý làm giảm dòng gene giữa hai nhóm, tạo điều kiện để chúng tiến hóa theo những hướng khác nhau."
+  },
+  {
+    "id": "biology-b06-106",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hình thành loài khác khu vực thường bắt đầu bằng yếu tố nào?",
+    "answers": [
+      "Sự biến mất hoàn toàn của DNA",
+      "Mọi allele trở nên giống nhau",
+      "Mọi cá thể sống cùng một nơi và giao phối tự do",
+      "Sự cách ly địa lý giữa các quần thể"
+    ],
+    "correctAnswer": "Sự cách ly địa lý giữa các quần thể",
+    "explanation": "Đáp án đúng: Sự cách ly địa lý giữa các quần thể. Sau khi dòng gene bị hạn chế, đột biến, chọn lọc tự nhiên và phiêu bạt di truyền có thể làm các quần thể ngày càng khác nhau."
+  },
+  {
+    "id": "biology-b06-107",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Hình thành loài cùng khu vực khác hình thành loài khác khu vực ở điểm cơ bản nào?",
+    "answers": [
+      "Không liên quan đến cách ly sinh sản",
+      "Không có biến đổi di truyền",
+      "Chỉ xảy ra ở động vật có vú",
+      "Có thể xảy ra mà không cần một rào cản địa lý hoàn toàn"
+    ],
+    "correctAnswer": "Có thể xảy ra mà không cần một rào cản địa lý hoàn toàn",
+    "explanation": "Đáp án đúng: Có thể xảy ra mà không cần một rào cản địa lý hoàn toàn. Các nhóm sống trong cùng khu vực vẫn có thể bị cách ly sinh sản do sinh thái, hành vi hoặc biến đổi nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b06-108",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Đa bội hóa có thể góp phần hình thành loài mới nhanh chóng đặc biệt phổ biến ở nhóm nào?",
+    "answers": [
+      "Cá voi",
+      "Chim",
+      "Động vật có vú",
+      "Thực vật"
+    ],
+    "correctAnswer": "Thực vật",
+    "explanation": "Đáp án đúng: Thực vật. Sự thay đổi số bộ nhiễm sắc thể có thể tạo ra cách ly sinh sản gần như ngay lập tức giữa nhóm đa bội và quần thể ban đầu."
+  },
+  {
+    "id": "biology-b06-109",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Cách ly trước hợp tử ngăn cản điều gì?",
+    "answers": [
+      "DNA được nhân đôi",
+      "Tế bào thực hiện hô hấp",
+      "Sự hình thành hợp tử",
+      "Hợp tử đã hình thành phát triển"
+    ],
+    "correctAnswer": "Sự hình thành hợp tử",
+    "explanation": "Đáp án đúng: Sự hình thành hợp tử. Các cơ chế trước hợp tử ngăn cản giao phối hoặc ngăn giao tử của hai nhóm kết hợp thành công."
+  },
+  {
+    "id": "biology-b06-110",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hai loài động vật sinh sản vào hai mùa khác nhau là ví dụ của dạng cách ly nào?",
+    "answers": [
+      "Cách ly thời gian",
+      "Phiêu bạt di truyền",
+      "Cách ly địa lý bắt buộc",
+      "Cách ly sau hợp tử"
+    ],
+    "correctAnswer": "Cách ly thời gian",
+    "explanation": "Đáp án đúng: Cách ly thời gian. Dù sống trong cùng khu vực, khác biệt về thời điểm sinh sản có thể ngăn hai nhóm giao phối với nhau."
+  },
+  {
+    "id": "biology-b06-111",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hai loài chim có nghi thức ve vãn hoàn toàn khác nhau nên không nhận nhau là bạn tình. Đây là dạng cách ly nào?",
+    "answers": [
+      "Cách ly địa lý",
+      "Cách ly do hóa thạch",
+      "Cách ly tập tính",
+      "Cách ly cơ học"
+    ],
+    "correctAnswer": "Cách ly tập tính",
+    "explanation": "Đáp án đúng: Cách ly tập tính. Sự khác biệt trong tín hiệu, tiếng gọi, điệu múa hoặc hành vi ve vãn có thể ngăn giao phối giữa các nhóm."
+  },
+  {
+    "id": "biology-b06-112",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hai loài sống trong cùng vùng nhưng sử dụng những sinh cảnh khác nhau và hiếm khi gặp nhau để sinh sản là ví dụ của gì?",
+    "answers": [
+      "Đa bội bắt buộc",
+      "Đột biến điểm",
+      "Cách ly sinh thái",
+      "Nguyên phân"
+    ],
+    "correctAnswer": "Cách ly sinh thái",
+    "explanation": "Đáp án đúng: Cách ly sinh thái. Việc sử dụng môi trường hoặc ổ sinh thái khác nhau có thể hạn chế cơ hội gặp gỡ và giao phối."
+  },
+  {
+    "id": "biology-b06-113",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Cách ly sau hợp tử xảy ra ở giai đoạn nào?",
+    "answers": [
+      "Sau khi hợp tử đã được hình thành",
+      "Trước khi giao tử được tạo ra trong mọi trường hợp",
+      "Trước khi sinh vật trưởng thành",
+      "Trước khi hai cá thể gặp nhau"
+    ],
+    "correctAnswer": "Sau khi hợp tử đã được hình thành",
+    "explanation": "Đáp án đúng: Sau khi hợp tử đã được hình thành. Con lai có thể không sống được, yếu hoặc bất thụ, từ đó hạn chế dòng gene giữa các loài."
+  },
+  {
+    "id": "biology-b06-114",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Con la thường được sinh ra từ phép lai giữa những động vật nào?",
+    "answers": [
+      "Lừa và dê",
+      "Ngựa và lừa",
+      "Bò và trâu",
+      "Ngựa và bò"
+    ],
+    "correctAnswer": "Ngựa và lừa",
+    "explanation": "Đáp án đúng: Ngựa và lừa. Con la là ví dụ quen thuộc về con lai giữa hai loài gần nhau."
+  },
+  {
+    "id": "biology-b06-115",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Việc phần lớn con la không có khả năng sinh sản là ví dụ của cơ chế nào?",
+    "answers": [
+      "Cách ly sau hợp tử",
+      "Cách ly tập tính",
+      "Cách ly thời gian",
+      "Dòng gene mạnh"
+    ],
+    "correctAnswer": "Cách ly sau hợp tử",
+    "explanation": "Đáp án đúng: Cách ly sau hợp tử. Con lai được hình thành nhưng khả năng sinh sản bị suy giảm hoặc mất, hạn chế việc trao đổi gene giữa hai loài bố mẹ."
+  },
+  {
+    "id": "biology-b06-116",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Một loài được xem là tuyệt chủng khi nào?",
+    "answers": [
+      "Loài thay đổi thức ăn",
+      "Số lượng cá thể giảm một nửa",
+      "Loài di chuyển sang nơi khác",
+      "Không còn cá thể sống nào của loài đó"
+    ],
+    "correctAnswer": "Không còn cá thể sống nào của loài đó",
+    "explanation": "Đáp án đúng: Không còn cá thể sống nào của loài đó. Tuyệt chủng đánh dấu sự kết thúc hoàn toàn của một dòng loài."
+  },
+  {
+    "id": "biology-b06-117",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Tuyệt chủng có phải là hiện tượng chỉ xảy ra trong thời hiện đại không?",
+    "answers": [
+      "Có",
+      "Không, tuyệt chủng đã xảy ra xuyên suốt lịch sử sự sống",
+      "Chỉ xảy ra với động vật",
+      "Chỉ xảy ra sau khi con người xuất hiện"
+    ],
+    "correctAnswer": "Không, tuyệt chủng đã xảy ra xuyên suốt lịch sử sự sống",
+    "explanation": "Đáp án đúng: Không, tuyệt chủng đã xảy ra xuyên suốt lịch sử sự sống. Phần lớn các loài từng tồn tại trên Trái Đất đã tuyệt chủng."
+  },
+  {
+    "id": "biology-b06-118",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Tuyệt chủng hàng loạt khác tuyệt chủng thông thường chủ yếu ở điểm nào?",
+    "answers": [
+      "Chỉ một cá thể chết",
+      "Chỉ xảy ra với thực vật",
+      "Không ảnh hưởng hệ sinh thái",
+      "Một tỷ lệ rất lớn các loài biến mất trong khoảng thời gian địa chất tương đối ngắn"
+    ],
+    "correctAnswer": "Một tỷ lệ rất lớn các loài biến mất trong khoảng thời gian địa chất tương đối ngắn",
+    "explanation": "Đáp án đúng: Một tỷ lệ rất lớn các loài biến mất trong khoảng thời gian địa chất tương đối ngắn. Những sự kiện này có thể làm thay đổi sâu sắc cấu trúc sinh giới."
+  },
+  {
+    "id": "biology-b06-119",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Lịch sử địa chất ghi nhận bao nhiêu sự kiện tuyệt chủng hàng loạt lớn thường được gọi là 'Big Five'?",
+    "answers": [
+      "2",
+      "20",
+      "10",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Đáp án đúng: 5. Năm sự kiện tuyệt chủng hàng loạt lớn được nhận diện trong hồ sơ hóa thạch của Đại Hiển sinh."
+  },
+  {
+    "id": "biology-b06-120",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Sự kiện tuyệt chủng lớn nhất được biết đến trong Đại Hiển sinh xảy ra vào cuối kỷ nào?",
+    "answers": [
+      "Permi",
+      "Cambri",
+      "Jura",
+      "Phấn Trắng"
+    ],
+    "correctAnswer": "Permi",
+    "explanation": "Đáp án đúng: Permi. Sự kiện tuyệt chủng Permi - Trias khoảng 252 triệu năm trước là sự kiện tuyệt chủng hàng loạt nghiêm trọng nhất được biết đến trong Đại Hiển sinh."
+  },
+  {
+    "id": "biology-b06-121",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Sự kiện tuyệt chủng cuối kỷ Phấn Trắng nổi tiếng vì làm biến mất nhóm động vật nào?",
+    "answers": [
+      "Toàn bộ động vật có vú",
+      "Khủng long không phải chim",
+      "Toàn bộ cá",
+      "Toàn bộ chim"
+    ],
+    "correctAnswer": "Khủng long không phải chim",
+    "explanation": "Đáp án đúng: Khủng long không phải chim. Sự kiện tuyệt chủng khoảng 66 triệu năm trước đã kết thúc sự thống trị của các khủng long không phải chim."
+  },
+  {
+    "id": "biology-b06-122",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Bằng chứng mạnh cho thấy sự kiện tuyệt chủng cuối kỷ Phấn Trắng liên quan đến yếu tố nào?",
+    "answers": [
+      "Một thiên thạch lớn va chạm với Trái Đất",
+      "Mặt Trời tắt hoàn toàn",
+      "Trái Đất ngừng quay",
+      "Mặt Trăng biến mất"
+    ],
+    "correctAnswer": "Một thiên thạch lớn va chạm với Trái Đất",
+    "explanation": "Đáp án đúng: Một thiên thạch lớn va chạm với Trái Đất. Hố va chạm Chicxulub và lớp trầm tích giàu iridium là những bằng chứng quan trọng liên hệ vụ va chạm với sự kiện tuyệt chủng cuối kỷ Phấn Trắng."
+  },
+  {
+    "id": "biology-b06-123",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Hố va chạm Chicxulub liên quan đến sự kiện tuyệt chủng cuối kỷ Phấn Trắng nằm ở khu vực nào ngày nay?",
+    "answers": [
+      "Dãy Himalaya",
+      "Nam Cực",
+      "Sa mạc Sahara",
+      "Bán đảo Yucatán của Mexico"
+    ],
+    "correctAnswer": "Bán đảo Yucatán của Mexico",
+    "explanation": "Đáp án đúng: Bán đảo Yucatán của Mexico. Hố Chicxulub là dấu tích của vụ va chạm thiên thạch khổng lồ xảy ra khoảng 66 triệu năm trước."
+  },
+  {
+    "id": "biology-b06-124",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sau một sự kiện tuyệt chủng lớn, các nhóm sinh vật sống sót có thể trải qua quá trình nào?",
+    "answers": [
+      "Mất toàn bộ DNA",
+      "Bức xạ thích nghi",
+      "Biến thành cùng một loài",
+      "Ngừng tiến hóa vĩnh viễn"
+    ],
+    "correctAnswer": "Bức xạ thích nghi",
+    "explanation": "Đáp án đúng: Bức xạ thích nghi. Khi nhiều ổ sinh thái trở nên trống, các nhóm sống sót có thể phân hóa nhanh chóng để khai thác những nguồn tài nguyên và môi trường khác nhau."
+  },
+  {
+    "id": "biology-b06-125",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Trái Đất được hình thành cách đây khoảng bao lâu?",
+    "answers": [
+      "540 triệu năm",
+      "10 triệu năm",
+      "66 triệu năm",
+      "4,54 tỷ năm"
+    ],
+    "correctAnswer": "4,54 tỷ năm",
+    "explanation": "Đáp án đúng: 4,54 tỷ năm. Các phương pháp định tuổi phóng xạ cho thấy Trái Đất hình thành cách đây khoảng 4,54 tỷ năm."
+  },
+  {
+    "id": "biology-b06-126",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự sống trên Trái Đất xuất hiện trước hay sau khi Trái Đất hình thành?",
+    "answers": [
+      "Đúng cùng một thời điểm",
+      "Trước Trái Đất hàng tỷ năm trên chính Trái Đất",
+      "Sau khi Trái Đất hình thành",
+      "Chỉ xuất hiện vài nghìn năm trước"
+    ],
+    "correctAnswer": "Sau khi Trái Đất hình thành",
+    "explanation": "Đáp án đúng: Sau khi Trái Đất hình thành. Trái Đất phải trải qua quá trình nguội đi và hình thành các môi trường thích hợp trước khi những dạng sống đầu tiên xuất hiện."
+  },
+  {
+    "id": "biology-b06-127",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Những dạng sống cổ xưa nhất được biết đến chủ yếu là sinh vật dạng nào?",
+    "answers": [
+      "Chim",
+      "Đơn bào",
+      "Động vật có vú",
+      "Thực vật có hoa"
+    ],
+    "correctAnswer": "Đơn bào",
+    "explanation": "Đáp án đúng: Đơn bào. Trong phần lớn lịch sử ban đầu của sự sống, sinh giới chủ yếu gồm các vi sinh vật đơn giản."
+  },
+  {
+    "id": "biology-b06-128",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sinh vật nhân sơ có đặc điểm cơ bản nào?",
+    "answers": [
+      "Không có nhân được bao bởi màng",
+      "Luôn là sinh vật đa bào",
+      "Không chứa DNA",
+      "Luôn có nhân hoàn chỉnh"
+    ],
+    "correctAnswer": "Không có nhân được bao bởi màng",
+    "explanation": "Đáp án đúng: Không có nhân được bao bởi màng. Vi khuẩn và cổ khuẩn là hai nhóm sinh vật nhân sơ hiện đại."
+  },
+  {
+    "id": "biology-b06-129",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Stromatolite là cấu trúc thường gắn với hoạt động của nhóm sinh vật cổ đại nào?",
+    "answers": [
+      "Chim",
+      "Khủng long",
+      "Vi sinh vật, đặc biệt là vi khuẩn lam",
+      "Động vật có vú"
+    ],
+    "correctAnswer": "Vi sinh vật, đặc biệt là vi khuẩn lam",
+    "explanation": "Đáp án đúng: Vi sinh vật, đặc biệt là vi khuẩn lam. Các thảm vi sinh vật có thể giữ và kết tủa vật liệu, tạo nên những cấu trúc phân lớp gọi là stromatolite."
+  },
+  {
+    "id": "biology-b06-130",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Vi khuẩn lam có vai trò đặc biệt quan trọng trong lịch sử Trái Đất vì khả năng nào?",
+    "answers": [
+      "Biến đá thành động vật",
+      "Tạo ra khủng long",
+      "Quang hợp giải phóng oxy",
+      "Tiêu thụ toàn bộ oxy"
+    ],
+    "correctAnswer": "Quang hợp giải phóng oxy",
+    "explanation": "Đáp án đúng: Quang hợp giải phóng oxy. Hoạt động quang hợp của các vi sinh vật như vi khuẩn lam đã góp phần quan trọng vào sự gia tăng oxy trong khí quyển và đại dương."
+  },
+  {
+    "id": "biology-b06-131",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Sự kiện Oxy hóa Lớn xảy ra khoảng thời gian nào?",
+    "answers": [
+      "Khoảng 10.000 năm trước",
+      "Khoảng 2,4 tỷ năm trước",
+      "Khoảng 66 triệu năm trước",
+      "Khoảng 500 năm trước"
+    ],
+    "correctAnswer": "Khoảng 2,4 tỷ năm trước",
+    "explanation": "Đáp án đúng: Khoảng 2,4 tỷ năm trước. Sự kiện Oxy hóa Lớn đánh dấu sự gia tăng đáng kể của oxy tự do trong khí quyển Trái Đất."
+  },
+  {
+    "id": "biology-b06-132",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự gia tăng oxy trong khí quyển tạo điều kiện quan trọng cho quá trình nào?",
+    "answers": [
+      "Loại bỏ hoàn toàn trao đổi chất",
+      "Hô hấp hiếu khí hiệu quả",
+      "Ngăn tế bào sử dụng năng lượng",
+      "Ngăn sự sống phát triển"
+    ],
+    "correctAnswer": "Hô hấp hiếu khí hiệu quả",
+    "explanation": "Đáp án đúng: Hô hấp hiếu khí hiệu quả. Oxy cho phép nhiều sinh vật khai thác năng lượng từ chất hữu cơ với hiệu suất cao hơn thông qua hô hấp hiếu khí."
+  },
+  {
+    "id": "biology-b06-133",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Tế bào nhân thực khác tế bào nhân sơ ở đặc điểm nổi bật nào?",
+    "answers": [
+      "Có nhân được bao bởi màng",
+      "Không có DNA",
+      "Không có màng tế bào",
+      "Không thực hiện trao đổi chất"
+    ],
+    "correctAnswer": "Có nhân được bao bởi màng",
+    "explanation": "Đáp án đúng: Có nhân được bao bởi màng. Tế bào nhân thực còn có nhiều bào quan có màng như ty thể và ở thực vật có lục lạp."
+  },
+  {
+    "id": "biology-b06-134",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Thuyết nội cộng sinh giải thích nguồn gốc của những bào quan nào?",
+    "answers": [
+      "Ty thể và lục lạp",
+      "Màng tế bào và thành tế bào",
+      "Ribosome và nhiễm sắc thể",
+      "Không bào và nhân con"
+    ],
+    "correctAnswer": "Ty thể và lục lạp",
+    "explanation": "Đáp án đúng: Ty thể và lục lạp. Thuyết nội cộng sinh cho rằng tổ tiên của các bào quan này từng là vi khuẩn sống tự do và sau đó sống cộng sinh bên trong tế bào chủ."
+  },
+  {
+    "id": "biology-b06-135",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Đặc điểm nào của ty thể hỗ trợ thuyết nội cộng sinh?",
+    "answers": [
+      "Chỉ xuất hiện ngoài tế bào",
+      "Không có màng",
+      "Không chứa bất kỳ gene nào",
+      "Có DNA riêng và ribosome riêng"
+    ],
+    "correctAnswer": "Có DNA riêng và ribosome riêng",
+    "explanation": "Đáp án đúng: Có DNA riêng và ribosome riêng. Ty thể còn phân chia theo cơ chế tương tự phân đôi và có nhiều đặc điểm liên hệ với tổ tiên vi khuẩn."
+  },
+  {
+    "id": "biology-b06-136",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Theo thuyết nội cộng sinh, lục lạp có nguồn gốc gần nhất từ nhóm nào?",
+    "answers": [
+      "Nấm",
+      "Vi khuẩn lam cổ đại",
+      "Động vật nguyên sinh ăn thịt",
+      "Virus"
+    ],
+    "correctAnswer": "Vi khuẩn lam cổ đại",
+    "explanation": "Đáp án đúng: Vi khuẩn lam cổ đại. Tổ tiên của lục lạp được cho là các vi khuẩn quang hợp được tế bào nhân thực tổ tiên tiếp nhận và duy trì trong mối quan hệ nội cộng sinh."
+  },
+  {
+    "id": "biology-b06-137",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sinh vật đa bào có lợi thế quan trọng nào so với một tế bào đơn lẻ?",
+    "answers": [
+      "Không cần sinh sản",
+      "Không cần năng lượng",
+      "Không cần DNA",
+      "Các tế bào có thể chuyên hóa để thực hiện những chức năng khác nhau"
+    ],
+    "correctAnswer": "Các tế bào có thể chuyên hóa để thực hiện những chức năng khác nhau",
+    "explanation": "Đáp án đúng: Các tế bào có thể chuyên hóa để thực hiện những chức năng khác nhau. Sự phân công chức năng giữa các tế bào cho phép hình thành mô, cơ quan và cơ thể phức tạp."
+  },
+  {
+    "id": "biology-b06-138",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Bùng nổ Cambri bắt đầu khoảng bao nhiêu triệu năm trước?",
+    "answers": [
+      "Khoảng 10 triệu năm trước",
+      "Khoảng 4 triệu năm trước",
+      "Khoảng 541 triệu năm trước",
+      "Khoảng 66 triệu năm trước"
+    ],
+    "correctAnswer": "Khoảng 541 triệu năm trước",
+    "explanation": "Đáp án đúng: Khoảng 541 triệu năm trước. Giai đoạn đầu kỷ Cambri chứng kiến sự đa dạng hóa mạnh của nhiều nhóm động vật trong hồ sơ hóa thạch."
+  },
+  {
+    "id": "biology-b06-139",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Bùng nổ Cambri nổi bật bởi hiện tượng nào?",
+    "answers": [
+      "Sự xuất hiện đầu tiên của Trái Đất",
+      "Sự đa dạng hóa nhanh của nhiều nhóm động vật",
+      "Sự tuyệt chủng của mọi sinh vật biển",
+      "Sự xuất hiện đầu tiên của con người"
+    ],
+    "correctAnswer": "Sự đa dạng hóa nhanh của nhiều nhóm động vật",
+    "explanation": "Đáp án đúng: Sự đa dạng hóa nhanh của nhiều nhóm động vật. Trong khoảng thời gian địa chất tương đối ngắn, nhiều dạng cơ thể động vật trở nên rõ ràng trong hồ sơ hóa thạch."
+  },
+  {
+    "id": "biology-b06-140",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Trong phần lớn giai đoạn đầu của lịch sử sự sống, sinh vật chủ yếu sống ở đâu?",
+    "answers": [
+      "Trên đỉnh núi",
+      "Trong sa mạc",
+      "Trong không khí",
+      "Trong môi trường nước"
+    ],
+    "correctAnswer": "Trong môi trường nước",
+    "explanation": "Đáp án đúng: Trong môi trường nước. Các đại dương là môi trường chính của sự sống trong phần lớn lịch sử ban đầu trước khi sinh vật mở rộng mạnh lên đất liền."
+  },
+  {
+    "id": "biology-b06-141",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Nhóm sinh vật nào đóng vai trò quan trọng trong việc tạo nên các hệ sinh thái trên cạn ban đầu?",
+    "answers": [
+      "Cá voi",
+      "Thực vật",
+      "Cá mập",
+      "Sứa"
+    ],
+    "correctAnswer": "Thực vật",
+    "explanation": "Đáp án đúng: Thực vật. Sự phát triển của thực vật trên cạn góp phần tạo nguồn thức ăn, nơi sống và làm thay đổi đất cũng như khí quyển."
+  },
+  {
+    "id": "biology-b06-142",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Một thách thức lớn đối với thực vật khi chuyển từ môi trường nước lên cạn là gì?",
+    "answers": [
+      "Không còn trọng lực",
+      "Hạn chế mất nước",
+      "Không còn ánh sáng",
+      "Không còn carbon dioxide"
+    ],
+    "correctAnswer": "Hạn chế mất nước",
+    "explanation": "Đáp án đúng: Hạn chế mất nước. Thực vật trên cạn đã tiến hóa nhiều đặc điểm như lớp cutin, khí khổng và hệ thống dẫn để thích nghi với môi trường mới."
+  },
+  {
+    "id": "biology-b06-143",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Động vật có xương sống đầu tiên tiến hóa khả năng di chuyển bằng các chi trên cạn có nguồn gốc từ nhóm nào?",
+    "answers": [
+      "Côn trùng",
+      "Chim",
+      "Cá có vây thùy",
+      "Động vật có vú"
+    ],
+    "correctAnswer": "Cá có vây thùy",
+    "explanation": "Đáp án đúng: Cá có vây thùy. Một nhánh cá vây thùy cổ đại đã tiến hóa các cấu trúc chi và nhiều đặc điểm khác dẫn tới những động vật bốn chi đầu tiên."
+  },
+  {
+    "id": "biology-b06-144",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Lưỡng cư hiện đại thường vẫn phụ thuộc vào nước đặc biệt trong hoạt động nào?",
+    "answers": [
+      "Tạo tế bào",
+      "Tạo xương",
+      "Sinh sản",
+      "Tuần hoàn máu"
+    ],
+    "correctAnswer": "Sinh sản",
+    "explanation": "Đáp án đúng: Sinh sản. Nhiều loài lưỡng cư đẻ trứng trong nước và có giai đoạn ấu trùng sống dưới nước."
+  },
+  {
+    "id": "biology-b06-145",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Trứng có màng ối là một đổi mới tiến hóa quan trọng vì giúp động vật có xương sống làm gì?",
+    "answers": [
+      "Không cần thức ăn",
+      "Sống vĩnh viễn",
+      "Không cần hô hấp",
+      "Sinh sản ít phụ thuộc trực tiếp vào môi trường nước"
+    ],
+    "correctAnswer": "Sinh sản ít phụ thuộc trực tiếp vào môi trường nước",
+    "explanation": "Đáp án đúng: Sinh sản ít phụ thuộc trực tiếp vào môi trường nước. Trứng có màng ối tạo môi trường bảo vệ phôi và là một đổi mới quan trọng trong quá trình thích nghi với đời sống trên cạn."
+  },
+  {
+    "id": "biology-b06-146",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Khủng long thuộc nhóm động vật có xương sống nào?",
+    "answers": [
+      "Bò sát thuộc nhóm archosaur",
+      "Cá",
+      "Lưỡng cư",
+      "Động vật có vú"
+    ],
+    "correctAnswer": "Bò sát thuộc nhóm archosaur",
+    "explanation": "Đáp án đúng: Bò sát thuộc nhóm archosaur. Khủng long thuộc một nhánh của Archosauria, nhóm cũng bao gồm cá sấu và chim trong cây tiến hóa rộng hơn."
+  },
+  {
+    "id": "biology-b06-147",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Khủng long xuất hiện lần đầu trong đại địa chất nào?",
+    "answers": [
+      "Đại Nguyên Sinh",
+      "Đại Tân Sinh",
+      "Đại Trung Sinh",
+      "Đại Thái Cổ"
+    ],
+    "correctAnswer": "Đại Trung Sinh",
+    "explanation": "Đáp án đúng: Đại Trung Sinh. Những khủng long đầu tiên xuất hiện trong kỷ Trias và sau đó trở nên rất đa dạng trong kỷ Jura và Phấn Trắng."
+  },
+  {
+    "id": "biology-b06-148",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Theo bằng chứng tiến hóa hiện đại, chim có nguồn gốc từ nhóm nào?",
+    "answers": [
+      "Cá mập",
+      "Thằn lằn hiện đại",
+      "Lưỡng cư",
+      "Khủng long chân thú"
+    ],
+    "correctAnswer": "Khủng long chân thú",
+    "explanation": "Đáp án đúng: Khủng long chân thú. Nhiều bằng chứng hóa thạch và giải phẫu cho thấy chim là hậu duệ của một nhánh khủng long theropod có lông vũ."
+  },
+  {
+    "id": "biology-b06-149",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Nhận định nào chính xác nhất về mối quan hệ giữa chim hiện đại và khủng long?",
+    "answers": [
+      "Mọi loài khủng long đều biến thành chim",
+      "Chim là một nhánh khủng long còn tồn tại đến ngày nay",
+      "Khủng long tiến hóa từ chim hiện đại",
+      "Chim không có quan hệ với khủng long"
+    ],
+    "correctAnswer": "Chim là một nhánh khủng long còn tồn tại đến ngày nay",
+    "explanation": "Đáp án đúng: Chim là một nhánh khủng long còn tồn tại đến ngày nay. Trong phân loại phát sinh hiện đại, chim nằm bên trong nhánh Dinosauria và là hậu duệ sống sót của khủng long chân thú."
+  },
+  {
+    "id": "biology-b06-150",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sau sự tuyệt chủng của khủng long không phải chim khoảng 66 triệu năm trước, nhóm động vật nào đã đa dạng hóa mạnh trong Đại Tân Sinh?",
+    "answers": [
+      "Khủng long không phải chim",
+      "Ammonite",
+      "Động vật có vú",
+      "Trilobite"
+    ],
+    "correctAnswer": "Động vật có vú",
+    "explanation": "Đáp án đúng: Động vật có vú. Sau sự kiện tuyệt chủng cuối kỷ Phấn Trắng, nhiều ổ sinh thái được giải phóng, tạo điều kiện để động vật có vú đa dạng hóa mạnh về kích thước, hình dạng và lối sống."
+  },
+  {
+    "id": "biology-b06-151",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Đặc điểm nổi bật nào được dùng để nhận biết động vật có vú?",
+    "answers": [
+      "Tất cả đều sống trên cạn",
+      "Con cái có tuyến sữa",
+      "Tất cả đều đẻ trứng",
+      "Tất cả đều biết bay"
+    ],
+    "correctAnswer": "Con cái có tuyến sữa",
+    "explanation": "Đáp án đúng: Con cái có tuyến sữa. Tuyến sữa tạo sữa để nuôi con là một trong những đặc điểm đặc trưng quan trọng của lớp Thú."
+  },
+  {
+    "id": "biology-b06-152",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Động vật có vú đầu tiên xuất hiện từ thời kỳ nào?",
+    "answers": [
+      "Đại Tân Sinh",
+      "Thời hiện đại",
+      "Đại Trung Sinh",
+      "Kỷ Cambri"
+    ],
+    "correctAnswer": "Đại Trung Sinh",
+    "explanation": "Đáp án đúng: Đại Trung Sinh. Những động vật có vú đầu tiên xuất hiện từ hơn 200 triệu năm trước và sống cùng thời với khủng long."
+  },
+  {
+    "id": "biology-b06-153",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Động vật có vú đã tồn tại trước hay sau sự tuyệt chủng của khủng long không phải chim?",
+    "answers": [
+      "Xuất hiện đúng ngày xảy ra tuyệt chủng",
+      "Không sống cùng thời với bất kỳ khủng long nào",
+      "Đã tồn tại từ trước",
+      "Chỉ xuất hiện sau đó"
+    ],
+    "correctAnswer": "Đã tồn tại từ trước",
+    "explanation": "Đáp án đúng: Đã tồn tại từ trước. Động vật có vú đã xuất hiện từ Đại Trung Sinh nhưng đa dạng hóa mạnh sau sự tuyệt chủng cuối kỷ Phấn Trắng."
+  },
+  {
+    "id": "biology-b06-154",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự đa dạng hóa mạnh của động vật có vú sau khoảng 66 triệu năm trước có liên quan đến điều gì?",
+    "answers": [
+      "Động vật có vú ngừng cạnh tranh",
+      "Nhiều ổ sinh thái được giải phóng sau sự tuyệt chủng lớn",
+      "Trái Đất mất trọng lực",
+      "Mọi loài thực vật biến mất"
+    ],
+    "correctAnswer": "Nhiều ổ sinh thái được giải phóng sau sự tuyệt chủng lớn",
+    "explanation": "Đáp án đúng: Nhiều ổ sinh thái được giải phóng sau sự tuyệt chủng lớn. Điều này tạo cơ hội để nhiều dòng động vật có vú mở rộng và thích nghi với các lối sống khác nhau."
+  },
+  {
+    "id": "biology-b06-155",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Cá voi được xếp vào nhóm động vật nào?",
+    "answers": [
+      "Động vật có vú",
+      "Lưỡng cư",
+      "Bò sát",
+      "Cá"
+    ],
+    "correctAnswer": "Động vật có vú",
+    "explanation": "Đáp án đúng: Động vật có vú. Cá voi hô hấp bằng phổi, con cái tiết sữa nuôi con và có nhiều đặc điểm giải phẫu đặc trưng của động vật có vú."
+  },
+  {
+    "id": "biology-b06-156",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Dơi là nhóm động vật có vú đặc biệt vì khả năng nào?",
+    "answers": [
+      "Không có xương",
+      "Bay chủ động",
+      "Hô hấp bằng mang",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Bay chủ động",
+    "explanation": "Đáp án đúng: Bay chủ động. Dơi là nhóm động vật có vú duy nhất có khả năng bay chủ động thực sự bằng đôi cánh được biến đổi từ chi trước."
+  },
+  {
+    "id": "biology-b06-157",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Thú mỏ vịt có đặc điểm sinh sản đặc biệt nào?",
+    "answers": [
+      "Phân đôi cơ thể",
+      "Sinh sản bằng bào tử",
+      "Không sinh sản hữu tính",
+      "Đẻ trứng"
+    ],
+    "correctAnswer": "Đẻ trứng",
+    "explanation": "Đáp án đúng: Đẻ trứng. Thú mỏ vịt thuộc nhóm thú đơn huyệt, một nhánh động vật có vú vẫn duy trì hình thức sinh sản bằng trứng."
+  },
+  {
+    "id": "biology-b06-158",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Kangaroo thuộc nhóm động vật có vú nào?",
+    "answers": [
+      "Thú có túi",
+      "Thú đơn huyệt",
+      "Linh trưởng",
+      "Thú biển"
+    ],
+    "correctAnswer": "Thú có túi",
+    "explanation": "Đáp án đúng: Thú có túi. Con non của nhiều loài thú có túi sinh ra ở giai đoạn phát triển sớm và tiếp tục phát triển trong túi của con mẹ."
+  },
+  {
+    "id": "biology-b06-159",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Con người thuộc bộ động vật nào?",
+    "answers": [
+      "Linh trưởng",
+      "Ăn thịt",
+      "Guốc chẵn",
+      "Gặm nhấm"
+    ],
+    "correctAnswer": "Linh trưởng",
+    "explanation": "Đáp án đúng: Linh trưởng. Con người thuộc bộ Primates cùng với các loài vượn, khỉ, vượn cáo và nhiều nhóm linh trưởng khác."
+  },
+  {
+    "id": "biology-b06-160",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Đặc điểm nào phổ biến ở nhiều loài linh trưởng?",
+    "answers": [
+      "Có mang để hô hấp",
+      "Có sáu chân",
+      "Bàn tay có khả năng cầm nắm",
+      "Không có não"
+    ],
+    "correctAnswer": "Bàn tay có khả năng cầm nắm",
+    "explanation": "Đáp án đúng: Bàn tay có khả năng cầm nắm. Nhiều linh trưởng có bàn tay linh hoạt, móng thay cho vuốt ở nhiều ngón và thị giác phát triển."
+  },
+  {
+    "id": "biology-b06-161",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Mắt hướng về phía trước ở nhiều linh trưởng giúp tăng khả năng nào?",
+    "answers": [
+      "Nhận biết chiều sâu",
+      "Quang hợp",
+      "Nghe siêu âm",
+      "Hô hấp dưới nước"
+    ],
+    "correctAnswer": "Nhận biết chiều sâu",
+    "explanation": "Đáp án đúng: Nhận biết chiều sâu. Trường nhìn chồng lấp của hai mắt hỗ trợ thị giác lập thể và giúp ước lượng khoảng cách."
+  },
+  {
+    "id": "biology-b06-162",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Con người thuộc họ nào trong phân loại sinh học?",
+    "answers": [
+      "Felidae",
+      "Canidae",
+      "Bovidae",
+      "Hominidae"
+    ],
+    "correctAnswer": "Hominidae",
+    "explanation": "Đáp án đúng: Hominidae. Họ Người bao gồm người hiện đại và các loài vượn lớn như tinh tinh, bonobo, gorilla và orangutan."
+  },
+  {
+    "id": "biology-b06-163",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Loài linh trưởng hiện đại nào có quan hệ tiến hóa gần nhất với con người?",
+    "answers": [
+      "Tinh tinh và bonobo",
+      "Vượn cáo",
+      "Khỉ đầu chó",
+      "Khỉ đuôi sóc"
+    ],
+    "correctAnswer": "Tinh tinh và bonobo",
+    "explanation": "Đáp án đúng: Tinh tinh và bonobo. Các bằng chứng di truyền cho thấy người chia sẻ tổ tiên chung gần đây nhất với nhánh bao gồm tinh tinh và bonobo."
+  },
+  {
+    "id": "biology-b06-164",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Con người có tiến hóa trực tiếp từ tinh tinh hiện đại không?",
+    "answers": [
+      "Có, tinh tinh hiện đại trực tiếp biến thành người",
+      "Không, vì hai nhóm hoàn toàn không liên quan",
+      "Không, hai dòng có tổ tiên chung trong quá khứ",
+      "Có, nhưng chỉ trong vài nghìn năm"
+    ],
+    "correctAnswer": "Không, hai dòng có tổ tiên chung trong quá khứ",
+    "explanation": "Đáp án đúng: Không, hai dòng có tổ tiên chung trong quá khứ. Người và tinh tinh hiện đại là các nhánh tiến hóa riêng biệt phát sinh từ một tổ tiên chung."
+  },
+  {
+    "id": "biology-b06-165",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Đặc điểm vận động nổi bật của dòng tiến hóa người là gì?",
+    "answers": [
+      "Di chuyển bằng sáu chân",
+      "Bay bằng cánh",
+      "Bơi bằng mang",
+      "Đi bằng hai chân"
+    ],
+    "correctAnswer": "Đi bằng hai chân",
+    "explanation": "Đáp án đúng: Đi bằng hai chân. Khả năng đi thẳng thường xuyên bằng hai chân là một trong những đặc điểm quan trọng xuất hiện sớm trong dòng tiến hóa dẫn tới con người."
+  },
+  {
+    "id": "biology-b06-166",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Việc đi bằng hai chân có thể mang lại lợi thế nào cho tổ tiên loài người?",
+    "answers": [
+      "Cho phép bay",
+      "Giải phóng hai tay cho nhiều hoạt động khác",
+      "Cho phép hô hấp dưới nước",
+      "Làm mất hoàn toàn nhu cầu ăn uống"
+    ],
+    "correctAnswer": "Giải phóng hai tay cho nhiều hoạt động khác",
+    "explanation": "Đáp án đúng: Giải phóng hai tay cho nhiều hoạt động khác. Hai tay có thể được sử dụng để mang thức ăn, chăm sóc con non và về sau thao tác công cụ ngày càng hiệu quả."
+  },
+  {
+    "id": "biology-b06-167",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Australopithecus là tên của nhóm nào?",
+    "answers": [
+      "Một nhóm khủng long",
+      "Một nhóm hominin cổ đại",
+      "Một nhóm cá cổ",
+      "Một nhóm thực vật"
+    ],
+    "correctAnswer": "Một nhóm hominin cổ đại",
+    "explanation": "Đáp án đúng: Một nhóm hominin cổ đại. Các loài Australopithecus sống ở châu Phi và có nhiều đặc điểm liên quan đến khả năng đi bằng hai chân."
+  },
+  {
+    "id": "biology-b06-168",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hóa thạch nổi tiếng có biệt danh 'Lucy' thuộc loài nào?",
+    "answers": [
+      "Homo sapiens",
+      "Homo neanderthalensis",
+      "Tyrannosaurus rex",
+      "Australopithecus afarensis"
+    ],
+    "correctAnswer": "Australopithecus afarensis",
+    "explanation": "Đáp án đúng: Australopithecus afarensis. Lucy là bộ xương hóa thạch nổi tiếng được phát hiện tại Ethiopia và có niên đại khoảng 3,2 triệu năm."
+  },
+  {
+    "id": "biology-b06-169",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Chi của người hiện đại có tên khoa học là gì?",
+    "answers": [
+      "Gorilla",
+      "Pongo",
+      "Homo",
+      "Pan"
+    ],
+    "correctAnswer": "Homo",
+    "explanation": "Đáp án đúng: Homo. Người hiện đại thuộc chi Homo, một dòng hominin bao gồm nhiều loài đã tuyệt chủng trong quá khứ."
+  },
+  {
+    "id": "biology-b06-170",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Homo habilis thường được biết đến với mối liên hệ nào?",
+    "answers": [
+      "Xây kim tự tháp",
+      "Các công cụ đá cổ",
+      "Phát minh chữ viết",
+      "Thuần hóa ngựa"
+    ],
+    "correctAnswer": "Các công cụ đá cổ",
+    "explanation": "Đáp án đúng: Các công cụ đá cổ. Homo habilis thường được liên hệ với các công cụ đá Oldowan, dù việc chế tạo công cụ không nhất thiết chỉ giới hạn ở loài này."
+  },
+  {
+    "id": "biology-b06-171",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Homo erectus nổi bật trong lịch sử tiến hóa người bởi đặc điểm nào?",
+    "answers": [
+      "Là một trong những hominin đầu tiên mở rộng mạnh ra ngoài châu Phi",
+      "Là tổ tiên của khủng long",
+      "Chỉ sống ở Nam Mỹ",
+      "Là loài người đầu tiên biết viết"
+    ],
+    "correctAnswer": "Là một trong những hominin đầu tiên mở rộng mạnh ra ngoài châu Phi",
+    "explanation": "Đáp án đúng: Là một trong những hominin đầu tiên mở rộng mạnh ra ngoài châu Phi. Hóa thạch Homo erectus và các dạng gần gũi đã được tìm thấy ở nhiều khu vực của châu Phi và Á-Âu."
+  },
+  {
+    "id": "biology-b06-172",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Việc kiểm soát và sử dụng lửa mang lại lợi ích quan trọng nào cho người cổ?",
+    "answers": [
+      "Tạo ra oxy vô hạn",
+      "Loại bỏ hoàn toàn nhu cầu ngủ",
+      "Ngăn mọi bệnh tật",
+      "Nấu thức ăn, sưởi ấm và bảo vệ"
+    ],
+    "correctAnswer": "Nấu thức ăn, sưởi ấm và bảo vệ",
+    "explanation": "Đáp án đúng: Nấu thức ăn, sưởi ấm và bảo vệ. Việc sử dụng lửa là một bước tiến quan trọng trong đời sống của các quần thể người cổ."
+  },
+  {
+    "id": "biology-b06-173",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Tên khoa học của người hiện đại là gì?",
+    "answers": [
+      "Homo erectus",
+      "Homo sapiens",
+      "Pan troglodytes",
+      "Australopithecus afarensis"
+    ],
+    "correctAnswer": "Homo sapiens",
+    "explanation": "Đáp án đúng: Homo sapiens. Đây là loài người duy nhất còn tồn tại đến ngày nay."
+  },
+  {
+    "id": "biology-b06-174",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Bằng chứng hóa thạch và di truyền hiện nay cho thấy Homo sapiens có nguồn gốc ban đầu chủ yếu ở đâu?",
+    "answers": [
+      "Bắc Mỹ",
+      "Australia",
+      "Nam Cực",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Phi",
+    "explanation": "Đáp án đúng: Châu Phi. Các bằng chứng hiện có cho thấy Homo sapiens xuất hiện ở châu Phi trước khi các quần thể mở rộng ra nhiều khu vực khác trên thế giới."
+  },
+  {
+    "id": "biology-b06-175",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Homo sapiens xuất hiện cách đây khoảng bao lâu?",
+    "answers": [
+      "Khoảng 500 triệu năm",
+      "Khoảng 66 triệu năm",
+      "Khoảng 300.000 năm",
+      "Khoảng 3 triệu năm"
+    ],
+    "correctAnswer": "Khoảng 300.000 năm",
+    "explanation": "Đáp án đúng: Khoảng 300.000 năm. Những hóa thạch Homo sapiens cổ được biết đến có niên đại vào khoảng vài trăm nghìn năm."
+  },
+  {
+    "id": "biology-b06-176",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Người Neanderthal chủ yếu từng sinh sống ở khu vực nào?",
+    "answers": [
+      "Nam Cực",
+      "Nam Mỹ",
+      "Châu Âu và Tây Á",
+      "Australia"
+    ],
+    "correctAnswer": "Châu Âu và Tây Á",
+    "explanation": "Đáp án đúng: Châu Âu và Tây Á. Người Neanderthal thích nghi với nhiều môi trường tại khu vực Á-Âu trong thời kỳ Pleistocene."
+  },
+  {
+    "id": "biology-b06-177",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Dữ liệu DNA cho thấy Homo sapiens và người Neanderthal từng có hiện tượng nào?",
+    "answers": [
+      "Thuộc hai giới sinh vật khác nhau",
+      "Không có bất kỳ tổ tiên chung nào",
+      "Không bao giờ tiếp xúc",
+      "Giao phối và trao đổi gene"
+    ],
+    "correctAnswer": "Giao phối và trao đổi gene",
+    "explanation": "Đáp án đúng: Giao phối và trao đổi gene. Nhiều người hiện đại có nguồn gốc ngoài châu Phi mang một tỷ lệ nhỏ DNA có nguồn gốc từ người Neanderthal."
+  },
+  {
+    "id": "biology-b06-178",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Denisovan được biết đến chủ yếu nhờ loại bằng chứng nào?",
+    "answers": [
+      "Kim tự tháp của họ",
+      "Hóa thạch hạn chế kết hợp với dữ liệu DNA cổ",
+      "Các văn bản do họ viết",
+      "Các thành phố hiện đại"
+    ],
+    "correctAnswer": "Hóa thạch hạn chế kết hợp với dữ liệu DNA cổ",
+    "explanation": "Đáp án đúng: Hóa thạch hạn chế kết hợp với dữ liệu DNA cổ. Phân tích di truyền từ các di cốt đã giúp nhận diện Denisovan như một nhóm người cổ riêng biệt."
+  },
+  {
+    "id": "biology-b06-179",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Tiến hóa của loài người được mô tả chính xác nhất theo mô hình nào?",
+    "answers": [
+      "Mọi loài người cổ xuất hiện cùng lúc",
+      "Một đường thẳng đơn giản từ khỉ hiện đại đến người",
+      "Chỉ có Homo sapiens từng tồn tại",
+      "Một cây phân nhánh gồm nhiều dòng hominin"
+    ],
+    "correctAnswer": "Một cây phân nhánh gồm nhiều dòng hominin",
+    "explanation": "Đáp án đúng: Một cây phân nhánh gồm nhiều dòng hominin. Nhiều loài người cổ từng cùng tồn tại và lịch sử tiến hóa người phức tạp hơn một chuỗi tuyến tính đơn giản."
+  },
+  {
+    "id": "biology-b06-180",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hiện nay còn bao nhiêu loài thuộc chi Homo tồn tại?",
+    "answers": [
+      "Hai loài",
+      "Mười loài",
+      "Một loài",
+      "Năm loài"
+    ],
+    "correctAnswer": "Một loài",
+    "explanation": "Đáp án đúng: Một loài. Homo sapiens là loài duy nhất thuộc chi Homo còn tồn tại hiện nay."
+  },
+  {
+    "id": "biology-b06-181",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Địa sinh học nghiên cứu chủ yếu điều gì?",
+    "answers": [
+      "Chỉ cấu tạo tế bào",
+      "Chỉ chuyển động hành tinh",
+      "Sự phân bố của sinh vật theo không gian và thời gian",
+      "Chỉ phản ứng hóa học"
+    ],
+    "correctAnswer": "Sự phân bố của sinh vật theo không gian và thời gian",
+    "explanation": "Đáp án đúng: Sự phân bố của sinh vật theo không gian và thời gian. Địa sinh học giúp giải thích cách lịch sử địa chất, tiến hóa và môi trường ảnh hưởng đến sự phân bố của các loài."
+  },
+  {
+    "id": "biology-b06-182",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự phân bố của các loài trên các đảo thường cung cấp bằng chứng quan trọng cho quá trình nào?",
+    "answers": [
+      "Quang hợp duy nhất",
+      "Nguyên phân duy nhất",
+      "Tiến hóa và hình thành loài",
+      "Hô hấp tế bào duy nhất"
+    ],
+    "correctAnswer": "Tiến hóa và hình thành loài",
+    "explanation": "Đáp án đúng: Tiến hóa và hình thành loài. Quần thể bị cô lập trên đảo có thể tiến hóa độc lập và hình thành các đặc điểm khác với quần thể tổ tiên."
+  },
+  {
+    "id": "biology-b06-183",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Quần đảo nào gắn liền với những quan sát nổi tiếng của Charles Darwin?",
+    "answers": [
+      "Galápagos",
+      "Canary",
+      "Maldives",
+      "Hawaii"
+    ],
+    "correctAnswer": "Galápagos",
+    "explanation": "Đáp án đúng: Galápagos. Những quan sát của Charles Darwin về sinh vật tại quần đảo Galápagos góp phần quan trọng vào sự phát triển tư tưởng của ông về tiến hóa bằng chọn lọc tự nhiên."
+  },
+  {
+    "id": "biology-b06-184",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Các loài chim sẻ Darwin ở Galápagos nổi tiếng vì sự khác biệt rõ rệt ở đặc điểm nào?",
+    "answers": [
+      "Số lượng mắt",
+      "Hình dạng và kích thước mỏ",
+      "Có hoặc không có DNA",
+      "Số lượng cánh"
+    ],
+    "correctAnswer": "Hình dạng và kích thước mỏ",
+    "explanation": "Đáp án đúng: Hình dạng và kích thước mỏ. Các dạng mỏ khác nhau liên quan đến việc khai thác những nguồn thức ăn khác nhau."
+  },
+  {
+    "id": "biology-b06-185",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Một loài tổ tiên phân hóa thành nhiều loài thích nghi với các ổ sinh thái khác nhau là hiện tượng gì?",
+    "answers": [
+      "Nguyên phân",
+      "Phiên mã",
+      "Thụ tinh",
+      "Bức xạ thích nghi"
+    ],
+    "correctAnswer": "Bức xạ thích nghi",
+    "explanation": "Đáp án đúng: Bức xạ thích nghi. Quá trình này tạo ra nhiều dòng hậu duệ từ một tổ tiên chung khi chúng thích nghi với các điều kiện sinh thái khác nhau."
+  },
+  {
+    "id": "biology-b06-186",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Bức xạ thích nghi thường được thúc đẩy khi nào?",
+    "answers": [
+      "Sinh sản ngừng hoàn toàn",
+      "Mọi môi trường trở nên hoàn toàn giống nhau",
+      "Không còn biến dị di truyền",
+      "Xuất hiện nhiều ổ sinh thái chưa được khai thác"
+    ],
+    "correctAnswer": "Xuất hiện nhiều ổ sinh thái chưa được khai thác",
+    "explanation": "Đáp án đúng: Xuất hiện nhiều ổ sinh thái chưa được khai thác. Các quần thể có thể phân hóa để khai thác những nguồn tài nguyên và điều kiện sống khác nhau."
+  },
+  {
+    "id": "biology-b06-187",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Sự tồn tại của nhiều loài đặc hữu trên các đảo xa thường liên quan mạnh đến yếu tố nào?",
+    "answers": [
+      "Cách ly địa lý lâu dài",
+      "Không có sinh sản",
+      "Dòng gene liên tục rất mạnh",
+      "Không có chọn lọc tự nhiên"
+    ],
+    "correctAnswer": "Cách ly địa lý lâu dài",
+    "explanation": "Đáp án đúng: Cách ly địa lý lâu dài. Sự cô lập hạn chế dòng gene và tạo điều kiện cho các quần thể trên đảo tiến hóa theo hướng riêng."
+  },
+  {
+    "id": "biology-b06-188",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Loài đặc hữu là loài có đặc điểm nào?",
+    "answers": [
+      "Có mặt tự nhiên ở mọi nơi trên Trái Đất",
+      "Luôn là loài đã tuyệt chủng",
+      "Không có môi trường sống",
+      "Chỉ phân bố tự nhiên trong một khu vực địa lý nhất định"
+    ],
+    "correctAnswer": "Chỉ phân bố tự nhiên trong một khu vực địa lý nhất định",
+    "explanation": "Đáp án đúng: Chỉ phân bố tự nhiên trong một khu vực địa lý nhất định. Các đảo và khu vực bị cô lập thường có tỷ lệ loài đặc hữu cao."
+  },
+  {
+    "id": "biology-b06-189",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Đa dạng sinh học thường được xem xét ở những cấp độ chính nào?",
+    "answers": [
+      "Chỉ cá thể",
+      "Chỉ tế bào và mô",
+      "Chỉ động vật và thực vật",
+      "Di truyền, loài và hệ sinh thái"
+    ],
+    "correctAnswer": "Di truyền, loài và hệ sinh thái",
+    "explanation": "Đáp án đúng: Di truyền, loài và hệ sinh thái. Ba cấp độ này phản ánh sự phong phú của gene, số lượng và thành phần loài cũng như sự đa dạng của các hệ sinh thái."
+  },
+  {
+    "id": "biology-b06-190",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Đa dạng di truyền là sự đa dạng của yếu tố nào?",
+    "answers": [
+      "Các loại đá",
+      "Các tầng khí quyển",
+      "Các hành tinh",
+      "Các gene và allele trong quần thể hoặc loài"
+    ],
+    "correctAnswer": "Các gene và allele trong quần thể hoặc loài",
+    "explanation": "Đáp án đúng: Các gene và allele trong quần thể hoặc loài. Đa dạng di truyền tạo nguồn biến dị giúp quần thể có khả năng thích nghi với những thay đổi của môi trường."
+  },
+  {
+    "id": "biology-b06-191",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Đa dạng loài phản ánh chủ yếu điều gì?",
+    "answers": [
+      "Chỉ số lượng tế bào",
+      "Sự phong phú và thành phần các loài trong một khu vực",
+      "Chỉ số lượng gene của một cá thể",
+      "Chỉ nhiệt độ môi trường"
+    ],
+    "correctAnswer": "Sự phong phú và thành phần các loài trong một khu vực",
+    "explanation": "Đáp án đúng: Sự phong phú và thành phần các loài trong một khu vực. Đây là một trong những cấp độ quan trọng của đa dạng sinh học."
+  },
+  {
+    "id": "biology-b06-192",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Đa dạng hệ sinh thái đề cập đến điều gì?",
+    "answers": [
+      "Chỉ số lượng động vật",
+      "Chỉ số lượng thực vật",
+      "Sự phong phú của các kiểu hệ sinh thái và môi trường sống",
+      "Chỉ sự khác nhau giữa các gene"
+    ],
+    "correctAnswer": "Sự phong phú của các kiểu hệ sinh thái và môi trường sống",
+    "explanation": "Đáp án đúng: Sự phong phú của các kiểu hệ sinh thái và môi trường sống. Rừng, đồng cỏ, đất ngập nước, rạn san hô và nhiều hệ sinh thái khác tạo nên sự đa dạng ở cấp độ này."
+  },
+  {
+    "id": "biology-b06-193",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Đa dạng di truyền thấp có thể khiến một quần thể gặp nguy cơ nào?",
+    "answers": [
+      "Khả năng thích nghi với thay đổi môi trường có thể giảm",
+      "Không bao giờ mắc bệnh",
+      "Trở thành loài mới ngay lập tức",
+      "Luôn tiến hóa nhanh hơn"
+    ],
+    "correctAnswer": "Khả năng thích nghi với thay đổi môi trường có thể giảm",
+    "explanation": "Đáp án đúng: Khả năng thích nghi với thay đổi môi trường có thể giảm. Quần thể có ít biến dị di truyền thường có ít lựa chọn hơn khi đối mặt với dịch bệnh hoặc biến đổi môi trường."
+  },
+  {
+    "id": "biology-b06-194",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "easy",
+    "question": "Một trong những nguyên nhân lớn nhất làm suy giảm đa dạng sinh học hiện nay là gì?",
+    "answers": [
+      "Mất và suy thoái môi trường sống",
+      "Hô hấp tế bào",
+      "Nguyên phân",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Mất và suy thoái môi trường sống",
+    "explanation": "Đáp án đúng: Mất và suy thoái môi trường sống. Phá rừng, chuyển đổi đất, đô thị hóa và nhiều hoạt động khác có thể làm mất nơi cư trú của sinh vật."
+  },
+  {
+    "id": "biology-b06-195",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Loài ngoại lai xâm hại có thể gây tác động nào đến hệ sinh thái bản địa?",
+    "answers": [
+      "Luôn biến thành loài bản địa",
+      "Không bao giờ gây ảnh hưởng",
+      "Luôn làm tăng số lượng mọi loài bản địa",
+      "Cạnh tranh, săn mồi hoặc làm thay đổi hệ sinh thái"
+    ],
+    "correctAnswer": "Cạnh tranh, săn mồi hoặc làm thay đổi hệ sinh thái",
+    "explanation": "Đáp án đúng: Cạnh tranh, săn mồi hoặc làm thay đổi hệ sinh thái. Một số loài ngoại lai khi phát triển mạnh có thể gây suy giảm các quần thể bản địa."
+  },
+  {
+    "id": "biology-b06-196",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Khai thác quá mức có thể dẫn tới hậu quả nào?",
+    "answers": [
+      "Quần thể suy giảm nhanh và tăng nguy cơ tuyệt chủng",
+      "Tăng đa dạng di truyền ngay lập tức",
+      "Mọi quần thể đều tăng",
+      "Loài không còn cần sinh sản"
+    ],
+    "correctAnswer": "Quần thể suy giảm nhanh và tăng nguy cơ tuyệt chủng",
+    "explanation": "Đáp án đúng: Quần thể suy giảm nhanh và tăng nguy cơ tuyệt chủng. Khi tốc độ khai thác vượt quá khả năng phục hồi, số lượng cá thể có thể giảm nghiêm trọng."
+  },
+  {
+    "id": "biology-b06-197",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Bảo tồn tại chỗ là hình thức bảo tồn nào?",
+    "answers": [
+      "Chỉ lưu DNA trong máy tính",
+      "Đưa mọi sinh vật ra khỏi tự nhiên",
+      "Chỉ nuôi sinh vật trong phòng thí nghiệm",
+      "Bảo vệ sinh vật ngay trong môi trường sống tự nhiên"
+    ],
+    "correctAnswer": "Bảo vệ sinh vật ngay trong môi trường sống tự nhiên",
+    "explanation": "Đáp án đúng: Bảo vệ sinh vật ngay trong môi trường sống tự nhiên. Vườn quốc gia, khu bảo tồn thiên nhiên và khu bảo vệ biển là những công cụ quan trọng của bảo tồn tại chỗ."
+  },
+  {
+    "id": "biology-b06-198",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Bảo tồn chuyển chỗ là hình thức nào?",
+    "answers": [
+      "Bảo tồn sinh vật hoặc vật liệu di truyền bên ngoài môi trường sống tự nhiên",
+      "Không có sự can thiệp của con người",
+      "Chỉ bảo vệ rừng nguyên sinh",
+      "Chỉ bảo vệ nguồn nước"
+    ],
+    "correctAnswer": "Bảo tồn sinh vật hoặc vật liệu di truyền bên ngoài môi trường sống tự nhiên",
+    "explanation": "Đáp án đúng: Bảo tồn sinh vật hoặc vật liệu di truyền bên ngoài môi trường sống tự nhiên. Vườn thực vật, ngân hàng hạt giống và các chương trình nhân giống bảo tồn là những ví dụ."
+  },
+  {
+    "id": "biology-b06-199",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "medium",
+    "question": "Hành lang sinh thái có vai trò quan trọng nào?",
+    "answers": [
+      "Ngăn hoàn toàn mọi sinh vật di chuyển",
+      "Kết nối các vùng sinh cảnh bị chia cắt và hỗ trợ sinh vật di chuyển",
+      "Làm mất dòng gene giữa các quần thể",
+      "Thay thế toàn bộ khu bảo tồn"
+    ],
+    "correctAnswer": "Kết nối các vùng sinh cảnh bị chia cắt và hỗ trợ sinh vật di chuyển",
+    "explanation": "Đáp án đúng: Kết nối các vùng sinh cảnh bị chia cắt và hỗ trợ sinh vật di chuyển. Hành lang sinh thái có thể duy trì dòng gene và giảm tác động của sự phân mảnh môi trường sống."
+  },
+  {
+    "id": "biology-b06-200",
+    "category": "biology",
+    "topic": "ecology",
+    "difficulty": "hard",
+    "question": "Biện pháp nào có ý nghĩa toàn diện nhất đối với việc bảo vệ đa dạng sinh học lâu dài?",
+    "answers": [
+      "Loại bỏ toàn bộ hoạt động của con người khỏi mọi khu vực",
+      "Chỉ bảo vệ một loài duy nhất",
+      "Kết hợp bảo vệ sinh cảnh, sử dụng tài nguyên bền vững, phục hồi hệ sinh thái và bảo vệ các loài",
+      "Chỉ lưu giữ mẫu vật trong bảo tàng"
+    ],
+    "correctAnswer": "Kết hợp bảo vệ sinh cảnh, sử dụng tài nguyên bền vững, phục hồi hệ sinh thái và bảo vệ các loài",
+    "explanation": "Đáp án đúng: Kết hợp bảo vệ sinh cảnh, sử dụng tài nguyên bền vững, phục hồi hệ sinh thái và bảo vệ các loài. Bảo tồn hiệu quả cần tiếp cận đồng thời ở cấp độ gene, loài và hệ sinh thái."
+  }
+]

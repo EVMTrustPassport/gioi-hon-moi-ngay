@@ -1,0 +1,6114 @@
+[
+  {
+    "id": "math-theory-arithmetic-prime-definition",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "definition-prime-number",
+    "difficulty": "easy",
+    "question": "Số nguyên tố là số tự nhiên có đặc điểm nào?",
+    "answers": [
+      "Có ít nhất ba ước dương",
+      "Luôn là số lẻ",
+      "Lớn hơn 1 và chỉ có đúng hai ước dương là 1 và chính nó",
+      "Chỉ chia hết cho 2"
+    ],
+    "correctAnswer": "Lớn hơn 1 và chỉ có đúng hai ước dương là 1 và chính nó",
+    "explanation": "Số nguyên tố là số tự nhiên lớn hơn 1 có đúng hai ước dương: 1 và chính nó."
+  },
+  {
+    "id": "math-theory-arithmetic-composite-definition",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "definition-composite-number",
+    "difficulty": "easy",
+    "question": "Hợp số là gì?",
+    "answers": [
+      "Mọi số lẻ",
+      "Mọi số âm",
+      "Số tự nhiên lớn hơn 1 có nhiều hơn hai ước dương",
+      "Số chỉ có một ước"
+    ],
+    "correctAnswer": "Số tự nhiên lớn hơn 1 có nhiều hơn hai ước dương",
+    "explanation": "Hợp số là số tự nhiên lớn hơn 1 không phải số nguyên tố và có nhiều hơn hai ước dương."
+  },
+  {
+    "id": "math-theory-arithmetic-number-one",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "classification-number-one",
+    "difficulty": "easy",
+    "question": "Số 1 được xếp vào loại nào?",
+    "answers": [
+      "Số nguyên tố",
+      "Hợp số",
+      "Số vô tỉ",
+      "Không phải số nguyên tố cũng không phải hợp số"
+    ],
+    "correctAnswer": "Không phải số nguyên tố cũng không phải hợp số",
+    "explanation": "Số 1 chỉ có một ước dương nên không thỏa định nghĩa số nguyên tố hoặc hợp số."
+  },
+  {
+    "id": "math-theory-arithmetic-even-definition",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "definition-even-number",
+    "difficulty": "easy",
+    "question": "Một số nguyên được gọi là số chẵn khi nào?",
+    "answers": [
+      "Khi chia hết cho 3",
+      "Khi lớn hơn 2",
+      "Khi tận cùng bằng 5",
+      "Khi chia hết cho 2"
+    ],
+    "correctAnswer": "Khi chia hết cho 2",
+    "explanation": "Số chẵn là số nguyên có dạng 2k với k là số nguyên."
+  },
+  {
+    "id": "math-theory-arithmetic-odd-definition",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "definition-odd-number",
+    "difficulty": "easy",
+    "question": "Số lẻ có thể biểu diễn dưới dạng nào với k là số nguyên?",
+    "answers": [
+      "2k + 1",
+      "2k",
+      "4k",
+      "10k"
+    ],
+    "correctAnswer": "2k + 1",
+    "explanation": "Mọi số lẻ đều có thể viết dưới dạng 2k + 1."
+  },
+  {
+    "id": "math-theory-arithmetic-divisible-two",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "divisibility-rule-two",
+    "difficulty": "easy",
+    "question": "Dấu hiệu chia hết cho 2 là gì?",
+    "answers": [
+      "Hai chữ số cuối chia hết cho 25",
+      "Chữ số tận cùng là 0, 2, 4, 6 hoặc 8",
+      "Tổng các chữ số chia hết cho 3",
+      "Chữ số tận cùng là 5"
+    ],
+    "correctAnswer": "Chữ số tận cùng là 0, 2, 4, 6 hoặc 8",
+    "explanation": "Một số nguyên chia hết cho 2 nếu chữ số hàng đơn vị là số chẵn."
+  },
+  {
+    "id": "math-theory-arithmetic-divisible-three",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "divisibility-rule-three",
+    "difficulty": "easy",
+    "question": "Một số chia hết cho 3 khi nào?",
+    "answers": [
+      "Chữ số cuối chia hết cho 3",
+      "Hai chữ số cuối chia hết cho 3",
+      "Số đó phải là số chẵn",
+      "Tổng các chữ số của nó chia hết cho 3"
+    ],
+    "correctAnswer": "Tổng các chữ số của nó chia hết cho 3",
+    "explanation": "Dấu hiệu chia hết cho 3 dựa vào tổng các chữ số."
+  },
+  {
+    "id": "math-theory-arithmetic-divisible-nine",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "divisibility-rule-nine",
+    "difficulty": "easy",
+    "question": "Một số chia hết cho 9 khi nào?",
+    "answers": [
+      "Số đó phải là số lẻ",
+      "Tổng các chữ số chia hết cho 9",
+      "Chữ số cuối là 9",
+      "Hai chữ số cuối chia hết cho 9"
+    ],
+    "correctAnswer": "Tổng các chữ số chia hết cho 9",
+    "explanation": "Một số nguyên chia hết cho 9 khi tổng các chữ số của nó chia hết cho 9."
+  },
+  {
+    "id": "math-theory-arithmetic-divisible-five",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "divisibility-rule-five",
+    "difficulty": "easy",
+    "question": "Số nguyên chia hết cho 5 có chữ số tận cùng là gì?",
+    "answers": [
+      "3 hoặc 6",
+      "0 hoặc 5",
+      "1 hoặc 5",
+      "2 hoặc 4"
+    ],
+    "correctAnswer": "0 hoặc 5",
+    "explanation": "Dấu hiệu chia hết cho 5 là chữ số tận cùng bằng 0 hoặc 5."
+  },
+  {
+    "id": "math-theory-arithmetic-gcd-definition",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "definition-gcd",
+    "difficulty": "medium",
+    "question": "Ước chung lớn nhất của hai số là gì?",
+    "answers": [
+      "Tổng của hai số",
+      "Số nhỏ nhất chia hết cho cả hai số",
+      "Tích của hai số",
+      "Số lớn nhất đồng thời là ước của cả hai số"
+    ],
+    "correctAnswer": "Số lớn nhất đồng thời là ước của cả hai số",
+    "explanation": "ƯCLN là ước chung có giá trị lớn nhất."
+  },
+  {
+    "id": "math-theory-arithmetic-lcm-definition",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "definition-lcm",
+    "difficulty": "medium",
+    "question": "Bội chung nhỏ nhất của hai số dương là gì?",
+    "answers": [
+      "Tổng của hai số",
+      "Số dương nhỏ nhất chia hết cho cả hai số",
+      "Ước lớn nhất của hai số",
+      "Hiệu của hai số"
+    ],
+    "correctAnswer": "Số dương nhỏ nhất chia hết cho cả hai số",
+    "explanation": "BCNN là bội chung dương nhỏ nhất của các số đang xét."
+  },
+  {
+    "id": "math-theory-history-pascal",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "history-pascal-triangle",
+    "difficulty": "hard",
+    "question": "Tam giác số nổi tiếng thường được gọi là tam giác gì trong toán học phương Tây?",
+    "answers": [
+      "Tam giác Newton",
+      "Tam giác Euclid",
+      "Tam giác Gauss",
+      "Tam giác Pascal"
+    ],
+    "correctAnswer": "Tam giác Pascal",
+    "explanation": "Cách sắp xếp các hệ số nhị thức này thường được gọi là tam giác Pascal trong toán học phương Tây."
+  },
+  {
+    "id": "math-arithmetic-add-15-26",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "15 + 26 bằng bao nhiêu?",
+    "answers": [
+      "41",
+      "51",
+      "31",
+      "43"
+    ],
+    "correctAnswer": "41",
+    "explanation": "15 + 26 = 41."
+  },
+  {
+    "id": "math-arithmetic-add-22-33",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "22 + 33 bằng bao nhiêu?",
+    "answers": [
+      "55",
+      "65",
+      "45",
+      "57"
+    ],
+    "correctAnswer": "55",
+    "explanation": "22 + 33 = 55."
+  },
+  {
+    "id": "math-arithmetic-add-29-40",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "29 + 40 bằng bao nhiêu?",
+    "answers": [
+      "79",
+      "59",
+      "71",
+      "69"
+    ],
+    "correctAnswer": "69",
+    "explanation": "29 + 40 = 69."
+  },
+  {
+    "id": "math-arithmetic-add-36-47",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "36 + 47 bằng bao nhiêu?",
+    "answers": [
+      "83",
+      "93",
+      "73",
+      "85"
+    ],
+    "correctAnswer": "83",
+    "explanation": "36 + 47 = 83."
+  },
+  {
+    "id": "math-arithmetic-add-43-54",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "43 + 54 bằng bao nhiêu?",
+    "answers": [
+      "97",
+      "107",
+      "87",
+      "99"
+    ],
+    "correctAnswer": "97",
+    "explanation": "43 + 54 = 97."
+  },
+  {
+    "id": "math-arithmetic-add-50-14",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "50 + 14 bằng bao nhiêu?",
+    "answers": [
+      "64",
+      "74",
+      "54",
+      "66"
+    ],
+    "correctAnswer": "64",
+    "explanation": "50 + 14 = 64."
+  },
+  {
+    "id": "math-arithmetic-add-57-21",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "57 + 21 bằng bao nhiêu?",
+    "answers": [
+      "80",
+      "78",
+      "88",
+      "68"
+    ],
+    "correctAnswer": "78",
+    "explanation": "57 + 21 = 78."
+  },
+  {
+    "id": "math-arithmetic-add-64-28",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "64 + 28 bằng bao nhiêu?",
+    "answers": [
+      "82",
+      "94",
+      "92",
+      "102"
+    ],
+    "correctAnswer": "92",
+    "explanation": "64 + 28 = 92."
+  },
+  {
+    "id": "math-arithmetic-add-71-35",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "71 + 35 bằng bao nhiêu?",
+    "answers": [
+      "96",
+      "108",
+      "106",
+      "116"
+    ],
+    "correctAnswer": "106",
+    "explanation": "71 + 35 = 106."
+  },
+  {
+    "id": "math-arithmetic-add-78-42",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "78 + 42 bằng bao nhiêu?",
+    "answers": [
+      "130",
+      "110",
+      "122",
+      "120"
+    ],
+    "correctAnswer": "120",
+    "explanation": "78 + 42 = 120."
+  },
+  {
+    "id": "math-arithmetic-add-85-49",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "85 + 49 bằng bao nhiêu?",
+    "answers": [
+      "134",
+      "144",
+      "124",
+      "136"
+    ],
+    "correctAnswer": "134",
+    "explanation": "85 + 49 = 134."
+  },
+  {
+    "id": "math-arithmetic-add-92-56",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "92 + 56 bằng bao nhiêu?",
+    "answers": [
+      "148",
+      "158",
+      "138",
+      "150"
+    ],
+    "correctAnswer": "148",
+    "explanation": "92 + 56 = 148."
+  },
+  {
+    "id": "math-arithmetic-add-99-16",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "99 + 16 bằng bao nhiêu?",
+    "answers": [
+      "117",
+      "115",
+      "125",
+      "105"
+    ],
+    "correctAnswer": "115",
+    "explanation": "99 + 16 = 115."
+  },
+  {
+    "id": "math-arithmetic-add-106-23",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "106 + 23 bằng bao nhiêu?",
+    "answers": [
+      "129",
+      "139",
+      "119",
+      "131"
+    ],
+    "correctAnswer": "129",
+    "explanation": "106 + 23 = 129."
+  },
+  {
+    "id": "math-arithmetic-add-113-30",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "113 + 30 bằng bao nhiêu?",
+    "answers": [
+      "133",
+      "145",
+      "143",
+      "153"
+    ],
+    "correctAnswer": "143",
+    "explanation": "113 + 30 = 143."
+  },
+  {
+    "id": "math-arithmetic-add-120-37",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "120 + 37 bằng bao nhiêu?",
+    "answers": [
+      "167",
+      "147",
+      "159",
+      "157"
+    ],
+    "correctAnswer": "157",
+    "explanation": "120 + 37 = 157."
+  },
+  {
+    "id": "math-arithmetic-add-127-44",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "127 + 44 bằng bao nhiêu?",
+    "answers": [
+      "171",
+      "181",
+      "161",
+      "173"
+    ],
+    "correctAnswer": "171",
+    "explanation": "127 + 44 = 171."
+  },
+  {
+    "id": "math-arithmetic-add-134-51",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "134 + 51 bằng bao nhiêu?",
+    "answers": [
+      "175",
+      "187",
+      "185",
+      "195"
+    ],
+    "correctAnswer": "185",
+    "explanation": "134 + 51 = 185."
+  },
+  {
+    "id": "math-arithmetic-add-141-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "141 + 11 bằng bao nhiêu?",
+    "answers": [
+      "142",
+      "154",
+      "152",
+      "162"
+    ],
+    "correctAnswer": "152",
+    "explanation": "141 + 11 = 152."
+  },
+  {
+    "id": "math-arithmetic-add-148-18",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "148 + 18 bằng bao nhiêu?",
+    "answers": [
+      "166",
+      "176",
+      "156",
+      "168"
+    ],
+    "correctAnswer": "166",
+    "explanation": "148 + 18 = 166."
+  },
+  {
+    "id": "math-arithmetic-add-155-25",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "155 + 25 bằng bao nhiêu?",
+    "answers": [
+      "170",
+      "182",
+      "180",
+      "190"
+    ],
+    "correctAnswer": "180",
+    "explanation": "155 + 25 = 180."
+  },
+  {
+    "id": "math-arithmetic-add-162-32",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "162 + 32 bằng bao nhiêu?",
+    "answers": [
+      "194",
+      "204",
+      "184",
+      "196"
+    ],
+    "correctAnswer": "194",
+    "explanation": "162 + 32 = 194."
+  },
+  {
+    "id": "math-arithmetic-add-169-39",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "169 + 39 bằng bao nhiêu?",
+    "answers": [
+      "198",
+      "210",
+      "208",
+      "218"
+    ],
+    "correctAnswer": "208",
+    "explanation": "169 + 39 = 208."
+  },
+  {
+    "id": "math-arithmetic-add-176-46",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "176 + 46 bằng bao nhiêu?",
+    "answers": [
+      "222",
+      "232",
+      "212",
+      "224"
+    ],
+    "correctAnswer": "222",
+    "explanation": "176 + 46 = 222."
+  },
+  {
+    "id": "math-arithmetic-add-183-53",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "183 + 53 bằng bao nhiêu?",
+    "answers": [
+      "226",
+      "238",
+      "236",
+      "246"
+    ],
+    "correctAnswer": "236",
+    "explanation": "183 + 53 = 236."
+  },
+  {
+    "id": "math-arithmetic-add-190-13",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "190 + 13 bằng bao nhiêu?",
+    "answers": [
+      "193",
+      "205",
+      "203",
+      "213"
+    ],
+    "correctAnswer": "203",
+    "explanation": "190 + 13 = 203."
+  },
+  {
+    "id": "math-arithmetic-add-197-20",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "197 + 20 bằng bao nhiêu?",
+    "answers": [
+      "219",
+      "217",
+      "227",
+      "207"
+    ],
+    "correctAnswer": "217",
+    "explanation": "197 + 20 = 217."
+  },
+  {
+    "id": "math-arithmetic-add-204-27",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "204 + 27 bằng bao nhiêu?",
+    "answers": [
+      "241",
+      "221",
+      "233",
+      "231"
+    ],
+    "correctAnswer": "231",
+    "explanation": "204 + 27 = 231."
+  },
+  {
+    "id": "math-arithmetic-add-211-34",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "211 + 34 bằng bao nhiêu?",
+    "answers": [
+      "247",
+      "245",
+      "255",
+      "235"
+    ],
+    "correctAnswer": "245",
+    "explanation": "211 + 34 = 245."
+  },
+  {
+    "id": "math-arithmetic-add-218-41",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "218 + 41 bằng bao nhiêu?",
+    "answers": [
+      "249",
+      "261",
+      "259",
+      "269"
+    ],
+    "correctAnswer": "259",
+    "explanation": "218 + 41 = 259."
+  },
+  {
+    "id": "math-arithmetic-add-225-48",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "225 + 48 bằng bao nhiêu?",
+    "answers": [
+      "283",
+      "263",
+      "275",
+      "273"
+    ],
+    "correctAnswer": "273",
+    "explanation": "225 + 48 = 273."
+  },
+  {
+    "id": "math-arithmetic-add-232-55",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "232 + 55 bằng bao nhiêu?",
+    "answers": [
+      "289",
+      "287",
+      "297",
+      "277"
+    ],
+    "correctAnswer": "287",
+    "explanation": "232 + 55 = 287."
+  },
+  {
+    "id": "math-arithmetic-add-239-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "239 + 15 bằng bao nhiêu?",
+    "answers": [
+      "254",
+      "264",
+      "244",
+      "256"
+    ],
+    "correctAnswer": "254",
+    "explanation": "239 + 15 = 254."
+  },
+  {
+    "id": "math-arithmetic-add-246-22",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "246 + 22 bằng bao nhiêu?",
+    "answers": [
+      "268",
+      "278",
+      "258",
+      "270"
+    ],
+    "correctAnswer": "268",
+    "explanation": "246 + 22 = 268."
+  },
+  {
+    "id": "math-arithmetic-add-253-29",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "253 + 29 bằng bao nhiêu?",
+    "answers": [
+      "284",
+      "282",
+      "292",
+      "272"
+    ],
+    "correctAnswer": "282",
+    "explanation": "253 + 29 = 282."
+  },
+  {
+    "id": "math-arithmetic-add-260-36",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "260 + 36 bằng bao nhiêu?",
+    "answers": [
+      "306",
+      "286",
+      "298",
+      "296"
+    ],
+    "correctAnswer": "296",
+    "explanation": "260 + 36 = 296."
+  },
+  {
+    "id": "math-arithmetic-add-267-43",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "267 + 43 bằng bao nhiêu?",
+    "answers": [
+      "300",
+      "312",
+      "310",
+      "320"
+    ],
+    "correctAnswer": "310",
+    "explanation": "267 + 43 = 310."
+  },
+  {
+    "id": "math-arithmetic-add-274-50",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "274 + 50 bằng bao nhiêu?",
+    "answers": [
+      "314",
+      "326",
+      "324",
+      "334"
+    ],
+    "correctAnswer": "324",
+    "explanation": "274 + 50 = 324."
+  },
+  {
+    "id": "math-arithmetic-add-281-57",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "medium",
+    "question": "281 + 57 bằng bao nhiêu?",
+    "answers": [
+      "340",
+      "338",
+      "348",
+      "328"
+    ],
+    "correctAnswer": "338",
+    "explanation": "281 + 57 = 338."
+  },
+  {
+    "id": "math-arithmetic-add-288-17",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "easy",
+    "question": "288 + 17 bằng bao nhiêu?",
+    "answers": [
+      "295",
+      "307",
+      "305",
+      "315"
+    ],
+    "correctAnswer": "305",
+    "explanation": "288 + 17 = 305."
+  },
+  {
+    "id": "math-arithmetic-add-295-24",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-add",
+    "difficulty": "hard",
+    "question": "295 + 24 bằng bao nhiêu?",
+    "answers": [
+      "309",
+      "321",
+      "319",
+      "329"
+    ],
+    "correctAnswer": "319",
+    "explanation": "295 + 24 = 319."
+  },
+  {
+    "id": "math-arithmetic-subtract-40-14",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "40 − 14 bằng bao nhiêu?",
+    "answers": [
+      "36",
+      "21",
+      "26",
+      "54"
+    ],
+    "correctAnswer": "26",
+    "explanation": "40 − 14 = 26."
+  },
+  {
+    "id": "math-arithmetic-subtract-49-23",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "49 − 23 bằng bao nhiêu?",
+    "answers": [
+      "72",
+      "36",
+      "21",
+      "26"
+    ],
+    "correctAnswer": "26",
+    "explanation": "49 − 23 = 26."
+  },
+  {
+    "id": "math-arithmetic-subtract-58-32",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "58 − 32 bằng bao nhiêu?",
+    "answers": [
+      "90",
+      "36",
+      "21",
+      "26"
+    ],
+    "correctAnswer": "26",
+    "explanation": "58 − 32 = 26."
+  },
+  {
+    "id": "math-arithmetic-subtract-67-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "67 − 10 bằng bao nhiêu?",
+    "answers": [
+      "52",
+      "57",
+      "77",
+      "67"
+    ],
+    "correctAnswer": "57",
+    "explanation": "67 − 10 = 57."
+  },
+  {
+    "id": "math-arithmetic-subtract-76-19",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "hard",
+    "question": "76 − 19 bằng bao nhiêu?",
+    "answers": [
+      "67",
+      "52",
+      "57",
+      "95"
+    ],
+    "correctAnswer": "57",
+    "explanation": "76 − 19 = 57."
+  },
+  {
+    "id": "math-arithmetic-subtract-85-28",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "85 − 28 bằng bao nhiêu?",
+    "answers": [
+      "57",
+      "113",
+      "67",
+      "52"
+    ],
+    "correctAnswer": "57",
+    "explanation": "85 − 28 = 57."
+  },
+  {
+    "id": "math-arithmetic-subtract-94-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "94 − 6 bằng bao nhiêu?",
+    "answers": [
+      "98",
+      "83",
+      "88",
+      "100"
+    ],
+    "correctAnswer": "88",
+    "explanation": "94 − 6 = 88."
+  },
+  {
+    "id": "math-arithmetic-subtract-103-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "103 − 15 bằng bao nhiêu?",
+    "answers": [
+      "83",
+      "88",
+      "118",
+      "98"
+    ],
+    "correctAnswer": "88",
+    "explanation": "103 − 15 = 88."
+  },
+  {
+    "id": "math-arithmetic-subtract-112-24",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "112 − 24 bằng bao nhiêu?",
+    "answers": [
+      "136",
+      "98",
+      "83",
+      "88"
+    ],
+    "correctAnswer": "88",
+    "explanation": "112 − 24 = 88."
+  },
+  {
+    "id": "math-arithmetic-subtract-121-33",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "hard",
+    "question": "121 − 33 bằng bao nhiêu?",
+    "answers": [
+      "83",
+      "88",
+      "154",
+      "98"
+    ],
+    "correctAnswer": "88",
+    "explanation": "121 − 33 = 88."
+  },
+  {
+    "id": "math-arithmetic-subtract-130-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "130 − 11 bằng bao nhiêu?",
+    "answers": [
+      "141",
+      "129",
+      "114",
+      "119"
+    ],
+    "correctAnswer": "119",
+    "explanation": "130 − 11 = 119."
+  },
+  {
+    "id": "math-arithmetic-subtract-139-20",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "139 − 20 bằng bao nhiêu?",
+    "answers": [
+      "119",
+      "159",
+      "129",
+      "114"
+    ],
+    "correctAnswer": "119",
+    "explanation": "139 − 20 = 119."
+  },
+  {
+    "id": "math-arithmetic-subtract-148-29",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "148 − 29 bằng bao nhiêu?",
+    "answers": [
+      "114",
+      "119",
+      "177",
+      "129"
+    ],
+    "correctAnswer": "119",
+    "explanation": "148 − 29 = 119."
+  },
+  {
+    "id": "math-arithmetic-subtract-157-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "157 − 7 bằng bao nhiêu?",
+    "answers": [
+      "145",
+      "150",
+      "164",
+      "160"
+    ],
+    "correctAnswer": "150",
+    "explanation": "157 − 7 = 150."
+  },
+  {
+    "id": "math-arithmetic-subtract-166-16",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "hard",
+    "question": "166 − 16 bằng bao nhiêu?",
+    "answers": [
+      "182",
+      "160",
+      "145",
+      "150"
+    ],
+    "correctAnswer": "150",
+    "explanation": "166 − 16 = 150."
+  },
+  {
+    "id": "math-arithmetic-subtract-175-25",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "175 − 25 bằng bao nhiêu?",
+    "answers": [
+      "145",
+      "150",
+      "200",
+      "160"
+    ],
+    "correctAnswer": "150",
+    "explanation": "175 − 25 = 150."
+  },
+  {
+    "id": "math-arithmetic-subtract-184-34",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "184 − 34 bằng bao nhiêu?",
+    "answers": [
+      "218",
+      "160",
+      "145",
+      "150"
+    ],
+    "correctAnswer": "150",
+    "explanation": "184 − 34 = 150."
+  },
+  {
+    "id": "math-arithmetic-subtract-193-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "193 − 12 bằng bao nhiêu?",
+    "answers": [
+      "205",
+      "191",
+      "176",
+      "181"
+    ],
+    "correctAnswer": "181",
+    "explanation": "193 − 12 = 181."
+  },
+  {
+    "id": "math-arithmetic-subtract-202-21",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "202 − 21 bằng bao nhiêu?",
+    "answers": [
+      "191",
+      "176",
+      "181",
+      "223"
+    ],
+    "correctAnswer": "181",
+    "explanation": "202 − 21 = 181."
+  },
+  {
+    "id": "math-arithmetic-subtract-211-30",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "hard",
+    "question": "211 − 30 bằng bao nhiêu?",
+    "answers": [
+      "181",
+      "241",
+      "191",
+      "176"
+    ],
+    "correctAnswer": "181",
+    "explanation": "211 − 30 = 181."
+  },
+  {
+    "id": "math-arithmetic-subtract-220-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "220 − 8 bằng bao nhiêu?",
+    "answers": [
+      "228",
+      "222",
+      "207",
+      "212"
+    ],
+    "correctAnswer": "212",
+    "explanation": "220 − 8 = 212."
+  },
+  {
+    "id": "math-arithmetic-subtract-229-17",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "229 − 17 bằng bao nhiêu?",
+    "answers": [
+      "222",
+      "207",
+      "212",
+      "246"
+    ],
+    "correctAnswer": "212",
+    "explanation": "229 − 17 = 212."
+  },
+  {
+    "id": "math-arithmetic-subtract-238-26",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "238 − 26 bằng bao nhiêu?",
+    "answers": [
+      "212",
+      "264",
+      "222",
+      "207"
+    ],
+    "correctAnswer": "212",
+    "explanation": "238 − 26 = 212."
+  },
+  {
+    "id": "math-arithmetic-subtract-247-35",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "247 − 35 bằng bao nhiêu?",
+    "answers": [
+      "222",
+      "207",
+      "212",
+      "282"
+    ],
+    "correctAnswer": "212",
+    "explanation": "247 − 35 = 212."
+  },
+  {
+    "id": "math-arithmetic-subtract-256-13",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "hard",
+    "question": "256 − 13 bằng bao nhiêu?",
+    "answers": [
+      "243",
+      "269",
+      "253",
+      "238"
+    ],
+    "correctAnswer": "243",
+    "explanation": "256 − 13 = 243."
+  },
+  {
+    "id": "math-arithmetic-subtract-265-22",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "265 − 22 bằng bao nhiêu?",
+    "answers": [
+      "253",
+      "238",
+      "243",
+      "287"
+    ],
+    "correctAnswer": "243",
+    "explanation": "265 − 22 = 243."
+  },
+  {
+    "id": "math-arithmetic-subtract-274-31",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "274 − 31 bằng bao nhiêu?",
+    "answers": [
+      "243",
+      "305",
+      "253",
+      "238"
+    ],
+    "correctAnswer": "243",
+    "explanation": "274 − 31 = 243."
+  },
+  {
+    "id": "math-arithmetic-subtract-283-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "283 − 9 bằng bao nhiêu?",
+    "answers": [
+      "292",
+      "284",
+      "269",
+      "274"
+    ],
+    "correctAnswer": "274",
+    "explanation": "283 − 9 = 274."
+  },
+  {
+    "id": "math-arithmetic-subtract-292-18",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "292 − 18 bằng bao nhiêu?",
+    "answers": [
+      "310",
+      "284",
+      "269",
+      "274"
+    ],
+    "correctAnswer": "274",
+    "explanation": "292 − 18 = 274."
+  },
+  {
+    "id": "math-arithmetic-subtract-301-27",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "hard",
+    "question": "301 − 27 bằng bao nhiêu?",
+    "answers": [
+      "284",
+      "269",
+      "274",
+      "328"
+    ],
+    "correctAnswer": "274",
+    "explanation": "301 − 27 = 274."
+  },
+  {
+    "id": "math-arithmetic-subtract-310-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "310 − 5 bằng bao nhiêu?",
+    "answers": [
+      "300",
+      "306",
+      "305",
+      "315"
+    ],
+    "correctAnswer": "305",
+    "explanation": "310 − 5 = 305."
+  },
+  {
+    "id": "math-arithmetic-subtract-319-14",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "319 − 14 bằng bao nhiêu?",
+    "answers": [
+      "300",
+      "305",
+      "333",
+      "315"
+    ],
+    "correctAnswer": "305",
+    "explanation": "319 − 14 = 305."
+  },
+  {
+    "id": "math-arithmetic-subtract-328-23",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "328 − 23 bằng bao nhiêu?",
+    "answers": [
+      "351",
+      "315",
+      "300",
+      "305"
+    ],
+    "correctAnswer": "305",
+    "explanation": "328 − 23 = 305."
+  },
+  {
+    "id": "math-arithmetic-subtract-337-32",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "337 − 32 bằng bao nhiêu?",
+    "answers": [
+      "300",
+      "305",
+      "369",
+      "315"
+    ],
+    "correctAnswer": "305",
+    "explanation": "337 − 32 = 305."
+  },
+  {
+    "id": "math-arithmetic-subtract-346-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "hard",
+    "question": "346 − 10 bằng bao nhiêu?",
+    "answers": [
+      "331",
+      "336",
+      "356",
+      "346"
+    ],
+    "correctAnswer": "336",
+    "explanation": "346 − 10 = 336."
+  },
+  {
+    "id": "math-arithmetic-subtract-355-19",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "355 − 19 bằng bao nhiêu?",
+    "answers": [
+      "336",
+      "374",
+      "346",
+      "331"
+    ],
+    "correctAnswer": "336",
+    "explanation": "355 − 19 = 336."
+  },
+  {
+    "id": "math-arithmetic-subtract-364-28",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "364 − 28 bằng bao nhiêu?",
+    "answers": [
+      "336",
+      "392",
+      "346",
+      "331"
+    ],
+    "correctAnswer": "336",
+    "explanation": "364 − 28 = 336."
+  },
+  {
+    "id": "math-arithmetic-subtract-373-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "medium",
+    "question": "373 − 6 bằng bao nhiêu?",
+    "answers": [
+      "367",
+      "379",
+      "377",
+      "362"
+    ],
+    "correctAnswer": "367",
+    "explanation": "373 − 6 = 367."
+  },
+  {
+    "id": "math-arithmetic-subtract-382-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "382 − 15 bằng bao nhiêu?",
+    "answers": [
+      "367",
+      "397",
+      "377",
+      "362"
+    ],
+    "correctAnswer": "367",
+    "explanation": "382 − 15 = 367."
+  },
+  {
+    "id": "math-arithmetic-subtract-391-24",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "hard",
+    "question": "391 − 24 bằng bao nhiêu?",
+    "answers": [
+      "367",
+      "415",
+      "377",
+      "362"
+    ],
+    "correctAnswer": "367",
+    "explanation": "391 − 24 = 367."
+  },
+  {
+    "id": "math-arithmetic-subtract-400-33",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-subtract",
+    "difficulty": "easy",
+    "question": "400 − 33 bằng bao nhiêu?",
+    "answers": [
+      "433",
+      "377",
+      "362",
+      "367"
+    ],
+    "correctAnswer": "367",
+    "explanation": "400 − 33 = 367."
+  },
+  {
+    "id": "math-arithmetic-multiply-3-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "3 × 5 bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "15",
+      "8",
+      "18"
+    ],
+    "correctAnswer": "15",
+    "explanation": "3 × 5 = 15."
+  },
+  {
+    "id": "math-arithmetic-multiply-4-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "4 × 6 bằng bao nhiêu?",
+    "answers": [
+      "30",
+      "24",
+      "10",
+      "28"
+    ],
+    "correctAnswer": "24",
+    "explanation": "4 × 6 = 24."
+  },
+  {
+    "id": "math-arithmetic-multiply-5-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "5 × 7 bằng bao nhiêu?",
+    "answers": [
+      "42",
+      "35",
+      "12",
+      "40"
+    ],
+    "correctAnswer": "35",
+    "explanation": "5 × 7 = 35."
+  },
+  {
+    "id": "math-arithmetic-multiply-6-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "hard",
+    "question": "6 × 8 bằng bao nhiêu?",
+    "answers": [
+      "56",
+      "48",
+      "14",
+      "54"
+    ],
+    "correctAnswer": "48",
+    "explanation": "6 × 8 = 48."
+  },
+  {
+    "id": "math-arithmetic-multiply-7-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "7 × 9 bằng bao nhiêu?",
+    "answers": [
+      "72",
+      "63",
+      "16",
+      "70"
+    ],
+    "correctAnswer": "63",
+    "explanation": "7 × 9 = 63."
+  },
+  {
+    "id": "math-arithmetic-multiply-8-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "8 × 10 bằng bao nhiêu?",
+    "answers": [
+      "88",
+      "90",
+      "80",
+      "18"
+    ],
+    "correctAnswer": "80",
+    "explanation": "8 × 10 = 80."
+  },
+  {
+    "id": "math-arithmetic-multiply-9-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "9 × 11 bằng bao nhiêu?",
+    "answers": [
+      "99",
+      "20",
+      "108",
+      "110"
+    ],
+    "correctAnswer": "99",
+    "explanation": "9 × 11 = 99."
+  },
+  {
+    "id": "math-arithmetic-multiply-10-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "10 × 12 bằng bao nhiêu?",
+    "answers": [
+      "132",
+      "120",
+      "22",
+      "130"
+    ],
+    "correctAnswer": "120",
+    "explanation": "10 × 12 = 120."
+  },
+  {
+    "id": "math-arithmetic-multiply-11-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "hard",
+    "question": "11 × 2 bằng bao nhiêu?",
+    "answers": [
+      "13",
+      "33",
+      "24",
+      "22"
+    ],
+    "correctAnswer": "22",
+    "explanation": "11 × 2 = 22."
+  },
+  {
+    "id": "math-arithmetic-multiply-12-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "12 × 3 bằng bao nhiêu?",
+    "answers": [
+      "39",
+      "36",
+      "15",
+      "48"
+    ],
+    "correctAnswer": "36",
+    "explanation": "12 × 3 = 36."
+  },
+  {
+    "id": "math-arithmetic-multiply-13-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "13 × 4 bằng bao nhiêu?",
+    "answers": [
+      "17",
+      "65",
+      "56",
+      "52"
+    ],
+    "correctAnswer": "52",
+    "explanation": "13 × 4 = 52."
+  },
+  {
+    "id": "math-arithmetic-multiply-14-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "14 × 5 bằng bao nhiêu?",
+    "answers": [
+      "75",
+      "70",
+      "19",
+      "84"
+    ],
+    "correctAnswer": "70",
+    "explanation": "14 × 5 = 70."
+  },
+  {
+    "id": "math-arithmetic-multiply-15-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "15 × 6 bằng bao nhiêu?",
+    "answers": [
+      "21",
+      "105",
+      "96",
+      "90"
+    ],
+    "correctAnswer": "90",
+    "explanation": "15 × 6 = 90."
+  },
+  {
+    "id": "math-arithmetic-multiply-16-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "hard",
+    "question": "16 × 7 bằng bao nhiêu?",
+    "answers": [
+      "119",
+      "112",
+      "23",
+      "128"
+    ],
+    "correctAnswer": "112",
+    "explanation": "16 × 7 = 112."
+  },
+  {
+    "id": "math-arithmetic-multiply-17-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "17 × 8 bằng bao nhiêu?",
+    "answers": [
+      "25",
+      "153",
+      "144",
+      "136"
+    ],
+    "correctAnswer": "136",
+    "explanation": "17 × 8 = 136."
+  },
+  {
+    "id": "math-arithmetic-multiply-18-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "18 × 9 bằng bao nhiêu?",
+    "answers": [
+      "171",
+      "162",
+      "27",
+      "180"
+    ],
+    "correctAnswer": "162",
+    "explanation": "18 × 9 = 162."
+  },
+  {
+    "id": "math-arithmetic-multiply-19-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "19 × 10 bằng bao nhiêu?",
+    "answers": [
+      "190",
+      "29",
+      "209",
+      "200"
+    ],
+    "correctAnswer": "190",
+    "explanation": "19 × 10 = 190."
+  },
+  {
+    "id": "math-arithmetic-multiply-20-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "20 × 11 bằng bao nhiêu?",
+    "answers": [
+      "231",
+      "220",
+      "31",
+      "240"
+    ],
+    "correctAnswer": "220",
+    "explanation": "20 × 11 = 220."
+  },
+  {
+    "id": "math-arithmetic-multiply-21-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "hard",
+    "question": "21 × 12 bằng bao nhiêu?",
+    "answers": [
+      "264",
+      "252",
+      "33",
+      "273"
+    ],
+    "correctAnswer": "252",
+    "explanation": "21 × 12 = 252."
+  },
+  {
+    "id": "math-arithmetic-multiply-22-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "22 × 2 bằng bao nhiêu?",
+    "answers": [
+      "46",
+      "44",
+      "24",
+      "66"
+    ],
+    "correctAnswer": "44",
+    "explanation": "22 × 2 = 44."
+  },
+  {
+    "id": "math-arithmetic-multiply-23-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "23 × 3 bằng bao nhiêu?",
+    "answers": [
+      "72",
+      "69",
+      "26",
+      "92"
+    ],
+    "correctAnswer": "69",
+    "explanation": "23 × 3 = 69."
+  },
+  {
+    "id": "math-arithmetic-multiply-24-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "24 × 4 bằng bao nhiêu?",
+    "answers": [
+      "100",
+      "96",
+      "28",
+      "120"
+    ],
+    "correctAnswer": "96",
+    "explanation": "24 × 4 = 96."
+  },
+  {
+    "id": "math-arithmetic-multiply-25-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "25 × 5 bằng bao nhiêu?",
+    "answers": [
+      "130",
+      "125",
+      "30",
+      "150"
+    ],
+    "correctAnswer": "125",
+    "explanation": "25 × 5 = 125."
+  },
+  {
+    "id": "math-arithmetic-multiply-26-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "hard",
+    "question": "26 × 6 bằng bao nhiêu?",
+    "answers": [
+      "162",
+      "156",
+      "32",
+      "182"
+    ],
+    "correctAnswer": "156",
+    "explanation": "26 × 6 = 156."
+  },
+  {
+    "id": "math-arithmetic-multiply-27-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "27 × 7 bằng bao nhiêu?",
+    "answers": [
+      "196",
+      "189",
+      "34",
+      "216"
+    ],
+    "correctAnswer": "189",
+    "explanation": "27 × 7 = 189."
+  },
+  {
+    "id": "math-arithmetic-multiply-28-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "28 × 8 bằng bao nhiêu?",
+    "answers": [
+      "232",
+      "224",
+      "36",
+      "252"
+    ],
+    "correctAnswer": "224",
+    "explanation": "28 × 8 = 224."
+  },
+  {
+    "id": "math-arithmetic-multiply-29-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "medium",
+    "question": "29 × 9 bằng bao nhiêu?",
+    "answers": [
+      "270",
+      "261",
+      "38",
+      "290"
+    ],
+    "correctAnswer": "261",
+    "explanation": "29 × 9 = 261."
+  },
+  {
+    "id": "math-arithmetic-multiply-30-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-multiply",
+    "difficulty": "easy",
+    "question": "30 × 10 bằng bao nhiêu?",
+    "answers": [
+      "310",
+      "300",
+      "40",
+      "330"
+    ],
+    "correctAnswer": "300",
+    "explanation": "30 × 10 = 300."
+  },
+  {
+    "id": "math-arithmetic-divide-10-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "hard",
+    "question": "10 ÷ 2 bằng bao nhiêu?",
+    "answers": [
+      "6",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "10 ÷ 2 = 5."
+  },
+  {
+    "id": "math-arithmetic-divide-18-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "easy",
+    "question": "18 ÷ 3 bằng bao nhiêu?",
+    "answers": [
+      "5",
+      "3",
+      "6",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "18 ÷ 3 = 6."
+  },
+  {
+    "id": "math-arithmetic-divide-28-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "medium",
+    "question": "28 ÷ 4 bằng bao nhiêu?",
+    "answers": [
+      "7",
+      "8",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "7",
+    "explanation": "28 ÷ 4 = 7."
+  },
+  {
+    "id": "math-arithmetic-divide-40-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "easy",
+    "question": "40 ÷ 5 bằng bao nhiêu?",
+    "answers": [
+      "9",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "40 ÷ 5 = 8."
+  },
+  {
+    "id": "math-arithmetic-divide-54-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "medium",
+    "question": "54 ÷ 6 bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "8",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "explanation": "54 ÷ 6 = 9."
+  },
+  {
+    "id": "math-arithmetic-divide-70-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "hard",
+    "question": "70 ÷ 7 bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "11",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "10",
+    "explanation": "70 ÷ 7 = 10."
+  },
+  {
+    "id": "math-arithmetic-divide-88-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "medium",
+    "question": "88 ÷ 8 bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "8",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "88 ÷ 8 = 11."
+  },
+  {
+    "id": "math-arithmetic-divide-108-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "easy",
+    "question": "108 ÷ 9 bằng bao nhiêu?",
+    "answers": [
+      "12",
+      "13",
+      "11",
+      "9"
+    ],
+    "correctAnswer": "12",
+    "explanation": "108 ÷ 9 = 12."
+  },
+  {
+    "id": "math-arithmetic-divide-130-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "medium",
+    "question": "130 ÷ 10 bằng bao nhiêu?",
+    "answers": [
+      "14",
+      "12",
+      "10",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "130 ÷ 10 = 13."
+  },
+  {
+    "id": "math-arithmetic-divide-154-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "easy",
+    "question": "154 ÷ 11 bằng bao nhiêu?",
+    "answers": [
+      "14",
+      "15",
+      "13",
+      "11"
+    ],
+    "correctAnswer": "14",
+    "explanation": "154 ÷ 11 = 14."
+  },
+  {
+    "id": "math-arithmetic-divide-180-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "hard",
+    "question": "180 ÷ 12 bằng bao nhiêu?",
+    "answers": [
+      "14",
+      "12",
+      "15",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "180 ÷ 12 = 15."
+  },
+  {
+    "id": "math-arithmetic-divide-208-13",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "easy",
+    "question": "208 ÷ 13 bằng bao nhiêu?",
+    "answers": [
+      "15",
+      "13",
+      "16",
+      "17"
+    ],
+    "correctAnswer": "16",
+    "explanation": "208 ÷ 13 = 16."
+  },
+  {
+    "id": "math-arithmetic-divide-238-14",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "medium",
+    "question": "238 ÷ 14 bằng bao nhiêu?",
+    "answers": [
+      "16",
+      "14",
+      "17",
+      "18"
+    ],
+    "correctAnswer": "17",
+    "explanation": "238 ÷ 14 = 17."
+  },
+  {
+    "id": "math-arithmetic-divide-270-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "easy",
+    "question": "270 ÷ 15 bằng bao nhiêu?",
+    "answers": [
+      "19",
+      "17",
+      "15",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "270 ÷ 15 = 18."
+  },
+  {
+    "id": "math-arithmetic-divide-304-16",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "medium",
+    "question": "304 ÷ 16 bằng bao nhiêu?",
+    "answers": [
+      "19",
+      "20",
+      "18",
+      "16"
+    ],
+    "correctAnswer": "19",
+    "explanation": "304 ÷ 16 = 19."
+  },
+  {
+    "id": "math-arithmetic-divide-340-17",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "hard",
+    "question": "340 ÷ 17 bằng bao nhiêu?",
+    "answers": [
+      "17",
+      "20",
+      "21",
+      "19"
+    ],
+    "correctAnswer": "20",
+    "explanation": "340 ÷ 17 = 20."
+  },
+  {
+    "id": "math-arithmetic-divide-378-18",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "medium",
+    "question": "378 ÷ 18 bằng bao nhiêu?",
+    "answers": [
+      "18",
+      "21",
+      "22",
+      "20"
+    ],
+    "correctAnswer": "21",
+    "explanation": "378 ÷ 18 = 21."
+  },
+  {
+    "id": "math-arithmetic-divide-418-19",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "easy",
+    "question": "418 ÷ 19 bằng bao nhiêu?",
+    "answers": [
+      "23",
+      "21",
+      "19",
+      "22"
+    ],
+    "correctAnswer": "22",
+    "explanation": "418 ÷ 19 = 22."
+  },
+  {
+    "id": "math-arithmetic-divide-460-20",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divide",
+    "difficulty": "medium",
+    "question": "460 ÷ 20 bằng bao nhiêu?",
+    "answers": [
+      "23",
+      "24",
+      "22",
+      "20"
+    ],
+    "correctAnswer": "23",
+    "explanation": "460 ÷ 20 = 23."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-5-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "easy",
+    "question": "Điền số thích hợp vào ô trống: □ + 12 = 17.",
+    "answers": [
+      "5",
+      "17",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "Số cần tìm là 17 − 12 = 5."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-8-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "hard",
+    "question": "Điền số thích hợp vào ô trống: □ + 15 = 23.",
+    "answers": [
+      "8",
+      "23",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Số cần tìm là 23 − 15 = 8."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-11-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "easy",
+    "question": "Điền số thích hợp vào ô trống: □ + 9 = 20.",
+    "answers": [
+      "20",
+      "12",
+      "10",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Số cần tìm là 20 − 9 = 11."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-14-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "medium",
+    "question": "Điền số thích hợp vào ô trống: □ + 12 = 26.",
+    "answers": [
+      "14",
+      "26",
+      "15",
+      "13"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Số cần tìm là 26 − 12 = 14."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-17-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "easy",
+    "question": "Điền số thích hợp vào ô trống: □ + 15 = 32.",
+    "answers": [
+      "18",
+      "16",
+      "17",
+      "32"
+    ],
+    "correctAnswer": "17",
+    "explanation": "Số cần tìm là 32 − 15 = 17."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-20-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "medium",
+    "question": "Điền số thích hợp vào ô trống: □ + 9 = 29.",
+    "answers": [
+      "29",
+      "21",
+      "19",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Số cần tìm là 29 − 9 = 20."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-23-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "hard",
+    "question": "Điền số thích hợp vào ô trống: □ + 12 = 35.",
+    "answers": [
+      "24",
+      "22",
+      "23",
+      "35"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Số cần tìm là 35 − 12 = 23."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-26-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "medium",
+    "question": "Điền số thích hợp vào ô trống: □ + 15 = 41.",
+    "answers": [
+      "27",
+      "25",
+      "26",
+      "41"
+    ],
+    "correctAnswer": "26",
+    "explanation": "Số cần tìm là 41 − 15 = 26."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-29-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "easy",
+    "question": "Điền số thích hợp vào ô trống: □ + 9 = 38.",
+    "answers": [
+      "30",
+      "28",
+      "29",
+      "38"
+    ],
+    "correctAnswer": "29",
+    "explanation": "Số cần tìm là 38 − 9 = 29."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-32-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "medium",
+    "question": "Điền số thích hợp vào ô trống: □ + 12 = 44.",
+    "answers": [
+      "32",
+      "44",
+      "33",
+      "31"
+    ],
+    "correctAnswer": "32",
+    "explanation": "Số cần tìm là 44 − 12 = 32."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-35-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "easy",
+    "question": "Điền số thích hợp vào ô trống: □ + 15 = 50.",
+    "answers": [
+      "36",
+      "34",
+      "35",
+      "50"
+    ],
+    "correctAnswer": "35",
+    "explanation": "Số cần tìm là 50 − 15 = 35."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-38-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "hard",
+    "question": "Điền số thích hợp vào ô trống: □ + 9 = 47.",
+    "answers": [
+      "38",
+      "47",
+      "39",
+      "37"
+    ],
+    "correctAnswer": "38",
+    "explanation": "Số cần tìm là 47 − 9 = 38."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-41-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "easy",
+    "question": "Điền số thích hợp vào ô trống: □ + 12 = 53.",
+    "answers": [
+      "42",
+      "40",
+      "41",
+      "53"
+    ],
+    "correctAnswer": "41",
+    "explanation": "Số cần tìm là 53 − 12 = 41."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-44-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "medium",
+    "question": "Điền số thích hợp vào ô trống: □ + 15 = 59.",
+    "answers": [
+      "45",
+      "43",
+      "44",
+      "59"
+    ],
+    "correctAnswer": "44",
+    "explanation": "Số cần tìm là 59 − 15 = 44."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-47-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "easy",
+    "question": "Điền số thích hợp vào ô trống: □ + 9 = 56.",
+    "answers": [
+      "48",
+      "46",
+      "47",
+      "56"
+    ],
+    "correctAnswer": "47",
+    "explanation": "Số cần tìm là 56 − 9 = 47."
+  },
+  {
+    "id": "math-arithmetic-missing-addend-50-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-addend",
+    "difficulty": "medium",
+    "question": "Điền số thích hợp vào ô trống: □ + 12 = 62.",
+    "answers": [
+      "50",
+      "62",
+      "51",
+      "49"
+    ],
+    "correctAnswer": "50",
+    "explanation": "Số cần tìm là 62 − 12 = 50."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-20-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "hard",
+    "question": "Tìm số □ biết □ − 11 = 9.",
+    "answers": [
+      "20",
+      "-2",
+      "9",
+      "31"
+    ],
+    "correctAnswer": "20",
+    "explanation": "□ = 9 + 11 = 20."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-25-16",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "medium",
+    "question": "Tìm số □ biết □ − 16 = 9.",
+    "answers": [
+      "25",
+      "-7",
+      "9",
+      "41"
+    ],
+    "correctAnswer": "25",
+    "explanation": "□ = 9 + 16 = 25."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-30-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "easy",
+    "question": "Tìm số □ biết □ − 8 = 22.",
+    "answers": [
+      "38",
+      "30",
+      "14",
+      "22"
+    ],
+    "correctAnswer": "30",
+    "explanation": "□ = 22 + 8 = 30."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-35-13",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "medium",
+    "question": "Tìm số □ biết □ − 13 = 22.",
+    "answers": [
+      "35",
+      "9",
+      "22",
+      "48"
+    ],
+    "correctAnswer": "35",
+    "explanation": "□ = 22 + 13 = 35."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-40-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "easy",
+    "question": "Tìm số □ biết □ − 5 = 35.",
+    "answers": [
+      "45",
+      "40",
+      "30",
+      "35"
+    ],
+    "correctAnswer": "40",
+    "explanation": "□ = 35 + 5 = 40."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-45-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "hard",
+    "question": "Tìm số □ biết □ − 10 = 35.",
+    "answers": [
+      "45",
+      "25",
+      "35",
+      "55"
+    ],
+    "correctAnswer": "45",
+    "explanation": "□ = 35 + 10 = 45."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-50-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "easy",
+    "question": "Tìm số □ biết □ − 15 = 35.",
+    "answers": [
+      "20",
+      "35",
+      "65",
+      "50"
+    ],
+    "correctAnswer": "50",
+    "explanation": "□ = 35 + 15 = 50."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-55-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "medium",
+    "question": "Tìm số □ biết □ − 7 = 48.",
+    "answers": [
+      "62",
+      "55",
+      "41",
+      "48"
+    ],
+    "correctAnswer": "55",
+    "explanation": "□ = 48 + 7 = 55."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-60-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "easy",
+    "question": "Tìm số □ biết □ − 12 = 48.",
+    "answers": [
+      "36",
+      "48",
+      "72",
+      "60"
+    ],
+    "correctAnswer": "60",
+    "explanation": "□ = 48 + 12 = 60."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-65-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "medium",
+    "question": "Tìm số □ biết □ − 4 = 61.",
+    "answers": [
+      "57",
+      "61",
+      "69",
+      "65"
+    ],
+    "correctAnswer": "65",
+    "explanation": "□ = 61 + 4 = 65."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-70-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "hard",
+    "question": "Tìm số □ biết □ − 9 = 61.",
+    "answers": [
+      "70",
+      "52",
+      "61",
+      "79"
+    ],
+    "correctAnswer": "70",
+    "explanation": "□ = 61 + 9 = 70."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-75-14",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "medium",
+    "question": "Tìm số □ biết □ − 14 = 61.",
+    "answers": [
+      "47",
+      "61",
+      "89",
+      "75"
+    ],
+    "correctAnswer": "75",
+    "explanation": "□ = 61 + 14 = 75."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-80-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "easy",
+    "question": "Tìm số □ biết □ − 6 = 74.",
+    "answers": [
+      "74",
+      "86",
+      "80",
+      "68"
+    ],
+    "correctAnswer": "80",
+    "explanation": "□ = 74 + 6 = 80."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-85-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "medium",
+    "question": "Tìm số □ biết □ − 11 = 74.",
+    "answers": [
+      "96",
+      "85",
+      "63",
+      "74"
+    ],
+    "correctAnswer": "85",
+    "explanation": "□ = 74 + 11 = 85."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-90-16",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "easy",
+    "question": "Tìm số □ biết □ − 16 = 74.",
+    "answers": [
+      "90",
+      "58",
+      "74",
+      "106"
+    ],
+    "correctAnswer": "90",
+    "explanation": "□ = 74 + 16 = 90."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-95-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "hard",
+    "question": "Tìm số □ biết □ − 8 = 87.",
+    "answers": [
+      "87",
+      "103",
+      "95",
+      "79"
+    ],
+    "correctAnswer": "95",
+    "explanation": "□ = 87 + 8 = 95."
+  },
+  {
+    "id": "math-arithmetic-missing-minuend-100-13",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-minuend",
+    "difficulty": "easy",
+    "question": "Tìm số □ biết □ − 13 = 87.",
+    "answers": [
+      "113",
+      "100",
+      "74",
+      "87"
+    ],
+    "correctAnswer": "100",
+    "explanation": "□ = 87 + 13 = 100."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-2-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "medium",
+    "question": "Tìm x: 5 × x = 10.",
+    "answers": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "correctAnswer": "2",
+    "explanation": "x = 10 ÷ 5 = 2."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-3-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "easy",
+    "question": "Tìm x: 6 × x = 18.",
+    "answers": [
+      "2",
+      "6",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "x = 18 ÷ 6 = 3."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-4-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "medium",
+    "question": "Tìm x: 7 × x = 28.",
+    "answers": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "4",
+    "explanation": "x = 28 ÷ 7 = 4."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-5-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "hard",
+    "question": "Tìm x: 8 × x = 40.",
+    "answers": [
+      "4",
+      "8",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "x = 40 ÷ 8 = 5."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-6-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "medium",
+    "question": "Tìm x: 9 × x = 54.",
+    "answers": [
+      "6",
+      "7",
+      "5",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "x = 54 ÷ 9 = 6."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-7-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "easy",
+    "question": "Tìm x: 3 × x = 21.",
+    "answers": [
+      "8",
+      "6",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "x = 21 ÷ 3 = 7."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-8-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "medium",
+    "question": "Tìm x: 4 × x = 32.",
+    "answers": [
+      "9",
+      "7",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "x = 32 ÷ 4 = 8."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-9-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "easy",
+    "question": "Tìm x: 5 × x = 45.",
+    "answers": [
+      "10",
+      "8",
+      "5",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "explanation": "x = 45 ÷ 5 = 9."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-10-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "hard",
+    "question": "Tìm x: 6 × x = 60.",
+    "answers": [
+      "9",
+      "6",
+      "10",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "x = 60 ÷ 6 = 10."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-11-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "easy",
+    "question": "Tìm x: 7 × x = 77.",
+    "answers": [
+      "10",
+      "7",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "x = 77 ÷ 7 = 11."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-12-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "medium",
+    "question": "Tìm x: 8 × x = 96.",
+    "answers": [
+      "11",
+      "8",
+      "12",
+      "13"
+    ],
+    "correctAnswer": "12",
+    "explanation": "x = 96 ÷ 8 = 12."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-13-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "easy",
+    "question": "Tìm x: 9 × x = 117.",
+    "answers": [
+      "12",
+      "9",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "x = 117 ÷ 9 = 13."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-14-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "medium",
+    "question": "Tìm x: 3 × x = 42.",
+    "answers": [
+      "15",
+      "13",
+      "3",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "x = 42 ÷ 3 = 14."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-15-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "hard",
+    "question": "Tìm x: 4 × x = 60.",
+    "answers": [
+      "4",
+      "15",
+      "16",
+      "14"
+    ],
+    "correctAnswer": "15",
+    "explanation": "x = 60 ÷ 4 = 15."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-16-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "medium",
+    "question": "Tìm x: 5 × x = 80.",
+    "answers": [
+      "17",
+      "15",
+      "5",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "explanation": "x = 80 ÷ 5 = 16."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-17-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "easy",
+    "question": "Tìm x: 6 × x = 102.",
+    "answers": [
+      "6",
+      "17",
+      "18",
+      "16"
+    ],
+    "correctAnswer": "17",
+    "explanation": "x = 102 ÷ 6 = 17."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-18-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "medium",
+    "question": "Tìm x: 7 × x = 126.",
+    "answers": [
+      "19",
+      "17",
+      "7",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "x = 126 ÷ 7 = 18."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-19-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "easy",
+    "question": "Tìm x: 8 × x = 152.",
+    "answers": [
+      "8",
+      "19",
+      "20",
+      "18"
+    ],
+    "correctAnswer": "19",
+    "explanation": "x = 152 ÷ 8 = 19."
+  },
+  {
+    "id": "math-arithmetic-missing-factor-20-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-missing-factor",
+    "difficulty": "hard",
+    "question": "Tìm x: 9 × x = 180.",
+    "answers": [
+      "20",
+      "21",
+      "19",
+      "9"
+    ],
+    "correctAnswer": "20",
+    "explanation": "x = 180 ÷ 9 = 20."
+  },
+  {
+    "id": "math-arithmetic-order-2-4-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 2 + 4 × 4.",
+    "answers": [
+      "18",
+      "24",
+      "22",
+      "14"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Thực hiện phép nhân trước: 4 × 4 = 16, sau đó cộng 2. Kết quả là 18."
+  },
+  {
+    "id": "math-arithmetic-order-3-5-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 3 + 5 × 5.",
+    "answers": [
+      "23",
+      "28",
+      "40",
+      "33"
+    ],
+    "correctAnswer": "28",
+    "explanation": "Thực hiện phép nhân trước: 5 × 5 = 25, sau đó cộng 3. Kết quả là 28."
+  },
+  {
+    "id": "math-arithmetic-order-4-6-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 4 + 6 × 6.",
+    "answers": [
+      "46",
+      "34",
+      "40",
+      "60"
+    ],
+    "correctAnswer": "40",
+    "explanation": "Thực hiện phép nhân trước: 6 × 6 = 36, sau đó cộng 4. Kết quả là 40."
+  },
+  {
+    "id": "math-arithmetic-order-5-7-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 5 + 7 × 2.",
+    "answers": [
+      "21",
+      "12",
+      "19",
+      "24"
+    ],
+    "correctAnswer": "19",
+    "explanation": "Thực hiện phép nhân trước: 7 × 2 = 14, sau đó cộng 5. Kết quả là 19."
+  },
+  {
+    "id": "math-arithmetic-order-6-8-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "hard",
+    "question": "Tính 6 + 8 × 3.",
+    "answers": [
+      "42",
+      "33",
+      "22",
+      "30"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Thực hiện phép nhân trước: 8 × 3 = 24, sau đó cộng 6. Kết quả là 30."
+  },
+  {
+    "id": "math-arithmetic-order-7-2-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 7 + 2 × 4.",
+    "answers": [
+      "36",
+      "19",
+      "13",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "Thực hiện phép nhân trước: 2 × 4 = 8, sau đó cộng 7. Kết quả là 15."
+  },
+  {
+    "id": "math-arithmetic-order-8-3-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 8 + 3 × 5.",
+    "answers": [
+      "23",
+      "55",
+      "28",
+      "20"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Thực hiện phép nhân trước: 3 × 5 = 15, sau đó cộng 8. Kết quả là 23."
+  },
+  {
+    "id": "math-arithmetic-order-9-4-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 9 + 4 × 6.",
+    "answers": [
+      "29",
+      "33",
+      "78",
+      "39"
+    ],
+    "correctAnswer": "33",
+    "explanation": "Thực hiện phép nhân trước: 4 × 6 = 24, sau đó cộng 9. Kết quả là 33."
+  },
+  {
+    "id": "math-arithmetic-order-10-5-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 10 + 5 × 2.",
+    "answers": [
+      "22",
+      "15",
+      "20",
+      "30"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Thực hiện phép nhân trước: 5 × 2 = 10, sau đó cộng 10. Kết quả là 20."
+  },
+  {
+    "id": "math-arithmetic-order-11-6-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "hard",
+    "question": "Tính 11 + 6 × 3.",
+    "answers": [
+      "23",
+      "29",
+      "51",
+      "32"
+    ],
+    "correctAnswer": "29",
+    "explanation": "Thực hiện phép nhân trước: 6 × 3 = 18, sau đó cộng 11. Kết quả là 29."
+  },
+  {
+    "id": "math-arithmetic-order-12-7-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 12 + 7 × 4.",
+    "answers": [
+      "40",
+      "76",
+      "44",
+      "33"
+    ],
+    "correctAnswer": "40",
+    "explanation": "Thực hiện phép nhân trước: 7 × 4 = 28, sau đó cộng 12. Kết quả là 40."
+  },
+  {
+    "id": "math-arithmetic-order-13-8-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 13 + 8 × 5.",
+    "answers": [
+      "105",
+      "58",
+      "45",
+      "53"
+    ],
+    "correctAnswer": "53",
+    "explanation": "Thực hiện phép nhân trước: 8 × 5 = 40, sau đó cộng 13. Kết quả là 53."
+  },
+  {
+    "id": "math-arithmetic-order-14-2-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 14 + 2 × 6.",
+    "answers": [
+      "24",
+      "26",
+      "96",
+      "32"
+    ],
+    "correctAnswer": "26",
+    "explanation": "Thực hiện phép nhân trước: 2 × 6 = 12, sau đó cộng 14. Kết quả là 26."
+  },
+  {
+    "id": "math-arithmetic-order-15-3-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 15 + 3 × 2.",
+    "answers": [
+      "18",
+      "21",
+      "36",
+      "23"
+    ],
+    "correctAnswer": "21",
+    "explanation": "Thực hiện phép nhân trước: 3 × 2 = 6, sau đó cộng 15. Kết quả là 21."
+  },
+  {
+    "id": "math-arithmetic-order-16-4-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "hard",
+    "question": "Tính 16 + 4 × 3.",
+    "answers": [
+      "28",
+      "60",
+      "31",
+      "24"
+    ],
+    "correctAnswer": "28",
+    "explanation": "Thực hiện phép nhân trước: 4 × 3 = 12, sau đó cộng 16. Kết quả là 28."
+  },
+  {
+    "id": "math-arithmetic-order-17-5-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 17 + 5 × 4.",
+    "answers": [
+      "88",
+      "41",
+      "32",
+      "37"
+    ],
+    "correctAnswer": "37",
+    "explanation": "Thực hiện phép nhân trước: 5 × 4 = 20, sau đó cộng 17. Kết quả là 37."
+  },
+  {
+    "id": "math-arithmetic-order-18-6-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 18 + 6 × 5.",
+    "answers": [
+      "53",
+      "42",
+      "48",
+      "120"
+    ],
+    "correctAnswer": "48",
+    "explanation": "Thực hiện phép nhân trước: 6 × 5 = 30, sau đó cộng 18. Kết quả là 48."
+  },
+  {
+    "id": "math-arithmetic-order-19-7-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 19 + 7 × 6.",
+    "answers": [
+      "54",
+      "61",
+      "156",
+      "67"
+    ],
+    "correctAnswer": "61",
+    "explanation": "Thực hiện phép nhân trước: 7 × 6 = 42, sau đó cộng 19. Kết quả là 61."
+  },
+  {
+    "id": "math-arithmetic-order-20-8-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 20 + 8 × 2.",
+    "answers": [
+      "38",
+      "28",
+      "36",
+      "56"
+    ],
+    "correctAnswer": "36",
+    "explanation": "Thực hiện phép nhân trước: 8 × 2 = 16, sau đó cộng 20. Kết quả là 36."
+  },
+  {
+    "id": "math-arithmetic-order-21-2-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "hard",
+    "question": "Tính 21 + 2 × 3.",
+    "answers": [
+      "27",
+      "69",
+      "30",
+      "25"
+    ],
+    "correctAnswer": "27",
+    "explanation": "Thực hiện phép nhân trước: 2 × 3 = 6, sau đó cộng 21. Kết quả là 27."
+  },
+  {
+    "id": "math-arithmetic-order-22-3-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 22 + 3 × 4.",
+    "answers": [
+      "31",
+      "34",
+      "100",
+      "38"
+    ],
+    "correctAnswer": "34",
+    "explanation": "Thực hiện phép nhân trước: 3 × 4 = 12, sau đó cộng 22. Kết quả là 34."
+  },
+  {
+    "id": "math-arithmetic-order-23-4-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 23 + 4 × 5.",
+    "answers": [
+      "48",
+      "39",
+      "43",
+      "135"
+    ],
+    "correctAnswer": "43",
+    "explanation": "Thực hiện phép nhân trước: 4 × 5 = 20, sau đó cộng 23. Kết quả là 43."
+  },
+  {
+    "id": "math-arithmetic-order-24-5-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "easy",
+    "question": "Tính 24 + 5 × 6.",
+    "answers": [
+      "174",
+      "60",
+      "49",
+      "54"
+    ],
+    "correctAnswer": "54",
+    "explanation": "Thực hiện phép nhân trước: 5 × 6 = 30, sau đó cộng 24. Kết quả là 54."
+  },
+  {
+    "id": "math-arithmetic-order-25-6-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-order-operations",
+    "difficulty": "medium",
+    "question": "Tính 25 + 6 × 2.",
+    "answers": [
+      "31",
+      "37",
+      "62",
+      "39"
+    ],
+    "correctAnswer": "37",
+    "explanation": "Thực hiện phép nhân trước: 6 × 2 = 12, sau đó cộng 25. Kết quả là 37."
+  },
+  {
+    "id": "math-arithmetic-parentheses-3-5-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "hard",
+    "question": "Tính (3 + 5) × 5.",
+    "answers": [
+      "35",
+      "40",
+      "28",
+      "45"
+    ],
+    "correctAnswer": "40",
+    "explanation": "Tính trong ngoặc trước: 3 + 5 = 8. Sau đó nhân 5, được 40."
+  },
+  {
+    "id": "math-arithmetic-parentheses-4-6-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (4 + 6) × 2.",
+    "answers": [
+      "22",
+      "18",
+      "20",
+      "16"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Tính trong ngoặc trước: 4 + 6 = 10. Sau đó nhân 2, được 20."
+  },
+  {
+    "id": "math-arithmetic-parentheses-5-7-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (5 + 7) × 3.",
+    "answers": [
+      "26",
+      "39",
+      "33",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "explanation": "Tính trong ngoặc trước: 5 + 7 = 12. Sau đó nhân 3, được 36."
+  },
+  {
+    "id": "math-arithmetic-parentheses-6-8-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (6 + 8) × 4.",
+    "answers": [
+      "56",
+      "38",
+      "60",
+      "52"
+    ],
+    "correctAnswer": "56",
+    "explanation": "Tính trong ngoặc trước: 6 + 8 = 14. Sau đó nhân 4, được 56."
+  },
+  {
+    "id": "math-arithmetic-parentheses-7-9-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (7 + 9) × 5.",
+    "answers": [
+      "75",
+      "80",
+      "52",
+      "85"
+    ],
+    "correctAnswer": "80",
+    "explanation": "Tính trong ngoặc trước: 7 + 9 = 16. Sau đó nhân 5, được 80."
+  },
+  {
+    "id": "math-arithmetic-parentheses-8-2-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "hard",
+    "question": "Tính (8 + 2) × 2.",
+    "answers": [
+      "22",
+      "18",
+      "20",
+      "12"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Tính trong ngoặc trước: 8 + 2 = 10. Sau đó nhân 2, được 20."
+  },
+  {
+    "id": "math-arithmetic-parentheses-9-3-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (9 + 3) × 3.",
+    "answers": [
+      "18",
+      "39",
+      "33",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "explanation": "Tính trong ngoặc trước: 9 + 3 = 12. Sau đó nhân 3, được 36."
+  },
+  {
+    "id": "math-arithmetic-parentheses-10-4-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (10 + 4) × 4.",
+    "answers": [
+      "52",
+      "56",
+      "26",
+      "60"
+    ],
+    "correctAnswer": "56",
+    "explanation": "Tính trong ngoặc trước: 10 + 4 = 14. Sau đó nhân 4, được 56."
+  },
+  {
+    "id": "math-arithmetic-parentheses-11-5-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (11 + 5) × 5.",
+    "answers": [
+      "80",
+      "36",
+      "85",
+      "75"
+    ],
+    "correctAnswer": "80",
+    "explanation": "Tính trong ngoặc trước: 11 + 5 = 16. Sau đó nhân 5, được 80."
+  },
+  {
+    "id": "math-arithmetic-parentheses-12-6-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (12 + 6) × 2.",
+    "answers": [
+      "24",
+      "38",
+      "34",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "explanation": "Tính trong ngoặc trước: 12 + 6 = 18. Sau đó nhân 2, được 36."
+  },
+  {
+    "id": "math-arithmetic-parentheses-13-7-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "hard",
+    "question": "Tính (13 + 7) × 3.",
+    "answers": [
+      "63",
+      "57",
+      "60",
+      "34"
+    ],
+    "correctAnswer": "60",
+    "explanation": "Tính trong ngoặc trước: 13 + 7 = 20. Sau đó nhân 3, được 60."
+  },
+  {
+    "id": "math-arithmetic-parentheses-14-8-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (14 + 8) × 4.",
+    "answers": [
+      "84",
+      "88",
+      "46",
+      "92"
+    ],
+    "correctAnswer": "88",
+    "explanation": "Tính trong ngoặc trước: 14 + 8 = 22. Sau đó nhân 4, được 88."
+  },
+  {
+    "id": "math-arithmetic-parentheses-15-9-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (15 + 9) × 5.",
+    "answers": [
+      "120",
+      "60",
+      "125",
+      "115"
+    ],
+    "correctAnswer": "120",
+    "explanation": "Tính trong ngoặc trước: 15 + 9 = 24. Sau đó nhân 5, được 120."
+  },
+  {
+    "id": "math-arithmetic-parentheses-16-2-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (16 + 2) × 2.",
+    "answers": [
+      "20",
+      "38",
+      "34",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "explanation": "Tính trong ngoặc trước: 16 + 2 = 18. Sau đó nhân 2, được 36."
+  },
+  {
+    "id": "math-arithmetic-parentheses-17-3-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (17 + 3) × 3.",
+    "answers": [
+      "63",
+      "57",
+      "60",
+      "26"
+    ],
+    "correctAnswer": "60",
+    "explanation": "Tính trong ngoặc trước: 17 + 3 = 20. Sau đó nhân 3, được 60."
+  },
+  {
+    "id": "math-arithmetic-parentheses-18-4-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "hard",
+    "question": "Tính (18 + 4) × 4.",
+    "answers": [
+      "84",
+      "88",
+      "34",
+      "92"
+    ],
+    "correctAnswer": "88",
+    "explanation": "Tính trong ngoặc trước: 18 + 4 = 22. Sau đó nhân 4, được 88."
+  },
+  {
+    "id": "math-arithmetic-parentheses-19-5-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (19 + 5) × 5.",
+    "answers": [
+      "120",
+      "44",
+      "125",
+      "115"
+    ],
+    "correctAnswer": "120",
+    "explanation": "Tính trong ngoặc trước: 19 + 5 = 24. Sau đó nhân 5, được 120."
+  },
+  {
+    "id": "math-arithmetic-parentheses-20-6-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (20 + 6) × 2.",
+    "answers": [
+      "52",
+      "32",
+      "54",
+      "50"
+    ],
+    "correctAnswer": "52",
+    "explanation": "Tính trong ngoặc trước: 20 + 6 = 26. Sau đó nhân 2, được 52."
+  },
+  {
+    "id": "math-arithmetic-parentheses-21-7-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (21 + 7) × 3.",
+    "answers": [
+      "81",
+      "84",
+      "42",
+      "87"
+    ],
+    "correctAnswer": "84",
+    "explanation": "Tính trong ngoặc trước: 21 + 7 = 28. Sau đó nhân 3, được 84."
+  },
+  {
+    "id": "math-arithmetic-parentheses-22-8-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (22 + 8) × 4.",
+    "answers": [
+      "124",
+      "116",
+      "120",
+      "54"
+    ],
+    "correctAnswer": "120",
+    "explanation": "Tính trong ngoặc trước: 22 + 8 = 30. Sau đó nhân 4, được 120."
+  },
+  {
+    "id": "math-arithmetic-parentheses-23-9-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "hard",
+    "question": "Tính (23 + 9) × 5.",
+    "answers": [
+      "68",
+      "165",
+      "155",
+      "160"
+    ],
+    "correctAnswer": "160",
+    "explanation": "Tính trong ngoặc trước: 23 + 9 = 32. Sau đó nhân 5, được 160."
+  },
+  {
+    "id": "math-arithmetic-parentheses-24-2-2",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "medium",
+    "question": "Tính (24 + 2) × 2.",
+    "answers": [
+      "52",
+      "28",
+      "54",
+      "50"
+    ],
+    "correctAnswer": "52",
+    "explanation": "Tính trong ngoặc trước: 24 + 2 = 26. Sau đó nhân 2, được 52."
+  },
+  {
+    "id": "math-arithmetic-parentheses-25-3-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-parentheses",
+    "difficulty": "easy",
+    "question": "Tính (25 + 3) × 3.",
+    "answers": [
+      "81",
+      "84",
+      "34",
+      "87"
+    ],
+    "correctAnswer": "84",
+    "explanation": "Tính trong ngoặc trước: 25 + 3 = 28. Sau đó nhân 3, được 84."
+  },
+  {
+    "id": "math-arithmetic-average-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "medium",
+    "question": "Trung bình cộng của 6, 10 và 14 là bao nhiêu?",
+    "answers": [
+      "6",
+      "30",
+      "10",
+      "14"
+    ],
+    "correctAnswer": "10",
+    "explanation": "(6 + 10 + 14) ÷ 3 = 10."
+  },
+  {
+    "id": "math-arithmetic-average-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "easy",
+    "question": "Trung bình cộng của 11, 15 và 19 là bao nhiêu?",
+    "answers": [
+      "19",
+      "11",
+      "45",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "(11 + 15 + 19) ÷ 3 = 15."
+  },
+  {
+    "id": "math-arithmetic-average-20",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "hard",
+    "question": "Trung bình cộng của 16, 20 và 24 là bao nhiêu?",
+    "answers": [
+      "24",
+      "16",
+      "60",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "explanation": "(16 + 20 + 24) ÷ 3 = 20."
+  },
+  {
+    "id": "math-arithmetic-average-25",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "easy",
+    "question": "Trung bình cộng của 21, 25 và 29 là bao nhiêu?",
+    "answers": [
+      "21",
+      "75",
+      "25",
+      "29"
+    ],
+    "correctAnswer": "25",
+    "explanation": "(21 + 25 + 29) ÷ 3 = 25."
+  },
+  {
+    "id": "math-arithmetic-average-30",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "medium",
+    "question": "Trung bình cộng của 26, 30 và 34 là bao nhiêu?",
+    "answers": [
+      "30",
+      "34",
+      "26",
+      "90"
+    ],
+    "correctAnswer": "30",
+    "explanation": "(26 + 30 + 34) ÷ 3 = 30."
+  },
+  {
+    "id": "math-arithmetic-average-35",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "easy",
+    "question": "Trung bình cộng của 31, 35 và 39 là bao nhiêu?",
+    "answers": [
+      "105",
+      "35",
+      "39",
+      "31"
+    ],
+    "correctAnswer": "35",
+    "explanation": "(31 + 35 + 39) ÷ 3 = 35."
+  },
+  {
+    "id": "math-arithmetic-average-40",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "medium",
+    "question": "Trung bình cộng của 36, 40 và 44 là bao nhiêu?",
+    "answers": [
+      "120",
+      "40",
+      "44",
+      "36"
+    ],
+    "correctAnswer": "40",
+    "explanation": "(36 + 40 + 44) ÷ 3 = 40."
+  },
+  {
+    "id": "math-arithmetic-average-45",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "hard",
+    "question": "Trung bình cộng của 41, 45 và 49 là bao nhiêu?",
+    "answers": [
+      "45",
+      "49",
+      "41",
+      "135"
+    ],
+    "correctAnswer": "45",
+    "explanation": "(41 + 45 + 49) ÷ 3 = 45."
+  },
+  {
+    "id": "math-arithmetic-average-50",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "medium",
+    "question": "Trung bình cộng của 46, 50 và 54 là bao nhiêu?",
+    "answers": [
+      "46",
+      "150",
+      "50",
+      "54"
+    ],
+    "correctAnswer": "50",
+    "explanation": "(46 + 50 + 54) ÷ 3 = 50."
+  },
+  {
+    "id": "math-arithmetic-average-55",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "easy",
+    "question": "Trung bình cộng của 51, 55 và 59 là bao nhiêu?",
+    "answers": [
+      "59",
+      "51",
+      "165",
+      "55"
+    ],
+    "correctAnswer": "55",
+    "explanation": "(51 + 55 + 59) ÷ 3 = 55."
+  },
+  {
+    "id": "math-arithmetic-average-60",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "medium",
+    "question": "Trung bình cộng của 56, 60 và 64 là bao nhiêu?",
+    "answers": [
+      "64",
+      "56",
+      "180",
+      "60"
+    ],
+    "correctAnswer": "60",
+    "explanation": "(56 + 60 + 64) ÷ 3 = 60."
+  },
+  {
+    "id": "math-arithmetic-average-65",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "easy",
+    "question": "Trung bình cộng của 61, 65 và 69 là bao nhiêu?",
+    "answers": [
+      "61",
+      "195",
+      "65",
+      "69"
+    ],
+    "correctAnswer": "65",
+    "explanation": "(61 + 65 + 69) ÷ 3 = 65."
+  },
+  {
+    "id": "math-arithmetic-average-70",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "hard",
+    "question": "Trung bình cộng của 66, 70 và 74 là bao nhiêu?",
+    "answers": [
+      "70",
+      "74",
+      "66",
+      "210"
+    ],
+    "correctAnswer": "70",
+    "explanation": "(66 + 70 + 74) ÷ 3 = 70."
+  },
+  {
+    "id": "math-arithmetic-average-75",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "easy",
+    "question": "Trung bình cộng của 71, 75 và 79 là bao nhiêu?",
+    "answers": [
+      "225",
+      "75",
+      "79",
+      "71"
+    ],
+    "correctAnswer": "75",
+    "explanation": "(71 + 75 + 79) ÷ 3 = 75."
+  },
+  {
+    "id": "math-arithmetic-average-80",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "medium",
+    "question": "Trung bình cộng của 76, 80 và 84 là bao nhiêu?",
+    "answers": [
+      "240",
+      "80",
+      "84",
+      "76"
+    ],
+    "correctAnswer": "80",
+    "explanation": "(76 + 80 + 84) ÷ 3 = 80."
+  },
+  {
+    "id": "math-arithmetic-average-85",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "easy",
+    "question": "Trung bình cộng của 81, 85 và 89 là bao nhiêu?",
+    "answers": [
+      "85",
+      "89",
+      "81",
+      "255"
+    ],
+    "correctAnswer": "85",
+    "explanation": "(81 + 85 + 89) ÷ 3 = 85."
+  },
+  {
+    "id": "math-arithmetic-average-90",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "medium",
+    "question": "Trung bình cộng của 86, 90 và 94 là bao nhiêu?",
+    "answers": [
+      "86",
+      "270",
+      "90",
+      "94"
+    ],
+    "correctAnswer": "90",
+    "explanation": "(86 + 90 + 94) ÷ 3 = 90."
+  },
+  {
+    "id": "math-arithmetic-average-95",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "hard",
+    "question": "Trung bình cộng của 91, 95 và 99 là bao nhiêu?",
+    "answers": [
+      "99",
+      "91",
+      "285",
+      "95"
+    ],
+    "correctAnswer": "95",
+    "explanation": "(91 + 95 + 99) ÷ 3 = 95."
+  },
+  {
+    "id": "math-arithmetic-average-100",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-average",
+    "difficulty": "medium",
+    "question": "Trung bình cộng của 96, 100 và 104 là bao nhiêu?",
+    "answers": [
+      "96",
+      "300",
+      "100",
+      "104"
+    ],
+    "correctAnswer": "100",
+    "explanation": "(96 + 100 + 104) ÷ 3 = 100."
+  },
+  {
+    "id": "math-arithmetic-remainder-22-3",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "easy",
+    "question": "22 chia 3 dư bao nhiêu?",
+    "answers": [
+      "0",
+      "1",
+      "7",
+      "2"
+    ],
+    "correctAnswer": "1",
+    "explanation": "22 = 3 × 7 + 1, nên số dư là 1."
+  },
+  {
+    "id": "math-arithmetic-remainder-34-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "medium",
+    "question": "34 chia 4 dư bao nhiêu?",
+    "answers": [
+      "8",
+      "3",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "34 = 4 × 8 + 2, nên số dư là 2."
+  },
+  {
+    "id": "math-arithmetic-remainder-48-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "easy",
+    "question": "48 chia 5 dư bao nhiêu?",
+    "answers": [
+      "9",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "48 = 5 × 9 + 3, nên số dư là 3."
+  },
+  {
+    "id": "math-arithmetic-remainder-28-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "hard",
+    "question": "28 chia 6 dư bao nhiêu?",
+    "answers": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "28 = 6 × 4 + 4, nên số dư là 4."
+  },
+  {
+    "id": "math-arithmetic-remainder-40-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "easy",
+    "question": "40 chia 7 dư bao nhiêu?",
+    "answers": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "40 = 7 × 5 + 5, nên số dư là 5."
+  },
+  {
+    "id": "math-arithmetic-remainder-54-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "medium",
+    "question": "54 chia 8 dư bao nhiêu?",
+    "answers": [
+      "8",
+      "6",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "54 = 8 × 6 + 6, nên số dư là 6."
+  },
+  {
+    "id": "math-arithmetic-remainder-70-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "easy",
+    "question": "70 chia 9 dư bao nhiêu?",
+    "answers": [
+      "6",
+      "9",
+      "7",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "explanation": "70 = 9 × 7 + 7, nên số dư là 7."
+  },
+  {
+    "id": "math-arithmetic-remainder-88-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "medium",
+    "question": "88 chia 10 dư bao nhiêu?",
+    "answers": [
+      "10",
+      "8",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "8",
+    "explanation": "88 = 10 × 8 + 8, nên số dư là 8."
+  },
+  {
+    "id": "math-arithmetic-remainder-108-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "hard",
+    "question": "108 chia 11 dư bao nhiêu?",
+    "answers": [
+      "11",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "108 = 11 × 9 + 9, nên số dư là 9."
+  },
+  {
+    "id": "math-arithmetic-remainder-58-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "medium",
+    "question": "58 chia 12 dư bao nhiêu?",
+    "answers": [
+      "11",
+      "9",
+      "10",
+      "4"
+    ],
+    "correctAnswer": "10",
+    "explanation": "58 = 12 × 4 + 10, nên số dư là 10."
+  },
+  {
+    "id": "math-arithmetic-remainder-76-13",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "easy",
+    "question": "76 chia 13 dư bao nhiêu?",
+    "answers": [
+      "5",
+      "12",
+      "10",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "76 = 13 × 5 + 11, nên số dư là 11."
+  },
+  {
+    "id": "math-arithmetic-remainder-96-14",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "medium",
+    "question": "96 chia 14 dư bao nhiêu?",
+    "answers": [
+      "13",
+      "11",
+      "12",
+      "6"
+    ],
+    "correctAnswer": "12",
+    "explanation": "96 = 14 × 6 + 12, nên số dư là 12."
+  },
+  {
+    "id": "math-arithmetic-remainder-118-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "easy",
+    "question": "118 chia 15 dư bao nhiêu?",
+    "answers": [
+      "13",
+      "7",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "13",
+    "explanation": "118 = 15 × 7 + 13, nên số dư là 13."
+  },
+  {
+    "id": "math-arithmetic-remainder-142-16",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "hard",
+    "question": "142 chia 16 dư bao nhiêu?",
+    "answers": [
+      "14",
+      "8",
+      "15",
+      "13"
+    ],
+    "correctAnswer": "14",
+    "explanation": "142 = 16 × 8 + 14, nên số dư là 14."
+  },
+  {
+    "id": "math-arithmetic-remainder-168-17",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "easy",
+    "question": "168 chia 17 dư bao nhiêu?",
+    "answers": [
+      "14",
+      "15",
+      "9",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "168 = 17 × 9 + 15, nên số dư là 15."
+  },
+  {
+    "id": "math-arithmetic-remainder-88-18",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "medium",
+    "question": "88 chia 18 dư bao nhiêu?",
+    "answers": [
+      "15",
+      "16",
+      "4",
+      "17"
+    ],
+    "correctAnswer": "16",
+    "explanation": "88 = 18 × 4 + 16, nên số dư là 16."
+  },
+  {
+    "id": "math-arithmetic-remainder-112-19",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "easy",
+    "question": "112 chia 19 dư bao nhiêu?",
+    "answers": [
+      "18",
+      "16",
+      "17",
+      "5"
+    ],
+    "correctAnswer": "17",
+    "explanation": "112 = 19 × 5 + 17, nên số dư là 17."
+  },
+  {
+    "id": "math-arithmetic-remainder-138-20",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-remainder",
+    "difficulty": "medium",
+    "question": "138 chia 20 dư bao nhiêu?",
+    "answers": [
+      "19",
+      "17",
+      "18",
+      "6"
+    ],
+    "correctAnswer": "18",
+    "explanation": "138 = 20 × 6 + 18, nên số dư là 18."
+  },
+  {
+    "id": "math-arithmetic-compare-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "hard",
+    "question": "Điền dấu thích hợp vào ô trống: 5 × 3 □ 5 × 2 + 5.",
+    "answers": [
+      "<",
+      "Không xác định",
+      "=",
+      ">"
+    ],
+    "correctAnswer": "=",
+    "explanation": "Ta có 5 × 3 = 15 và 5 × 2 + 5 = 15. Vì vậy dấu thích hợp là \"=\"."
+  },
+  {
+    "id": "math-arithmetic-compare-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "medium",
+    "question": "Điền dấu thích hợp vào ô trống: 7 × 3 □ 7 × 2 + 5.",
+    "answers": [
+      ">",
+      "<",
+      "=",
+      "Không xác định"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 7 × 3 = 21 và 7 × 2 + 5 = 19. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "easy",
+    "question": "Điền dấu thích hợp vào ô trống: 9 × 3 □ 9 × 2 + 5.",
+    "answers": [
+      "=",
+      "Không xác định",
+      ">",
+      "<"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 9 × 3 = 27 và 9 × 2 + 5 = 23. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "medium",
+    "question": "Điền dấu thích hợp vào ô trống: 11 × 3 □ 11 × 2 + 5.",
+    "answers": [
+      "<",
+      "=",
+      "Không xác định",
+      ">"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 11 × 3 = 33 và 11 × 2 + 5 = 27. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-13",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "easy",
+    "question": "Điền dấu thích hợp vào ô trống: 13 × 3 □ 13 × 2 + 5.",
+    "answers": [
+      "Không xác định",
+      ">",
+      "<",
+      "="
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 13 × 3 = 39 và 13 × 2 + 5 = 31. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-15",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "hard",
+    "question": "Điền dấu thích hợp vào ô trống: 15 × 3 □ 15 × 2 + 5.",
+    "answers": [
+      "<",
+      "=",
+      "Không xác định",
+      ">"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 15 × 3 = 45 và 15 × 2 + 5 = 35. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-17",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "easy",
+    "question": "Điền dấu thích hợp vào ô trống: 17 × 3 □ 17 × 2 + 5.",
+    "answers": [
+      "Không xác định",
+      ">",
+      "<",
+      "="
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 17 × 3 = 51 và 17 × 2 + 5 = 39. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-19",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "medium",
+    "question": "Điền dấu thích hợp vào ô trống: 19 × 3 □ 19 × 2 + 5.",
+    "answers": [
+      "<",
+      "=",
+      "Không xác định",
+      ">"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 19 × 3 = 57 và 19 × 2 + 5 = 43. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-21",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "easy",
+    "question": "Điền dấu thích hợp vào ô trống: 21 × 3 □ 21 × 2 + 5.",
+    "answers": [
+      "=",
+      "Không xác định",
+      ">",
+      "<"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 21 × 3 = 63 và 21 × 2 + 5 = 47. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-23",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "medium",
+    "question": "Điền dấu thích hợp vào ô trống: 23 × 3 □ 23 × 2 + 5.",
+    "answers": [
+      ">",
+      "<",
+      "=",
+      "Không xác định"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 23 × 3 = 69 và 23 × 2 + 5 = 51. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-25",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "hard",
+    "question": "Điền dấu thích hợp vào ô trống: 25 × 3 □ 25 × 2 + 5.",
+    "answers": [
+      "=",
+      "Không xác định",
+      ">",
+      "<"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 25 × 3 = 75 và 25 × 2 + 5 = 55. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-27",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "medium",
+    "question": "Điền dấu thích hợp vào ô trống: 27 × 3 □ 27 × 2 + 5.",
+    "answers": [
+      ">",
+      "<",
+      "=",
+      "Không xác định"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 27 × 3 = 81 và 27 × 2 + 5 = 59. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-29",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "easy",
+    "question": "Điền dấu thích hợp vào ô trống: 29 × 3 □ 29 × 2 + 5.",
+    "answers": [
+      "=",
+      "Không xác định",
+      ">",
+      "<"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 29 × 3 = 87 và 29 × 2 + 5 = 63. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-31",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "medium",
+    "question": "Điền dấu thích hợp vào ô trống: 31 × 3 □ 31 × 2 + 5.",
+    "answers": [
+      "Không xác định",
+      ">",
+      "<",
+      "="
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 31 × 3 = 93 và 31 × 2 + 5 = 67. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-33",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "easy",
+    "question": "Điền dấu thích hợp vào ô trống: 33 × 3 □ 33 × 2 + 5.",
+    "answers": [
+      "<",
+      "=",
+      "Không xác định",
+      ">"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 33 × 3 = 99 và 33 × 2 + 5 = 71. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-35",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "hard",
+    "question": "Điền dấu thích hợp vào ô trống: 35 × 3 □ 35 × 2 + 5.",
+    "answers": [
+      "Không xác định",
+      ">",
+      "<",
+      "="
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 35 × 3 = 105 và 35 × 2 + 5 = 75. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-37",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "easy",
+    "question": "Điền dấu thích hợp vào ô trống: 37 × 3 □ 37 × 2 + 5.",
+    "answers": [
+      "<",
+      "=",
+      "Không xác định",
+      ">"
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 37 × 3 = 111 và 37 × 2 + 5 = 79. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-compare-39",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-compare-expression",
+    "difficulty": "medium",
+    "question": "Điền dấu thích hợp vào ô trống: 39 × 3 □ 39 × 2 + 5.",
+    "answers": [
+      "Không xác định",
+      ">",
+      "<",
+      "="
+    ],
+    "correctAnswer": ">",
+    "explanation": "Ta có 39 × 3 = 117 và 39 × 2 + 5 = 83. Vì vậy dấu thích hợp là \">\"."
+  },
+  {
+    "id": "math-arithmetic-round-123",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 123 đến hàng chục.",
+    "answers": [
+      "123",
+      "121",
+      "120",
+      "200"
+    ],
+    "correctAnswer": "120",
+    "explanation": "123 làm tròn đến hàng chục được 120."
+  },
+  {
+    "id": "math-arithmetic-round-160",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 160 đến hàng chục.",
+    "answers": [
+      "159",
+      "160",
+      "200",
+      "161"
+    ],
+    "correctAnswer": "160",
+    "explanation": "160 làm tròn đến hàng chục được 160."
+  },
+  {
+    "id": "math-arithmetic-round-197",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "hard",
+    "question": "Làm tròn số 197 đến hàng chục.",
+    "answers": [
+      "190",
+      "197",
+      "201",
+      "200"
+    ],
+    "correctAnswer": "200",
+    "explanation": "197 làm tròn đến hàng chục được 200."
+  },
+  {
+    "id": "math-arithmetic-round-234",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 234 đến hàng chục.",
+    "answers": [
+      "231",
+      "230",
+      "300",
+      "234"
+    ],
+    "correctAnswer": "230",
+    "explanation": "234 làm tròn đến hàng chục được 230."
+  },
+  {
+    "id": "math-arithmetic-round-271",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 271 đến hàng chục.",
+    "answers": [
+      "270",
+      "300",
+      "271",
+      "269"
+    ],
+    "correctAnswer": "270",
+    "explanation": "271 làm tròn đến hàng chục được 270."
+  },
+  {
+    "id": "math-arithmetic-round-308",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 308 đến hàng chục.",
+    "answers": [
+      "308",
+      "310",
+      "300",
+      "400"
+    ],
+    "correctAnswer": "310",
+    "explanation": "308 làm tròn đến hàng chục được 310."
+  },
+  {
+    "id": "math-arithmetic-round-345",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 345 đến hàng chục.",
+    "answers": [
+      "350",
+      "340",
+      "400",
+      "345"
+    ],
+    "correctAnswer": "350",
+    "explanation": "345 làm tròn đến hàng chục được 350."
+  },
+  {
+    "id": "math-arithmetic-round-382",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "hard",
+    "question": "Làm tròn số 382 đến hàng chục.",
+    "answers": [
+      "400",
+      "382",
+      "381",
+      "380"
+    ],
+    "correctAnswer": "380",
+    "explanation": "382 làm tròn đến hàng chục được 380."
+  },
+  {
+    "id": "math-arithmetic-round-419",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 419 đến hàng chục.",
+    "answers": [
+      "420",
+      "410",
+      "500",
+      "419"
+    ],
+    "correctAnswer": "420",
+    "explanation": "419 làm tròn đến hàng chục được 420."
+  },
+  {
+    "id": "math-arithmetic-round-456",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 456 đến hàng chục.",
+    "answers": [
+      "450",
+      "500",
+      "456",
+      "460"
+    ],
+    "correctAnswer": "460",
+    "explanation": "456 làm tròn đến hàng chục được 460."
+  },
+  {
+    "id": "math-arithmetic-round-493",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 493 đến hàng chục.",
+    "answers": [
+      "493",
+      "491",
+      "490",
+      "500"
+    ],
+    "correctAnswer": "490",
+    "explanation": "493 làm tròn đến hàng chục được 490."
+  },
+  {
+    "id": "math-arithmetic-round-530",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 530 đến hàng chục.",
+    "answers": [
+      "531",
+      "529",
+      "530",
+      "600"
+    ],
+    "correctAnswer": "530",
+    "explanation": "530 làm tròn đến hàng chục được 530."
+  },
+  {
+    "id": "math-arithmetic-round-567",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "hard",
+    "question": "Làm tròn số 567 đến hàng chục.",
+    "answers": [
+      "600",
+      "567",
+      "570",
+      "560"
+    ],
+    "correctAnswer": "570",
+    "explanation": "567 làm tròn đến hàng chục được 570."
+  },
+  {
+    "id": "math-arithmetic-round-604",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 604 đến hàng chục.",
+    "answers": [
+      "600",
+      "700",
+      "604",
+      "601"
+    ],
+    "correctAnswer": "600",
+    "explanation": "604 làm tròn đến hàng chục được 600."
+  },
+  {
+    "id": "math-arithmetic-round-641",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 641 đến hàng chục.",
+    "answers": [
+      "639",
+      "640",
+      "700",
+      "641"
+    ],
+    "correctAnswer": "640",
+    "explanation": "641 làm tròn đến hàng chục được 640."
+  },
+  {
+    "id": "math-arithmetic-round-678",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 678 đến hàng chục.",
+    "answers": [
+      "678",
+      "680",
+      "670",
+      "700"
+    ],
+    "correctAnswer": "680",
+    "explanation": "678 làm tròn đến hàng chục được 680."
+  },
+  {
+    "id": "math-arithmetic-round-715",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 715 đến hàng chục.",
+    "answers": [
+      "710",
+      "800",
+      "715",
+      "720"
+    ],
+    "correctAnswer": "720",
+    "explanation": "715 làm tròn đến hàng chục được 720."
+  },
+  {
+    "id": "math-arithmetic-round-752",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "hard",
+    "question": "Làm tròn số 752 đến hàng chục.",
+    "answers": [
+      "750",
+      "800",
+      "752",
+      "751"
+    ],
+    "correctAnswer": "750",
+    "explanation": "752 làm tròn đến hàng chục được 750."
+  },
+  {
+    "id": "math-arithmetic-round-789",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 789 đến hàng chục.",
+    "answers": [
+      "790",
+      "780",
+      "800",
+      "789"
+    ],
+    "correctAnswer": "790",
+    "explanation": "789 làm tròn đến hàng chục được 790."
+  },
+  {
+    "id": "math-arithmetic-round-826",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 826 đến hàng chục.",
+    "answers": [
+      "900",
+      "826",
+      "830",
+      "820"
+    ],
+    "correctAnswer": "830",
+    "explanation": "826 làm tròn đến hàng chục được 830."
+  },
+  {
+    "id": "math-arithmetic-round-863",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "easy",
+    "question": "Làm tròn số 863 đến hàng chục.",
+    "answers": [
+      "900",
+      "863",
+      "861",
+      "860"
+    ],
+    "correctAnswer": "860",
+    "explanation": "863 làm tròn đến hàng chục được 860."
+  },
+  {
+    "id": "math-arithmetic-round-900",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 900 đến hàng chục.",
+    "answers": [
+      "901",
+      "899",
+      "902",
+      "900"
+    ],
+    "correctAnswer": "900",
+    "explanation": "900 làm tròn đến hàng chục được 900."
+  },
+  {
+    "id": "math-arithmetic-round-937",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "hard",
+    "question": "Làm tròn số 937 đến hàng chục.",
+    "answers": [
+      "937",
+      "940",
+      "930",
+      "1000"
+    ],
+    "correctAnswer": "940",
+    "explanation": "937 làm tròn đến hàng chục được 940."
+  },
+  {
+    "id": "math-arithmetic-round-974",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-rounding",
+    "difficulty": "medium",
+    "question": "Làm tròn số 974 đến hàng chục.",
+    "answers": [
+      "974",
+      "971",
+      "970",
+      "1000"
+    ],
+    "correctAnswer": "970",
+    "explanation": "974 làm tròn đến hàng chục được 970."
+  },
+  {
+    "id": "math-arithmetic-successor-20",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 20 là số nào?",
+    "answers": [
+      "22",
+      "30",
+      "21",
+      "19"
+    ],
+    "correctAnswer": "21",
+    "explanation": "Số liền sau của 20 là 21."
+  },
+  {
+    "id": "math-arithmetic-successor-29",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "medium",
+    "question": "Số tự nhiên liền sau của 29 là số nào?",
+    "answers": [
+      "28",
+      "31",
+      "39",
+      "30"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Số liền sau của 29 là 30."
+  },
+  {
+    "id": "math-arithmetic-successor-38",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 38 là số nào?",
+    "answers": [
+      "48",
+      "39",
+      "37",
+      "40"
+    ],
+    "correctAnswer": "39",
+    "explanation": "Số liền sau của 38 là 39."
+  },
+  {
+    "id": "math-arithmetic-successor-47",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "hard",
+    "question": "Số tự nhiên liền sau của 47 là số nào?",
+    "answers": [
+      "46",
+      "49",
+      "57",
+      "48"
+    ],
+    "correctAnswer": "48",
+    "explanation": "Số liền sau của 47 là 48."
+  },
+  {
+    "id": "math-arithmetic-successor-56",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 56 là số nào?",
+    "answers": [
+      "66",
+      "57",
+      "55",
+      "58"
+    ],
+    "correctAnswer": "57",
+    "explanation": "Số liền sau của 56 là 57."
+  },
+  {
+    "id": "math-arithmetic-successor-65",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "medium",
+    "question": "Số tự nhiên liền sau của 65 là số nào?",
+    "answers": [
+      "64",
+      "67",
+      "75",
+      "66"
+    ],
+    "correctAnswer": "66",
+    "explanation": "Số liền sau của 65 là 66."
+  },
+  {
+    "id": "math-arithmetic-successor-74",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 74 là số nào?",
+    "answers": [
+      "84",
+      "75",
+      "73",
+      "76"
+    ],
+    "correctAnswer": "75",
+    "explanation": "Số liền sau của 74 là 75."
+  },
+  {
+    "id": "math-arithmetic-successor-83",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "medium",
+    "question": "Số tự nhiên liền sau của 83 là số nào?",
+    "answers": [
+      "82",
+      "85",
+      "93",
+      "84"
+    ],
+    "correctAnswer": "84",
+    "explanation": "Số liền sau của 83 là 84."
+  },
+  {
+    "id": "math-arithmetic-successor-92",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "hard",
+    "question": "Số tự nhiên liền sau của 92 là số nào?",
+    "answers": [
+      "102",
+      "93",
+      "91",
+      "94"
+    ],
+    "correctAnswer": "93",
+    "explanation": "Số liền sau của 92 là 93."
+  },
+  {
+    "id": "math-arithmetic-successor-101",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "medium",
+    "question": "Số tự nhiên liền sau của 101 là số nào?",
+    "answers": [
+      "102",
+      "100",
+      "103",
+      "111"
+    ],
+    "correctAnswer": "102",
+    "explanation": "Số liền sau của 101 là 102."
+  },
+  {
+    "id": "math-arithmetic-successor-110",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 110 là số nào?",
+    "answers": [
+      "112",
+      "120",
+      "111",
+      "109"
+    ],
+    "correctAnswer": "111",
+    "explanation": "Số liền sau của 110 là 111."
+  },
+  {
+    "id": "math-arithmetic-successor-119",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "medium",
+    "question": "Số tự nhiên liền sau của 119 là số nào?",
+    "answers": [
+      "118",
+      "121",
+      "129",
+      "120"
+    ],
+    "correctAnswer": "120",
+    "explanation": "Số liền sau của 119 là 120."
+  },
+  {
+    "id": "math-arithmetic-successor-128",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 128 là số nào?",
+    "answers": [
+      "127",
+      "130",
+      "138",
+      "129"
+    ],
+    "correctAnswer": "129",
+    "explanation": "Số liền sau của 128 là 129."
+  },
+  {
+    "id": "math-arithmetic-successor-137",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "hard",
+    "question": "Số tự nhiên liền sau của 137 là số nào?",
+    "answers": [
+      "136",
+      "139",
+      "147",
+      "138"
+    ],
+    "correctAnswer": "138",
+    "explanation": "Số liền sau của 137 là 138."
+  },
+  {
+    "id": "math-arithmetic-successor-146",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 146 là số nào?",
+    "answers": [
+      "145",
+      "148",
+      "156",
+      "147"
+    ],
+    "correctAnswer": "147",
+    "explanation": "Số liền sau của 146 là 147."
+  },
+  {
+    "id": "math-arithmetic-successor-155",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "medium",
+    "question": "Số tự nhiên liền sau của 155 là số nào?",
+    "answers": [
+      "154",
+      "157",
+      "165",
+      "156"
+    ],
+    "correctAnswer": "156",
+    "explanation": "Số liền sau của 155 là 156."
+  },
+  {
+    "id": "math-arithmetic-successor-164",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 164 là số nào?",
+    "answers": [
+      "163",
+      "166",
+      "174",
+      "165"
+    ],
+    "correctAnswer": "165",
+    "explanation": "Số liền sau của 164 là 165."
+  },
+  {
+    "id": "math-arithmetic-successor-173",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "medium",
+    "question": "Số tự nhiên liền sau của 173 là số nào?",
+    "answers": [
+      "172",
+      "175",
+      "183",
+      "174"
+    ],
+    "correctAnswer": "174",
+    "explanation": "Số liền sau của 173 là 174."
+  },
+  {
+    "id": "math-arithmetic-successor-182",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "hard",
+    "question": "Số tự nhiên liền sau của 182 là số nào?",
+    "answers": [
+      "181",
+      "184",
+      "192",
+      "183"
+    ],
+    "correctAnswer": "183",
+    "explanation": "Số liền sau của 182 là 183."
+  },
+  {
+    "id": "math-arithmetic-successor-191",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "medium",
+    "question": "Số tự nhiên liền sau của 191 là số nào?",
+    "answers": [
+      "190",
+      "193",
+      "201",
+      "192"
+    ],
+    "correctAnswer": "192",
+    "explanation": "Số liền sau của 191 là 192."
+  },
+  {
+    "id": "math-arithmetic-successor-200",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-successor",
+    "difficulty": "easy",
+    "question": "Số tự nhiên liền sau của 200 là số nào?",
+    "answers": [
+      "202",
+      "210",
+      "201",
+      "199"
+    ],
+    "correctAnswer": "201",
+    "explanation": "Số liền sau của 200 là 201."
+  },
+  {
+    "id": "math-arithmetic-divisibility-12",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 12?",
+    "answers": [
+      "15",
+      "17",
+      "2",
+      "13"
+    ],
+    "correctAnswer": "2",
+    "explanation": "12 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-18",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 18?",
+    "answers": [
+      "2",
+      "19",
+      "21",
+      "23"
+    ],
+    "correctAnswer": "2",
+    "explanation": "18 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-24",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "hard",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 24?",
+    "answers": [
+      "29",
+      "2",
+      "25",
+      "27"
+    ],
+    "correctAnswer": "2",
+    "explanation": "24 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-30",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 30?",
+    "answers": [
+      "33",
+      "35",
+      "2",
+      "31"
+    ],
+    "correctAnswer": "2",
+    "explanation": "30 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-36",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 36?",
+    "answers": [
+      "2",
+      "37",
+      "39",
+      "41"
+    ],
+    "correctAnswer": "2",
+    "explanation": "36 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-42",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 42?",
+    "answers": [
+      "47",
+      "2",
+      "43",
+      "45"
+    ],
+    "correctAnswer": "2",
+    "explanation": "42 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-48",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 48?",
+    "answers": [
+      "49",
+      "51",
+      "53",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "48 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-54",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "hard",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 54?",
+    "answers": [
+      "2",
+      "55",
+      "57",
+      "59"
+    ],
+    "correctAnswer": "2",
+    "explanation": "54 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-60",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 60?",
+    "answers": [
+      "65",
+      "2",
+      "61",
+      "63"
+    ],
+    "correctAnswer": "2",
+    "explanation": "60 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-66",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 66?",
+    "answers": [
+      "67",
+      "69",
+      "71",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "66 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-72",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 72?",
+    "answers": [
+      "2",
+      "73",
+      "75",
+      "77"
+    ],
+    "correctAnswer": "2",
+    "explanation": "72 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-78",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 78?",
+    "answers": [
+      "81",
+      "83",
+      "2",
+      "79"
+    ],
+    "correctAnswer": "2",
+    "explanation": "78 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-84",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "hard",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 84?",
+    "answers": [
+      "85",
+      "87",
+      "89",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "84 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-90",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 90?",
+    "answers": [
+      "2",
+      "91",
+      "93",
+      "95"
+    ],
+    "correctAnswer": "2",
+    "explanation": "90 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-96",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 96?",
+    "answers": [
+      "99",
+      "101",
+      "2",
+      "97"
+    ],
+    "correctAnswer": "2",
+    "explanation": "96 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-102",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 102?",
+    "answers": [
+      "105",
+      "107",
+      "2",
+      "103"
+    ],
+    "correctAnswer": "2",
+    "explanation": "102 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-108",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 108?",
+    "answers": [
+      "2",
+      "109",
+      "111",
+      "113"
+    ],
+    "correctAnswer": "2",
+    "explanation": "108 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-114",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "hard",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 114?",
+    "answers": [
+      "115",
+      "117",
+      "119",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "114 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-120",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 120?",
+    "answers": [
+      "123",
+      "125",
+      "2",
+      "121"
+    ],
+    "correctAnswer": "2",
+    "explanation": "120 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-126",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 126?",
+    "answers": [
+      "2",
+      "127",
+      "129",
+      "131"
+    ],
+    "correctAnswer": "2",
+    "explanation": "126 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-132",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "medium",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 132?",
+    "answers": [
+      "133",
+      "135",
+      "137",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "132 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-138",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 138?",
+    "answers": [
+      "143",
+      "2",
+      "139",
+      "141"
+    ],
+    "correctAnswer": "2",
+    "explanation": "138 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-144",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "hard",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 144?",
+    "answers": [
+      "2",
+      "145",
+      "147",
+      "149"
+    ],
+    "correctAnswer": "2",
+    "explanation": "144 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-divisibility-150",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-divisibility",
+    "difficulty": "easy",
+    "question": "Trong các số sau, số nào chắc chắn là ước của 150?",
+    "answers": [
+      "151",
+      "153",
+      "155",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "150 là số chẵn nên chia hết cho 2."
+  },
+  {
+    "id": "math-arithmetic-word-box-3-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "medium",
+    "question": "Có 3 hộp, mỗi hộp có 7 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "10 chiếc",
+      "28 chiếc",
+      "14 chiếc",
+      "21 chiếc"
+    ],
+    "correctAnswer": "21 chiếc",
+    "explanation": "3 × 7 = 21 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-4-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "easy",
+    "question": "Có 4 hộp, mỗi hộp có 8 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "12 chiếc",
+      "40 chiếc",
+      "24 chiếc",
+      "32 chiếc"
+    ],
+    "correctAnswer": "32 chiếc",
+    "explanation": "4 × 8 = 32 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-5-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "medium",
+    "question": "Có 5 hộp, mỗi hộp có 9 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "14 chiếc",
+      "54 chiếc",
+      "36 chiếc",
+      "45 chiếc"
+    ],
+    "correctAnswer": "45 chiếc",
+    "explanation": "5 × 9 = 45 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-6-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "hard",
+    "question": "Có 6 hộp, mỗi hộp có 10 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "60 chiếc",
+      "16 chiếc",
+      "70 chiếc",
+      "50 chiếc"
+    ],
+    "correctAnswer": "60 chiếc",
+    "explanation": "6 × 10 = 60 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-7-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "medium",
+    "question": "Có 7 hộp, mỗi hộp có 11 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "88 chiếc",
+      "66 chiếc",
+      "77 chiếc",
+      "18 chiếc"
+    ],
+    "correctAnswer": "77 chiếc",
+    "explanation": "7 × 11 = 77 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-8-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "easy",
+    "question": "Có 8 hộp, mỗi hộp có 4 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "12 chiếc",
+      "36 chiếc",
+      "28 chiếc",
+      "32 chiếc"
+    ],
+    "correctAnswer": "32 chiếc",
+    "explanation": "8 × 4 = 32 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-9-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "medium",
+    "question": "Có 9 hộp, mỗi hộp có 5 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "14 chiếc",
+      "50 chiếc",
+      "40 chiếc",
+      "45 chiếc"
+    ],
+    "correctAnswer": "45 chiếc",
+    "explanation": "9 × 5 = 45 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-10-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "easy",
+    "question": "Có 10 hộp, mỗi hộp có 6 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "66 chiếc",
+      "54 chiếc",
+      "60 chiếc",
+      "16 chiếc"
+    ],
+    "correctAnswer": "60 chiếc",
+    "explanation": "10 × 6 = 60 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-11-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "hard",
+    "question": "Có 11 hộp, mỗi hộp có 7 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "84 chiếc",
+      "70 chiếc",
+      "77 chiếc",
+      "18 chiếc"
+    ],
+    "correctAnswer": "77 chiếc",
+    "explanation": "11 × 7 = 77 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-12-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "easy",
+    "question": "Có 12 hộp, mỗi hộp có 8 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "104 chiếc",
+      "88 chiếc",
+      "96 chiếc",
+      "20 chiếc"
+    ],
+    "correctAnswer": "96 chiếc",
+    "explanation": "12 × 8 = 96 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-13-9",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "medium",
+    "question": "Có 13 hộp, mỗi hộp có 9 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "126 chiếc",
+      "108 chiếc",
+      "117 chiếc",
+      "22 chiếc"
+    ],
+    "correctAnswer": "117 chiếc",
+    "explanation": "13 × 9 = 117 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-14-10",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "easy",
+    "question": "Có 14 hộp, mỗi hộp có 10 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "24 chiếc",
+      "150 chiếc",
+      "130 chiếc",
+      "140 chiếc"
+    ],
+    "correctAnswer": "140 chiếc",
+    "explanation": "14 × 10 = 140 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-15-11",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "medium",
+    "question": "Có 15 hộp, mỗi hộp có 11 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "154 chiếc",
+      "165 chiếc",
+      "26 chiếc",
+      "176 chiếc"
+    ],
+    "correctAnswer": "165 chiếc",
+    "explanation": "15 × 11 = 165 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-16-4",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "hard",
+    "question": "Có 16 hộp, mỗi hộp có 4 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "68 chiếc",
+      "60 chiếc",
+      "64 chiếc",
+      "20 chiếc"
+    ],
+    "correctAnswer": "64 chiếc",
+    "explanation": "16 × 4 = 64 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-17-5",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "medium",
+    "question": "Có 17 hộp, mỗi hộp có 5 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "90 chiếc",
+      "80 chiếc",
+      "85 chiếc",
+      "22 chiếc"
+    ],
+    "correctAnswer": "85 chiếc",
+    "explanation": "17 × 5 = 85 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-18-6",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "easy",
+    "question": "Có 18 hộp, mỗi hộp có 6 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "114 chiếc",
+      "102 chiếc",
+      "108 chiếc",
+      "24 chiếc"
+    ],
+    "correctAnswer": "108 chiếc",
+    "explanation": "18 × 6 = 108 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-19-7",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "medium",
+    "question": "Có 19 hộp, mỗi hộp có 7 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "140 chiếc",
+      "126 chiếc",
+      "133 chiếc",
+      "26 chiếc"
+    ],
+    "correctAnswer": "133 chiếc",
+    "explanation": "19 × 7 = 133 chiếc bút."
+  },
+  {
+    "id": "math-arithmetic-word-box-20-8",
+    "category": "math",
+    "topic": "arithmetic",
+    "questionType": "arithmetic-word-problem",
+    "difficulty": "easy",
+    "question": "Có 20 hộp, mỗi hộp có 8 chiếc bút. Tổng cộng có bao nhiêu chiếc bút?",
+    "answers": [
+      "152 chiếc",
+      "160 chiếc",
+      "28 chiếc",
+      "168 chiếc"
+    ],
+    "correctAnswer": "160 chiếc",
+    "explanation": "20 × 8 = 160 chiếc bút."
+  }
+]

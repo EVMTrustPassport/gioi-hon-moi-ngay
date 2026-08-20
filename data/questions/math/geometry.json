@@ -1,0 +1,7091 @@
+[
+  {
+    "id": "math-theory-geometry-triangle-angle-sum",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle-sum",
+    "difficulty": "easy",
+    "question": "Tổng ba góc trong một tam giác bằng bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "270°",
+      "360°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Trong hình học Euclid, tổng ba góc trong một tam giác bằng 180°."
+  },
+  {
+    "id": "math-theory-geometry-right-angle",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-definition-right",
+    "difficulty": "easy",
+    "question": "Góc vuông có số đo bằng bao nhiêu?",
+    "answers": [
+      "360°",
+      "90°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "90°",
+    "explanation": "Theo định nghĩa, góc vuông có số đo 90°."
+  },
+  {
+    "id": "math-theory-geometry-straight-angle",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-definition-straight",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bằng bao nhiêu?",
+    "answers": [
+      "90°",
+      "45°",
+      "360°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt tạo thành một đường thẳng và có số đo 180°."
+  },
+  {
+    "id": "math-theory-geometry-acute-angle",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-definition-acute",
+    "difficulty": "easy",
+    "question": "Góc nhọn là góc có số đo như thế nào?",
+    "answers": [
+      "Bằng 90°",
+      "Lớn hơn 90° và nhỏ hơn 180°",
+      "Bằng 180°",
+      "Lớn hơn 0° và nhỏ hơn 90°"
+    ],
+    "correctAnswer": "Lớn hơn 0° và nhỏ hơn 90°",
+    "explanation": "Góc nhọn có số đo nằm giữa 0° và 90°."
+  },
+  {
+    "id": "math-theory-geometry-obtuse-angle",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-definition-obtuse",
+    "difficulty": "easy",
+    "question": "Góc tù có số đo thuộc khoảng nào?",
+    "answers": [
+      "Từ 0° đến dưới 90°",
+      "Bằng 90°",
+      "Lớn hơn 180°",
+      "Lớn hơn 90° và nhỏ hơn 180°"
+    ],
+    "correctAnswer": "Lớn hơn 90° và nhỏ hơn 180°",
+    "explanation": "Góc tù lớn hơn góc vuông nhưng nhỏ hơn góc bẹt."
+  },
+  {
+    "id": "math-theory-geometry-square-properties",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-property",
+    "difficulty": "easy",
+    "question": "Hình vuông có tính chất nào sau đây?",
+    "answers": [
+      "Bốn cạnh bằng nhau và bốn góc vuông",
+      "Chỉ có hai cạnh",
+      "Không có góc vuông",
+      "Bốn cạnh luôn khác nhau"
+    ],
+    "correctAnswer": "Bốn cạnh bằng nhau và bốn góc vuông",
+    "explanation": "Hình vuông vừa có bốn cạnh bằng nhau vừa có bốn góc 90°."
+  },
+  {
+    "id": "math-theory-geometry-rectangle-properties",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-property",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật có đặc điểm nào?",
+    "answers": [
+      "Có bốn góc vuông",
+      "Có ba góc vuông",
+      "Không có cạnh song song",
+      "Chỉ có ba cạnh"
+    ],
+    "correctAnswer": "Có bốn góc vuông",
+    "explanation": "Hình chữ nhật là tứ giác có bốn góc vuông."
+  },
+  {
+    "id": "math-theory-geometry-parallelogram",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-parallelogram-property",
+    "difficulty": "medium",
+    "question": "Hình bình hành có tính chất cơ bản nào?",
+    "answers": [
+      "Hai cặp cạnh đối song song",
+      "Bốn góc luôn vuông",
+      "Bốn cạnh luôn bằng nhau",
+      "Chỉ có một cặp cạnh"
+    ],
+    "correctAnswer": "Hai cặp cạnh đối song song",
+    "explanation": "Theo định nghĩa, hình bình hành có hai cặp cạnh đối song song."
+  },
+  {
+    "id": "math-theory-geometry-rhombus",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rhombus-property",
+    "difficulty": "medium",
+    "question": "Hình thoi có đặc điểm nào?",
+    "answers": [
+      "Không có cạnh song song",
+      "Bốn cạnh bằng nhau",
+      "Bốn góc luôn vuông",
+      "Chỉ có ba cạnh"
+    ],
+    "correctAnswer": "Bốn cạnh bằng nhau",
+    "explanation": "Hình thoi là hình bình hành có bốn cạnh bằng nhau."
+  },
+  {
+    "id": "math-theory-geometry-circle-radius",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-radius",
+    "difficulty": "easy",
+    "question": "Bán kính của đường tròn là đoạn thẳng nối tâm với đâu?",
+    "answers": [
+      "Tâm của đường tròn khác",
+      "Chỉ với điểm thấp nhất",
+      "Một điểm trên đường tròn",
+      "Một điểm bất kỳ ngoài đường tròn"
+    ],
+    "correctAnswer": "Một điểm trên đường tròn",
+    "explanation": "Mọi đoạn nối tâm với một điểm trên đường tròn đều là bán kính."
+  },
+  {
+    "id": "math-theory-geometry-diameter-radius",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-diameter-radius-relation",
+    "difficulty": "easy",
+    "question": "Đường kính của một đường tròn bằng bao nhiêu lần bán kính?",
+    "answers": [
+      "4 lần",
+      "2 lần",
+      "1/2 lần",
+      "3 lần"
+    ],
+    "correctAnswer": "2 lần",
+    "explanation": "Đường kính d = 2r."
+  },
+  {
+    "id": "math-theory-geometry-pythagorean",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-theorem-pythagorean",
+    "difficulty": "medium",
+    "question": "Định lý Pythagoras áp dụng trực tiếp cho loại tam giác nào?",
+    "answers": [
+      "Chỉ tam giác đều",
+      "Chỉ tam giác cân",
+      "Mọi tứ giác",
+      "Tam giác vuông"
+    ],
+    "correctAnswer": "Tam giác vuông",
+    "explanation": "Trong tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.",
+    "fact": "Định lý mang tên nhà toán học Hy Lạp Pythagoras."
+  },
+  {
+    "id": "math-theory-geometry-pythagorean-formula",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-theorem-formula",
+    "difficulty": "medium",
+    "question": "Nếu c là cạnh huyền của tam giác vuông và a, b là hai cạnh góc vuông, hệ thức nào đúng?",
+    "answers": [
+      "c² = a² - b²",
+      "c² = ab",
+      "c² = a² + b²",
+      "c = a + b"
+    ],
+    "correctAnswer": "c² = a² + b²",
+    "explanation": "Đây là hệ thức Pythagoras."
+  },
+  {
+    "id": "math-theory-geometry-pi",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pi-definition",
+    "difficulty": "medium",
+    "question": "Số π biểu thị tỉ số nào của một đường tròn?",
+    "answers": [
+      "Đường kính chia cho chu vi",
+      "Bán kính chia cho diện tích",
+      "Chu vi chia cho đường kính",
+      "Diện tích chia cho bán kính"
+    ],
+    "correctAnswer": "Chu vi chia cho đường kính",
+    "explanation": "Với mọi đường tròn Euclid, C/d = π."
+  },
+  {
+    "id": "math-theory-history-pythagoras",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "history-pythagoras",
+    "difficulty": "medium",
+    "question": "Định lý nổi tiếng về quan hệ giữa ba cạnh của tam giác vuông thường mang tên nhà toán học nào?",
+    "answers": [
+      "Michael Faraday",
+      "Pythagoras",
+      "Isaac Newton",
+      "Galileo Galilei"
+    ],
+    "correctAnswer": "Pythagoras",
+    "explanation": "Định lý Pythagoras mang tên nhà toán học Hy Lạp cổ đại Pythagoras."
+  },
+  {
+    "id": "math-theory-history-euclid",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "history-euclid",
+    "difficulty": "medium",
+    "question": "Nhà toán học cổ đại nào nổi tiếng với tác phẩm 'Elements' (Cơ sở)?",
+    "answers": [
+      "Euler",
+      "Gauss",
+      "Fibonacci",
+      "Euclid"
+    ],
+    "correctAnswer": "Euclid",
+    "explanation": "Euclid là tác giả của Elements, một trong những tác phẩm có ảnh hưởng lớn nhất trong lịch sử toán học."
+  },
+  {
+    "id": "math-theory-history-descartes",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "history-descartes",
+    "difficulty": "hard",
+    "question": "Hệ tọa độ Descartes được đặt theo tên nhà toán học nào?",
+    "answers": [
+      "Leonhard Euler",
+      "Carl Gauss",
+      "Blaise Pascal",
+      "René Descartes"
+    ],
+    "correctAnswer": "René Descartes",
+    "explanation": "Tên Cartesian/Descartes bắt nguồn từ René Descartes."
+  },
+  {
+    "id": "math-theory-formula-rectangle-area",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "formula-recognition-rectangle-area",
+    "difficulty": "easy",
+    "question": "Công thức tính diện tích hình chữ nhật có chiều dài a và chiều rộng b là gì?",
+    "answers": [
+      "S = a + b",
+      "S = a² + b²",
+      "S = a × b",
+      "S = 2(a + b)"
+    ],
+    "correctAnswer": "S = a × b",
+    "explanation": "Diện tích hình chữ nhật bằng chiều dài nhân chiều rộng."
+  },
+  {
+    "id": "math-theory-formula-rectangle-perimeter",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "formula-recognition-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Công thức tính chu vi hình chữ nhật là gì?",
+    "answers": [
+      "P = a + b",
+      "P = a² + b²",
+      "P = 2(a + b)",
+      "P = ab"
+    ],
+    "correctAnswer": "P = 2(a + b)",
+    "explanation": "Chu vi hình chữ nhật bằng hai lần tổng chiều dài và chiều rộng."
+  },
+  {
+    "id": "math-theory-formula-square-area",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "formula-recognition-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh a có diện tích bằng bao nhiêu?",
+    "answers": [
+      "S = 2a",
+      "S = a³",
+      "S = a²",
+      "S = 4a"
+    ],
+    "correctAnswer": "S = a²",
+    "explanation": "Diện tích hình vuông bằng cạnh nhân cạnh."
+  },
+  {
+    "id": "math-theory-formula-circle-circumference",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "formula-recognition-circle-circumference",
+    "difficulty": "medium",
+    "question": "Đường tròn bán kính r có chu vi bằng công thức nào?",
+    "answers": [
+      "C = 4πr",
+      "C = 2πr",
+      "C = πr²",
+      "C = πr"
+    ],
+    "correctAnswer": "C = 2πr",
+    "explanation": "Chu vi đường tròn C = 2πr."
+  },
+  {
+    "id": "math-theory-formula-circle-area",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "formula-recognition-circle-area",
+    "difficulty": "medium",
+    "question": "Diện tích hình tròn bán kính r được tính bằng công thức nào?",
+    "answers": [
+      "S = 2πr²",
+      "S = πr²",
+      "S = 2πr",
+      "S = πr"
+    ],
+    "correctAnswer": "S = πr²",
+    "explanation": "Diện tích hình tròn S = πr²."
+  },
+  {
+    "id": "math-theory-formula-triangle-area",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "formula-recognition-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy a và chiều cao tương ứng h có diện tích bằng bao nhiêu?",
+    "answers": [
+      "S = a + h",
+      "S = ah/2",
+      "S = ah",
+      "S = 2ah"
+    ],
+    "correctAnswer": "S = ah/2",
+    "explanation": "Diện tích tam giác bằng một nửa tích của đáy và chiều cao tương ứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 7 cm, rộng 3 cm có diện tích bao nhiêu?",
+    "answers": [
+      "21 cm²",
+      "20 cm²",
+      "10 cm²",
+      "24 cm²"
+    ],
+    "correctAnswer": "21 cm²",
+    "explanation": "S = 7 × 3 = 21 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 7 cm, rộng 3 cm có chu vi bao nhiêu?",
+    "answers": [
+      "20 cm",
+      "21 cm",
+      "10 cm",
+      "17 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "P = 2 × (7 + 3) = 20 cm."
+  },
+  {
+    "id": "math-geometry-find-length-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 21 cm² và chiều rộng 3 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "3 cm",
+      "10 cm",
+      "6 cm",
+      "7 cm"
+    ],
+    "correctAnswer": "7 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 21 ÷ 3 = 7 cm."
+  },
+  {
+    "id": "math-geometry-square-area-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 3 cm có diện tích bao nhiêu?",
+    "answers": [
+      "9 cm²",
+      "12 cm²",
+      "6 cm²",
+      "10 cm²"
+    ],
+    "correctAnswer": "9 cm²",
+    "explanation": "S = 3² = 9 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 3 cm có chu vi bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "9 cm",
+      "6 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "12 cm",
+    "explanation": "P = 4 × 3 = 12 cm."
+  },
+  {
+    "id": "math-geometry-square-side-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "hard",
+    "question": "Một hình vuông có chu vi 12 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "7 cm",
+      "3 cm",
+      "6 cm"
+    ],
+    "correctAnswer": "3 cm",
+    "explanation": "Cạnh = 12 ÷ 4 = 3 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 6 cm và chiều cao 3 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "18 cm²",
+      "4.5 cm²",
+      "10 cm²",
+      "9 cm²"
+    ],
+    "correctAnswer": "9 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 6 × 3 ÷ 2 = 9 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 33° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "83°",
+      "97°",
+      "107°",
+      "87°"
+    ],
+    "correctAnswer": "97°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 33° − 50° = 97°."
+  },
+  {
+    "id": "math-geometry-right-angle-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "360°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "hard",
+    "question": "Một đường tròn có bán kính 3 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "5 cm",
+      "6 cm",
+      "3 cm"
+    ],
+    "correctAnswer": "6 cm",
+    "explanation": "Đường kính = 2 × bán kính = 6 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 3 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "9.42 cm",
+      "9 cm",
+      "21.84 cm",
+      "18.84 cm"
+    ],
+    "correctAnswer": "18.84 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 3 = 18.84 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 5 cm, rộng 3 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "32 cm³",
+      "30 cm³",
+      "15 cm³",
+      "10 cm³"
+    ],
+    "correctAnswer": "30 cm³",
+    "explanation": "V = dài × rộng × cao = 5 × 3 × 2 = 30 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 3 cm và 4 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "4 cm",
+      "5 cm",
+      "7 cm",
+      "6 cm"
+    ],
+    "correctAnswer": "5 cm",
+    "explanation": "Theo Pythagore: c² = 3² + 4², suy ra c = 5 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-3",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 8 cm, rộng 4 cm có diện tích bao nhiêu?",
+    "answers": [
+      "24 cm²",
+      "12 cm²",
+      "36 cm²",
+      "32 cm²"
+    ],
+    "correctAnswer": "32 cm²",
+    "explanation": "S = 8 × 4 = 32 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 8 cm, rộng 4 cm có chu vi bao nhiêu?",
+    "answers": [
+      "32 cm",
+      "12 cm",
+      "20 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "24 cm",
+    "explanation": "P = 2 × (8 + 4) = 24 cm."
+  },
+  {
+    "id": "math-geometry-find-length-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 32 cm² và chiều rộng 4 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "8 cm",
+      "4 cm",
+      "12 cm",
+      "7 cm"
+    ],
+    "correctAnswer": "8 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 32 ÷ 4 = 8 cm."
+  },
+  {
+    "id": "math-geometry-square-area-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 4 cm có diện tích bao nhiêu?",
+    "answers": [
+      "8 cm²",
+      "20 cm²",
+      "17 cm²",
+      "16 cm²"
+    ],
+    "correctAnswer": "16 cm²",
+    "explanation": "S = 4² = 16 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 4 cm có chu vi bao nhiêu?",
+    "answers": [
+      "8 cm",
+      "18 cm",
+      "17 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "explanation": "P = 4 × 4 = 16 cm."
+  },
+  {
+    "id": "math-geometry-square-side-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 16 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "5 cm",
+      "4 cm",
+      "8 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "4 cm",
+    "explanation": "Cạnh = 16 ÷ 4 = 4 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "hard",
+    "question": "Tam giác có đáy 8 cm và chiều cao 4 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "16 cm²",
+      "32 cm²",
+      "12 cm²",
+      "6 cm²"
+    ],
+    "correctAnswer": "16 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 8 × 4 ÷ 2 = 16 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 34° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "86°",
+      "84°",
+      "96°",
+      "106°"
+    ],
+    "correctAnswer": "96°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 34° − 50° = 96°."
+  },
+  {
+    "id": "math-geometry-right-angle-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "180°",
+      "90°",
+      "360°",
+      "45°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 4 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "6 cm",
+      "8 cm",
+      "4 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "8 cm",
+    "explanation": "Đường kính = 2 × bán kính = 8 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "hard",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 4 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "25.12 cm",
+      "12.56 cm",
+      "16 cm",
+      "29.12 cm"
+    ],
+    "correctAnswer": "25.12 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 4 = 25.12 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 6 cm, rộng 4 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "12 cm³",
+      "50 cm³",
+      "48 cm³",
+      "24 cm³"
+    ],
+    "correctAnswer": "48 cm³",
+    "explanation": "V = dài × rộng × cao = 6 × 4 × 2 = 48 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 3 cm và 4 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "6 cm",
+      "4 cm",
+      "5 cm",
+      "7 cm"
+    ],
+    "correctAnswer": "5 cm",
+    "explanation": "Theo Pythagore: c² = 3² + 4², suy ra c = 5 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-4",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 9 cm, rộng 5 cm có diện tích bao nhiêu?",
+    "answers": [
+      "14 cm²",
+      "50 cm²",
+      "45 cm²",
+      "28 cm²"
+    ],
+    "correctAnswer": "45 cm²",
+    "explanation": "S = 9 × 5 = 45 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 9 cm, rộng 5 cm có chu vi bao nhiêu?",
+    "answers": [
+      "14 cm",
+      "23 cm",
+      "28 cm",
+      "45 cm"
+    ],
+    "correctAnswer": "28 cm",
+    "explanation": "P = 2 × (9 + 5) = 28 cm."
+  },
+  {
+    "id": "math-geometry-find-length-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật có diện tích 45 cm² và chiều rộng 5 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "8 cm",
+      "9 cm",
+      "5 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "9 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 45 ÷ 5 = 9 cm."
+  },
+  {
+    "id": "math-geometry-square-area-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 5 cm có diện tích bao nhiêu?",
+    "answers": [
+      "10 cm²",
+      "30 cm²",
+      "25 cm²",
+      "20 cm²"
+    ],
+    "correctAnswer": "25 cm²",
+    "explanation": "S = 5² = 25 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 5 cm có chu vi bao nhiêu?",
+    "answers": [
+      "10 cm",
+      "22 cm",
+      "20 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "P = 4 × 5 = 20 cm."
+  },
+  {
+    "id": "math-geometry-square-side-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 20 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "5 cm",
+      "10 cm",
+      "20 cm",
+      "9 cm"
+    ],
+    "correctAnswer": "5 cm",
+    "explanation": "Cạnh = 20 ÷ 4 = 5 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 10 cm và chiều cao 5 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "7.5 cm²",
+      "25 cm²",
+      "50 cm²",
+      "15 cm²"
+    ],
+    "correctAnswer": "25 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 10 × 5 ÷ 2 = 25 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "hard",
+    "question": "Một tam giác có hai góc 35° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "105°",
+      "85°",
+      "96 °",
+      "95°"
+    ],
+    "correctAnswer": "95°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 35° − 50° = 95°."
+  },
+  {
+    "id": "math-geometry-right-angle-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "45°",
+      "180°",
+      "90°",
+      "360°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 5 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "10 cm",
+      "5 cm",
+      "20 cm",
+      "7 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "explanation": "Đường kính = 2 × bán kính = 10 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 5 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "36.4 cm",
+      "31.4 cm",
+      "15.700000000000001 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "31.4 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 5 = 31.4 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "hard",
+    "question": "Hình hộp chữ nhật dài 7 cm, rộng 5 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "35 cm³",
+      "14 cm³",
+      "72 cm³",
+      "70 cm³"
+    ],
+    "correctAnswer": "70 cm³",
+    "explanation": "V = dài × rộng × cao = 7 × 5 × 2 = 70 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 3 cm và 4 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "7 cm",
+      "6 cm",
+      "4 cm",
+      "5 cm"
+    ],
+    "correctAnswer": "5 cm",
+    "explanation": "Theo Pythagore: c² = 3² + 4², suy ra c = 5 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-5",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 10 cm, rộng 6 cm có diện tích bao nhiêu?",
+    "answers": [
+      "66 cm²",
+      "60 cm²",
+      "32 cm²",
+      "16 cm²"
+    ],
+    "correctAnswer": "60 cm²",
+    "explanation": "S = 10 × 6 = 60 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 10 cm, rộng 6 cm có chu vi bao nhiêu?",
+    "answers": [
+      "26 cm",
+      "32 cm",
+      "60 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "32 cm",
+    "explanation": "P = 2 × (10 + 6) = 32 cm."
+  },
+  {
+    "id": "math-geometry-find-length-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 60 cm² và chiều rộng 6 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "16 cm",
+      "9 cm",
+      "10 cm",
+      "6 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 60 ÷ 6 = 10 cm."
+  },
+  {
+    "id": "math-geometry-square-area-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 6 cm có diện tích bao nhiêu?",
+    "answers": [
+      "42 cm²",
+      "36 cm²",
+      "24 cm²",
+      "12 cm²"
+    ],
+    "correctAnswer": "36 cm²",
+    "explanation": "S = 6² = 36 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 6 cm có chu vi bao nhiêu?",
+    "answers": [
+      "26 cm",
+      "24 cm",
+      "36 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "24 cm",
+    "explanation": "P = 4 × 6 = 24 cm."
+  },
+  {
+    "id": "math-geometry-square-side-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 24 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "24 cm",
+      "10 cm",
+      "6 cm"
+    ],
+    "correctAnswer": "6 cm",
+    "explanation": "Cạnh = 24 ÷ 4 = 6 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 12 cm và chiều cao 6 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "18 cm²",
+      "9 cm²",
+      "36 cm²",
+      "72 cm²"
+    ],
+    "correctAnswer": "36 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 12 × 6 ÷ 2 = 36 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 36° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "94°",
+      "104°",
+      "84°",
+      "86°"
+    ],
+    "correctAnswer": "94°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 36° − 50° = 94°."
+  },
+  {
+    "id": "math-geometry-right-angle-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "hard",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "360°",
+      "45°",
+      "180°",
+      "90°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 6 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "6 cm",
+      "24 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "12 cm",
+    "explanation": "Đường kính = 2 × bán kính = 12 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 6 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "36 cm",
+      "43.68 cm",
+      "37.68 cm",
+      "18.84 cm"
+    ],
+    "correctAnswer": "37.68 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 6 = 37.68 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 8 cm, rộng 6 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "96 cm³",
+      "48 cm³",
+      "16 cm³",
+      "98 cm³"
+    ],
+    "correctAnswer": "96 cm³",
+    "explanation": "V = dài × rộng × cao = 8 × 6 × 2 = 96 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 6 cm và 8 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "10 cm",
+      "14 cm",
+      "12 cm",
+      "8 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "explanation": "Theo Pythagore: c² = 6² + 8², suy ra c = 10 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-6",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "hard",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 11 cm, rộng 7 cm có diện tích bao nhiêu?",
+    "answers": [
+      "77 cm²",
+      "36 cm²",
+      "18 cm²",
+      "84 cm²"
+    ],
+    "correctAnswer": "77 cm²",
+    "explanation": "S = 11 × 7 = 77 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 11 cm, rộng 7 cm có chu vi bao nhiêu?",
+    "answers": [
+      "36 cm",
+      "77 cm",
+      "18 cm",
+      "29 cm"
+    ],
+    "correctAnswer": "36 cm",
+    "explanation": "P = 2 × (11 + 7) = 36 cm."
+  },
+  {
+    "id": "math-geometry-find-length-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 77 cm² và chiều rộng 7 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "7 cm",
+      "18 cm",
+      "10 cm",
+      "11 cm"
+    ],
+    "correctAnswer": "11 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 77 ÷ 7 = 11 cm."
+  },
+  {
+    "id": "math-geometry-square-area-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 7 cm có diện tích bao nhiêu?",
+    "answers": [
+      "49 cm²",
+      "28 cm²",
+      "14 cm²",
+      "56 cm²"
+    ],
+    "correctAnswer": "49 cm²",
+    "explanation": "S = 7² = 49 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 7 cm có chu vi bao nhiêu?",
+    "answers": [
+      "28 cm",
+      "49 cm",
+      "14 cm",
+      "30 cm"
+    ],
+    "correctAnswer": "28 cm",
+    "explanation": "P = 4 × 7 = 28 cm."
+  },
+  {
+    "id": "math-geometry-square-side-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 28 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "28 cm",
+      "11 cm",
+      "7 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "7 cm",
+    "explanation": "Cạnh = 28 ÷ 4 = 7 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 14 cm và chiều cao 7 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "98 cm²",
+      "21 cm²",
+      "10.5 cm²",
+      "49 cm²"
+    ],
+    "correctAnswer": "49 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 14 × 7 ÷ 2 = 49 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 37° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "87°",
+      "93°",
+      "103°",
+      "83°"
+    ],
+    "correctAnswer": "93°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 37° − 50° = 93°."
+  },
+  {
+    "id": "math-geometry-right-angle-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "hard",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "360°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 7 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "28 cm",
+      "9 cm",
+      "14 cm",
+      "7 cm"
+    ],
+    "correctAnswer": "14 cm",
+    "explanation": "Đường kính = 2 × bán kính = 14 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 7 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "21.98 cm",
+      "49 cm",
+      "50.96 cm",
+      "43.96 cm"
+    ],
+    "correctAnswer": "43.96 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 7 = 43.96 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 9 cm, rộng 7 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "128 cm³",
+      "126 cm³",
+      "63 cm³",
+      "18 cm³"
+    ],
+    "correctAnswer": "126 cm³",
+    "explanation": "V = dài × rộng × cao = 9 × 7 × 2 = 126 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 6 cm và 8 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "8 cm",
+      "10 cm",
+      "14 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "explanation": "Theo Pythagore: c² = 6² + 8², suy ra c = 10 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-7",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 12 cm, rộng 8 cm có diện tích bao nhiêu?",
+    "answers": [
+      "40 cm²",
+      "20 cm²",
+      "104 cm²",
+      "96 cm²"
+    ],
+    "correctAnswer": "96 cm²",
+    "explanation": "S = 12 × 8 = 96 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 12 cm, rộng 8 cm có chu vi bao nhiêu?",
+    "answers": [
+      "96 cm",
+      "20 cm",
+      "32 cm",
+      "40 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "explanation": "P = 2 × (12 + 8) = 40 cm."
+  },
+  {
+    "id": "math-geometry-find-length-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 96 cm² và chiều rộng 8 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "8 cm",
+      "20 cm",
+      "11 cm"
+    ],
+    "correctAnswer": "12 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 96 ÷ 8 = 12 cm."
+  },
+  {
+    "id": "math-geometry-square-area-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 8 cm có diện tích bao nhiêu?",
+    "answers": [
+      "32 cm²",
+      "16 cm²",
+      "72 cm²",
+      "64 cm²"
+    ],
+    "correctAnswer": "64 cm²",
+    "explanation": "S = 8² = 64 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 8 cm có chu vi bao nhiêu?",
+    "answers": [
+      "64 cm",
+      "16 cm",
+      "34 cm",
+      "32 cm"
+    ],
+    "correctAnswer": "32 cm",
+    "explanation": "P = 4 × 8 = 32 cm."
+  },
+  {
+    "id": "math-geometry-square-side-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "hard",
+    "question": "Một hình vuông có chu vi 32 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "8 cm",
+      "16 cm",
+      "32 cm"
+    ],
+    "correctAnswer": "8 cm",
+    "explanation": "Cạnh = 32 ÷ 4 = 8 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 16 cm và chiều cao 8 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "64 cm²",
+      "128 cm²",
+      "24 cm²",
+      "12 cm²"
+    ],
+    "correctAnswer": "64 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 16 × 8 ÷ 2 = 64 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 38° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "82°",
+      "88°",
+      "92°",
+      "102°"
+    ],
+    "correctAnswer": "92°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 38° − 50° = 92°."
+  },
+  {
+    "id": "math-geometry-right-angle-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "180°",
+      "90°",
+      "360°",
+      "45°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "hard",
+    "question": "Một đường tròn có bán kính 8 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "10 cm",
+      "16 cm",
+      "8 cm",
+      "32 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "explanation": "Đường kính = 2 × bán kính = 16 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 8 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "50.24 cm",
+      "25.12 cm",
+      "64 cm",
+      "58.24 cm"
+    ],
+    "correctAnswer": "50.24 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 8 = 50.24 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 10 cm, rộng 8 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "20 cm³",
+      "162 cm³",
+      "160 cm³",
+      "80 cm³"
+    ],
+    "correctAnswer": "160 cm³",
+    "explanation": "V = dài × rộng × cao = 10 × 8 × 2 = 160 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 6 cm và 8 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "8 cm",
+      "10 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "explanation": "Theo Pythagore: c² = 6² + 8², suy ra c = 10 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-8",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 13 cm, rộng 9 cm có diện tích bao nhiêu?",
+    "answers": [
+      "22 cm²",
+      "126 cm²",
+      "117 cm²",
+      "44 cm²"
+    ],
+    "correctAnswer": "117 cm²",
+    "explanation": "S = 13 × 9 = 117 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 13 cm, rộng 9 cm có chu vi bao nhiêu?",
+    "answers": [
+      "22 cm",
+      "35 cm",
+      "44 cm",
+      "117 cm"
+    ],
+    "correctAnswer": "44 cm",
+    "explanation": "P = 2 × (13 + 9) = 44 cm."
+  },
+  {
+    "id": "math-geometry-find-length-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 117 cm² và chiều rộng 9 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "13 cm",
+      "9 cm",
+      "22 cm"
+    ],
+    "correctAnswer": "13 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 117 ÷ 9 = 13 cm."
+  },
+  {
+    "id": "math-geometry-square-area-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 9 cm có diện tích bao nhiêu?",
+    "answers": [
+      "18 cm²",
+      "90 cm²",
+      "81 cm²",
+      "36 cm²"
+    ],
+    "correctAnswer": "81 cm²",
+    "explanation": "S = 9² = 81 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 9 cm có chu vi bao nhiêu?",
+    "answers": [
+      "18 cm",
+      "38 cm",
+      "36 cm",
+      "81 cm"
+    ],
+    "correctAnswer": "36 cm",
+    "explanation": "P = 4 × 9 = 36 cm."
+  },
+  {
+    "id": "math-geometry-square-side-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 36 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "9 cm",
+      "18 cm",
+      "36 cm",
+      "13 cm"
+    ],
+    "correctAnswer": "9 cm",
+    "explanation": "Cạnh = 36 ÷ 4 = 9 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "hard",
+    "question": "Tam giác có đáy 18 cm và chiều cao 9 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "13.5 cm²",
+      "81 cm²",
+      "162 cm²",
+      "27 cm²"
+    ],
+    "correctAnswer": "81 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 18 × 9 ÷ 2 = 81 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 39° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "101°",
+      "81°",
+      "89°",
+      "91°"
+    ],
+    "correctAnswer": "91°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 39° − 50° = 91°."
+  },
+  {
+    "id": "math-geometry-right-angle-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "45°",
+      "180°",
+      "90°",
+      "360°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 9 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "18 cm",
+      "9 cm",
+      "36 cm",
+      "11 cm"
+    ],
+    "correctAnswer": "18 cm",
+    "explanation": "Đường kính = 2 × bán kính = 18 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "hard",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 9 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "65.52000000000001 cm",
+      "56.52 cm",
+      "28.26 cm",
+      "81 cm"
+    ],
+    "correctAnswer": "56.52 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 9 = 56.52 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 11 cm, rộng 9 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "99 cm³",
+      "22 cm³",
+      "200 cm³",
+      "198 cm³"
+    ],
+    "correctAnswer": "198 cm³",
+    "explanation": "V = dài × rộng × cao = 11 × 9 × 2 = 198 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 9 cm và 12 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "21 cm",
+      "18 cm",
+      "12 cm",
+      "15 cm"
+    ],
+    "correctAnswer": "15 cm",
+    "explanation": "Theo Pythagore: c² = 9² + 12², suy ra c = 15 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-9",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 14 cm, rộng 10 cm có diện tích bao nhiêu?",
+    "answers": [
+      "24 cm²",
+      "150 cm²",
+      "140 cm²",
+      "48 cm²"
+    ],
+    "correctAnswer": "140 cm²",
+    "explanation": "S = 14 × 10 = 140 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 14 cm, rộng 10 cm có chu vi bao nhiêu?",
+    "answers": [
+      "24 cm",
+      "38 cm",
+      "48 cm",
+      "140 cm"
+    ],
+    "correctAnswer": "48 cm",
+    "explanation": "P = 2 × (14 + 10) = 48 cm."
+  },
+  {
+    "id": "math-geometry-find-length-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật có diện tích 140 cm² và chiều rộng 10 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "10 cm",
+      "24 cm",
+      "13 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "14 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 140 ÷ 10 = 14 cm."
+  },
+  {
+    "id": "math-geometry-square-area-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 10 cm có diện tích bao nhiêu?",
+    "answers": [
+      "20 cm²",
+      "110 cm²",
+      "100 cm²",
+      "40 cm²"
+    ],
+    "correctAnswer": "100 cm²",
+    "explanation": "S = 10² = 100 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 10 cm có chu vi bao nhiêu?",
+    "answers": [
+      "20 cm",
+      "42 cm",
+      "40 cm",
+      "100 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "explanation": "P = 4 × 10 = 40 cm."
+  },
+  {
+    "id": "math-geometry-square-side-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 40 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "10 cm",
+      "20 cm",
+      "40 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "explanation": "Cạnh = 40 ÷ 4 = 10 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 20 cm và chiều cao 10 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "200 cm²",
+      "30 cm²",
+      "15 cm²",
+      "100 cm²"
+    ],
+    "correctAnswer": "100 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 20 × 10 ÷ 2 = 100 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "hard",
+    "question": "Một tam giác có hai góc 40° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "91 °",
+      "90°",
+      "100°",
+      "80°"
+    ],
+    "correctAnswer": "90°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 40° − 50° = 90°."
+  },
+  {
+    "id": "math-geometry-right-angle-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "360°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 10 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "20 cm",
+      "10 cm",
+      "40 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "Đường kính = 2 × bán kính = 20 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 10 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "31.400000000000002 cm",
+      "100 cm",
+      "72.8 cm",
+      "62.8 cm"
+    ],
+    "correctAnswer": "62.8 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 10 = 62.8 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "hard",
+    "question": "Hình hộp chữ nhật dài 12 cm, rộng 10 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "242 cm³",
+      "240 cm³",
+      "120 cm³",
+      "24 cm³"
+    ],
+    "correctAnswer": "240 cm³",
+    "explanation": "V = dài × rộng × cao = 12 × 10 × 2 = 240 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 9 cm và 12 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "15 cm",
+      "21 cm",
+      "18 cm"
+    ],
+    "correctAnswer": "15 cm",
+    "explanation": "Theo Pythagore: c² = 9² + 12², suy ra c = 15 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-10",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 15 cm, rộng 11 cm có diện tích bao nhiêu?",
+    "answers": [
+      "52 cm²",
+      "26 cm²",
+      "176 cm²",
+      "165 cm²"
+    ],
+    "correctAnswer": "165 cm²",
+    "explanation": "S = 15 × 11 = 165 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 15 cm, rộng 11 cm có chu vi bao nhiêu?",
+    "answers": [
+      "165 cm",
+      "26 cm",
+      "41 cm",
+      "52 cm"
+    ],
+    "correctAnswer": "52 cm",
+    "explanation": "P = 2 × (15 + 11) = 52 cm."
+  },
+  {
+    "id": "math-geometry-find-length-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 165 cm² và chiều rộng 11 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "26 cm",
+      "14 cm",
+      "15 cm",
+      "11 cm"
+    ],
+    "correctAnswer": "15 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 165 ÷ 11 = 15 cm."
+  },
+  {
+    "id": "math-geometry-square-area-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 11 cm có diện tích bao nhiêu?",
+    "answers": [
+      "44 cm²",
+      "22 cm²",
+      "132 cm²",
+      "121 cm²"
+    ],
+    "correctAnswer": "121 cm²",
+    "explanation": "S = 11² = 121 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 11 cm có chu vi bao nhiêu?",
+    "answers": [
+      "121 cm",
+      "22 cm",
+      "46 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "44 cm",
+    "explanation": "P = 4 × 11 = 44 cm."
+  },
+  {
+    "id": "math-geometry-square-side-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 44 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "15 cm",
+      "11 cm",
+      "22 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "11 cm",
+    "explanation": "Cạnh = 44 ÷ 4 = 11 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 22 cm và chiều cao 11 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "33 cm²",
+      "16.5 cm²",
+      "121 cm²",
+      "242 cm²"
+    ],
+    "correctAnswer": "121 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 22 × 11 ÷ 2 = 121 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 41° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "89°",
+      "99°",
+      "79°",
+      "91°"
+    ],
+    "correctAnswer": "89°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 41° − 50° = 89°."
+  },
+  {
+    "id": "math-geometry-right-angle-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "hard",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "360°",
+      "45°",
+      "180°",
+      "90°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 11 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "13 cm",
+      "22 cm",
+      "11 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "22 cm",
+    "explanation": "Đường kính = 2 × bán kính = 22 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 11 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "121 cm",
+      "80.08 cm",
+      "69.08 cm",
+      "34.54 cm"
+    ],
+    "correctAnswer": "69.08 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 11 = 69.08 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 13 cm, rộng 11 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "286 cm³",
+      "143 cm³",
+      "26 cm³",
+      "288 cm³"
+    ],
+    "correctAnswer": "286 cm³",
+    "explanation": "V = dài × rộng × cao = 13 × 11 × 2 = 286 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 9 cm và 12 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "15 cm",
+      "21 cm",
+      "18 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "15 cm",
+    "explanation": "Theo Pythagore: c² = 9² + 12², suy ra c = 15 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-11",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "hard",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 16 cm, rộng 12 cm có diện tích bao nhiêu?",
+    "answers": [
+      "192 cm²",
+      "56 cm²",
+      "28 cm²",
+      "204 cm²"
+    ],
+    "correctAnswer": "192 cm²",
+    "explanation": "S = 16 × 12 = 192 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 16 cm, rộng 12 cm có chu vi bao nhiêu?",
+    "answers": [
+      "56 cm",
+      "192 cm",
+      "28 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "56 cm",
+    "explanation": "P = 2 × (16 + 12) = 56 cm."
+  },
+  {
+    "id": "math-geometry-find-length-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 192 cm² và chiều rộng 12 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "15 cm",
+      "16 cm",
+      "12 cm",
+      "28 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 192 ÷ 12 = 16 cm."
+  },
+  {
+    "id": "math-geometry-square-area-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 12 cm có diện tích bao nhiêu?",
+    "answers": [
+      "144 cm²",
+      "48 cm²",
+      "24 cm²",
+      "156 cm²"
+    ],
+    "correctAnswer": "144 cm²",
+    "explanation": "S = 12² = 144 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 12 cm có chu vi bao nhiêu?",
+    "answers": [
+      "48 cm",
+      "144 cm",
+      "24 cm",
+      "50 cm"
+    ],
+    "correctAnswer": "48 cm",
+    "explanation": "P = 4 × 12 = 48 cm."
+  },
+  {
+    "id": "math-geometry-square-side-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 48 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "48 cm",
+      "16 cm",
+      "12 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "12 cm",
+    "explanation": "Cạnh = 48 ÷ 4 = 12 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 24 cm và chiều cao 12 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "18 cm²",
+      "144 cm²",
+      "288 cm²",
+      "36 cm²"
+    ],
+    "correctAnswer": "144 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 24 × 12 ÷ 2 = 144 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 42° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "98°",
+      "78°",
+      "92°",
+      "88°"
+    ],
+    "correctAnswer": "88°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 42° − 50° = 88°."
+  },
+  {
+    "id": "math-geometry-right-angle-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "hard",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "45°",
+      "180°",
+      "90°",
+      "360°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 12 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "48 cm",
+      "14 cm",
+      "24 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "24 cm",
+    "explanation": "Đường kính = 2 × bán kính = 24 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 12 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "87.36 cm",
+      "75.36 cm",
+      "37.68 cm",
+      "144 cm"
+    ],
+    "correctAnswer": "75.36 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 12 = 75.36 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 14 cm, rộng 12 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "168 cm³",
+      "28 cm³",
+      "338 cm³",
+      "336 cm³"
+    ],
+    "correctAnswer": "336 cm³",
+    "explanation": "V = dài × rộng × cao = 14 × 12 × 2 = 336 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 12 cm và 16 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "28 cm",
+      "24 cm",
+      "16 cm",
+      "20 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "Theo Pythagore: c² = 12² + 16², suy ra c = 20 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-12",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 17 cm, rộng 13 cm có diện tích bao nhiêu?",
+    "answers": [
+      "234 cm²",
+      "221 cm²",
+      "60 cm²",
+      "30 cm²"
+    ],
+    "correctAnswer": "221 cm²",
+    "explanation": "S = 17 × 13 = 221 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 17 cm, rộng 13 cm có chu vi bao nhiêu?",
+    "answers": [
+      "47 cm",
+      "60 cm",
+      "221 cm",
+      "30 cm"
+    ],
+    "correctAnswer": "60 cm",
+    "explanation": "P = 2 × (17 + 13) = 60 cm."
+  },
+  {
+    "id": "math-geometry-find-length-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 221 cm² và chiều rộng 13 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "17 cm",
+      "13 cm",
+      "30 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "17 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 221 ÷ 13 = 17 cm."
+  },
+  {
+    "id": "math-geometry-square-area-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 13 cm có diện tích bao nhiêu?",
+    "answers": [
+      "182 cm²",
+      "169 cm²",
+      "52 cm²",
+      "26 cm²"
+    ],
+    "correctAnswer": "169 cm²",
+    "explanation": "S = 13² = 169 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 13 cm có chu vi bao nhiêu?",
+    "answers": [
+      "54 cm",
+      "52 cm",
+      "169 cm",
+      "26 cm"
+    ],
+    "correctAnswer": "52 cm",
+    "explanation": "P = 4 × 13 = 52 cm."
+  },
+  {
+    "id": "math-geometry-square-side-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "hard",
+    "question": "Một hình vuông có chu vi 52 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "26 cm",
+      "52 cm",
+      "17 cm",
+      "13 cm"
+    ],
+    "correctAnswer": "13 cm",
+    "explanation": "Cạnh = 52 ÷ 4 = 13 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 26 cm và chiều cao 13 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "169 cm²",
+      "338 cm²",
+      "39 cm²",
+      "19.5 cm²"
+    ],
+    "correctAnswer": "169 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 26 × 13 ÷ 2 = 169 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 43° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "77°",
+      "93°",
+      "87°",
+      "97°"
+    ],
+    "correctAnswer": "87°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 43° − 50° = 87°."
+  },
+  {
+    "id": "math-geometry-right-angle-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "180°",
+      "90°",
+      "360°",
+      "45°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "hard",
+    "question": "Một đường tròn có bán kính 13 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "13 cm",
+      "52 cm",
+      "15 cm",
+      "26 cm"
+    ],
+    "correctAnswer": "26 cm",
+    "explanation": "Đường kính = 2 × bán kính = 26 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 13 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "81.64 cm",
+      "40.82 cm",
+      "169 cm",
+      "94.64 cm"
+    ],
+    "correctAnswer": "81.64 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 13 = 81.64 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 15 cm, rộng 13 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "30 cm³",
+      "392 cm³",
+      "390 cm³",
+      "195 cm³"
+    ],
+    "correctAnswer": "390 cm³",
+    "explanation": "V = dài × rộng × cao = 15 × 13 × 2 = 390 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 12 cm và 16 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "24 cm",
+      "16 cm",
+      "20 cm",
+      "28 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "Theo Pythagore: c² = 12² + 16², suy ra c = 20 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-13",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 18 cm, rộng 14 cm có diện tích bao nhiêu?",
+    "answers": [
+      "32 cm²",
+      "266 cm²",
+      "252 cm²",
+      "64 cm²"
+    ],
+    "correctAnswer": "252 cm²",
+    "explanation": "S = 18 × 14 = 252 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 18 cm, rộng 14 cm có chu vi bao nhiêu?",
+    "answers": [
+      "32 cm",
+      "50 cm",
+      "64 cm",
+      "252 cm"
+    ],
+    "correctAnswer": "64 cm",
+    "explanation": "P = 2 × (18 + 14) = 64 cm."
+  },
+  {
+    "id": "math-geometry-find-length-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 252 cm² và chiều rộng 14 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "14 cm",
+      "32 cm",
+      "17 cm",
+      "18 cm"
+    ],
+    "correctAnswer": "18 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 252 ÷ 14 = 18 cm."
+  },
+  {
+    "id": "math-geometry-square-area-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 14 cm có diện tích bao nhiêu?",
+    "answers": [
+      "28 cm²",
+      "210 cm²",
+      "196 cm²",
+      "56 cm²"
+    ],
+    "correctAnswer": "196 cm²",
+    "explanation": "S = 14² = 196 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 14 cm có chu vi bao nhiêu?",
+    "answers": [
+      "28 cm",
+      "58 cm",
+      "56 cm",
+      "196 cm"
+    ],
+    "correctAnswer": "56 cm",
+    "explanation": "P = 4 × 14 = 56 cm."
+  },
+  {
+    "id": "math-geometry-square-side-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 56 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "14 cm",
+      "28 cm",
+      "56 cm",
+      "18 cm"
+    ],
+    "correctAnswer": "14 cm",
+    "explanation": "Cạnh = 56 ÷ 4 = 14 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "hard",
+    "question": "Tam giác có đáy 28 cm và chiều cao 14 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "392 cm²",
+      "42 cm²",
+      "21 cm²",
+      "196 cm²"
+    ],
+    "correctAnswer": "196 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 28 × 14 ÷ 2 = 196 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 44° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "94°",
+      "86°",
+      "96°",
+      "76°"
+    ],
+    "correctAnswer": "86°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 44° − 50° = 86°."
+  },
+  {
+    "id": "math-geometry-right-angle-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "360°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 14 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "28 cm",
+      "14 cm",
+      "56 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "28 cm",
+    "explanation": "Đường kính = 2 × bán kính = 28 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "hard",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 14 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "43.96 cm",
+      "196 cm",
+      "101.92 cm",
+      "87.92 cm"
+    ],
+    "correctAnswer": "87.92 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 14 = 87.92 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 16 cm, rộng 14 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "450 cm³",
+      "448 cm³",
+      "224 cm³",
+      "32 cm³"
+    ],
+    "correctAnswer": "448 cm³",
+    "explanation": "V = dài × rộng × cao = 16 × 14 × 2 = 448 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 12 cm và 16 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "16 cm",
+      "20 cm",
+      "28 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "Theo Pythagore: c² = 12² + 16², suy ra c = 20 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-14",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 19 cm, rộng 15 cm có diện tích bao nhiêu?",
+    "answers": [
+      "68 cm²",
+      "34 cm²",
+      "300 cm²",
+      "285 cm²"
+    ],
+    "correctAnswer": "285 cm²",
+    "explanation": "S = 19 × 15 = 285 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 19 cm, rộng 15 cm có chu vi bao nhiêu?",
+    "answers": [
+      "285 cm",
+      "34 cm",
+      "53 cm",
+      "68 cm"
+    ],
+    "correctAnswer": "68 cm",
+    "explanation": "P = 2 × (19 + 15) = 68 cm."
+  },
+  {
+    "id": "math-geometry-find-length-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật có diện tích 285 cm² và chiều rộng 15 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "34 cm",
+      "18 cm",
+      "19 cm",
+      "15 cm"
+    ],
+    "correctAnswer": "19 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 285 ÷ 15 = 19 cm."
+  },
+  {
+    "id": "math-geometry-square-area-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 15 cm có diện tích bao nhiêu?",
+    "answers": [
+      "60 cm²",
+      "30 cm²",
+      "240 cm²",
+      "225 cm²"
+    ],
+    "correctAnswer": "225 cm²",
+    "explanation": "S = 15² = 225 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 15 cm có chu vi bao nhiêu?",
+    "answers": [
+      "225 cm",
+      "30 cm",
+      "62 cm",
+      "60 cm"
+    ],
+    "correctAnswer": "60 cm",
+    "explanation": "P = 4 × 15 = 60 cm."
+  },
+  {
+    "id": "math-geometry-square-side-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 60 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "19 cm",
+      "15 cm",
+      "30 cm",
+      "60 cm"
+    ],
+    "correctAnswer": "15 cm",
+    "explanation": "Cạnh = 60 ÷ 4 = 15 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 30 cm và chiều cao 15 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "45 cm²",
+      "22.5 cm²",
+      "225 cm²",
+      "450 cm²"
+    ],
+    "correctAnswer": "225 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 30 × 15 ÷ 2 = 225 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "hard",
+    "question": "Một tam giác có hai góc 45° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "85°",
+      "95°",
+      "75°",
+      "86 °"
+    ],
+    "correctAnswer": "85°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 45° − 50° = 85°."
+  },
+  {
+    "id": "math-geometry-right-angle-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "360°",
+      "45°",
+      "180°",
+      "90°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 15 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "17 cm",
+      "30 cm",
+      "15 cm",
+      "60 cm"
+    ],
+    "correctAnswer": "30 cm",
+    "explanation": "Đường kính = 2 × bán kính = 30 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 15 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "225 cm",
+      "109.2 cm",
+      "94.2 cm",
+      "47.1 cm"
+    ],
+    "correctAnswer": "94.2 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 15 = 94.2 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "hard",
+    "question": "Hình hộp chữ nhật dài 17 cm, rộng 15 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "510 cm³",
+      "255 cm³",
+      "34 cm³",
+      "512 cm³"
+    ],
+    "correctAnswer": "510 cm³",
+    "explanation": "V = dài × rộng × cao = 17 × 15 × 2 = 510 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 15 cm và 20 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "25 cm",
+      "35 cm",
+      "30 cm",
+      "20 cm"
+    ],
+    "correctAnswer": "25 cm",
+    "explanation": "Theo Pythagore: c² = 15² + 20², suy ra c = 25 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-15",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 20 cm, rộng 16 cm có diện tích bao nhiêu?",
+    "answers": [
+      "320 cm²",
+      "72 cm²",
+      "36 cm²",
+      "336 cm²"
+    ],
+    "correctAnswer": "320 cm²",
+    "explanation": "S = 20 × 16 = 320 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 20 cm, rộng 16 cm có chu vi bao nhiêu?",
+    "answers": [
+      "72 cm",
+      "320 cm",
+      "36 cm",
+      "56 cm"
+    ],
+    "correctAnswer": "72 cm",
+    "explanation": "P = 2 × (20 + 16) = 72 cm."
+  },
+  {
+    "id": "math-geometry-find-length-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 320 cm² và chiều rộng 16 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "19 cm",
+      "20 cm",
+      "16 cm",
+      "36 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 320 ÷ 16 = 20 cm."
+  },
+  {
+    "id": "math-geometry-square-area-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 16 cm có diện tích bao nhiêu?",
+    "answers": [
+      "256 cm²",
+      "64 cm²",
+      "32 cm²",
+      "272 cm²"
+    ],
+    "correctAnswer": "256 cm²",
+    "explanation": "S = 16² = 256 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 16 cm có chu vi bao nhiêu?",
+    "answers": [
+      "64 cm",
+      "256 cm",
+      "32 cm",
+      "66 cm"
+    ],
+    "correctAnswer": "64 cm",
+    "explanation": "P = 4 × 16 = 64 cm."
+  },
+  {
+    "id": "math-geometry-square-side-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 64 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "64 cm",
+      "20 cm",
+      "16 cm",
+      "32 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "explanation": "Cạnh = 64 ÷ 4 = 16 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 32 cm và chiều cao 16 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "24 cm²",
+      "256 cm²",
+      "512 cm²",
+      "48 cm²"
+    ],
+    "correctAnswer": "256 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 32 × 16 ÷ 2 = 256 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 46° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "94°",
+      "74°",
+      "96°",
+      "84°"
+    ],
+    "correctAnswer": "84°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 46° − 50° = 84°."
+  },
+  {
+    "id": "math-geometry-right-angle-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "hard",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "45°",
+      "180°",
+      "90°",
+      "360°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 16 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "64 cm",
+      "18 cm",
+      "32 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "32 cm",
+    "explanation": "Đường kính = 2 × bán kính = 32 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 16 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "116.48 cm",
+      "100.48 cm",
+      "50.24 cm",
+      "256 cm"
+    ],
+    "correctAnswer": "100.48 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 16 = 100.48 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 18 cm, rộng 16 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "288 cm³",
+      "36 cm³",
+      "578 cm³",
+      "576 cm³"
+    ],
+    "correctAnswer": "576 cm³",
+    "explanation": "V = dài × rộng × cao = 18 × 16 × 2 = 576 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 15 cm và 20 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "35 cm",
+      "30 cm",
+      "20 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "25 cm",
+    "explanation": "Theo Pythagore: c² = 15² + 20², suy ra c = 25 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-16",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "hard",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 21 cm, rộng 17 cm có diện tích bao nhiêu?",
+    "answers": [
+      "374 cm²",
+      "357 cm²",
+      "76 cm²",
+      "38 cm²"
+    ],
+    "correctAnswer": "357 cm²",
+    "explanation": "S = 21 × 17 = 357 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 21 cm, rộng 17 cm có chu vi bao nhiêu?",
+    "answers": [
+      "59 cm",
+      "76 cm",
+      "357 cm",
+      "38 cm"
+    ],
+    "correctAnswer": "76 cm",
+    "explanation": "P = 2 × (21 + 17) = 76 cm."
+  },
+  {
+    "id": "math-geometry-find-length-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 357 cm² và chiều rộng 17 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "21 cm",
+      "17 cm",
+      "38 cm",
+      "20 cm"
+    ],
+    "correctAnswer": "21 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 357 ÷ 17 = 21 cm."
+  },
+  {
+    "id": "math-geometry-square-area-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 17 cm có diện tích bao nhiêu?",
+    "answers": [
+      "306 cm²",
+      "289 cm²",
+      "68 cm²",
+      "34 cm²"
+    ],
+    "correctAnswer": "289 cm²",
+    "explanation": "S = 17² = 289 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 17 cm có chu vi bao nhiêu?",
+    "answers": [
+      "70 cm",
+      "68 cm",
+      "289 cm",
+      "34 cm"
+    ],
+    "correctAnswer": "68 cm",
+    "explanation": "P = 4 × 17 = 68 cm."
+  },
+  {
+    "id": "math-geometry-square-side-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 68 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "34 cm",
+      "68 cm",
+      "21 cm",
+      "17 cm"
+    ],
+    "correctAnswer": "17 cm",
+    "explanation": "Cạnh = 68 ÷ 4 = 17 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 34 cm và chiều cao 17 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "289 cm²",
+      "578 cm²",
+      "51 cm²",
+      "25.5 cm²"
+    ],
+    "correctAnswer": "289 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 34 × 17 ÷ 2 = 289 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 47° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "73°",
+      "97°",
+      "83°",
+      "93°"
+    ],
+    "correctAnswer": "83°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 47° − 50° = 83°."
+  },
+  {
+    "id": "math-geometry-right-angle-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "hard",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "180°",
+      "90°",
+      "360°",
+      "45°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 17 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "17 cm",
+      "68 cm",
+      "19 cm",
+      "34 cm"
+    ],
+    "correctAnswer": "34 cm",
+    "explanation": "Đường kính = 2 × bán kính = 34 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 17 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "106.76 cm",
+      "53.38 cm",
+      "289 cm",
+      "123.76 cm"
+    ],
+    "correctAnswer": "106.76 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 17 = 106.76 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 19 cm, rộng 17 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "38 cm³",
+      "648 cm³",
+      "646 cm³",
+      "323 cm³"
+    ],
+    "correctAnswer": "646 cm³",
+    "explanation": "V = dài × rộng × cao = 19 × 17 × 2 = 646 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 15 cm và 20 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "30 cm",
+      "20 cm",
+      "25 cm",
+      "35 cm"
+    ],
+    "correctAnswer": "25 cm",
+    "explanation": "Theo Pythagore: c² = 15² + 20², suy ra c = 25 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-17",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 22 cm, rộng 18 cm có diện tích bao nhiêu?",
+    "answers": [
+      "40 cm²",
+      "414 cm²",
+      "396 cm²",
+      "80 cm²"
+    ],
+    "correctAnswer": "396 cm²",
+    "explanation": "S = 22 × 18 = 396 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 22 cm, rộng 18 cm có chu vi bao nhiêu?",
+    "answers": [
+      "40 cm",
+      "62 cm",
+      "80 cm",
+      "396 cm"
+    ],
+    "correctAnswer": "80 cm",
+    "explanation": "P = 2 × (22 + 18) = 80 cm."
+  },
+  {
+    "id": "math-geometry-find-length-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 396 cm² và chiều rộng 18 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "18 cm",
+      "40 cm",
+      "21 cm",
+      "22 cm"
+    ],
+    "correctAnswer": "22 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 396 ÷ 18 = 22 cm."
+  },
+  {
+    "id": "math-geometry-square-area-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 18 cm có diện tích bao nhiêu?",
+    "answers": [
+      "36 cm²",
+      "342 cm²",
+      "324 cm²",
+      "72 cm²"
+    ],
+    "correctAnswer": "324 cm²",
+    "explanation": "S = 18² = 324 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 18 cm có chu vi bao nhiêu?",
+    "answers": [
+      "36 cm",
+      "74 cm",
+      "72 cm",
+      "324 cm"
+    ],
+    "correctAnswer": "72 cm",
+    "explanation": "P = 4 × 18 = 72 cm."
+  },
+  {
+    "id": "math-geometry-square-side-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "hard",
+    "question": "Một hình vuông có chu vi 72 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "18 cm",
+      "36 cm",
+      "72 cm",
+      "22 cm"
+    ],
+    "correctAnswer": "18 cm",
+    "explanation": "Cạnh = 72 ÷ 4 = 18 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 36 cm và chiều cao 18 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "648 cm²",
+      "54 cm²",
+      "27 cm²",
+      "324 cm²"
+    ],
+    "correctAnswer": "324 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 36 × 18 ÷ 2 = 324 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 48° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "98°",
+      "82°",
+      "92°",
+      "72°"
+    ],
+    "correctAnswer": "82°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 48° − 50° = 82°."
+  },
+  {
+    "id": "math-geometry-right-angle-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "360°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "hard",
+    "question": "Một đường tròn có bán kính 18 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "36 cm",
+      "18 cm",
+      "72 cm",
+      "20 cm"
+    ],
+    "correctAnswer": "36 cm",
+    "explanation": "Đường kính = 2 × bán kính = 36 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 18 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "56.52 cm",
+      "324 cm",
+      "131.04000000000002 cm",
+      "113.04 cm"
+    ],
+    "correctAnswer": "113.04 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 18 = 113.04 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 20 cm, rộng 18 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "722 cm³",
+      "720 cm³",
+      "360 cm³",
+      "40 cm³"
+    ],
+    "correctAnswer": "720 cm³",
+    "explanation": "V = dài × rộng × cao = 20 × 18 × 2 = 720 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 18 cm và 24 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "24 cm",
+      "30 cm",
+      "42 cm",
+      "36 cm"
+    ],
+    "correctAnswer": "30 cm",
+    "explanation": "Theo Pythagore: c² = 18² + 24², suy ra c = 30 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-18",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 23 cm, rộng 19 cm có diện tích bao nhiêu?",
+    "answers": [
+      "84 cm²",
+      "42 cm²",
+      "456 cm²",
+      "437 cm²"
+    ],
+    "correctAnswer": "437 cm²",
+    "explanation": "S = 23 × 19 = 437 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 23 cm, rộng 19 cm có chu vi bao nhiêu?",
+    "answers": [
+      "437 cm",
+      "42 cm",
+      "65 cm",
+      "84 cm"
+    ],
+    "correctAnswer": "84 cm",
+    "explanation": "P = 2 × (23 + 19) = 84 cm."
+  },
+  {
+    "id": "math-geometry-find-length-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 437 cm² và chiều rộng 19 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "42 cm",
+      "22 cm",
+      "23 cm",
+      "19 cm"
+    ],
+    "correctAnswer": "23 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 437 ÷ 19 = 23 cm."
+  },
+  {
+    "id": "math-geometry-square-area-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 19 cm có diện tích bao nhiêu?",
+    "answers": [
+      "76 cm²",
+      "38 cm²",
+      "380 cm²",
+      "361 cm²"
+    ],
+    "correctAnswer": "361 cm²",
+    "explanation": "S = 19² = 361 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 19 cm có chu vi bao nhiêu?",
+    "answers": [
+      "361 cm",
+      "38 cm",
+      "78 cm",
+      "76 cm"
+    ],
+    "correctAnswer": "76 cm",
+    "explanation": "P = 4 × 19 = 76 cm."
+  },
+  {
+    "id": "math-geometry-square-side-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 76 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "23 cm",
+      "19 cm",
+      "38 cm",
+      "76 cm"
+    ],
+    "correctAnswer": "19 cm",
+    "explanation": "Cạnh = 76 ÷ 4 = 19 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "hard",
+    "question": "Tam giác có đáy 38 cm và chiều cao 19 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "57 cm²",
+      "28.5 cm²",
+      "361 cm²",
+      "722 cm²"
+    ],
+    "correctAnswer": "361 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 38 × 19 ÷ 2 = 361 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 49° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "81°",
+      "91°",
+      "71°",
+      "99°"
+    ],
+    "correctAnswer": "81°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 49° − 50° = 81°."
+  },
+  {
+    "id": "math-geometry-right-angle-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "360°",
+      "45°",
+      "180°",
+      "90°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 19 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "21 cm",
+      "38 cm",
+      "19 cm",
+      "76 cm"
+    ],
+    "correctAnswer": "38 cm",
+    "explanation": "Đường kính = 2 × bán kính = 38 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "hard",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 19 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "361 cm",
+      "138.32 cm",
+      "119.32 cm",
+      "59.660000000000004 cm"
+    ],
+    "correctAnswer": "119.32 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 19 = 119.32 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 21 cm, rộng 19 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "798 cm³",
+      "399 cm³",
+      "42 cm³",
+      "800 cm³"
+    ],
+    "correctAnswer": "798 cm³",
+    "explanation": "V = dài × rộng × cao = 21 × 19 × 2 = 798 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 18 cm và 24 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "30 cm",
+      "42 cm",
+      "36 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "30 cm",
+    "explanation": "Theo Pythagore: c² = 18² + 24², suy ra c = 30 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-19",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 24 cm, rộng 20 cm có diện tích bao nhiêu?",
+    "answers": [
+      "88 cm²",
+      "44 cm²",
+      "500 cm²",
+      "480 cm²"
+    ],
+    "correctAnswer": "480 cm²",
+    "explanation": "S = 24 × 20 = 480 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 24 cm, rộng 20 cm có chu vi bao nhiêu?",
+    "answers": [
+      "480 cm",
+      "44 cm",
+      "68 cm",
+      "88 cm"
+    ],
+    "correctAnswer": "88 cm",
+    "explanation": "P = 2 × (24 + 20) = 88 cm."
+  },
+  {
+    "id": "math-geometry-find-length-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật có diện tích 480 cm² và chiều rộng 20 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "44 cm",
+      "23 cm",
+      "24 cm",
+      "20 cm"
+    ],
+    "correctAnswer": "24 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 480 ÷ 20 = 24 cm."
+  },
+  {
+    "id": "math-geometry-square-area-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 20 cm có diện tích bao nhiêu?",
+    "answers": [
+      "80 cm²",
+      "40 cm²",
+      "420 cm²",
+      "400 cm²"
+    ],
+    "correctAnswer": "400 cm²",
+    "explanation": "S = 20² = 400 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 20 cm có chu vi bao nhiêu?",
+    "answers": [
+      "400 cm",
+      "40 cm",
+      "82 cm",
+      "80 cm"
+    ],
+    "correctAnswer": "80 cm",
+    "explanation": "P = 4 × 20 = 80 cm."
+  },
+  {
+    "id": "math-geometry-square-side-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 80 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "24 cm",
+      "20 cm",
+      "40 cm",
+      "80 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "Cạnh = 80 ÷ 4 = 20 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 40 cm và chiều cao 20 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "60 cm²",
+      "30 cm²",
+      "400 cm²",
+      "800 cm²"
+    ],
+    "correctAnswer": "400 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 40 × 20 ÷ 2 = 400 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "hard",
+    "question": "Một tam giác có hai góc 50° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "80°",
+      "90°",
+      "70°",
+      "100°"
+    ],
+    "correctAnswer": "80°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 50° − 50° = 80°."
+  },
+  {
+    "id": "math-geometry-right-angle-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "360°",
+      "45°",
+      "180°",
+      "90°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 20 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "22 cm",
+      "40 cm",
+      "20 cm",
+      "80 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "explanation": "Đường kính = 2 × bán kính = 40 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 20 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "400 cm",
+      "145.6 cm",
+      "125.6 cm",
+      "62.800000000000004 cm"
+    ],
+    "correctAnswer": "125.6 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 20 = 125.6 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "hard",
+    "question": "Hình hộp chữ nhật dài 22 cm, rộng 20 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "880 cm³",
+      "440 cm³",
+      "44 cm³",
+      "882 cm³"
+    ],
+    "correctAnswer": "880 cm³",
+    "explanation": "V = dài × rộng × cao = 22 × 20 × 2 = 880 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 18 cm và 24 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "30 cm",
+      "42 cm",
+      "36 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "30 cm",
+    "explanation": "Theo Pythagore: c² = 18² + 24², suy ra c = 30 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-20",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 25 cm, rộng 21 cm có diện tích bao nhiêu?",
+    "answers": [
+      "46 cm²",
+      "546 cm²",
+      "525 cm²",
+      "92 cm²"
+    ],
+    "correctAnswer": "525 cm²",
+    "explanation": "S = 25 × 21 = 525 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 25 cm, rộng 21 cm có chu vi bao nhiêu?",
+    "answers": [
+      "46 cm",
+      "71 cm",
+      "92 cm",
+      "525 cm"
+    ],
+    "correctAnswer": "92 cm",
+    "explanation": "P = 2 × (25 + 21) = 92 cm."
+  },
+  {
+    "id": "math-geometry-find-length-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 525 cm² và chiều rộng 21 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "21 cm",
+      "46 cm",
+      "24 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "25 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 525 ÷ 21 = 25 cm."
+  },
+  {
+    "id": "math-geometry-square-area-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 21 cm có diện tích bao nhiêu?",
+    "answers": [
+      "42 cm²",
+      "462 cm²",
+      "441 cm²",
+      "84 cm²"
+    ],
+    "correctAnswer": "441 cm²",
+    "explanation": "S = 21² = 441 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 21 cm có chu vi bao nhiêu?",
+    "answers": [
+      "42 cm",
+      "86 cm",
+      "84 cm",
+      "441 cm"
+    ],
+    "correctAnswer": "84 cm",
+    "explanation": "P = 4 × 21 = 84 cm."
+  },
+  {
+    "id": "math-geometry-square-side-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 84 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "21 cm",
+      "42 cm",
+      "84 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "21 cm",
+    "explanation": "Cạnh = 84 ÷ 4 = 21 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 42 cm và chiều cao 21 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "882 cm²",
+      "63 cm²",
+      "31.5 cm²",
+      "441 cm²"
+    ],
+    "correctAnswer": "441 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 42 × 21 ÷ 2 = 441 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 51° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "101°",
+      "79°",
+      "89°",
+      "69°"
+    ],
+    "correctAnswer": "79°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 51° − 50° = 79°."
+  },
+  {
+    "id": "math-geometry-right-angle-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "hard",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "360°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 21 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "42 cm",
+      "21 cm",
+      "84 cm",
+      "23 cm"
+    ],
+    "correctAnswer": "42 cm",
+    "explanation": "Đường kính = 2 × bán kính = 42 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 21 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "65.94 cm",
+      "441 cm",
+      "152.88 cm",
+      "131.88 cm"
+    ],
+    "correctAnswer": "131.88 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 21 = 131.88 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 23 cm, rộng 21 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "968 cm³",
+      "966 cm³",
+      "483 cm³",
+      "46 cm³"
+    ],
+    "correctAnswer": "966 cm³",
+    "explanation": "V = dài × rộng × cao = 23 × 21 × 2 = 966 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 21 cm và 28 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "28 cm",
+      "35 cm",
+      "49 cm",
+      "42 cm"
+    ],
+    "correctAnswer": "35 cm",
+    "explanation": "Theo Pythagore: c² = 21² + 28², suy ra c = 35 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-21",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "hard",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 26 cm, rộng 22 cm có diện tích bao nhiêu?",
+    "answers": [
+      "594 cm²",
+      "572 cm²",
+      "96 cm²",
+      "48 cm²"
+    ],
+    "correctAnswer": "572 cm²",
+    "explanation": "S = 26 × 22 = 572 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 26 cm, rộng 22 cm có chu vi bao nhiêu?",
+    "answers": [
+      "74 cm",
+      "96 cm",
+      "572 cm",
+      "48 cm"
+    ],
+    "correctAnswer": "96 cm",
+    "explanation": "P = 2 × (26 + 22) = 96 cm."
+  },
+  {
+    "id": "math-geometry-find-length-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 572 cm² và chiều rộng 22 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "26 cm",
+      "22 cm",
+      "48 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "26 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 572 ÷ 22 = 26 cm."
+  },
+  {
+    "id": "math-geometry-square-area-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 22 cm có diện tích bao nhiêu?",
+    "answers": [
+      "506 cm²",
+      "484 cm²",
+      "88 cm²",
+      "44 cm²"
+    ],
+    "correctAnswer": "484 cm²",
+    "explanation": "S = 22² = 484 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 22 cm có chu vi bao nhiêu?",
+    "answers": [
+      "90 cm",
+      "88 cm",
+      "484 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "88 cm",
+    "explanation": "P = 4 × 22 = 88 cm."
+  },
+  {
+    "id": "math-geometry-square-side-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 88 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "44 cm",
+      "88 cm",
+      "26 cm",
+      "22 cm"
+    ],
+    "correctAnswer": "22 cm",
+    "explanation": "Cạnh = 88 ÷ 4 = 22 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 44 cm và chiều cao 22 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "484 cm²",
+      "968 cm²",
+      "66 cm²",
+      "33 cm²"
+    ],
+    "correctAnswer": "484 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 44 × 22 ÷ 2 = 484 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 52° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "68°",
+      "102°",
+      "78°",
+      "88°"
+    ],
+    "correctAnswer": "78°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 52° − 50° = 78°."
+  },
+  {
+    "id": "math-geometry-right-angle-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "hard",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "180°",
+      "90°",
+      "360°",
+      "45°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 22 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "22 cm",
+      "88 cm",
+      "24 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "44 cm",
+    "explanation": "Đường kính = 2 × bán kính = 44 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 22 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "138.16 cm",
+      "69.08 cm",
+      "484 cm",
+      "160.16 cm"
+    ],
+    "correctAnswer": "138.16 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 22 = 138.16 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 24 cm, rộng 22 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "48 cm³",
+      "1058 cm³",
+      "1056 cm³",
+      "528 cm³"
+    ],
+    "correctAnswer": "1056 cm³",
+    "explanation": "V = dài × rộng × cao = 24 × 22 × 2 = 1056 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 21 cm và 28 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "42 cm",
+      "28 cm",
+      "35 cm",
+      "49 cm"
+    ],
+    "correctAnswer": "35 cm",
+    "explanation": "Theo Pythagore: c² = 21² + 28², suy ra c = 35 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-22",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 27 cm, rộng 23 cm có diện tích bao nhiêu?",
+    "answers": [
+      "621 cm²",
+      "100 cm²",
+      "50 cm²",
+      "644 cm²"
+    ],
+    "correctAnswer": "621 cm²",
+    "explanation": "S = 27 × 23 = 621 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 27 cm, rộng 23 cm có chu vi bao nhiêu?",
+    "answers": [
+      "100 cm",
+      "621 cm",
+      "50 cm",
+      "77 cm"
+    ],
+    "correctAnswer": "100 cm",
+    "explanation": "P = 2 × (27 + 23) = 100 cm."
+  },
+  {
+    "id": "math-geometry-find-length-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 621 cm² và chiều rộng 23 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "26 cm",
+      "27 cm",
+      "23 cm",
+      "50 cm"
+    ],
+    "correctAnswer": "27 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 621 ÷ 23 = 27 cm."
+  },
+  {
+    "id": "math-geometry-square-area-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 23 cm có diện tích bao nhiêu?",
+    "answers": [
+      "529 cm²",
+      "92 cm²",
+      "46 cm²",
+      "552 cm²"
+    ],
+    "correctAnswer": "529 cm²",
+    "explanation": "S = 23² = 529 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 23 cm có chu vi bao nhiêu?",
+    "answers": [
+      "92 cm",
+      "529 cm",
+      "46 cm",
+      "94 cm"
+    ],
+    "correctAnswer": "92 cm",
+    "explanation": "P = 4 × 23 = 92 cm."
+  },
+  {
+    "id": "math-geometry-square-side-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "hard",
+    "question": "Một hình vuông có chu vi 92 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "92 cm",
+      "27 cm",
+      "23 cm",
+      "46 cm"
+    ],
+    "correctAnswer": "23 cm",
+    "explanation": "Cạnh = 92 ÷ 4 = 23 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 46 cm và chiều cao 23 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "34.5 cm²",
+      "529 cm²",
+      "1058 cm²",
+      "69 cm²"
+    ],
+    "correctAnswer": "529 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 46 × 23 ÷ 2 = 529 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 53° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "87°",
+      "67°",
+      "103°",
+      "77°"
+    ],
+    "correctAnswer": "77°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 53° − 50° = 77°."
+  },
+  {
+    "id": "math-geometry-right-angle-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "45°",
+      "180°",
+      "90°",
+      "360°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "hard",
+    "question": "Một đường tròn có bán kính 23 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "92 cm",
+      "25 cm",
+      "46 cm",
+      "23 cm"
+    ],
+    "correctAnswer": "46 cm",
+    "explanation": "Đường kính = 2 × bán kính = 46 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 23 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "167.44 cm",
+      "144.44 cm",
+      "72.22 cm",
+      "529 cm"
+    ],
+    "correctAnswer": "144.44 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 23 = 144.44 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 25 cm, rộng 23 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "575 cm³",
+      "50 cm³",
+      "1152 cm³",
+      "1150 cm³"
+    ],
+    "correctAnswer": "1150 cm³",
+    "explanation": "V = dài × rộng × cao = 25 × 23 × 2 = 1150 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 21 cm và 28 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "49 cm",
+      "42 cm",
+      "28 cm",
+      "35 cm"
+    ],
+    "correctAnswer": "35 cm",
+    "explanation": "Theo Pythagore: c² = 21² + 28², suy ra c = 35 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-23",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 28 cm, rộng 24 cm có diện tích bao nhiêu?",
+    "answers": [
+      "104 cm²",
+      "52 cm²",
+      "696 cm²",
+      "672 cm²"
+    ],
+    "correctAnswer": "672 cm²",
+    "explanation": "S = 28 × 24 = 672 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 28 cm, rộng 24 cm có chu vi bao nhiêu?",
+    "answers": [
+      "672 cm",
+      "52 cm",
+      "80 cm",
+      "104 cm"
+    ],
+    "correctAnswer": "104 cm",
+    "explanation": "P = 2 × (28 + 24) = 104 cm."
+  },
+  {
+    "id": "math-geometry-find-length-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 672 cm² và chiều rộng 24 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "52 cm",
+      "27 cm",
+      "28 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "28 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 672 ÷ 24 = 28 cm."
+  },
+  {
+    "id": "math-geometry-square-area-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 24 cm có diện tích bao nhiêu?",
+    "answers": [
+      "96 cm²",
+      "48 cm²",
+      "600 cm²",
+      "576 cm²"
+    ],
+    "correctAnswer": "576 cm²",
+    "explanation": "S = 24² = 576 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 24 cm có chu vi bao nhiêu?",
+    "answers": [
+      "576 cm",
+      "48 cm",
+      "98 cm",
+      "96 cm"
+    ],
+    "correctAnswer": "96 cm",
+    "explanation": "P = 4 × 24 = 96 cm."
+  },
+  {
+    "id": "math-geometry-square-side-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 96 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "28 cm",
+      "24 cm",
+      "48 cm",
+      "96 cm"
+    ],
+    "correctAnswer": "24 cm",
+    "explanation": "Cạnh = 96 ÷ 4 = 24 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "hard",
+    "question": "Tam giác có đáy 48 cm và chiều cao 24 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "72 cm²",
+      "36 cm²",
+      "576 cm²",
+      "1152 cm²"
+    ],
+    "correctAnswer": "576 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 48 × 24 ÷ 2 = 576 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 54° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "76°",
+      "86°",
+      "66°",
+      "104°"
+    ],
+    "correctAnswer": "76°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 54° − 50° = 76°."
+  },
+  {
+    "id": "math-geometry-right-angle-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "360°",
+      "45°",
+      "180°",
+      "90°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 24 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "26 cm",
+      "48 cm",
+      "24 cm",
+      "96 cm"
+    ],
+    "correctAnswer": "48 cm",
+    "explanation": "Đường kính = 2 × bán kính = 48 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "hard",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 24 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "576 cm",
+      "174.72 cm",
+      "150.72 cm",
+      "75.36 cm"
+    ],
+    "correctAnswer": "150.72 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 24 = 150.72 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 26 cm, rộng 24 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "1248 cm³",
+      "624 cm³",
+      "52 cm³",
+      "1250 cm³"
+    ],
+    "correctAnswer": "1248 cm³",
+    "explanation": "V = dài × rộng × cao = 26 × 24 × 2 = 1248 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 24 cm và 32 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "40 cm",
+      "56 cm",
+      "48 cm",
+      "32 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "explanation": "Theo Pythagore: c² = 24² + 32², suy ra c = 40 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-24",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 29 cm, rộng 25 cm có diện tích bao nhiêu?",
+    "answers": [
+      "54 cm²",
+      "750 cm²",
+      "725 cm²",
+      "108 cm²"
+    ],
+    "correctAnswer": "725 cm²",
+    "explanation": "S = 29 × 25 = 725 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 29 cm, rộng 25 cm có chu vi bao nhiêu?",
+    "answers": [
+      "54 cm",
+      "83 cm",
+      "108 cm",
+      "725 cm"
+    ],
+    "correctAnswer": "108 cm",
+    "explanation": "P = 2 × (29 + 25) = 108 cm."
+  },
+  {
+    "id": "math-geometry-find-length-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật có diện tích 725 cm² và chiều rộng 25 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "25 cm",
+      "54 cm",
+      "28 cm",
+      "29 cm"
+    ],
+    "correctAnswer": "29 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 725 ÷ 25 = 29 cm."
+  },
+  {
+    "id": "math-geometry-square-area-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 25 cm có diện tích bao nhiêu?",
+    "answers": [
+      "50 cm²",
+      "650 cm²",
+      "625 cm²",
+      "100 cm²"
+    ],
+    "correctAnswer": "625 cm²",
+    "explanation": "S = 25² = 625 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 25 cm có chu vi bao nhiêu?",
+    "answers": [
+      "50 cm",
+      "102 cm",
+      "100 cm",
+      "625 cm"
+    ],
+    "correctAnswer": "100 cm",
+    "explanation": "P = 4 × 25 = 100 cm."
+  },
+  {
+    "id": "math-geometry-square-side-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 100 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "25 cm",
+      "50 cm",
+      "100 cm",
+      "29 cm"
+    ],
+    "correctAnswer": "25 cm",
+    "explanation": "Cạnh = 100 ÷ 4 = 25 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 50 cm và chiều cao 25 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "1250 cm²",
+      "75 cm²",
+      "37.5 cm²",
+      "625 cm²"
+    ],
+    "correctAnswer": "625 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 50 × 25 ÷ 2 = 625 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "hard",
+    "question": "Một tam giác có hai góc 55° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "105°",
+      "75°",
+      "85°",
+      "65°"
+    ],
+    "correctAnswer": "75°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 55° − 50° = 75°."
+  },
+  {
+    "id": "math-geometry-right-angle-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "360°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 25 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "50 cm",
+      "25 cm",
+      "100 cm",
+      "27 cm"
+    ],
+    "correctAnswer": "50 cm",
+    "explanation": "Đường kính = 2 × bán kính = 50 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 25 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "78.5 cm",
+      "625 cm",
+      "182 cm",
+      "157 cm"
+    ],
+    "correctAnswer": "157 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 25 = 157 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "hard",
+    "question": "Hình hộp chữ nhật dài 27 cm, rộng 25 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "1352 cm³",
+      "1350 cm³",
+      "675 cm³",
+      "54 cm³"
+    ],
+    "correctAnswer": "1350 cm³",
+    "explanation": "V = dài × rộng × cao = 27 × 25 × 2 = 1350 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 24 cm và 32 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "32 cm",
+      "40 cm",
+      "56 cm",
+      "48 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "explanation": "Theo Pythagore: c² = 24² + 32², suy ra c = 40 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-25",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 30 cm, rộng 26 cm có diện tích bao nhiêu?",
+    "answers": [
+      "806 cm²",
+      "780 cm²",
+      "112 cm²",
+      "56 cm²"
+    ],
+    "correctAnswer": "780 cm²",
+    "explanation": "S = 30 × 26 = 780 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 30 cm, rộng 26 cm có chu vi bao nhiêu?",
+    "answers": [
+      "86 cm",
+      "112 cm",
+      "780 cm",
+      "56 cm"
+    ],
+    "correctAnswer": "112 cm",
+    "explanation": "P = 2 × (30 + 26) = 112 cm."
+  },
+  {
+    "id": "math-geometry-find-length-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 780 cm² và chiều rộng 26 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "30 cm",
+      "26 cm",
+      "56 cm",
+      "29 cm"
+    ],
+    "correctAnswer": "30 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 780 ÷ 26 = 30 cm."
+  },
+  {
+    "id": "math-geometry-square-area-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 26 cm có diện tích bao nhiêu?",
+    "answers": [
+      "702 cm²",
+      "676 cm²",
+      "104 cm²",
+      "52 cm²"
+    ],
+    "correctAnswer": "676 cm²",
+    "explanation": "S = 26² = 676 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 26 cm có chu vi bao nhiêu?",
+    "answers": [
+      "106 cm",
+      "104 cm",
+      "676 cm",
+      "52 cm"
+    ],
+    "correctAnswer": "104 cm",
+    "explanation": "P = 4 × 26 = 104 cm."
+  },
+  {
+    "id": "math-geometry-square-side-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 104 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "52 cm",
+      "104 cm",
+      "30 cm",
+      "26 cm"
+    ],
+    "correctAnswer": "26 cm",
+    "explanation": "Cạnh = 104 ÷ 4 = 26 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 52 cm và chiều cao 26 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "676 cm²",
+      "1352 cm²",
+      "78 cm²",
+      "39 cm²"
+    ],
+    "correctAnswer": "676 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 52 × 26 ÷ 2 = 676 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 56° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "64°",
+      "106°",
+      "74°",
+      "84°"
+    ],
+    "correctAnswer": "74°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 56° − 50° = 74°."
+  },
+  {
+    "id": "math-geometry-right-angle-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "hard",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "180°",
+      "90°",
+      "360°",
+      "45°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 26 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "26 cm",
+      "104 cm",
+      "28 cm",
+      "52 cm"
+    ],
+    "correctAnswer": "52 cm",
+    "explanation": "Đường kính = 2 × bán kính = 52 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 26 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "163.28 cm",
+      "81.64 cm",
+      "676 cm",
+      "189.28 cm"
+    ],
+    "correctAnswer": "163.28 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 26 = 163.28 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 28 cm, rộng 26 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "56 cm³",
+      "1458 cm³",
+      "1456 cm³",
+      "728 cm³"
+    ],
+    "correctAnswer": "1456 cm³",
+    "explanation": "V = dài × rộng × cao = 28 × 26 × 2 = 1456 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 24 cm và 32 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "48 cm",
+      "32 cm",
+      "40 cm",
+      "56 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "explanation": "Theo Pythagore: c² = 24² + 32², suy ra c = 40 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-26",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "hard",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 31 cm, rộng 27 cm có diện tích bao nhiêu?",
+    "answers": [
+      "837 cm²",
+      "116 cm²",
+      "58 cm²",
+      "864 cm²"
+    ],
+    "correctAnswer": "837 cm²",
+    "explanation": "S = 31 × 27 = 837 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 31 cm, rộng 27 cm có chu vi bao nhiêu?",
+    "answers": [
+      "116 cm",
+      "837 cm",
+      "58 cm",
+      "89 cm"
+    ],
+    "correctAnswer": "116 cm",
+    "explanation": "P = 2 × (31 + 27) = 116 cm."
+  },
+  {
+    "id": "math-geometry-find-length-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 837 cm² và chiều rộng 27 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "30 cm",
+      "31 cm",
+      "27 cm",
+      "58 cm"
+    ],
+    "correctAnswer": "31 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 837 ÷ 27 = 31 cm."
+  },
+  {
+    "id": "math-geometry-square-area-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 27 cm có diện tích bao nhiêu?",
+    "answers": [
+      "729 cm²",
+      "108 cm²",
+      "54 cm²",
+      "756 cm²"
+    ],
+    "correctAnswer": "729 cm²",
+    "explanation": "S = 27² = 729 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "hard",
+    "question": "Hình vuông cạnh 27 cm có chu vi bao nhiêu?",
+    "answers": [
+      "108 cm",
+      "729 cm",
+      "54 cm",
+      "110 cm"
+    ],
+    "correctAnswer": "108 cm",
+    "explanation": "P = 4 × 27 = 108 cm."
+  },
+  {
+    "id": "math-geometry-square-side-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 108 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "108 cm",
+      "31 cm",
+      "27 cm",
+      "54 cm"
+    ],
+    "correctAnswer": "27 cm",
+    "explanation": "Cạnh = 108 ÷ 4 = 27 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 54 cm và chiều cao 27 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "40.5 cm²",
+      "729 cm²",
+      "1458 cm²",
+      "81 cm²"
+    ],
+    "correctAnswer": "729 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 54 × 27 ÷ 2 = 729 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 57° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "83°",
+      "63°",
+      "107°",
+      "73°"
+    ],
+    "correctAnswer": "73°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 57° − 50° = 73°."
+  },
+  {
+    "id": "math-geometry-right-angle-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "hard",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "45°",
+      "180°",
+      "90°",
+      "360°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 27 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "108 cm",
+      "29 cm",
+      "54 cm",
+      "27 cm"
+    ],
+    "correctAnswer": "54 cm",
+    "explanation": "Đường kính = 2 × bán kính = 54 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 27 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "196.56 cm",
+      "169.56 cm",
+      "84.78 cm",
+      "729 cm"
+    ],
+    "correctAnswer": "169.56 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 27 = 169.56 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 29 cm, rộng 27 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "783 cm³",
+      "58 cm³",
+      "1568 cm³",
+      "1566 cm³"
+    ],
+    "correctAnswer": "1566 cm³",
+    "explanation": "V = dài × rộng × cao = 29 × 27 × 2 = 1566 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 27 cm và 36 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "63 cm",
+      "54 cm",
+      "36 cm",
+      "45 cm"
+    ],
+    "correctAnswer": "45 cm",
+    "explanation": "Theo Pythagore: c² = 27² + 36², suy ra c = 45 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-27",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 32 cm, rộng 28 cm có diện tích bao nhiêu?",
+    "answers": [
+      "120 cm²",
+      "60 cm²",
+      "924 cm²",
+      "896 cm²"
+    ],
+    "correctAnswer": "896 cm²",
+    "explanation": "S = 32 × 28 = 896 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 32 cm, rộng 28 cm có chu vi bao nhiêu?",
+    "answers": [
+      "896 cm",
+      "60 cm",
+      "92 cm",
+      "120 cm"
+    ],
+    "correctAnswer": "120 cm",
+    "explanation": "P = 2 × (32 + 28) = 120 cm."
+  },
+  {
+    "id": "math-geometry-find-length-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 896 cm² và chiều rộng 28 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "60 cm",
+      "31 cm",
+      "32 cm",
+      "28 cm"
+    ],
+    "correctAnswer": "32 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 896 ÷ 28 = 32 cm."
+  },
+  {
+    "id": "math-geometry-square-area-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 28 cm có diện tích bao nhiêu?",
+    "answers": [
+      "112 cm²",
+      "56 cm²",
+      "812 cm²",
+      "784 cm²"
+    ],
+    "correctAnswer": "784 cm²",
+    "explanation": "S = 28² = 784 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 28 cm có chu vi bao nhiêu?",
+    "answers": [
+      "784 cm",
+      "56 cm",
+      "114 cm",
+      "112 cm"
+    ],
+    "correctAnswer": "112 cm",
+    "explanation": "P = 4 × 28 = 112 cm."
+  },
+  {
+    "id": "math-geometry-square-side-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "hard",
+    "question": "Một hình vuông có chu vi 112 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "32 cm",
+      "28 cm",
+      "56 cm",
+      "112 cm"
+    ],
+    "correctAnswer": "28 cm",
+    "explanation": "Cạnh = 112 ÷ 4 = 28 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 56 cm và chiều cao 28 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "84 cm²",
+      "42 cm²",
+      "784 cm²",
+      "1568 cm²"
+    ],
+    "correctAnswer": "784 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 56 × 28 ÷ 2 = 784 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 58° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "72°",
+      "82°",
+      "62°",
+      "108°"
+    ],
+    "correctAnswer": "72°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 58° − 50° = 72°."
+  },
+  {
+    "id": "math-geometry-right-angle-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "360°",
+      "45°",
+      "180°",
+      "90°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "hard",
+    "question": "Một đường tròn có bán kính 28 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "30 cm",
+      "56 cm",
+      "28 cm",
+      "112 cm"
+    ],
+    "correctAnswer": "56 cm",
+    "explanation": "Đường kính = 2 × bán kính = 56 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 28 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "784 cm",
+      "203.84 cm",
+      "175.84 cm",
+      "87.92 cm"
+    ],
+    "correctAnswer": "175.84 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 28 = 175.84 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 30 cm, rộng 28 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "1680 cm³",
+      "840 cm³",
+      "60 cm³",
+      "1682 cm³"
+    ],
+    "correctAnswer": "1680 cm³",
+    "explanation": "V = dài × rộng × cao = 30 × 28 × 2 = 1680 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 27 cm và 36 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "45 cm",
+      "63 cm",
+      "54 cm",
+      "36 cm"
+    ],
+    "correctAnswer": "45 cm",
+    "explanation": "Theo Pythagore: c² = 27² + 36², suy ra c = 45 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-28",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 33 cm, rộng 29 cm có diện tích bao nhiêu?",
+    "answers": [
+      "62 cm²",
+      "986 cm²",
+      "957 cm²",
+      "124 cm²"
+    ],
+    "correctAnswer": "957 cm²",
+    "explanation": "S = 33 × 29 = 957 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật dài 33 cm, rộng 29 cm có chu vi bao nhiêu?",
+    "answers": [
+      "62 cm",
+      "95 cm",
+      "124 cm",
+      "957 cm"
+    ],
+    "correctAnswer": "124 cm",
+    "explanation": "P = 2 × (33 + 29) = 124 cm."
+  },
+  {
+    "id": "math-geometry-find-length-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật có diện tích 957 cm² và chiều rộng 29 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "29 cm",
+      "62 cm",
+      "32 cm",
+      "33 cm"
+    ],
+    "correctAnswer": "33 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 957 ÷ 29 = 33 cm."
+  },
+  {
+    "id": "math-geometry-square-area-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 29 cm có diện tích bao nhiêu?",
+    "answers": [
+      "58 cm²",
+      "870 cm²",
+      "841 cm²",
+      "116 cm²"
+    ],
+    "correctAnswer": "841 cm²",
+    "explanation": "S = 29² = 841 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 29 cm có chu vi bao nhiêu?",
+    "answers": [
+      "58 cm",
+      "118 cm",
+      "116 cm",
+      "841 cm"
+    ],
+    "correctAnswer": "116 cm",
+    "explanation": "P = 4 × 29 = 116 cm."
+  },
+  {
+    "id": "math-geometry-square-side-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 116 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "29 cm",
+      "58 cm",
+      "116 cm",
+      "33 cm"
+    ],
+    "correctAnswer": "29 cm",
+    "explanation": "Cạnh = 116 ÷ 4 = 29 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "hard",
+    "question": "Tam giác có đáy 58 cm và chiều cao 29 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "1682 cm²",
+      "87 cm²",
+      "43.5 cm²",
+      "841 cm²"
+    ],
+    "correctAnswer": "841 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 58 × 29 ÷ 2 = 841 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "easy",
+    "question": "Một tam giác có hai góc 59° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "109°",
+      "71°",
+      "81°",
+      "61°"
+    ],
+    "correctAnswer": "71°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 59° − 50° = 71°."
+  },
+  {
+    "id": "math-geometry-right-angle-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc bẹt",
+      "Góc vuông",
+      "Góc nhọn",
+      "Góc tù"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "90°",
+      "360°",
+      "45°",
+      "180°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 29 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "58 cm",
+      "29 cm",
+      "116 cm",
+      "31 cm"
+    ],
+    "correctAnswer": "58 cm",
+    "explanation": "Đường kính = 2 × bán kính = 58 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "hard",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 29 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "91.06 cm",
+      "841 cm",
+      "211.12 cm",
+      "182.12 cm"
+    ],
+    "correctAnswer": "182.12 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 29 = 182.12 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "medium",
+    "question": "Hình hộp chữ nhật dài 31 cm, rộng 29 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "1800 cm³",
+      "1798 cm³",
+      "899 cm³",
+      "62 cm³"
+    ],
+    "correctAnswer": "1798 cm³",
+    "explanation": "V = dài × rộng × cao = 31 × 29 × 2 = 1798 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 27 cm và 36 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "36 cm",
+      "45 cm",
+      "63 cm",
+      "54 cm"
+    ],
+    "correctAnswer": "45 cm",
+    "explanation": "Theo Pythagore: c² = 27² + 36², suy ra c = 45 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-29",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  },
+  {
+    "id": "math-geometry-rectangle-area-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-area",
+    "difficulty": "medium",
+    "question": "Hình chữ nhật dài 34 cm, rộng 30 cm có diện tích bao nhiêu?",
+    "answers": [
+      "1020 cm²",
+      "128 cm²",
+      "64 cm²",
+      "1050 cm²"
+    ],
+    "correctAnswer": "1020 cm²",
+    "explanation": "S = 34 × 30 = 1020 cm²."
+  },
+  {
+    "id": "math-geometry-rectangle-perimeter-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangle-perimeter",
+    "difficulty": "easy",
+    "question": "Hình chữ nhật dài 34 cm, rộng 30 cm có chu vi bao nhiêu?",
+    "answers": [
+      "128 cm",
+      "1020 cm",
+      "64 cm",
+      "98 cm"
+    ],
+    "correctAnswer": "128 cm",
+    "explanation": "P = 2 × (34 + 30) = 128 cm."
+  },
+  {
+    "id": "math-geometry-find-length-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-rectangle-side",
+    "difficulty": "hard",
+    "question": "Hình chữ nhật có diện tích 1020 cm² và chiều rộng 30 cm. Chiều dài là bao nhiêu?",
+    "answers": [
+      "33 cm",
+      "34 cm",
+      "30 cm",
+      "64 cm"
+    ],
+    "correctAnswer": "34 cm",
+    "explanation": "Chiều dài = diện tích ÷ chiều rộng = 1020 ÷ 30 = 34 cm."
+  },
+  {
+    "id": "math-geometry-square-area-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-area",
+    "difficulty": "easy",
+    "question": "Hình vuông cạnh 30 cm có diện tích bao nhiêu?",
+    "answers": [
+      "900 cm²",
+      "120 cm²",
+      "60 cm²",
+      "930 cm²"
+    ],
+    "correctAnswer": "900 cm²",
+    "explanation": "S = 30² = 900 cm²."
+  },
+  {
+    "id": "math-geometry-square-perimeter-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-square-perimeter",
+    "difficulty": "medium",
+    "question": "Hình vuông cạnh 30 cm có chu vi bao nhiêu?",
+    "answers": [
+      "120 cm",
+      "900 cm",
+      "60 cm",
+      "122 cm"
+    ],
+    "correctAnswer": "120 cm",
+    "explanation": "P = 4 × 30 = 120 cm."
+  },
+  {
+    "id": "math-geometry-square-side-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-find-square-side",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 120 cm. Cạnh của nó dài bao nhiêu?",
+    "answers": [
+      "120 cm",
+      "34 cm",
+      "30 cm",
+      "60 cm"
+    ],
+    "correctAnswer": "30 cm",
+    "explanation": "Cạnh = 120 ÷ 4 = 30 cm."
+  },
+  {
+    "id": "math-geometry-triangle-area-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-area",
+    "difficulty": "medium",
+    "question": "Tam giác có đáy 60 cm và chiều cao 30 cm. Diện tích bằng bao nhiêu?",
+    "answers": [
+      "45 cm²",
+      "900 cm²",
+      "1800 cm²",
+      "90 cm²"
+    ],
+    "correctAnswer": "900 cm²",
+    "explanation": "S = đáy × chiều cao ÷ 2 = 60 × 30 ÷ 2 = 900 cm²."
+  },
+  {
+    "id": "math-geometry-triangle-angle-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-triangle-angle",
+    "difficulty": "hard",
+    "question": "Một tam giác có hai góc 30° và 50°. Góc còn lại bằng bao nhiêu?",
+    "answers": [
+      "110°",
+      "90°",
+      "80°",
+      "100°"
+    ],
+    "correctAnswer": "100°",
+    "explanation": "Tổng ba góc tam giác là 180°, nên góc còn lại = 180° − 30° − 50° = 100°."
+  },
+  {
+    "id": "math-geometry-right-angle-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-angle-type",
+    "difficulty": "medium",
+    "question": "Góc có số đo 90° được gọi là gì?",
+    "answers": [
+      "Góc nhọn",
+      "Góc tù",
+      "Góc bẹt",
+      "Góc vuông"
+    ],
+    "correctAnswer": "Góc vuông",
+    "explanation": "Góc 90° là góc vuông."
+  },
+  {
+    "id": "math-geometry-straight-angle-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-straight-angle",
+    "difficulty": "easy",
+    "question": "Góc bẹt có số đo bao nhiêu độ?",
+    "answers": [
+      "45°",
+      "180°",
+      "90°",
+      "360°"
+    ],
+    "correctAnswer": "180°",
+    "explanation": "Góc bẹt có số đo 180°."
+  },
+  {
+    "id": "math-geometry-diameter-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-diameter",
+    "difficulty": "medium",
+    "question": "Một đường tròn có bán kính 30 cm. Đường kính bằng bao nhiêu?",
+    "answers": [
+      "120 cm",
+      "32 cm",
+      "60 cm",
+      "30 cm"
+    ],
+    "correctAnswer": "60 cm",
+    "explanation": "Đường kính = 2 × bán kính = 60 cm."
+  },
+  {
+    "id": "math-geometry-circle-circumference-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-circle-circumference",
+    "difficulty": "easy",
+    "question": "Lấy π ≈ 3,14. Đường tròn bán kính 30 cm có chu vi xấp xỉ bao nhiêu?",
+    "answers": [
+      "218.4 cm",
+      "188.4 cm",
+      "94.2 cm",
+      "900 cm"
+    ],
+    "correctAnswer": "188.4 cm",
+    "explanation": "C = 2πr = 2 × 3,14 × 30 = 188.4 cm."
+  },
+  {
+    "id": "math-geometry-box-volume-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-rectangular-prism-volume",
+    "difficulty": "hard",
+    "question": "Hình hộp chữ nhật dài 32 cm, rộng 30 cm, cao 2 cm có thể tích bao nhiêu?",
+    "answers": [
+      "960 cm³",
+      "64 cm³",
+      "1922 cm³",
+      "1920 cm³"
+    ],
+    "correctAnswer": "1920 cm³",
+    "explanation": "V = dài × rộng × cao = 32 × 30 × 2 = 1920 cm³."
+  },
+  {
+    "id": "math-geometry-pythagoras-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-pythagoras",
+    "difficulty": "hard",
+    "question": "Tam giác vuông có hai cạnh góc vuông dài 30 cm và 40 cm. Cạnh huyền dài bao nhiêu?",
+    "answers": [
+      "70 cm",
+      "60 cm",
+      "40 cm",
+      "50 cm"
+    ],
+    "correctAnswer": "50 cm",
+    "explanation": "Theo Pythagore: c² = 30² + 40², suy ra c = 50 cm."
+  },
+  {
+    "id": "math-geometry-square-symmetry-30",
+    "category": "math",
+    "topic": "geometry",
+    "questionType": "geometry-symmetry",
+    "difficulty": "easy",
+    "question": "Hình vuông có bao nhiêu trục đối xứng?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Hình vuông có 4 trục đối xứng."
+  }
+]

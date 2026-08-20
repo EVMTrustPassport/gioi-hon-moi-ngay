@@ -1,0 +1,4337 @@
+[
+  {
+    "id": "history-world-b01-001",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nền văn minh Lưỡng Hà cổ đại hình thành chủ yếu giữa hai con sông nào?",
+    "answers": [
+      "Hoàng Hà và Trường Giang",
+      "Sông Tigris và Euphrates",
+      "Sông Nile và Congo",
+      "Sông Hằng và sông Ấn"
+    ],
+    "correctAnswer": "Sông Tigris và Euphrates",
+    "explanation": "Đáp án đúng: Sông Tigris và Euphrates. Văn minh Lưỡng Hà phát triển tại vùng đất màu mỡ nằm giữa hai con sông Tigris và Euphrates, thuộc khu vực Tây Á. Đây là một trong những trung tâm văn minh sớm và có ảnh hưởng lớn của nhân loại."
+  },
+  {
+    "id": "history-world-b01-002",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Tên gọi 'Lưỡng Hà' có ý nghĩa gần nhất với nội dung nào?",
+    "answers": [
+      "Vùng đất của các kim tự tháp",
+      "Vùng đất giữa hai con sông",
+      "Vùng đất phía bên kia đại dương",
+      "Vùng đất của hàng nghìn hòn đảo"
+    ],
+    "correctAnswer": "Vùng đất giữa hai con sông",
+    "explanation": "Đáp án đúng: Vùng đất giữa hai con sông. Tên Mesopotamia có nguồn gốc Hy Lạp và mang nghĩa vùng đất nằm giữa các con sông, chủ yếu chỉ khu vực giữa Tigris và Euphrates."
+  },
+  {
+    "id": "history-world-b01-003",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Người Sumer ở Lưỡng Hà cổ đại nổi tiếng với hệ thống chữ viết nào?",
+    "answers": [
+      "Chữ Cyrillic",
+      "Chữ hình nêm",
+      "Chữ tượng hình Ai Cập",
+      "Chữ Latin"
+    ],
+    "correctAnswer": "Chữ hình nêm",
+    "explanation": "Đáp án đúng: Chữ hình nêm. Người Sumer phát triển một trong những hệ thống chữ viết sớm nhất của nhân loại. Các ký hiệu được ấn trên những bảng đất sét và dần hình thành hệ thống chữ hình nêm."
+  },
+  {
+    "id": "history-world-b01-004",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Bộ luật Hammurabi nổi tiếng thuộc nền văn minh cổ đại nào?",
+    "answers": [
+      "Ai Cập",
+      "Babylon",
+      "Hy Lạp",
+      "La Mã"
+    ],
+    "correctAnswer": "Babylon",
+    "explanation": "Đáp án đúng: Babylon. Bộ luật Hammurabi gắn với vua Hammurabi của Babylon vào thế kỷ XVIII trước Công nguyên và là một trong những bộ luật thành văn nổi tiếng còn được bảo tồn từ thế giới cổ đại."
+  },
+  {
+    "id": "history-world-b01-005",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Vua Hammurabi được biết đến nổi bật nhất trong lịch sử cổ đại nhờ thành tựu nào?",
+    "answers": [
+      "Xây dựng đấu trường Colosseum",
+      "Chinh phục đế quốc Ba Tư",
+      "Ban hành bộ luật nổi tiếng mang tên ông",
+      "Thành lập nền dân chủ Athens"
+    ],
+    "correctAnswer": "Ban hành bộ luật nổi tiếng mang tên ông",
+    "explanation": "Đáp án đúng: Ban hành bộ luật nổi tiếng mang tên ông. Vua Hammurabi là một vị quân vương quan trọng của Babylon. Bộ luật mang tên ông giúp hậu thế hiểu rõ hơn về pháp luật, xã hội và đời sống của cư dân Lưỡng Hà cổ đại."
+  },
+  {
+    "id": "history-world-b01-006",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nền văn minh Ai Cập cổ đại phát triển chủ yếu dọc theo con sông nào?",
+    "answers": [
+      "Sông Nile",
+      "Sông Danube",
+      "Sông Amazon",
+      "Sông Volga"
+    ],
+    "correctAnswer": "Sông Nile",
+    "explanation": "Đáp án đúng: Sông Nile. Nền văn minh Ai Cập cổ đại phát triển rực rỡ dọc theo thung lũng sông Nile. Nguồn nước và phù sa của dòng sông có vai trò đặc biệt quan trọng đối với nông nghiệp và đời sống của người Ai Cập."
+  },
+  {
+    "id": "history-world-b01-007",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Người đứng đầu nhà nước Ai Cập cổ đại thường được gọi là gì?",
+    "answers": [
+      "Shogun",
+      "Pharaoh",
+      "Consul",
+      "Caesar"
+    ],
+    "correctAnswer": "Pharaoh",
+    "explanation": "Đáp án đúng: Pharaoh. Pharaoh là danh xưng thường dùng để chỉ các vị vua của Ai Cập cổ đại. Các Pharaoh nắm quyền lực lớn và giữ vị trí trung tâm trong đời sống chính trị cũng như tín ngưỡng của xã hội Ai Cập."
+  },
+  {
+    "id": "history-world-b01-008",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Các kim tự tháp nổi tiếng của Ai Cập cổ đại được xây dựng chủ yếu để làm gì?",
+    "answers": [
+      "Làm bến cảng",
+      "Làm lăng mộ cho các Pharaoh và hoàng gia",
+      "Làm đấu trường",
+      "Làm nhà hát"
+    ],
+    "correctAnswer": "Làm lăng mộ cho các Pharaoh và hoàng gia",
+    "explanation": "Đáp án đúng: Làm lăng mộ cho các Pharaoh và hoàng gia. Những kim tự tháp đồ sộ phản ánh trình độ tổ chức, kiến trúc, toán học và kỹ thuật đáng chú ý của nền văn minh Ai Cập cổ đại."
+  },
+  {
+    "id": "history-world-b01-009",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Kim tự tháp lớn nhất trong quần thể kim tự tháp Giza gắn với vị Pharaoh nào?",
+    "answers": [
+      "Akhenaten",
+      "Tutankhamun",
+      "Khufu",
+      "Ramesses II"
+    ],
+    "correctAnswer": "Khufu",
+    "explanation": "Đáp án đúng: Pharaoh Khufu. Đại kim tự tháp Giza được xây dựng dưới triều Pharaoh Khufu, còn được biết đến với tên Cheops. Công trình là một trong những thành tựu kiến trúc nổi tiếng nhất của thế giới cổ đại."
+  },
+  {
+    "id": "history-world-b01-010",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hệ thống chữ viết nổi tiếng của người Ai Cập cổ đại được gọi là gì?",
+    "answers": [
+      "Chữ tượng hình",
+      "Chữ Cyrillic",
+      "Chữ hình nêm",
+      "Chữ Latin"
+    ],
+    "correctAnswer": "Chữ tượng hình",
+    "explanation": "Đáp án đúng: Chữ tượng hình. Người Ai Cập cổ đại sử dụng hệ thống chữ tượng hình với nhiều ký hiệu biểu thị âm thanh, từ ngữ và ý nghĩa, để lại một kho tư liệu quý giá cho việc nghiên cứu lịch sử."
+  },
+  {
+    "id": "history-world-b01-011",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Người Ai Cập cổ đại thực hiện kỹ thuật ướp xác chủ yếu liên quan đến quan niệm nào?",
+    "answers": [
+      "Chuẩn bị binh lính ra trận",
+      "Niềm tin về thế giới sau khi chết",
+      "Đo thời gian trong ngày",
+      "Phát triển hoạt động hàng hải"
+    ],
+    "correctAnswer": "Niềm tin về thế giới sau khi chết",
+    "explanation": "Đáp án đúng: Niềm tin về thế giới sau khi chết. Người Ai Cập cổ đại có hệ thống tín ngưỡng phong phú về sự sống sau cái chết, vì vậy việc bảo quản thi hài giữ một vị trí quan trọng trong nghi lễ tang lễ."
+  },
+  {
+    "id": "history-world-b01-012",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Tấm bia Rosetta có ý nghĩa đặc biệt đối với việc nghiên cứu Ai Cập cổ đại vì lý do nào?",
+    "answers": [
+      "Là bộ luật đầu tiên của La Mã",
+      "Ghi lại toàn bộ cách xây kim tự tháp",
+      "Giúp các học giả giải mã chữ tượng hình Ai Cập",
+      "Là bản đồ cổ nhất thế giới"
+    ],
+    "correctAnswer": "Giúp các học giả giải mã chữ tượng hình Ai Cập",
+    "explanation": "Đáp án đúng: Giúp các học giả giải mã chữ tượng hình Ai Cập. Bia Rosetta chứa cùng một nội dung bằng nhiều dạng chữ, trở thành chìa khóa quan trọng giúp các học giả hiện đại từng bước đọc hiểu văn tự Ai Cập cổ đại."
+  },
+  {
+    "id": "history-world-b01-013",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Một trong những nền văn minh đô thị sớm nhất của Ấn Độ cổ đại phát triển tại lưu vực con sông nào?",
+    "answers": [
+      "Sông Mississippi",
+      "Sông Nile",
+      "Sông Rhine",
+      "Sông Ấn"
+    ],
+    "correctAnswer": "Sông Ấn",
+    "explanation": "Đáp án đúng: Sông Ấn. Văn minh lưu vực sông Ấn là một trong những nền văn minh đô thị sớm của thế giới cổ đại, phát triển mạnh trong thiên niên kỷ III trước Công nguyên."
+  },
+  {
+    "id": "history-world-b01-014",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Harappa và Mohenjo-daro là những đô thị nổi tiếng thuộc nền văn minh nào?",
+    "answers": [
+      "Văn minh La Mã",
+      "Văn minh Ai Cập",
+      "Văn minh Maya",
+      "Văn minh lưu vực sông Ấn"
+    ],
+    "correctAnswer": "Văn minh lưu vực sông Ấn",
+    "explanation": "Đáp án đúng: Văn minh lưu vực sông Ấn. Harappa và Mohenjo-daro là hai trung tâm đô thị nổi bật, cho thấy trình độ quy hoạch thành phố và xây dựng đáng chú ý của cư dân khu vực này."
+  },
+  {
+    "id": "history-world-b01-015",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Tôn giáo nào ra đời tại Ấn Độ và gắn với Siddhartha Gautama?",
+    "answers": [
+      "Thần đạo",
+      "Phật giáo",
+      "Kitô giáo",
+      "Hồi giáo"
+    ],
+    "correctAnswer": "Phật giáo",
+    "explanation": "Đáp án đúng: Phật giáo. Siddhartha Gautama, thường được tôn kính với danh hiệu Đức Phật, sống tại khu vực Nam Á vào thời cổ đại. Những lời dạy của Ngài trở thành nền tảng của Phật giáo và có ảnh hưởng sâu rộng tại nhiều quốc gia châu Á."
+  },
+  {
+    "id": "history-world-b01-016",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Vị hoàng đế nào của đế quốc Maurya nổi tiếng với việc bảo trợ và góp phần truyền bá Phật giáo?",
+    "answers": [
+      "Augustus",
+      "Hammurabi",
+      "Cyrus Đại đế",
+      "Ashoka"
+    ],
+    "correctAnswer": "Ashoka",
+    "explanation": "Đáp án đúng: Hoàng đế Ashoka. Ashoka là một trong những vị quân vương nổi bật của đế quốc Maurya. Sau những cuộc chinh chiến, ông đặc biệt bảo trợ Phật giáo và góp phần quan trọng vào quá trình truyền bá tôn giáo này ra nhiều khu vực."
+  },
+  {
+    "id": "history-world-b01-017",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nền văn minh Trung Hoa cổ đại hình thành và phát triển sớm quanh lưu vực con sông nào?",
+    "answers": [
+      "Sông Thames",
+      "Hoàng Hà",
+      "Sông Nile",
+      "Sông Amazon"
+    ],
+    "correctAnswer": "Hoàng Hà",
+    "explanation": "Đáp án đúng: Hoàng Hà. Lưu vực Hoàng Hà là một trong những khu vực quan trọng hình thành nền văn minh Trung Hoa cổ đại, nơi xuất hiện nhiều cộng đồng nông nghiệp và các nhà nước sớm."
+  },
+  {
+    "id": "history-world-b01-018",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Triều đại nào của Trung Hoa cổ đại nổi tiếng với hệ thống chữ khắc trên mai rùa và xương thú?",
+    "answers": [
+      "Nhà Tống",
+      "Nhà Minh",
+      "Nhà Thanh",
+      "Nhà Thương"
+    ],
+    "correctAnswer": "Nhà Thương",
+    "explanation": "Đáp án đúng: Nhà Thương. Những văn tự khắc trên mai rùa và xương thú thời Thương là nguồn tư liệu đặc biệt quý giá, đồng thời thuộc những dạng chữ viết Trung Hoa cổ nhất đã được xác nhận."
+  },
+  {
+    "id": "history-world-b01-019",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Khổng Tử là nhà tư tưởng nổi tiếng của nền văn minh nào?",
+    "answers": [
+      "La Mã cổ đại",
+      "Maya",
+      "Ai Cập cổ đại",
+      "Trung Hoa cổ đại"
+    ],
+    "correctAnswer": "Trung Hoa cổ đại",
+    "explanation": "Đáp án đúng: Trung Hoa cổ đại. Khổng Tử là một trong những nhà tư tưởng và nhà giáo có ảnh hưởng sâu sắc trong lịch sử Trung Hoa. Tư tưởng của ông về đạo đức, giáo dục và trật tự xã hội ảnh hưởng lâu dài đến nhiều xã hội Đông Á."
+  },
+  {
+    "id": "history-world-b01-020",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Ai là vị hoàng đế thống nhất Trung Hoa vào năm 221 trước Công nguyên?",
+    "answers": [
+      "Đường Thái Tông",
+      "Hán Vũ Đế",
+      "Khang Hy",
+      "Tần Thủy Hoàng"
+    ],
+    "correctAnswer": "Tần Thủy Hoàng",
+    "explanation": "Đáp án đúng: Tần Thủy Hoàng. Năm 221 trước Công nguyên, Tần vương Doanh Chính hoàn thành việc thống nhất các nước chư hầu lớn và xưng Hoàng đế, trở thành Tần Thủy Hoàng, mở đầu thời kỳ đế chế thống nhất trong lịch sử Trung Hoa."
+  },
+  {
+    "id": "history-world-b01-021",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Một trong những chính sách quan trọng của Tần Thủy Hoàng sau khi thống nhất Trung Hoa là gì?",
+    "answers": [
+      "Chuyển kinh đô sang Rome",
+      "Thống nhất nhiều tiêu chuẩn về chữ viết, tiền tệ và đo lường",
+      "Chia Trung Hoa thành hàng trăm quốc gia độc lập",
+      "Bãi bỏ toàn bộ hệ thống đường sá"
+    ],
+    "correctAnswer": "Thống nhất nhiều tiêu chuẩn về chữ viết, tiền tệ và đo lường",
+    "explanation": "Đáp án đúng: Thống nhất nhiều tiêu chuẩn về chữ viết, tiền tệ và đo lường. Triều Tần tiến hành nhiều biện pháp nhằm tăng cường sự thống nhất hành chính và kinh tế trên lãnh thổ rộng lớn vừa được hợp nhất."
+  },
+  {
+    "id": "history-world-b01-022",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Con đường thương mại cổ đại nối Trung Hoa với Trung Á và xa hơn về phía Tây thường được gọi là gì?",
+    "answers": [
+      "Con đường Hổ phách",
+      "Con đường Gia vị Đại Tây Dương",
+      "Con đường Tơ lụa",
+      "Con đường Inca"
+    ],
+    "correctAnswer": "Con đường Tơ lụa",
+    "explanation": "Đáp án đúng: Con đường Tơ lụa. Đây là tên gọi cho mạng lưới nhiều tuyến thương mại kết nối Đông Á với Trung Á và các khu vực xa hơn, góp phần trao đổi hàng hóa, kỹ thuật, tư tưởng và văn hóa giữa nhiều nền văn minh."
+  },
+  {
+    "id": "history-world-b01-023",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hai thành bang nổi tiếng nhất của Hy Lạp cổ đại là những thành bang nào?",
+    "answers": [
+      "Athens và Sparta",
+      "Memphis và Thebes",
+      "Rome và Carthage",
+      "Babylon và Ur"
+    ],
+    "correctAnswer": "Athens và Sparta",
+    "explanation": "Đáp án đúng: Athens và Sparta. Đây là hai thành bang có ảnh hưởng lớn trong lịch sử Hy Lạp cổ đại nhưng nổi tiếng với những đặc điểm chính trị, xã hội và quân sự khác nhau."
+  },
+  {
+    "id": "history-world-b01-024",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thành bang Athens đặc biệt nổi tiếng trong lịch sử chính trị thế giới với sự phát triển của hình thức nào?",
+    "answers": [
+      "Dân chủ trực tiếp",
+      "Chế độ phong kiến Nhật Bản",
+      "Chế độ Mạc phủ",
+      "Chế độ Pharaoh"
+    ],
+    "correctAnswer": "Dân chủ trực tiếp",
+    "explanation": "Đáp án đúng: Dân chủ trực tiếp. Athens cổ đại phát triển một hình thức dân chủ trong đó một bộ phận công dân nam tự do có quyền trực tiếp tham gia vào các quyết định chính trị. Mô hình này có nhiều giới hạn so với dân chủ hiện đại nhưng có ảnh hưởng lớn trong lịch sử tư tưởng chính trị."
+  },
+  {
+    "id": "history-world-b01-025",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thành bang Sparta của Hy Lạp cổ đại đặc biệt nổi tiếng về lĩnh vực nào?",
+    "answers": [
+      "Ướp xác Pharaoh",
+      "Xây dựng kim tự tháp",
+      "Tổ chức quân sự và truyền thống chiến binh",
+      "Phát minh chữ hình nêm"
+    ],
+    "correctAnswer": "Tổ chức quân sự và truyền thống chiến binh",
+    "explanation": "Đáp án đúng: Tổ chức quân sự và truyền thống chiến binh. Xã hội Sparta đặc biệt coi trọng huấn luyện quân sự và kỷ luật, khiến thành bang này trở thành một trong những lực lượng quân sự nổi tiếng của thế giới Hy Lạp cổ đại."
+  },
+  {
+    "id": "history-world-b01-026",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Trận Marathon năm 490 trước Công nguyên diễn ra trong cuộc chiến giữa người Hy Lạp và đế quốc nào?",
+    "answers": [
+      "Ottoman",
+      "La Mã",
+      "Mông Cổ",
+      "Ba Tư"
+    ],
+    "correctAnswer": "Ba Tư",
+    "explanation": "Đáp án đúng: Đế quốc Ba Tư. Trận Marathon năm 490 trước Công nguyên là một trong những trận đánh nổi tiếng của các cuộc chiến Hy Lạp - Ba Tư, trong đó quân Athens và đồng minh giành chiến thắng trước lực lượng Ba Tư."
+  },
+  {
+    "id": "history-world-b01-027",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Trận Thermopylae năm 480 trước Công nguyên nổi tiếng với lực lượng do vị vua Sparta nào chỉ huy?",
+    "answers": [
+      "Pericles",
+      "Alexander Đại đế",
+      "Leonidas I",
+      "Philip II"
+    ],
+    "correctAnswer": "Leonidas I",
+    "explanation": "Đáp án đúng: Vua Leonidas I. Nhà vua Sparta Leonidas I chỉ huy lực lượng Hy Lạp phòng thủ tại Thermopylae trước đại quân Ba Tư. Dù thất bại, cuộc kháng cự này trở thành một trong những câu chuyện nổi tiếng nhất về tinh thần chiến đấu của người Sparta."
+  },
+  {
+    "id": "history-world-b01-028",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Socrates, Plato và Aristotle nổi tiếng chủ yếu trong lĩnh vực nào?",
+    "answers": [
+      "Ướp xác",
+      "Triết học",
+      "Kiến trúc kim tự tháp",
+      "Đóng tàu"
+    ],
+    "correctAnswer": "Triết học",
+    "explanation": "Đáp án đúng: Triết học. Socrates, Plato và Aristotle là ba trong số những nhà tư tưởng tiêu biểu nhất của Hy Lạp cổ đại. Các tác phẩm và tư tưởng gắn với họ có ảnh hưởng lâu dài đến triết học, khoa học, chính trị và giáo dục phương Tây."
+  },
+  {
+    "id": "history-world-b01-029",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thế vận hội Olympic cổ đại bắt nguồn từ nền văn minh nào?",
+    "answers": [
+      "Ai Cập cổ đại",
+      "Lưỡng Hà",
+      "La Mã",
+      "Hy Lạp cổ đại"
+    ],
+    "correctAnswer": "Hy Lạp cổ đại",
+    "explanation": "Đáp án đúng: Hy Lạp cổ đại. Các kỳ thi đấu Olympic cổ đại được tổ chức tại Olympia và gắn với đời sống tôn giáo, văn hóa của người Hy Lạp. Truyền thống này trở thành nguồn cảm hứng cho phong trào Olympic hiện đại."
+  },
+  {
+    "id": "history-world-b01-030",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Alexander Đại đế là vua của vương quốc cổ đại nào?",
+    "answers": [
+      "Ai Cập",
+      "Carthage",
+      "Babylon",
+      "Macedonia"
+    ],
+    "correctAnswer": "Macedonia",
+    "explanation": "Đáp án đúng: Macedonia. Alexander III của Macedonia, thường được hậu thế gọi là Alexander Đại đế, kế vị vua cha Philip II và trở thành một trong những nhà chinh phục nổi tiếng nhất của thế giới cổ đại."
+  },
+  {
+    "id": "history-world-b01-031",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Alexander Đại đế nổi tiếng với việc đánh bại đế quốc hùng mạnh nào?",
+    "answers": [
+      "Đế quốc Aztec",
+      "Đế quốc Ottoman",
+      "Đế quốc Byzantine",
+      "Đế quốc Achaemenid Ba Tư"
+    ],
+    "correctAnswer": "Đế quốc Achaemenid Ba Tư",
+    "explanation": "Đáp án đúng: Đế quốc Achaemenid Ba Tư. Alexander Đại đế giành nhiều chiến thắng lớn trước quân Ba Tư và cuối cùng làm sụp đổ đế quốc Achaemenid, mở rộng quyền lực Macedonia trên một vùng lãnh thổ rộng lớn."
+  },
+  {
+    "id": "history-world-b01-032",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Các cuộc chinh phục của Alexander Đại đế góp phần mở đầu thời kỳ văn hóa nào?",
+    "answers": [
+      "Thời kỳ Khai sáng",
+      "Thời kỳ Hy Lạp hóa",
+      "Thời kỳ Phục Hưng",
+      "Thời kỳ Cách mạng Công nghiệp"
+    ],
+    "correctAnswer": "Thời kỳ Hy Lạp hóa",
+    "explanation": "Đáp án đúng: Thời kỳ Hy Lạp hóa. Sau những cuộc chinh phục của Alexander, văn hóa và ngôn ngữ Hy Lạp lan rộng, đồng thời giao thoa với các nền văn hóa Ai Cập, Ba Tư và nhiều khu vực châu Á."
+  },
+  {
+    "id": "history-world-b01-033",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thành Rome được hình thành trên bán đảo nào?",
+    "answers": [
+      "Bán đảo Triều Tiên",
+      "Bán đảo Iberia",
+      "Bán đảo Scandinavia",
+      "Bán đảo Ý"
+    ],
+    "correctAnswer": "Bán đảo Ý",
+    "explanation": "Đáp án đúng: Bán đảo Ý. Thành Rome phát triển ở miền trung bán đảo Ý và dần trở thành trung tâm của một nhà nước có ảnh hưởng sâu rộng trong lịch sử Địa Trung Hải."
+  },
+  {
+    "id": "history-world-b01-034",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Theo truyền thống La Mã, nền Cộng hòa La Mã được thành lập vào khoảng năm nào?",
+    "answers": [
+      "221 trước Công nguyên",
+      "27 trước Công nguyên",
+      "509 trước Công nguyên",
+      "476 sau Công nguyên"
+    ],
+    "correctAnswer": "509 trước Công nguyên",
+    "explanation": "Đáp án đúng: khoảng năm 509 trước Công nguyên. Theo truyền thống lịch sử La Mã, chế độ quân chủ bị lật đổ và Cộng hòa La Mã được thành lập vào cuối thế kỷ VI trước Công nguyên."
+  },
+  {
+    "id": "history-world-b01-035",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Các cuộc Chiến tranh Punic diễn ra chủ yếu giữa Cộng hòa La Mã và thế lực nào?",
+    "answers": [
+      "Macedonia",
+      "Athens",
+      "Ai Cập",
+      "Carthage"
+    ],
+    "correctAnswer": "Carthage",
+    "explanation": "Đáp án đúng: Carthage. Rome và Carthage tiến hành ba cuộc Chiến tranh Punic để tranh giành ảnh hưởng tại khu vực Địa Trung Hải trong thế kỷ III và II trước Công nguyên."
+  },
+  {
+    "id": "history-world-b01-036",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Danh tướng Hannibal nổi tiếng trong lịch sử thuộc về quốc gia cổ đại nào?",
+    "answers": [
+      "Sparta",
+      "Carthage",
+      "Rome",
+      "Macedonia"
+    ],
+    "correctAnswer": "Carthage",
+    "explanation": "Đáp án đúng: Carthage. Hannibal Barca là vị danh tướng kiệt xuất của Carthage trong Chiến tranh Punic lần thứ hai, nổi tiếng với cuộc hành quân vượt dãy Alps và nhiều chiến thắng trước quân đội La Mã."
+  },
+  {
+    "id": "history-world-b01-037",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trận Cannae năm 216 trước Công nguyên gắn với chiến thắng nổi tiếng của vị tướng nào?",
+    "answers": [
+      "Julius Caesar",
+      "Hannibal",
+      "Leonidas",
+      "Augustus"
+    ],
+    "correctAnswer": "Hannibal",
+    "explanation": "Đáp án đúng: Hannibal. Tại Cannae năm 216 trước Công nguyên, danh tướng Hannibal của Carthage giành một chiến thắng lớn trước quân La Mã. Trận đánh này thường được nghiên cứu trong lịch sử quân sự vì nghệ thuật bao vây lực lượng đối phương."
+  },
+  {
+    "id": "history-world-b01-038",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Julius Caesar là nhân vật nổi tiếng của nền văn minh nào?",
+    "answers": [
+      "La Mã",
+      "Trung Hoa",
+      "Ai Cập",
+      "Ba Tư"
+    ],
+    "correctAnswer": "La Mã",
+    "explanation": "Đáp án đúng: La Mã. Gaius Julius Caesar là một vị tướng, chính khách và nhà lãnh đạo có ảnh hưởng đặc biệt lớn trong những thập niên cuối của nền Cộng hòa La Mã."
+  },
+  {
+    "id": "history-world-b01-039",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Julius Caesar nổi tiếng với các chiến dịch chinh phục vùng đất nào?",
+    "answers": [
+      "Scandinavia",
+      "Gaul",
+      "Nhật Bản",
+      "Ấn Độ"
+    ],
+    "correctAnswer": "Gaul",
+    "explanation": "Đáp án đúng: Gaul. Trong các cuộc Chiến tranh xứ Gaul, Julius Caesar mở rộng quyền kiểm soát của La Mã trên phần lớn vùng Gaul, tương ứng với nhiều khu vực của Tây Âu ngày nay."
+  },
+  {
+    "id": "history-world-b01-040",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Julius Caesar bị ám sát vào năm nào?",
+    "answers": [
+      "476 sau Công nguyên",
+      "27 trước Công nguyên",
+      "44 trước Công nguyên",
+      "14 sau Công nguyên"
+    ],
+    "correctAnswer": "44 trước Công nguyên",
+    "explanation": "Đáp án đúng: năm 44 trước Công nguyên. Julius Caesar bị một nhóm nguyên lão ám sát vào ngày 15 tháng 3 năm 44 trước Công nguyên. Cái chết của ông làm cuộc khủng hoảng chính trị tại Cộng hòa La Mã tiếp tục trở nên sâu sắc."
+  },
+  {
+    "id": "history-world-b01-041",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Ai thường được xem là vị Hoàng đế đầu tiên của Đế quốc La Mã?",
+    "answers": [
+      "Constantine XI",
+      "Nero",
+      "Julius Caesar",
+      "Augustus"
+    ],
+    "correctAnswer": "Augustus",
+    "explanation": "Đáp án đúng: Augustus. Octavian, người thừa kế của Julius Caesar, được trao danh hiệu Augustus năm 27 trước Công nguyên và thường được xem là vị Hoàng đế đầu tiên của Đế quốc La Mã."
+  },
+  {
+    "id": "history-world-b01-042",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Thuật ngữ 'Pax Romana' dùng để chỉ điều gì?",
+    "answers": [
+      "Một thời kỳ tương đối ổn định và thịnh vượng của Đế quốc La Mã",
+      "Sự sụp đổ của Constantinople",
+      "Cuộc chiến giữa Rome và Carthage",
+      "Cuộc nổi dậy của Sparta"
+    ],
+    "correctAnswer": "Một thời kỳ tương đối ổn định và thịnh vượng của Đế quốc La Mã",
+    "explanation": "Đáp án đúng: Một thời kỳ tương đối ổn định và thịnh vượng của Đế quốc La Mã. Pax Romana thường được dùng để mô tả khoảng hai thế kỷ tương đối ổn định bắt đầu dưới thời Augustus."
+  },
+  {
+    "id": "history-world-b01-043",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đấu trường Colosseum nổi tiếng được xây dựng tại thành phố nào?",
+    "answers": [
+      "Babylon",
+      "Rome",
+      "Alexandria",
+      "Athens"
+    ],
+    "correctAnswer": "Rome",
+    "explanation": "Đáp án đúng: Rome. Colosseum là một trong những công trình kiến trúc nổi tiếng nhất còn lại từ thời Đế quốc La Mã và được xây dựng tại kinh đô Rome."
+  },
+  {
+    "id": "history-world-b01-044",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hệ thống đường bộ rộng lớn của La Mã có vai trò quan trọng nào?",
+    "answers": [
+      "Chỉ nối các kim tự tháp",
+      "Hỗ trợ quân sự, hành chính và thương mại trên toàn đế quốc",
+      "Chỉ phục vụ các đấu sĩ",
+      "Chỉ dùng cho các nghi lễ tôn giáo"
+    ],
+    "correctAnswer": "Hỗ trợ quân sự, hành chính và thương mại trên toàn đế quốc",
+    "explanation": "Đáp án đúng: Hỗ trợ quân sự, hành chính và thương mại trên toàn đế quốc. Mạng lưới đường La Mã giúp quân đội, quan chức, hàng hóa và thông tin di chuyển hiệu quả giữa nhiều khu vực của đế quốc."
+  },
+  {
+    "id": "history-world-b01-045",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Ngôn ngữ Latin của La Mã có ảnh hưởng trực tiếp đến sự hình thành của nhóm ngôn ngữ nào?",
+    "answers": [
+      "Các ngôn ngữ Slav",
+      "Các ngôn ngữ Nhật Bản",
+      "Các ngôn ngữ Turk",
+      "Các ngôn ngữ Romance"
+    ],
+    "correctAnswer": "Các ngôn ngữ Romance",
+    "explanation": "Đáp án đúng: Các ngôn ngữ Romance. Tiếng Latin là nguồn gốc trực tiếp của nhiều ngôn ngữ hiện đại như tiếng Ý, Pháp, Tây Ban Nha, Bồ Đào Nha và Romania."
+  },
+  {
+    "id": "history-world-b01-046",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hoàng đế La Mã Constantine I nổi tiếng với quyết định nào liên quan đến thành Byzantium?",
+    "answers": [
+      "Đổi tên thành Athens",
+      "Phát triển thành phố thành kinh đô Constantinople",
+      "Trao thành phố cho Carthage",
+      "Phá hủy hoàn toàn thành phố"
+    ],
+    "correctAnswer": "Phát triển thành phố thành kinh đô Constantinople",
+    "explanation": "Đáp án đúng: Phát triển thành phố thành kinh đô Constantinople. Hoàng đế Constantine I tái thiết Byzantium và năm 330 khánh thành thành phố này như một kinh đô mới của đế quốc, về sau được biết đến rộng rãi với tên Constantinople."
+  },
+  {
+    "id": "history-world-b01-047",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Đế quốc La Mã được chia lâu dài thành phần Đông và Tây vào cuối thế kỷ nào?",
+    "answers": [
+      "Thế kỷ IV",
+      "Thế kỷ VIII",
+      "Thế kỷ I trước Công nguyên",
+      "Thế kỷ XV"
+    ],
+    "correctAnswer": "Thế kỷ IV",
+    "explanation": "Đáp án đúng: Thế kỷ IV. Sau khi Hoàng đế Theodosius I qua đời năm 395, quyền cai trị đế quốc được chia cho hai người con, và sự phân chia Đông - Tây từ đó trở nên lâu dài."
+  },
+  {
+    "id": "history-world-b01-048",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đế quốc Tây La Mã thường được xem là sụp đổ vào năm nào?",
+    "answers": [
+      "1453",
+      "395",
+      "800",
+      "476"
+    ],
+    "correctAnswer": "476",
+    "explanation": "Đáp án đúng: năm 476. Năm 476, Romulus Augustulus, vị hoàng đế trẻ của Tây La Mã, bị phế truất. Sự kiện này thường được sử dụng như một mốc truyền thống đánh dấu sự kết thúc của Đế quốc Tây La Mã."
+  },
+  {
+    "id": "history-world-b01-049",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Phần phía Đông của Đế quốc La Mã tiếp tục tồn tại sau năm 476 và thường được hậu thế gọi bằng tên nào?",
+    "answers": [
+      "Đế quốc Aztec",
+      "Đế quốc Byzantine",
+      "Đế quốc Maurya",
+      "Đế quốc Inca"
+    ],
+    "correctAnswer": "Đế quốc Byzantine",
+    "explanation": "Đáp án đúng: Đế quốc Byzantine. Phần Đông của Đế quốc La Mã tiếp tục tồn tại thêm gần một thiên niên kỷ với trung tâm tại Constantinople. Các sử gia hiện đại thường gọi nhà nước này là Đế quốc Byzantine."
+  },
+  {
+    "id": "history-world-b01-050",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự thời gian nào sau đây là hợp lý nhất?",
+    "answers": [
+      "Đế quốc La Mã → Ai Cập cổ đại → Hy Lạp cổ đại → Cộng hòa La Mã",
+      "Hy Lạp cổ đại → Đế quốc La Mã → Ai Cập cổ đại → Cộng hòa La Mã",
+      "Cộng hòa La Mã → Ai Cập cổ đại → Đế quốc La Mã → Hy Lạp cổ đại",
+      "Văn minh Ai Cập cổ đại → Hy Lạp cổ đại → Cộng hòa La Mã → Đế quốc La Mã"
+    ],
+    "correctAnswer": "Văn minh Ai Cập cổ đại → Hy Lạp cổ đại → Cộng hòa La Mã → Đế quốc La Mã",
+    "explanation": "Đáp án đúng: Văn minh Ai Cập cổ đại → Hy Lạp cổ đại → Cộng hòa La Mã → Đế quốc La Mã. Đây là trình tự khái quát giúp hình dung sự phát triển của một số nền văn minh lớn quanh khu vực Địa Trung Hải trong thế giới cổ đại."
+  },
+  {
+    "id": "history-world-b02-001",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sự kiện năm 476 thường được dùng để đánh dấu sự kết thúc của đế quốc nào?",
+    "answers": [
+      "Đế quốc Ottoman",
+      "Đế quốc Tây La Mã",
+      "Đế quốc Mông Cổ",
+      "Đế quốc Byzantine"
+    ],
+    "correctAnswer": "Đế quốc Tây La Mã",
+    "explanation": "Đáp án đúng: Đế quốc Tây La Mã. Năm 476, Hoàng đế Romulus Augustulus bị phế truất. Sự kiện này thường được xem là một mốc quan trọng đánh dấu sự kết thúc của Đế quốc Tây La Mã và mở đầu thời kỳ Trung Cổ tại Tây Âu."
+  },
+  {
+    "id": "history-world-b02-002",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sau khi Tây La Mã sụp đổ, phần phía Đông của Đế quốc La Mã tiếp tục tồn tại với tên gọi phổ biến nào?",
+    "answers": [
+      "Đế quốc Byzantine",
+      "Đế quốc Inca",
+      "Đế quốc Mali",
+      "Đế quốc Aztec"
+    ],
+    "correctAnswer": "Đế quốc Byzantine",
+    "explanation": "Đáp án đúng: Đế quốc Byzantine. Phần phía Đông của Đế quốc La Mã tiếp tục tồn tại với kinh đô Constantinople và duy trì nhiều truyền thống La Mã trong gần một nghìn năm sau sự sụp đổ của Tây La Mã."
+  },
+  {
+    "id": "history-world-b02-003",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Kinh đô của Đế quốc Byzantine là thành phố nào?",
+    "answers": [
+      "London",
+      "Madrid",
+      "Paris",
+      "Constantinople"
+    ],
+    "correctAnswer": "Constantinople",
+    "explanation": "Đáp án đúng: Constantinople. Thành phố Constantinople nằm tại vị trí chiến lược giữa châu Âu và châu Á, trở thành trung tâm chính trị, kinh tế và văn hóa quan trọng của Đế quốc Byzantine."
+  },
+  {
+    "id": "history-world-b02-004",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hoàng đế Justinian I là vị quân chủ nổi tiếng của đế quốc nào?",
+    "answers": [
+      "Aztec",
+      "Inca",
+      "Byzantine",
+      "Mông Cổ"
+    ],
+    "correctAnswer": "Byzantine",
+    "explanation": "Đáp án đúng: Byzantine. Hoàng đế Justinian I là một trong những vị quân chủ nổi bật nhất của Đế quốc Byzantine, nổi tiếng với những cải cách pháp luật, các chiến dịch quân sự và nhiều công trình kiến trúc lớn."
+  },
+  {
+    "id": "history-world-b02-005",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Nhà thờ Hagia Sophia nổi tiếng được xây dựng dưới triều đại của vị Hoàng đế Byzantine nào?",
+    "answers": [
+      "Napoleon",
+      "Justinian I",
+      "Augustus",
+      "Charlemagne"
+    ],
+    "correctAnswer": "Justinian I",
+    "explanation": "Đáp án đúng: Hoàng đế Justinian I. Hagia Sophia được xây dựng tại Constantinople dưới triều Justinian I và trở thành một trong những công trình kiến trúc nổi tiếng nhất của thế giới Byzantine."
+  },
+  {
+    "id": "history-world-b02-006",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hồi giáo ra đời vào khoảng thế kỷ nào?",
+    "answers": [
+      "Thế kỷ VII",
+      "Thế kỷ I",
+      "Thế kỷ XV",
+      "Thế kỷ XVIII"
+    ],
+    "correctAnswer": "Thế kỷ VII",
+    "explanation": "Đáp án đúng: Thế kỷ VII. Hồi giáo xuất hiện tại bán đảo Ả Rập vào đầu thế kỷ VII và sau đó phát triển thành một tôn giáo lớn có ảnh hưởng sâu rộng trong lịch sử thế giới."
+  },
+  {
+    "id": "history-world-b02-007",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hồi giáo ra đời tại khu vực nào?",
+    "answers": [
+      "Bán đảo Ả Rập",
+      "Nhật Bản",
+      "Nam Mỹ",
+      "Bán đảo Scandinavia"
+    ],
+    "correctAnswer": "Bán đảo Ả Rập",
+    "explanation": "Đáp án đúng: Bán đảo Ả Rập. Hồi giáo hình thành tại bán đảo Ả Rập vào thế kỷ VII và nhanh chóng có ảnh hưởng đến một khu vực rộng lớn của Tây Á, Bắc Phi và nhiều vùng khác."
+  },
+  {
+    "id": "history-world-b02-008",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhà tiên tri Muhammad gắn liền với sự ra đời của tôn giáo nào?",
+    "answers": [
+      "Thần đạo",
+      "Ấn Độ giáo",
+      "Hồi giáo",
+      "Phật giáo"
+    ],
+    "correctAnswer": "Hồi giáo",
+    "explanation": "Đáp án đúng: Hồi giáo. Nhà tiên tri Muhammad là nhân vật trung tâm trong sự hình thành của Hồi giáo tại bán đảo Ả Rập vào thế kỷ VII."
+  },
+  {
+    "id": "history-world-b02-009",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thánh địa Mecca nằm tại quốc gia hiện đại nào?",
+    "answers": [
+      "Ả Rập Xê Út",
+      "Thổ Nhĩ Kỳ",
+      "Ai Cập",
+      "Ấn Độ"
+    ],
+    "correctAnswer": "Ả Rập Xê Út",
+    "explanation": "Đáp án đúng: Ả Rập Xê Út. Mecca là thành phố có vị trí đặc biệt quan trọng đối với lịch sử và tín ngưỡng Hồi giáo, ngày nay thuộc lãnh thổ Ả Rập Xê Út."
+  },
+  {
+    "id": "history-world-b02-010",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Charlemagne là vị quân chủ nổi tiếng của vương quốc nào?",
+    "answers": [
+      "Aztec",
+      "Inca",
+      "Ba Tư",
+      "Frank"
+    ],
+    "correctAnswer": "Frank",
+    "explanation": "Đáp án đúng: Vương quốc Frank. Charlemagne là một trong những vị quân chủ có ảnh hưởng lớn của châu Âu thời Trung Cổ, xây dựng một đế chế rộng lớn tại Tây và Trung Âu."
+  },
+  {
+    "id": "history-world-b02-011",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Charlemagne được phong Hoàng đế vào năm 800 tại thành phố nào?",
+    "answers": [
+      "Moscow",
+      "Rome",
+      "London",
+      "Lisbon"
+    ],
+    "correctAnswer": "Rome",
+    "explanation": "Đáp án đúng: Rome. Vào lễ Giáng sinh năm 800, Charlemagne được Giáo hoàng Leo III phong Hoàng đế tại Rome, một sự kiện quan trọng trong lịch sử chính trị Tây Âu thời Trung Cổ."
+  },
+  {
+    "id": "history-world-b02-012",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Trong xã hội phong kiến châu Âu, tầng lớp sở hữu nhiều đất đai và có quyền lực lớn thường là ai?",
+    "answers": [
+      "Quý tộc phong kiến",
+      "Thương nhân Aztec",
+      "Samurai Nhật Bản",
+      "Nô lệ Ai Cập"
+    ],
+    "correctAnswer": "Quý tộc phong kiến",
+    "explanation": "Đáp án đúng: Quý tộc phong kiến. Trong xã hội phong kiến Tây Âu, đất đai là một cơ sở quan trọng của quyền lực và tầng lớp quý tộc nắm giữ nhiều lãnh địa."
+  },
+  {
+    "id": "history-world-b02-013",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Các lâu đài kiên cố là hình ảnh đặc trưng của khu vực nào trong thời Trung Cổ?",
+    "answers": [
+      "Australia cổ đại",
+      "Polynesia",
+      "Châu Âu",
+      "Nam Cực"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Đáp án đúng: Châu Âu. Những lâu đài kiên cố gắn với tầng lớp quý tộc, chiến tranh và hệ thống lãnh địa, trở thành một trong những hình ảnh tiêu biểu của châu Âu thời Trung Cổ."
+  },
+  {
+    "id": "history-world-b02-014",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Người Viking có nguồn gốc chủ yếu từ khu vực nào của châu Âu?",
+    "answers": [
+      "Scandinavia",
+      "Balkan",
+      "Iberia",
+      "Sicily"
+    ],
+    "correctAnswer": "Scandinavia",
+    "explanation": "Đáp án đúng: Scandinavia. Người Viking có nguồn gốc chủ yếu từ các vùng đất tương ứng với Đan Mạch, Na Uy và Thụy Điển ngày nay."
+  },
+  {
+    "id": "history-world-b02-015",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Người Viking đặc biệt nổi tiếng với khả năng nào?",
+    "answers": [
+      "Thuần hóa voi chiến",
+      "Đi biển và hàng hải",
+      "Ướp xác",
+      "Xây kim tự tháp"
+    ],
+    "correctAnswer": "Đi biển và hàng hải",
+    "explanation": "Đáp án đúng: Đi biển và hàng hải. Người Viking là những thủy thủ và nhà hàng hải tài giỏi, thực hiện nhiều chuyến đi xa để buôn bán, định cư, thám hiểm và tiến hành chiến tranh."
+  },
+  {
+    "id": "history-world-b02-016",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Nhà thám hiểm Viking Leif Erikson được cho là đã đặt chân đến khu vực nào khoảng năm 1000?",
+    "answers": [
+      "Bắc Mỹ",
+      "Nam Cực",
+      "Nam Phi",
+      "Australia"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Đáp án đúng: Bắc Mỹ. Leif Erikson và những người Norse được cho là đã đến Bắc Mỹ khoảng năm 1000, nhiều thế kỷ trước chuyến đi nổi tiếng của Christopher Columbus."
+  },
+  {
+    "id": "history-world-b02-017",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Các cuộc Thập tự chinh chủ yếu diễn ra trong thời kỳ lịch sử nào?",
+    "answers": [
+      "Chiến tranh Lạnh",
+      "Cổ đại",
+      "Trung Cổ",
+      "Cách mạng Công nghiệp"
+    ],
+    "correctAnswer": "Trung Cổ",
+    "explanation": "Đáp án đúng: Trung Cổ. Các cuộc Thập tự chinh diễn ra chủ yếu từ cuối thế kỷ XI đến cuối thế kỷ XIII và trở thành một phần quan trọng của lịch sử Trung Đông và châu Âu thời Trung Cổ."
+  },
+  {
+    "id": "history-world-b02-018",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thành phố nào giữ vị trí đặc biệt quan trọng trong các cuộc Thập tự chinh?",
+    "answers": [
+      "Mexico City",
+      "Jerusalem",
+      "Tokyo",
+      "Beijing"
+    ],
+    "correctAnswer": "Jerusalem",
+    "explanation": "Đáp án đúng: Jerusalem. Thành phố Jerusalem có ý nghĩa tôn giáo đặc biệt đối với nhiều cộng đồng và trở thành một trong những trung tâm chính của các cuộc xung đột trong thời kỳ Thập tự chinh."
+  },
+  {
+    "id": "history-world-b02-019",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Vị lãnh tụ Hồi giáo nổi tiếng giành lại Jerusalem năm 1187 là ai?",
+    "answers": [
+      "Charlemagne",
+      "Julius Caesar",
+      "Genghis Khan",
+      "Saladin"
+    ],
+    "correctAnswer": "Saladin",
+    "explanation": "Đáp án đúng: Saladin. Sultan Saladin là một nhà lãnh đạo quân sự và chính trị nổi tiếng của thế giới Hồi giáo thời Trung Cổ. Sau chiến thắng tại Hattin năm 1187, lực lượng của ông giành lại Jerusalem."
+  },
+  {
+    "id": "history-world-b02-020",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Ai là người sáng lập Đế quốc Mông Cổ?",
+    "answers": [
+      "Thành Cát Tư Hãn",
+      "Kublai Khan",
+      "Tamerlane",
+      "Saladin"
+    ],
+    "correctAnswer": "Thành Cát Tư Hãn",
+    "explanation": "Đáp án đúng: Thành Cát Tư Hãn. Ông thống nhất nhiều bộ lạc trên thảo nguyên Mông Cổ và năm 1206 được tôn làm Thành Cát Tư Hãn, đặt nền móng cho sự hình thành của Đế quốc Mông Cổ."
+  },
+  {
+    "id": "history-world-b02-021",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Đế quốc Mông Cổ nổi tiếng trong lịch sử vì đặc điểm nào?",
+    "answers": [
+      "Chỉ kiểm soát một hòn đảo nhỏ",
+      "Không tiến hành các cuộc chinh phục",
+      "Chỉ tồn tại tại Bắc Phi",
+      "Trở thành đế quốc lục địa liên tục lớn nhất trong lịch sử"
+    ],
+    "correctAnswer": "Trở thành đế quốc lục địa liên tục lớn nhất trong lịch sử",
+    "explanation": "Đáp án đúng: Trở thành đế quốc lục địa liên tục lớn nhất trong lịch sử. Các cuộc chinh phục của người Mông Cổ trong thế kỷ XIII tạo nên một đế quốc rộng lớn trải dài qua phần lớn lục địa Á - Âu."
+  },
+  {
+    "id": "history-world-b02-022",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Quân đội Mông Cổ thời Thành Cát Tư Hãn đặc biệt nổi tiếng với lực lượng nào?",
+    "answers": [
+      "Xe tăng",
+      "Kỵ binh",
+      "Hải quân tàu sân bay",
+      "Không quân"
+    ],
+    "correctAnswer": "Kỵ binh",
+    "explanation": "Đáp án đúng: Kỵ binh. Quân đội Mông Cổ nổi tiếng với lực lượng kỵ binh cơ động cao, khả năng sử dụng cung trên lưng ngựa và tổ chức quân sự hiệu quả."
+  },
+  {
+    "id": "history-world-b02-023",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hốt Tất Liệt, cháu của Thành Cát Tư Hãn, lập ra triều đại nào tại Trung Quốc?",
+    "answers": [
+      "Nhà Đường",
+      "Nhà Hán",
+      "Nhà Minh",
+      "Nhà Nguyên"
+    ],
+    "correctAnswer": "Nhà Nguyên",
+    "explanation": "Đáp án đúng: Nhà Nguyên. Hốt Tất Liệt, tức Kublai Khan, thành lập nhà Nguyên và hoàn thành quá trình chinh phục Nam Tống, trở thành một vị hoàng đế quan trọng trong lịch sử Trung Quốc và Đế quốc Mông Cổ."
+  },
+  {
+    "id": "history-world-b02-024",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Marco Polo là nhà du hành nổi tiếng đến từ thành phố nào của châu Âu?",
+    "answers": [
+      "Berlin",
+      "London",
+      "Moscow",
+      "Venice"
+    ],
+    "correctAnswer": "Venice",
+    "explanation": "Đáp án đúng: Venice. Marco Polo là thương nhân và nhà du hành người Venice, nổi tiếng với những câu chuyện về chuyến đi dài qua châu Á trong thế kỷ XIII."
+  },
+  {
+    "id": "history-world-b02-025",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Các câu chuyện về chuyến đi của Marco Polo góp phần giúp người châu Âu hiểu biết nhiều hơn về khu vực nào?",
+    "answers": [
+      "Australia",
+      "Bắc Cực",
+      "Nam Cực",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Đáp án đúng: Châu Á. Những câu chuyện gắn với hành trình của Marco Polo giúp nhiều người châu Âu thời Trung Cổ biết thêm về các vùng đất, thành phố và hoạt động thương mại tại châu Á."
+  },
+  {
+    "id": "history-world-b02-026",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đại dịch gây thiệt hại nhân khẩu cực lớn tại châu Âu vào giữa thế kỷ XIV thường được gọi là gì?",
+    "answers": [
+      "Cái Chết Đen",
+      "Dịch Justinian",
+      "Cúm Tây Ban Nha",
+      "Đậu mùa Aztec"
+    ],
+    "correctAnswer": "Cái Chết Đen",
+    "explanation": "Đáp án đúng: Cái Chết Đen. Đại dịch giữa thế kỷ XIV gây ra tổn thất nhân mạng rất lớn tại châu Âu và nhiều khu vực Á - Âu, để lại những hậu quả sâu sắc về dân số, kinh tế và xã hội."
+  },
+  {
+    "id": "history-world-b02-027",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Cái Chết Đen tàn phá châu Âu mạnh nhất vào khoảng thời gian nào?",
+    "answers": [
+      "1347 - 1351",
+      "1914 - 1918",
+      "476 - 500",
+      "1492 - 1500"
+    ],
+    "correctAnswer": "1347 - 1351",
+    "explanation": "Đáp án đúng: khoảng 1347 - 1351. Đây là giai đoạn Cái Chết Đen lan rộng và gây thiệt hại đặc biệt nghiêm trọng tại châu Âu."
+  },
+  {
+    "id": "history-world-b02-028",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Chiến tranh Trăm năm chủ yếu diễn ra giữa hai vương quốc nào?",
+    "answers": [
+      "Nga và Thụy Điển",
+      "Anh và Pháp",
+      "Tây Ban Nha và Bồ Đào Nha",
+      "Áo và Ottoman"
+    ],
+    "correctAnswer": "Anh và Pháp",
+    "explanation": "Đáp án đúng: Anh và Pháp. Chiến tranh Trăm năm là một chuỗi xung đột kéo dài giữa các vương triều Anh và Pháp từ năm 1337 đến 1453."
+  },
+  {
+    "id": "history-world-b02-029",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Nữ anh hùng Joan of Arc gắn liền với quốc gia nào trong Chiến tranh Trăm năm?",
+    "answers": [
+      "Ý",
+      "Anh",
+      "Pháp",
+      "Đức"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Đáp án đúng: Pháp. Jeanne d'Arc, thường được biết đến với tên Joan of Arc, là một nữ anh hùng nổi tiếng của nước Pháp. Bà có vai trò quan trọng trong giai đoạn cuối của Chiến tranh Trăm năm và trở thành một nhân vật được trân trọng trong lịch sử nước Pháp."
+  },
+  {
+    "id": "history-world-b02-030",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Joan of Arc nổi tiếng với việc góp phần giúp quân Pháp giải vây thành phố nào năm 1429?",
+    "answers": [
+      "Vienna",
+      "Madrid",
+      "Rome",
+      "Orléans"
+    ],
+    "correctAnswer": "Orléans",
+    "explanation": "Đáp án đúng: Orléans. Năm 1429, Joan of Arc góp phần quan trọng trong việc giải vây Orléans, một thắng lợi có ý nghĩa lớn đối với tinh thần và cục diện của quân Pháp trong Chiến tranh Trăm năm."
+  },
+  {
+    "id": "history-world-b02-031",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Chiến tranh Trăm năm kết thúc vào năm nào?",
+    "answers": [
+      "1066",
+      "1453",
+      "1492",
+      "1215"
+    ],
+    "correctAnswer": "1453",
+    "explanation": "Đáp án đúng: năm 1453. Chiến tranh Trăm năm giữa Anh và Pháp kết thúc năm 1453 với thắng lợi cuối cùng nghiêng về phía Pháp trên phần lớn lãnh thổ."
+  },
+  {
+    "id": "history-world-b02-032",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thành Constantinople thất thủ vào năm nào?",
+    "answers": [
+      "1517",
+      "1453",
+      "1789",
+      "1492"
+    ],
+    "correctAnswer": "1453",
+    "explanation": "Đáp án đúng: năm 1453. Constantinople thất thủ năm 1453 sau cuộc vây hãm của quân Ottoman, chấm dứt lịch sử lâu dài của Đế quốc Byzantine."
+  },
+  {
+    "id": "history-world-b02-033",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đế quốc nào chinh phục Constantinople năm 1453?",
+    "answers": [
+      "Đế quốc Ottoman",
+      "Đế quốc Aztec",
+      "Đế quốc Tây La Mã",
+      "Đế quốc Mông Cổ"
+    ],
+    "correctAnswer": "Đế quốc Ottoman",
+    "explanation": "Đáp án đúng: Đế quốc Ottoman. Năm 1453, quân đội Ottoman dưới quyền Sultan Mehmed II chinh phục Constantinople, đưa thành phố trở thành một trung tâm quan trọng của Đế quốc Ottoman."
+  },
+  {
+    "id": "history-world-b02-034",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Vị Sultan Ottoman chỉ huy cuộc chinh phục Constantinople năm 1453 là ai?",
+    "answers": [
+      "Osman II",
+      "Suleiman I",
+      "Mehmed II",
+      "Saladin"
+    ],
+    "correctAnswer": "Mehmed II",
+    "explanation": "Đáp án đúng: Sultan Mehmed II. Ông trực tiếp lãnh đạo cuộc chinh phục Constantinople năm 1453 và sau chiến thắng được biết đến rộng rãi với danh hiệu Mehmed the Conqueror."
+  },
+  {
+    "id": "history-world-b02-035",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Sự kiện Constantinople thất thủ năm 1453 đánh dấu sự kết thúc của đế quốc nào?",
+    "answers": [
+      "Đế quốc Anh",
+      "Đế quốc Tây Ban Nha",
+      "Đế quốc Byzantine",
+      "Đế quốc Ottoman"
+    ],
+    "correctAnswer": "Đế quốc Byzantine",
+    "explanation": "Đáp án đúng: Đế quốc Byzantine. Constantinople thất thủ năm 1453 đã chấm dứt Đế quốc Byzantine, nhà nước kế tục phần phía Đông của Đế quốc La Mã đã tồn tại trong nhiều thế kỷ."
+  },
+  {
+    "id": "history-world-b02-036",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự nào sau đây phản ánh đúng nhất các mốc lớn của lịch sử Trung Cổ?",
+    "answers": [
+      "Tây La Mã sụp đổ → Charlemagne → Thập tự chinh → Đế quốc Mông Cổ → Cái Chết Đen → Constantinople thất thủ",
+      "Cái Chết Đen → Charlemagne → Tây La Mã sụp đổ → Đế quốc Mông Cổ → Constantinople thất thủ → Thập tự chinh",
+      "Đế quốc Mông Cổ → Tây La Mã sụp đổ → Charlemagne → Cái Chết Đen → Thập tự chinh → Constantinople thất thủ",
+      "Constantinople thất thủ → Tây La Mã sụp đổ → Thập tự chinh → Charlemagne → Đế quốc Mông Cổ → Cái Chết Đen"
+    ],
+    "correctAnswer": "Tây La Mã sụp đổ → Charlemagne → Thập tự chinh → Đế quốc Mông Cổ → Cái Chết Đen → Constantinople thất thủ",
+    "explanation": "Đáp án đúng: Tây La Mã sụp đổ → Charlemagne → Thập tự chinh → Đế quốc Mông Cổ → Cái Chết Đen → Constantinople thất thủ. Chuỗi sự kiện này khái quát những mốc lớn từ đầu thời Trung Cổ ở châu Âu cho đến giữa thế kỷ XV."
+  },
+  {
+    "id": "history-world-b03-001",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Phong trào Phục Hưng bắt đầu phát triển mạnh trước tiên tại khu vực nào của châu Âu?",
+    "answers": [
+      "Đồng bằng Nga",
+      "Quần đảo Anh",
+      "Các thành bang trên bán đảo Ý",
+      "Bán đảo Scandinavia"
+    ],
+    "correctAnswer": "Các thành bang trên bán đảo Ý",
+    "explanation": "Đáp án đúng: Các thành bang trên bán đảo Ý. Phong trào Phục Hưng phát triển mạnh tại những trung tâm như Florence, Venice và Rome trước khi lan rộng sang nhiều khu vực khác của châu Âu."
+  },
+  {
+    "id": "history-world-b03-002",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Phong trào Phục Hưng đặc biệt đề cao việc tìm hiểu lại di sản của những nền văn minh cổ đại nào?",
+    "answers": [
+      "Hy Lạp và La Mã",
+      "Maya và Mông Cổ",
+      "Aztec và Inca",
+      "Viking và Ottoman"
+    ],
+    "correctAnswer": "Hy Lạp và La Mã",
+    "explanation": "Đáp án đúng: Hy Lạp và La Mã. Các học giả và nghệ sĩ thời Phục Hưng quan tâm sâu sắc đến di sản văn hóa, nghệ thuật, triết học và khoa học của thế giới Hy Lạp - La Mã cổ đại."
+  },
+  {
+    "id": "history-world-b03-003",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Leonardo da Vinci là nhân vật tiêu biểu của thời kỳ lịch sử nào?",
+    "answers": [
+      "Cách mạng Công nghiệp",
+      "Trung Cổ sơ kỳ",
+      "Chiến tranh Lạnh",
+      "Phục Hưng"
+    ],
+    "correctAnswer": "Phục Hưng",
+    "explanation": "Đáp án đúng: Phục Hưng. Leonardo da Vinci là một trong những nhân vật nổi bật nhất của thời đại Phục Hưng, để lại dấu ấn trong hội họa, nghiên cứu khoa học, kỹ thuật và nhiều lĩnh vực khác."
+  },
+  {
+    "id": "history-world-b03-004",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Tác phẩm Mona Lisa nổi tiếng gắn với nghệ sĩ nào?",
+    "answers": [
+      "Galileo Galilei",
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael"
+    ],
+    "correctAnswer": "Leonardo da Vinci",
+    "explanation": "Đáp án đúng: Leonardo da Vinci. Mona Lisa là một trong những tác phẩm hội họa nổi tiếng nhất của Leonardo da Vinci và trở thành một biểu tượng của nghệ thuật thời Phục Hưng."
+  },
+  {
+    "id": "history-world-b03-005",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Michelangelo nổi tiếng với việc thực hiện nhiều tác phẩm tại công trình nào ở Vatican?",
+    "answers": [
+      "Hagia Sophia",
+      "Đấu trường Colosseum",
+      "Đền Parthenon",
+      "Nhà nguyện Sistine"
+    ],
+    "correctAnswer": "Nhà nguyện Sistine",
+    "explanation": "Đáp án đúng: Nhà nguyện Sistine. Michelangelo là một trong những bậc thầy lớn của nghệ thuật Phục Hưng, nổi tiếng với các tác phẩm điêu khắc và những bức bích họa tại Nhà nguyện Sistine."
+  },
+  {
+    "id": "history-world-b03-006",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Johannes Gutenberg nổi tiếng với bước tiến quan trọng nào tại châu Âu vào thế kỷ XV?",
+    "answers": [
+      "Phát minh điện thoại",
+      "Chế tạo máy bay",
+      "Phát minh động cơ hơi nước",
+      "Phát triển kỹ thuật in bằng chữ rời kim loại"
+    ],
+    "correctAnswer": "Phát triển kỹ thuật in bằng chữ rời kim loại",
+    "explanation": "Đáp án đúng: Phát triển kỹ thuật in bằng chữ rời kim loại. Công nghệ in của Johannes Gutenberg vào thế kỷ XV giúp sách và kiến thức được phổ biến rộng rãi hơn tại châu Âu."
+  },
+  {
+    "id": "history-world-b03-007",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Sự phát triển của máy in tại châu Âu có tác động lớn nhất nào sau đây?",
+    "answers": [
+      "Làm hoạt động hàng hải biến mất",
+      "Giúp sách và kiến thức được phổ biến rộng hơn",
+      "Thay thế ngay toàn bộ chữ viết",
+      "Chấm dứt hoàn toàn chiến tranh"
+    ],
+    "correctAnswer": "Giúp sách và kiến thức được phổ biến rộng hơn",
+    "explanation": "Đáp án đúng: Giúp sách và kiến thức được phổ biến rộng hơn. Kỹ thuật in giúp giảm đáng kể chi phí sao chép văn bản và góp phần thúc đẩy giáo dục, khoa học, tôn giáo và trao đổi tư tưởng."
+  },
+  {
+    "id": "history-world-b03-008",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Các cuộc đại phát kiến địa lý của người châu Âu phát triển mạnh vào khoảng thời gian nào?",
+    "answers": [
+      "Thế kỷ IX - X",
+      "Thế kỷ V - VI",
+      "Thế kỷ XV - XVI",
+      "Thế kỷ XX"
+    ],
+    "correctAnswer": "Thế kỷ XV - XVI",
+    "explanation": "Đáp án đúng: Thế kỷ XV - XVI. Đây là thời kỳ các nhà hàng hải châu Âu thực hiện nhiều chuyến đi xa, mở rộng đáng kể hiểu biết và các tuyến giao thương giữa những khu vực trên thế giới."
+  },
+  {
+    "id": "history-world-b03-009",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Christopher Columbus thực hiện chuyến vượt Đại Tây Dương nổi tiếng vào năm nào?",
+    "answers": [
+      "1492",
+      "1789",
+      "1453",
+      "1517"
+    ],
+    "correctAnswer": "1492",
+    "explanation": "Đáp án đúng: năm 1492. Christopher Columbus thực hiện chuyến vượt Đại Tây Dương dưới sự bảo trợ của vương quyền Tây Ban Nha và đến vùng Caribe, mở đầu một thời kỳ tiếp xúc lâu dài giữa châu Âu và châu Mỹ."
+  },
+  {
+    "id": "history-world-b03-010",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Christopher Columbus thực hiện chuyến đi năm 1492 dưới sự bảo trợ của vương quốc nào?",
+    "answers": [
+      "Tây Ban Nha",
+      "Anh",
+      "Nga",
+      "Thụy Điển"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Đáp án đúng: Tây Ban Nha. Chuyến đi của Columbus được bảo trợ bởi vương quyền Tây Ban Nha và trở thành một trong những sự kiện quan trọng của thời đại khám phá địa lý."
+  },
+  {
+    "id": "history-world-b03-011",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhà hàng hải Vasco da Gama nổi tiếng với việc mở tuyến đường biển từ châu Âu đến khu vực nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Ấn Độ",
+      "Nam Cực",
+      "Nhật Bản qua Thái Bình Dương"
+    ],
+    "correctAnswer": "Ấn Độ",
+    "explanation": "Đáp án đúng: Ấn Độ. Vasco da Gama chỉ huy chuyến hải hành vòng qua cực nam châu Phi và đến Ấn Độ năm 1498, mở ra một tuyến đường biển quan trọng giữa châu Âu và châu Á."
+  },
+  {
+    "id": "history-world-b03-012",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Vasco da Gama là nhà hàng hải phục vụ quốc gia nào?",
+    "answers": [
+      "Đức",
+      "Bồ Đào Nha",
+      "Nga",
+      "Pháp"
+    ],
+    "correctAnswer": "Bồ Đào Nha",
+    "explanation": "Đáp án đúng: Bồ Đào Nha. Vasco da Gama là nhà hàng hải Bồ Đào Nha, quốc gia tiên phong trong nhiều cuộc thám hiểm hàng hải của châu Âu vào thế kỷ XV và XVI."
+  },
+  {
+    "id": "history-world-b03-013",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Đoàn thám hiểm nào thực hiện chuyến đi đầu tiên vòng quanh thế giới?",
+    "answers": [
+      "Đoàn của Leif Erikson",
+      "Đoàn của Christopher Columbus",
+      "Đoàn của Marco Polo",
+      "Đoàn thám hiểm do Ferdinand Magellan khởi xướng"
+    ],
+    "correctAnswer": "Đoàn thám hiểm do Ferdinand Magellan khởi xướng",
+    "explanation": "Đáp án đúng: Đoàn thám hiểm do Ferdinand Magellan khởi xướng. Đoàn khởi hành năm 1519. Magellan mất trong hành trình, nhưng đoàn tàu dưới sự chỉ huy cuối cùng của Juan Sebastián Elcano hoàn thành chuyến vòng quanh thế giới năm 1522."
+  },
+  {
+    "id": "history-world-b03-014",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đế quốc Aztec phát triển tại khu vực thuộc quốc gia hiện đại nào?",
+    "answers": [
+      "Canada",
+      "Mexico",
+      "Brazil",
+      "Argentina"
+    ],
+    "correctAnswer": "Mexico",
+    "explanation": "Đáp án đúng: Mexico. Đế quốc Aztec phát triển mạnh tại khu vực miền trung Mexico trước khi người Tây Ban Nha tiến hành cuộc chinh phục vào đầu thế kỷ XVI."
+  },
+  {
+    "id": "history-world-b03-015",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hernán Cortés gắn với cuộc chinh phục đế quốc nào?",
+    "answers": [
+      "Aztec",
+      "Inca",
+      "Mông Cổ",
+      "Ottoman"
+    ],
+    "correctAnswer": "Aztec",
+    "explanation": "Đáp án đúng: Đế quốc Aztec. Hernán Cortés dẫn lực lượng Tây Ban Nha cùng các đồng minh bản địa trong cuộc chiến dẫn tới sự sụp đổ của nhà nước Aztec vào đầu thế kỷ XVI."
+  },
+  {
+    "id": "history-world-b03-016",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đế quốc Inca phát triển chủ yếu tại khu vực nào?",
+    "answers": [
+      "Bắc Âu",
+      "Dãy Andes ở Nam Mỹ",
+      "Trung Á",
+      "Bắc Phi"
+    ],
+    "correctAnswer": "Dãy Andes ở Nam Mỹ",
+    "explanation": "Đáp án đúng: Dãy Andes ở Nam Mỹ. Đế quốc Inca từng kiểm soát một vùng lãnh thổ rộng lớn dọc dãy Andes, với trung tâm chính trị đặt tại Cusco."
+  },
+  {
+    "id": "history-world-b03-017",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Francisco Pizarro gắn với cuộc chinh phục đế quốc nào?",
+    "answers": [
+      "Aztec",
+      "Inca",
+      "Byzantine",
+      "Ottoman"
+    ],
+    "correctAnswer": "Inca",
+    "explanation": "Đáp án đúng: Đế quốc Inca. Francisco Pizarro dẫn lực lượng Tây Ban Nha tham gia cuộc chinh phục Đế quốc Inca trong thế kỷ XVI."
+  },
+  {
+    "id": "history-world-b03-018",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Martin Luther gắn liền với phong trào lớn nào tại châu Âu thế kỷ XVI?",
+    "answers": [
+      "Cách mạng Pháp",
+      "Cách mạng Công nghiệp",
+      "Cải cách Tin Lành",
+      "Phong trào Phục quốc Do Thái"
+    ],
+    "correctAnswer": "Cải cách Tin Lành",
+    "explanation": "Đáp án đúng: Cải cách Tin Lành. Martin Luther là một trong những nhân vật trung tâm của phong trào Cải cách tôn giáo tại châu Âu vào đầu thế kỷ XVI."
+  },
+  {
+    "id": "history-world-b03-019",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Mốc năm 1517 thường gắn với hành động nổi tiếng nào của Martin Luther?",
+    "answers": [
+      "Khám phá châu Mỹ",
+      "Phát minh động cơ hơi nước",
+      "Công bố 95 luận đề",
+      "Trở thành Hoàng đế La Mã"
+    ],
+    "correctAnswer": "Công bố 95 luận đề",
+    "explanation": "Đáp án đúng: Công bố 95 luận đề. Năm 1517 thường được xem là một mốc quan trọng của phong trào Cải cách Tin Lành gắn với Martin Luther."
+  },
+  {
+    "id": "history-world-b03-020",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đế quốc Ottoman đạt đến thời kỳ hùng mạnh trong thế kỷ XVI dưới triều vị Sultan nào?",
+    "answers": [
+      "Mehmed I",
+      "Suleiman I",
+      "Saladin",
+      "Hannibal"
+    ],
+    "correctAnswer": "Suleiman I",
+    "explanation": "Đáp án đúng: Sultan Suleiman I. Dưới thời Suleiman I, thường được gọi là Suleiman Đại đế, Đế quốc Ottoman đạt tới một trong những giai đoạn phát triển mạnh nhất về lãnh thổ, quân sự, pháp luật và văn hóa."
+  },
+  {
+    "id": "history-world-b03-021",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Đế quốc Ottoman từng kiểm soát lãnh thổ rộng lớn trải trên những châu lục nào?",
+    "answers": [
+      "Chỉ Bắc Mỹ",
+      "Châu Âu, châu Á và châu Phi",
+      "Chỉ Nam Mỹ",
+      "Châu Úc và Nam Cực"
+    ],
+    "correctAnswer": "Châu Âu, châu Á và châu Phi",
+    "explanation": "Đáp án đúng: Châu Âu, châu Á và châu Phi. Trong thời kỳ hùng mạnh, Đế quốc Ottoman kiểm soát những vùng lãnh thổ rộng lớn tại Đông Nam Âu, Tây Á và Bắc Phi."
+  },
+  {
+    "id": "history-world-b03-022",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhà thiên văn Nicolaus Copernicus nổi tiếng với mô hình nào?",
+    "answers": [
+      "Mô hình nguyên tử hiện đại",
+      "Thuyết tương đối",
+      "Mô hình nhật tâm",
+      "Thuyết tiến hóa"
+    ],
+    "correctAnswer": "Mô hình nhật tâm",
+    "explanation": "Đáp án đúng: Mô hình nhật tâm. Copernicus đề xuất mô hình đặt Mặt Trời ở trung tâm của hệ hành tinh, tạo ra một bước chuyển quan trọng trong lịch sử thiên văn học châu Âu."
+  },
+  {
+    "id": "history-world-b03-023",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Galileo Galilei nổi tiếng với những đóng góp lớn trong lĩnh vực nào?",
+    "answers": [
+      "Kiến trúc kim tự tháp",
+      "Thơ ca Trung Hoa",
+      "Hàng hải Viking",
+      "Thiên văn học và vật lý"
+    ],
+    "correctAnswer": "Thiên văn học và vật lý",
+    "explanation": "Đáp án đúng: Thiên văn học và vật lý. Galileo Galilei có những đóng góp quan trọng cho khoa học thực nghiệm, nghiên cứu chuyển động và quan sát thiên văn bằng kính thiên văn."
+  },
+  {
+    "id": "history-world-b03-024",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Isaac Newton nổi tiếng với các định luật về lĩnh vực nào?",
+    "answers": [
+      "Chuyển động và hấp dẫn",
+      "Vi sinh vật",
+      "Điện thoại",
+      "Di truyền học"
+    ],
+    "correctAnswer": "Chuyển động và hấp dẫn",
+    "explanation": "Đáp án đúng: Chuyển động và hấp dẫn. Ngài Isaac Newton là một trong những nhà khoa học có ảnh hưởng lớn nhất trong lịch sử, đặt nền tảng quan trọng cho cơ học cổ điển và nghiên cứu lực hấp dẫn."
+  },
+  {
+    "id": "history-world-b03-025",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Tác phẩm Principia của Isaac Newton được xuất bản vào năm nào?",
+    "answers": [
+      "1815",
+      "1492",
+      "1789",
+      "1687"
+    ],
+    "correctAnswer": "1687",
+    "explanation": "Đáp án đúng: năm 1687. Trong Principia, Isaac Newton trình bày các định luật chuyển động và định luật vạn vật hấp dẫn, tạo nền tảng quan trọng cho vật lý cổ điển."
+  },
+  {
+    "id": "history-world-b03-026",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Phong trào Khai sáng tại châu Âu đề cao mạnh mẽ yếu tố nào?",
+    "answers": [
+      "Việc từ bỏ khoa học",
+      "Lý trí và tư duy phản biện",
+      "Việc cấm phổ biến sách",
+      "Chỉ sức mạnh quân sự"
+    ],
+    "correctAnswer": "Lý trí và tư duy phản biện",
+    "explanation": "Đáp án đúng: Lý trí và tư duy phản biện. Các nhà tư tưởng Khai sáng nhấn mạnh vai trò của lý trí, khoa học, quyền con người và việc xem xét lại nhiều quan niệm chính trị - xã hội truyền thống."
+  },
+  {
+    "id": "history-world-b03-027",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Montesquieu nổi tiếng với tư tưởng chính trị nào?",
+    "answers": [
+      "Quyền lực phải tập trung tuyệt đối vào một người",
+      "Không cần cơ quan nhà nước",
+      "Phân chia quyền lực nhà nước",
+      "Xóa bỏ toàn bộ pháp luật"
+    ],
+    "correctAnswer": "Phân chia quyền lực nhà nước",
+    "explanation": "Đáp án đúng: Phân chia quyền lực nhà nước. Montesquieu là một nhà tư tưởng Khai sáng có ảnh hưởng lớn, đặc biệt với quan điểm về việc phân chia và cân bằng các quyền lực nhà nước."
+  },
+  {
+    "id": "history-world-b03-028",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Jean-Jacques Rousseau là nhà tư tưởng nổi bật của phong trào nào?",
+    "answers": [
+      "Khai sáng",
+      "Viking",
+      "Thập tự chinh",
+      "Phục quốc Byzantine"
+    ],
+    "correctAnswer": "Khai sáng",
+    "explanation": "Đáp án đúng: Khai sáng. Jean-Jacques Rousseau là một trong những nhà tư tưởng quan trọng của thế kỷ XVIII với những quan điểm có ảnh hưởng sâu rộng về xã hội, giáo dục và chủ quyền nhân dân."
+  },
+  {
+    "id": "history-world-b03-029",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Tuyên ngôn Độc lập của Hoa Kỳ được thông qua vào năm nào?",
+    "answers": [
+      "1789",
+      "1815",
+      "1776",
+      "1865"
+    ],
+    "correctAnswer": "1776",
+    "explanation": "Đáp án đúng: năm 1776. Ngày 4 tháng 7 năm 1776, Tuyên ngôn Độc lập được thông qua, trở thành một trong những văn kiện quan trọng nhất trong lịch sử hình thành Hợp chúng quốc Hoa Kỳ."
+  },
+  {
+    "id": "history-world-b03-030",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Mười ba thuộc địa tiến hành cuộc chiến giành độc lập khỏi đế quốc nào?",
+    "answers": [
+      "Đế quốc Ottoman",
+      "Đế quốc Nga",
+      "Đế quốc Nhật Bản",
+      "Đế quốc Anh"
+    ],
+    "correctAnswer": "Đế quốc Anh",
+    "explanation": "Đáp án đúng: Đế quốc Anh. Mười ba thuộc địa của Anh tại Bắc Mỹ tiến hành cuộc chiến giành độc lập trong nửa sau thế kỷ XVIII và sau đó hình thành Hợp chúng quốc Hoa Kỳ."
+  },
+  {
+    "id": "history-world-b03-031",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Ai là vị Tổng thống đầu tiên của Hoa Kỳ?",
+    "answers": [
+      "George Washington",
+      "Abraham Lincoln",
+      "Thomas Jefferson",
+      "Theodore Roosevelt"
+    ],
+    "correctAnswer": "George Washington",
+    "explanation": "Đáp án đúng: George Washington. Ông là Tổng tư lệnh của lực lượng thuộc địa trong cuộc chiến giành độc lập và sau đó trở thành vị Tổng thống đầu tiên của Hoa Kỳ."
+  },
+  {
+    "id": "history-world-b03-032",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Cách mạng Pháp bùng nổ vào năm nào?",
+    "answers": [
+      "1848",
+      "1776",
+      "1789",
+      "1815"
+    ],
+    "correctAnswer": "1789",
+    "explanation": "Đáp án đúng: năm 1789. Cách mạng Pháp bùng nổ trong bối cảnh khủng hoảng tài chính, xã hội và chính trị sâu sắc, trở thành một trong những biến cố có ảnh hưởng lớn nhất của lịch sử thế giới cận đại."
+  },
+  {
+    "id": "history-world-b03-033",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sự kiện ngày 14/7/1789 gắn với địa điểm nổi tiếng nào tại Paris?",
+    "answers": [
+      "Cung điện Buckingham",
+      "Pháo đài Bastille",
+      "Đấu trường Colosseum",
+      "Điện Kremlin"
+    ],
+    "correctAnswer": "Pháo đài Bastille",
+    "explanation": "Đáp án đúng: Pháo đài Bastille. Việc người dân Paris tấn công Bastille ngày 14 tháng 7 năm 1789 trở thành một biểu tượng nổi tiếng của Cách mạng Pháp."
+  },
+  {
+    "id": "history-world-b03-034",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Khẩu hiệu nổi tiếng thường gắn với Cách mạng Pháp là gì?",
+    "answers": [
+      "Châu Á của người châu Á",
+      "Máu và Sắt",
+      "Tự do - Bình đẳng - Bác ái",
+      "Đất đai - Hòa bình - Bánh mì"
+    ],
+    "correctAnswer": "Tự do - Bình đẳng - Bác ái",
+    "explanation": "Đáp án đúng: Tự do - Bình đẳng - Bác ái. Những giá trị này về sau trở thành khẩu hiệu nổi tiếng gắn với truyền thống cộng hòa của nước Pháp."
+  },
+  {
+    "id": "history-world-b03-035",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Văn kiện nào của năm 1789 khẳng định nhiều nguyên tắc quan trọng về quyền và tự do tại Pháp?",
+    "answers": [
+      "Magna Carta",
+      "Hòa ước Versailles",
+      "Tuyên ngôn Nhân quyền và Dân quyền",
+      "Tuyên ngôn Độc lập Hoa Kỳ"
+    ],
+    "correctAnswer": "Tuyên ngôn Nhân quyền và Dân quyền",
+    "explanation": "Đáp án đúng: Tuyên ngôn Nhân quyền và Dân quyền. Được thông qua năm 1789, văn kiện này thể hiện nhiều nguyên tắc quan trọng của Cách mạng Pháp về tự do, bình đẳng pháp lý và quyền của công dân."
+  },
+  {
+    "id": "history-world-b03-036",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Napoleon Bonaparte trở thành Hoàng đế của quốc gia nào?",
+    "answers": [
+      "Anh",
+      "Áo",
+      "Nga",
+      "Pháp"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Đáp án đúng: Pháp. Napoleon Bonaparte từ một vị tướng nổi bật vươn lên nắm quyền tại Pháp và năm 1804 trở thành Hoàng đế Napoleon I."
+  },
+  {
+    "id": "history-world-b03-037",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Napoleon Bonaparte lên ngôi Hoàng đế vào năm nào?",
+    "answers": [
+      "1789",
+      "1812",
+      "1804",
+      "1815"
+    ],
+    "correctAnswer": "1804",
+    "explanation": "Đáp án đúng: năm 1804. Napoleon Bonaparte lên ngôi Hoàng đế của người Pháp với danh hiệu Napoleon I, mở ra thời kỳ Đệ nhất Đế chế Pháp."
+  },
+  {
+    "id": "history-world-b03-038",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Trận Austerlitz năm 1805 được xem là một trong những chiến thắng nổi tiếng nhất của ai?",
+    "answers": [
+      "George Washington",
+      "Winston Churchill",
+      "Otto von Bismarck",
+      "Napoleon Bonaparte"
+    ],
+    "correctAnswer": "Napoleon Bonaparte",
+    "explanation": "Đáp án đúng: Napoleon Bonaparte. Chiến thắng Austerlitz năm 1805 trước liên quân Áo - Nga được xem là một trong những chiến thắng quân sự nổi tiếng nhất trong sự nghiệp của Hoàng đế Napoleon."
+  },
+  {
+    "id": "history-world-b03-039",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Chiến dịch quân sự năm 1812 gây tổn thất đặc biệt nghiêm trọng cho quân đội Napoleon diễn ra tại đâu?",
+    "answers": [
+      "Tây Ban Nha",
+      "Ấn Độ",
+      "Nga",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Nga",
+    "explanation": "Đáp án đúng: Nga. Cuộc xâm lược Nga năm 1812 khiến Đại quân của Napoleon chịu tổn thất cực kỳ nghiêm trọng do chiến đấu, thiếu tiếp tế, bệnh tật và điều kiện thời tiết khắc nghiệt."
+  },
+  {
+    "id": "history-world-b03-040",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Trận đánh nào năm 1815 đánh dấu thất bại cuối cùng của Napoleon?",
+    "answers": [
+      "Austerlitz",
+      "Waterloo",
+      "Marathon",
+      "Hastings"
+    ],
+    "correctAnswer": "Waterloo",
+    "explanation": "Đáp án đúng: Waterloo. Ngày 18 tháng 6 năm 1815, Napoleon bị đánh bại tại Waterloo. Thất bại này kết thúc thời kỳ ông trở lại nắm quyền và chấm dứt sự nghiệp chính trị - quân sự của vị Hoàng đế nước Pháp."
+  },
+  {
+    "id": "history-world-b03-041",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Sau thất bại cuối cùng năm 1815, Napoleon bị lưu đày đến hòn đảo nào?",
+    "answers": [
+      "Sicily",
+      "Cyprus",
+      "Saint Helena",
+      "Crete"
+    ],
+    "correctAnswer": "Saint Helena",
+    "explanation": "Đáp án đúng: Saint Helena. Sau thất bại tại Waterloo, Napoleon bị đưa đến đảo Saint Helena xa xôi ở Nam Đại Tây Dương và sống tại đây cho đến khi qua đời năm 1821."
+  },
+  {
+    "id": "history-world-b03-042",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự nào sau đây đúng theo thời gian?",
+    "answers": [
+      "Napoleon lên ngôi → Cách mạng Mỹ → Columbus đến châu Mỹ → Cách mạng Pháp → Cải cách Tin Lành",
+      "Columbus đến châu Mỹ → Cải cách Tin Lành → Cách mạng Mỹ → Cách mạng Pháp → Napoleon lên ngôi",
+      "Cải cách Tin Lành → Napoleon lên ngôi → Columbus đến châu Mỹ → Cách mạng Mỹ → Cách mạng Pháp",
+      "Cách mạng Pháp → Columbus đến châu Mỹ → Napoleon lên ngôi → Cải cách Tin Lành → Cách mạng Mỹ"
+    ],
+    "correctAnswer": "Columbus đến châu Mỹ → Cải cách Tin Lành → Cách mạng Mỹ → Cách mạng Pháp → Napoleon lên ngôi",
+    "explanation": "Đáp án đúng: Columbus đến châu Mỹ → Cải cách Tin Lành → Cách mạng Mỹ → Cách mạng Pháp → Napoleon lên ngôi. Các mốc tương ứng lần lượt là 1492, 1517, 1776, 1789 và 1804."
+  },
+  {
+    "id": "history-world-b03-043",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Chuỗi sự kiện nào mô tả khái quát nhất quá trình chuyển biến của thế giới từ thế kỷ XV đến đầu thế kỷ XIX?",
+    "answers": [
+      "Cách mạng Công nghiệp → La Mã → Phục Hưng → Viking → Napoleon",
+      "Chiến tranh Lạnh → Phục Hưng → Cách mạng Pháp → Đế quốc Mông Cổ",
+      "Thời đại Napoleon → Phục Hưng → Trung Cổ → Khám phá địa lý → Cách mạng khoa học",
+      "Phục Hưng → Khám phá địa lý → Cách mạng khoa học → Khai sáng → Các cuộc cách mạng chính trị → Thời đại Napoleon"
+    ],
+    "correctAnswer": "Phục Hưng → Khám phá địa lý → Cách mạng khoa học → Khai sáng → Các cuộc cách mạng chính trị → Thời đại Napoleon",
+    "explanation": "Đáp án đúng: Phục Hưng → Khám phá địa lý → Cách mạng khoa học → Khai sáng → Các cuộc cách mạng chính trị → Thời đại Napoleon. Đây là những biến chuyển lớn góp phần đưa thế giới từ cuối thời Trung Cổ sang thời kỳ cận đại."
+  },
+  {
+    "id": "history-world-b04-001",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hội nghị Vienna được tổ chức sau thất bại của Napoleon nhằm mục đích lớn nào?",
+    "answers": [
+      "Sắp xếp lại trật tự chính trị châu Âu",
+      "Chia đôi nước Đức",
+      "Thống nhất nước Đức",
+      "Thành lập Liên Hợp Quốc"
+    ],
+    "correctAnswer": "Sắp xếp lại trật tự chính trị châu Âu",
+    "explanation": "Đáp án đúng: Sắp xếp lại trật tự chính trị châu Âu. Sau các cuộc chiến tranh Napoleon, các cường quốc châu Âu họp tại Vienna để xác lập lại biên giới và xây dựng một trật tự nhằm duy trì thế cân bằng quyền lực tại châu Âu."
+  },
+  {
+    "id": "history-world-b04-002",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hội nghị Vienna kết thúc vào năm nào, cùng năm Napoleon thất bại tại Waterloo?",
+    "answers": [
+      "1815",
+      "1871",
+      "1789",
+      "1848"
+    ],
+    "correctAnswer": "1815",
+    "explanation": "Đáp án đúng: năm 1815. Đây là một mốc lớn của lịch sử châu Âu: Napoleon thất bại tại Waterloo và trật tự Vienna được thiết lập sau nhiều năm chiến tranh."
+  },
+  {
+    "id": "history-world-b04-003",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Cuộc Cách mạng Công nghiệp đầu tiên bắt đầu sớm nhất tại quốc gia nào?",
+    "answers": [
+      "Nhật Bản",
+      "Nga",
+      "Tây Ban Nha",
+      "Anh"
+    ],
+    "correctAnswer": "Anh",
+    "explanation": "Đáp án đúng: Anh. Nước Anh là nơi Cách mạng Công nghiệp bắt đầu từ thế kỷ XVIII trước khi lan sang châu Âu, Bắc Mỹ và nhiều khu vực khác."
+  },
+  {
+    "id": "history-world-b04-004",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nguồn năng lượng đặc biệt quan trọng đối với giai đoạn đầu của Cách mạng Công nghiệp là gì?",
+    "answers": [
+      "Năng lượng mặt trời",
+      "Pin lithium",
+      "Than đá",
+      "Uranium"
+    ],
+    "correctAnswer": "Than đá",
+    "explanation": "Đáp án đúng: Than đá. Than đá cung cấp nguồn năng lượng quan trọng cho máy hơi nước, nhà máy, ngành luyện kim và hệ thống giao thông trong thời kỳ đầu công nghiệp hóa."
+  },
+  {
+    "id": "history-world-b04-005",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "James Watt nổi tiếng với những cải tiến quan trọng đối với loại máy nào?",
+    "answers": [
+      "Máy tính điện tử",
+      "Máy hơi nước",
+      "Điện thoại",
+      "Máy bay phản lực"
+    ],
+    "correctAnswer": "Máy hơi nước",
+    "explanation": "Đáp án đúng: Máy hơi nước. James Watt có những cải tiến quan trọng giúp máy hơi nước hoạt động hiệu quả hơn, góp phần thúc đẩy mạnh mẽ quá trình công nghiệp hóa."
+  },
+  {
+    "id": "history-world-b04-006",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Ngành sản xuất nào đóng vai trò đặc biệt quan trọng trong giai đoạn đầu của Cách mạng Công nghiệp Anh?",
+    "answers": [
+      "Dệt may",
+      "Điện tử",
+      "Hàng không",
+      "Sản xuất vệ tinh"
+    ],
+    "correctAnswer": "Dệt may",
+    "explanation": "Đáp án đúng: Dệt may. Việc cơ giới hóa kéo sợi và dệt vải là một trong những bước phát triển nổi bật của Cách mạng Công nghiệp tại Anh."
+  },
+  {
+    "id": "history-world-b04-007",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Sự xuất hiện của hệ thống nhà máy trong Cách mạng Công nghiệp làm thay đổi sản xuất như thế nào?",
+    "answers": [
+      "Đưa toàn bộ sản xuất trở lại thủ công",
+      "Loại bỏ hoàn toàn máy móc",
+      "Tập trung máy móc và lao động để sản xuất quy mô lớn",
+      "Chấm dứt việc sử dụng năng lượng"
+    ],
+    "correctAnswer": "Tập trung máy móc và lao động để sản xuất quy mô lớn",
+    "explanation": "Đáp án đúng: Tập trung máy móc và lao động để sản xuất quy mô lớn. Hệ thống nhà máy góp phần thay đổi căn bản cách tổ chức sản xuất và thúc đẩy quá trình đô thị hóa."
+  },
+  {
+    "id": "history-world-b04-008",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Phương tiện giao thông nào phát triển mạnh trong thế kỷ XIX nhờ động cơ hơi nước?",
+    "answers": [
+      "Tên lửa",
+      "Máy bay phản lực",
+      "Đầu máy xe lửa",
+      "Ô tô điện"
+    ],
+    "correctAnswer": "Đầu máy xe lửa",
+    "explanation": "Đáp án đúng: Đầu máy xe lửa. Đường sắt và đầu máy hơi nước làm thay đổi mạnh mẽ việc vận chuyển con người, nguyên liệu và hàng hóa trong thế kỷ XIX."
+  },
+  {
+    "id": "history-world-b04-009",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "George Stephenson nổi tiếng trong lịch sử phát triển phương tiện nào?",
+    "answers": [
+      "Đầu máy xe lửa",
+      "Máy bay",
+      "Tàu ngầm hạt nhân",
+      "Ô tô điện"
+    ],
+    "correctAnswer": "Đầu máy xe lửa",
+    "explanation": "Đáp án đúng: Đầu máy xe lửa. George Stephenson là một kỹ sư nổi tiếng trong lịch sử đường sắt Anh và có đóng góp quan trọng vào sự phát triển của đầu máy hơi nước."
+  },
+  {
+    "id": "history-world-b04-010",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Năm nào chứng kiến một làn sóng cách mạng lớn lan rộng tại nhiều nước châu Âu?",
+    "answers": [
+      "1815",
+      "1848",
+      "1914",
+      "1871"
+    ],
+    "correctAnswer": "1848",
+    "explanation": "Đáp án đúng: năm 1848. Các cuộc cách mạng năm 1848 diễn ra tại nhiều khu vực châu Âu, phản ánh những yêu cầu về cải cách chính trị, quyền dân tộc và những thay đổi xã hội."
+  },
+  {
+    "id": "history-world-b04-011",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Một trong những tư tưởng phát triển mạnh tại châu Âu thế kỷ XIX và thúc đẩy quá trình thống nhất nhiều quốc gia là gì?",
+    "answers": [
+      "Chủ nghĩa dân tộc",
+      "Chủ nghĩa biệt lập tuyệt đối",
+      "Xóa bỏ mọi biên giới ngay lập tức",
+      "Từ bỏ nhà nước"
+    ],
+    "correctAnswer": "Chủ nghĩa dân tộc",
+    "explanation": "Đáp án đúng: Chủ nghĩa dân tộc. Trong thế kỷ XIX, tư tưởng về bản sắc và quyền tự quyết dân tộc có ảnh hưởng lớn đến nhiều phong trào chính trị, đặc biệt là quá trình thống nhất Ý và Đức."
+  },
+  {
+    "id": "history-world-b04-012",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Charles Darwin nổi tiếng với lý thuyết khoa học nào?",
+    "answers": [
+      "Thuyết điện từ Maxwell",
+      "Thuyết tương đối",
+      "Cơ học lượng tử",
+      "Tiến hóa bằng chọn lọc tự nhiên"
+    ],
+    "correctAnswer": "Tiến hóa bằng chọn lọc tự nhiên",
+    "explanation": "Đáp án đúng: Tiến hóa bằng chọn lọc tự nhiên. Charles Darwin là một nhà tự nhiên học có ảnh hưởng lớn, đưa ra những luận điểm quan trọng về sự tiến hóa của sinh vật thông qua chọn lọc tự nhiên."
+  },
+  {
+    "id": "history-world-b04-013",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Tác phẩm 'On the Origin of Species' của Charles Darwin được xuất bản vào năm nào?",
+    "answers": [
+      "1776",
+      "1815",
+      "1859",
+      "1914"
+    ],
+    "correctAnswer": "1859",
+    "explanation": "Đáp án đúng: năm 1859. Tác phẩm 'On the Origin of Species' trình bày những luận điểm quan trọng của Charles Darwin về tiến hóa và chọn lọc tự nhiên."
+  },
+  {
+    "id": "history-world-b04-014",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nội chiến Hoa Kỳ diễn ra trong khoảng thời gian nào?",
+    "answers": [
+      "1775 - 1783",
+      "1914 - 1918",
+      "1812 - 1815",
+      "1861 - 1865"
+    ],
+    "correctAnswer": "1861 - 1865",
+    "explanation": "Đáp án đúng: 1861 - 1865. Nội chiến Hoa Kỳ là cuộc xung đột lớn giữa Liên bang miền Bắc và Liên minh miền Nam, để lại ảnh hưởng sâu sắc đối với lịch sử Hoa Kỳ."
+  },
+  {
+    "id": "history-world-b04-015",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Vị Tổng thống Hoa Kỳ lãnh đạo đất nước trong phần lớn thời gian Nội chiến là ai?",
+    "answers": [
+      "George Washington",
+      "Woodrow Wilson",
+      "Franklin D. Roosevelt",
+      "Abraham Lincoln"
+    ],
+    "correctAnswer": "Abraham Lincoln",
+    "explanation": "Đáp án đúng: Tổng thống Abraham Lincoln. Ông lãnh đạo Hoa Kỳ trong cuộc Nội chiến, kiên định với mục tiêu bảo vệ Liên bang và trở thành một trong những vị Tổng thống được ghi nhớ sâu sắc trong lịch sử Hoa Kỳ."
+  },
+  {
+    "id": "history-world-b04-016",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Tuyên ngôn Giải phóng Nô lệ năm 1863 gắn liền với vị Tổng thống Hoa Kỳ nào?",
+    "answers": [
+      "John F. Kennedy",
+      "Abraham Lincoln",
+      "Theodore Roosevelt",
+      "Thomas Jefferson"
+    ],
+    "correctAnswer": "Abraham Lincoln",
+    "explanation": "Đáp án đúng: Tổng thống Abraham Lincoln. Tuyên ngôn Giải phóng Nô lệ có hiệu lực từ ngày 1/1/1863, trở thành một mốc đặc biệt quan trọng trong cuộc Nội chiến và lịch sử đấu tranh chống chế độ nô lệ tại Hoa Kỳ."
+  },
+  {
+    "id": "history-world-b04-017",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Phe nào giành chiến thắng trong Nội chiến Hoa Kỳ?",
+    "answers": [
+      "Đế quốc Anh",
+      "Đế quốc Pháp",
+      "Liên minh miền Nam",
+      "Liên bang miền Bắc"
+    ],
+    "correctAnswer": "Liên bang miền Bắc",
+    "explanation": "Đáp án đúng: Liên bang miền Bắc. Chiến thắng của Liên bang năm 1865 bảo đảm sự thống nhất của Hoa Kỳ và gắn với quá trình chấm dứt chế độ nô lệ trên toàn quốc."
+  },
+  {
+    "id": "history-world-b04-018",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Tu chính án thứ 13 của Hiến pháp Hoa Kỳ năm 1865 có ý nghĩa lịch sử lớn nào?",
+    "answers": [
+      "Tuyên chiến với Anh",
+      "Bãi bỏ chế độ nô lệ",
+      "Thành lập Hoa Kỳ",
+      "Thành lập Liên Hợp Quốc"
+    ],
+    "correctAnswer": "Bãi bỏ chế độ nô lệ",
+    "explanation": "Đáp án đúng: Bãi bỏ chế độ nô lệ. Tu chính án thứ 13 được phê chuẩn năm 1865, trở thành cơ sở hiến pháp cho việc bãi bỏ chế độ nô lệ tại Hoa Kỳ, ngoại trừ hình phạt đối với tội phạm theo quy định."
+  },
+  {
+    "id": "history-world-b04-019",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Phong trào thống nhất nước Ý trong thế kỷ XIX thường được gọi là gì?",
+    "answers": [
+      "Renaissance",
+      "Risorgimento",
+      "Reformation",
+      "Perestroika"
+    ],
+    "correctAnswer": "Risorgimento",
+    "explanation": "Đáp án đúng: Risorgimento. Đây là tên thường dùng để chỉ phong trào chính trị và quân sự dẫn đến quá trình thống nhất các vùng đất trên bán đảo Ý trong thế kỷ XIX."
+  },
+  {
+    "id": "history-world-b04-020",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Nhà cách mạng và vị tướng Giuseppe Garibaldi có vai trò nổi bật trong quá trình nào?",
+    "answers": [
+      "Thống nhất nước Ý",
+      "Cải cách Minh Trị",
+      "Thống nhất nước Đức",
+      "Cách mạng Mỹ"
+    ],
+    "correctAnswer": "Thống nhất nước Ý",
+    "explanation": "Đáp án đúng: Thống nhất nước Ý. Giuseppe Garibaldi là một vị tướng và nhà hoạt động yêu nước nổi tiếng, có đóng góp quan trọng vào phong trào thống nhất nước Ý trong thế kỷ XIX."
+  },
+  {
+    "id": "history-world-b04-021",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Vương quốc Ý được tuyên bố thành lập vào năm nào?",
+    "answers": [
+      "1848",
+      "1871",
+      "1861",
+      "1914"
+    ],
+    "correctAnswer": "1861",
+    "explanation": "Đáp án đúng: năm 1861. Việc thành lập Vương quốc Ý là một mốc quan trọng trong tiến trình thống nhất quốc gia, mặc dù quá trình thống nhất lãnh thổ vẫn tiếp tục trong những năm sau đó."
+  },
+  {
+    "id": "history-world-b04-022",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhân vật chính trị nổi bật gắn với quá trình thống nhất nước Đức thế kỷ XIX là ai?",
+    "answers": [
+      "Winston Churchill",
+      "Giuseppe Garibaldi",
+      "Napoleon Bonaparte",
+      "Otto von Bismarck"
+    ],
+    "correctAnswer": "Otto von Bismarck",
+    "explanation": "Đáp án đúng: Otto von Bismarck. Với cương vị Thủ tướng Phổ, Bismarck đóng vai trò trung tâm trong quá trình thống nhất các quốc gia Đức dưới sự lãnh đạo của Phổ."
+  },
+  {
+    "id": "history-world-b04-023",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đế quốc Đức được thành lập vào năm nào?",
+    "answers": [
+      "1815",
+      "1871",
+      "1918",
+      "1848"
+    ],
+    "correctAnswer": "1871",
+    "explanation": "Đáp án đúng: năm 1871. Sau chiến thắng của Phổ và các đồng minh Đức trong Chiến tranh Pháp - Phổ, Đế quốc Đức được thành lập, làm thay đổi đáng kể cán cân quyền lực tại châu Âu."
+  },
+  {
+    "id": "history-world-b04-024",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Đế quốc Đức năm 1871 được tuyên bố thành lập tại địa điểm nổi tiếng nào?",
+    "answers": [
+      "Điện Kremlin",
+      "Cung điện Versailles",
+      "Cung điện Buckingham",
+      "Nhà Trắng"
+    ],
+    "correctAnswer": "Cung điện Versailles",
+    "explanation": "Đáp án đúng: Cung điện Versailles. Tháng 1 năm 1871, Wilhelm I của Phổ được tuyên bố là Hoàng đế Đức tại Versailles, đánh dấu sự thành lập của Đế quốc Đức."
+  },
+  {
+    "id": "history-world-b04-025",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Quốc gia nào giữ vai trò lãnh đạo trong quá trình thống nhất nước Đức?",
+    "answers": [
+      "Bồ Đào Nha",
+      "Phổ",
+      "Thụy Sĩ",
+      "Tây Ban Nha"
+    ],
+    "correctAnswer": "Phổ",
+    "explanation": "Đáp án đúng: Phổ. Vương quốc Phổ với sức mạnh quân sự, kinh tế và vai trò lãnh đạo của Otto von Bismarck trở thành lực lượng trung tâm trong quá trình thống nhất nước Đức."
+  },
+  {
+    "id": "history-world-b04-026",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Cuộc Minh Trị Duy Tân tại Nhật Bản bắt đầu vào năm nào?",
+    "answers": [
+      "1848",
+      "1789",
+      "1868",
+      "1914"
+    ],
+    "correctAnswer": "1868",
+    "explanation": "Đáp án đúng: năm 1868. Minh Trị Duy Tân mở ra thời kỳ cải cách sâu rộng tại Nhật Bản về chính trị, kinh tế, quân sự, giáo dục và công nghiệp."
+  },
+  {
+    "id": "history-world-b04-027",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Mục tiêu lớn của các cải cách Minh Trị tại Nhật Bản là gì?",
+    "answers": [
+      "Hiện đại hóa đất nước",
+      "Khôi phục hoàn toàn xã hội nguyên thủy",
+      "Xóa bỏ toàn bộ hoạt động công nghiệp",
+      "Đóng cửa tuyệt đối với mọi công nghệ"
+    ],
+    "correctAnswer": "Hiện đại hóa đất nước",
+    "explanation": "Đáp án đúng: Hiện đại hóa đất nước. Chính quyền Minh Trị tiến hành nhiều cải cách nhằm xây dựng một nhà nước hiện đại, phát triển công nghiệp, quân đội, giáo dục và tiếp thu có chọn lọc thành tựu từ phương Tây."
+  },
+  {
+    "id": "history-world-b04-028",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Minh Trị Duy Tân đã góp phần đưa quốc gia nào trở thành một cường quốc công nghiệp và quân sự tại châu Á?",
+    "answers": [
+      "Nhật Bản",
+      "Nepal",
+      "Mông Cổ",
+      "Thái Lan"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Đáp án đúng: Nhật Bản. Những cải cách từ thời Minh Trị giúp Nhật Bản công nghiệp hóa nhanh chóng và từng bước trở thành một cường quốc lớn tại Đông Á."
+  },
+  {
+    "id": "history-world-b04-029",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Kênh đào Suez được khai thông vào năm nào?",
+    "answers": [
+      "1869",
+      "1914",
+      "1848",
+      "1815"
+    ],
+    "correctAnswer": "1869",
+    "explanation": "Đáp án đúng: năm 1869. Kênh đào Suez tạo ra tuyến hàng hải trực tiếp giữa Địa Trung Hải và Biển Đỏ, có ý nghĩa đặc biệt quan trọng đối với thương mại quốc tế."
+  },
+  {
+    "id": "history-world-b04-030",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Kênh đào Suez nối Địa Trung Hải với vùng biển nào?",
+    "answers": [
+      "Biển Baltic",
+      "Biển Nhật Bản",
+      "Biển Caribbean",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Đáp án đúng: Biển Đỏ. Tuyến đường qua Suez giúp tàu thuyền giữa châu Âu và châu Á không còn phải vòng toàn bộ qua cực nam châu Phi."
+  },
+  {
+    "id": "history-world-b04-031",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Cách mạng Công nghiệp lần thứ hai gắn mạnh với những nguồn năng lượng và ngành công nghiệp nào?",
+    "answers": [
+      "Chỉ sức kéo động vật",
+      "Điện, dầu mỏ, thép và hóa chất",
+      "Chỉ nghề thủ công",
+      "Chỉ năng lượng gió"
+    ],
+    "correctAnswer": "Điện, dầu mỏ, thép và hóa chất",
+    "explanation": "Đáp án đúng: Điện, dầu mỏ, thép và hóa chất. Từ nửa sau thế kỷ XIX, những ngành này phát triển mạnh và thúc đẩy một làn sóng công nghiệp hóa mới."
+  },
+  {
+    "id": "history-world-b04-032",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Alexander Graham Bell nổi tiếng với phát minh nào?",
+    "answers": [
+      "Máy in",
+      "La bàn",
+      "Máy hơi nước",
+      "Điện thoại"
+    ],
+    "correctAnswer": "Điện thoại",
+    "explanation": "Đáp án đúng: Điện thoại. Alexander Graham Bell gắn liền với sự phát triển và bằng sáng chế điện thoại vào thế kỷ XIX, một bước tiến quan trọng trong lịch sử truyền thông."
+  },
+  {
+    "id": "history-world-b04-033",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thomas Edison nổi tiếng với những đóng góp trong lĩnh vực nào?",
+    "answers": [
+      "Công nghệ điện và các thiết bị điện",
+      "Hàng hải Viking",
+      "Phát minh máy hơi nước đầu tiên",
+      "Xây dựng kim tự tháp"
+    ],
+    "correctAnswer": "Công nghệ điện và các thiết bị điện",
+    "explanation": "Đáp án đúng: Công nghệ điện và các thiết bị điện. Thomas Edison là một nhà phát minh và doanh nhân nổi tiếng với nhiều đóng góp cho hệ thống điện, ghi âm và chiếu sáng điện."
+  },
+  {
+    "id": "history-world-b04-034",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Nikola Tesla nổi tiếng với những đóng góp quan trọng liên quan đến hệ thống điện nào?",
+    "answers": [
+      "Dòng điện xoay chiều",
+      "Điện từ năng lượng mặt trời thời cổ đại",
+      "Chỉ dòng điện tĩnh",
+      "Pin hạt nhân"
+    ],
+    "correctAnswer": "Dòng điện xoay chiều",
+    "explanation": "Đáp án đúng: Dòng điện xoay chiều. Nikola Tesla có nhiều đóng góp quan trọng đối với động cơ và hệ thống điện xoay chiều, có ảnh hưởng lớn đến sự phát triển của ngành điện hiện đại."
+  },
+  {
+    "id": "history-world-b04-035",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Cuối thế kỷ XIX, các cường quốc châu Âu tăng cường tranh giành thuộc địa đặc biệt mạnh tại châu lục nào?",
+    "answers": [
+      "Châu Phi",
+      "Nam Cực",
+      "Bắc Cực",
+      "Châu Úc"
+    ],
+    "correctAnswer": "Châu Phi",
+    "explanation": "Đáp án đúng: Châu Phi. Cuối thế kỷ XIX, các cường quốc châu Âu mở rộng mạnh hoạt động xâm chiếm và phân chia lãnh thổ tại châu Phi."
+  },
+  {
+    "id": "history-world-b04-036",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hội nghị Berlin 1884 - 1885 gắn liền với quá trình lịch sử nào?",
+    "answers": [
+      "Sự tranh giành và phân chia thuộc địa tại châu Phi",
+      "Thành lập Liên Hợp Quốc",
+      "Thống nhất nước Ý",
+      "Kết thúc Chiến tranh thế giới thứ hai"
+    ],
+    "correctAnswer": "Sự tranh giành và phân chia thuộc địa tại châu Phi",
+    "explanation": "Đáp án đúng: Sự tranh giành và phân chia thuộc địa tại châu Phi. Hội nghị Berlin đặt ra những nguyên tắc liên quan đến việc các cường quốc châu Âu xác lập quyền kiểm soát thuộc địa, trong khi các dân tộc châu Phi hầu như không có tiếng nói trong quá trình này."
+  },
+  {
+    "id": "history-world-b04-037",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Đế quốc nào sở hữu hệ thống thuộc địa rộng lớn nhất thế giới vào cuối thế kỷ XIX và đầu thế kỷ XX?",
+    "answers": [
+      "Đế quốc Mông Cổ",
+      "Đế quốc Ethiopia",
+      "Đế quốc Ottoman",
+      "Đế quốc Anh"
+    ],
+    "correctAnswer": "Đế quốc Anh",
+    "explanation": "Đáp án đúng: Đế quốc Anh. Trong thời kỳ cực thịnh, Đế quốc Anh kiểm soát lãnh thổ tại nhiều châu lục và sở hữu một hệ thống thuộc địa rộng lớn chưa từng có trong thời kỳ cận đại."
+  },
+  {
+    "id": "history-world-b04-038",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Chiến tranh Nga - Nhật diễn ra trong khoảng thời gian nào?",
+    "answers": [
+      "1861 - 1865",
+      "1914 - 1918",
+      "1904 - 1905",
+      "1939 - 1945"
+    ],
+    "correctAnswer": "1904 - 1905",
+    "explanation": "Đáp án đúng: 1904 - 1905. Cuộc chiến giữa Đế quốc Nhật Bản và Đế quốc Nga diễn ra chủ yếu do cạnh tranh ảnh hưởng tại Đông Bắc Á."
+  },
+  {
+    "id": "history-world-b04-039",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Quốc gia nào giành chiến thắng trong Chiến tranh Nga - Nhật 1904 - 1905?",
+    "answers": [
+      "Nhật Bản",
+      "Nga",
+      "Anh",
+      "Pháp"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Đáp án đúng: Nhật Bản. Chiến thắng của Nhật Bản trước Đế quốc Nga cho thấy sự thay đổi lớn về sức mạnh của Nhật sau quá trình hiện đại hóa từ thời Minh Trị."
+  },
+  {
+    "id": "history-world-b04-040",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Trước Chiến tranh thế giới thứ nhất, châu Âu hình thành hai khối liên minh quân sự lớn nào?",
+    "answers": [
+      "Liên Hợp Quốc và NATO",
+      "Liên minh Ba nước và Hiệp ước Ba bên",
+      "Đồng minh và Trục",
+      "NATO và Warsaw"
+    ],
+    "correctAnswer": "Liên minh Ba nước và Hiệp ước Ba bên",
+    "explanation": "Đáp án đúng: Liên minh Ba nước và Hiệp ước Ba bên. Sự hình thành hai hệ thống liên minh đối lập góp phần làm cho quan hệ giữa các cường quốc châu Âu trước năm 1914 ngày càng căng thẳng."
+  },
+  {
+    "id": "history-world-b04-041",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Những quốc gia chủ chốt của Hiệp ước Ba bên trước Chiến tranh thế giới thứ nhất gồm những nước nào?",
+    "answers": [
+      "Mỹ, Canada và Mexico",
+      "Đức, Ý và Nhật",
+      "Anh, Pháp và Nga",
+      "Nga, Nhật và Trung Quốc"
+    ],
+    "correctAnswer": "Anh, Pháp và Nga",
+    "explanation": "Đáp án đúng: Anh, Pháp và Nga. Ba cường quốc này tạo thành nền tảng của hệ thống Hiệp ước Ba bên trước khi Chiến tranh thế giới thứ nhất bùng nổ."
+  },
+  {
+    "id": "history-world-b04-042",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Những quốc gia nào tạo thành Liên minh Ba nước trước Chiến tranh thế giới thứ nhất?",
+    "answers": [
+      "Nga, Serbia và Pháp",
+      "Anh, Pháp và Nga",
+      "Mỹ, Anh và Pháp",
+      "Đức, Áo-Hung và Ý"
+    ],
+    "correctAnswer": "Đức, Áo-Hung và Ý",
+    "explanation": "Đáp án đúng: Đức, Áo-Hung và Ý. Liên minh Ba nước được hình thành trong bối cảnh các cường quốc châu Âu xây dựng những hệ thống liên minh nhằm bảo vệ lợi ích và cân bằng sức mạnh."
+  },
+  {
+    "id": "history-world-b04-043",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Yếu tố nào sau đây góp phần quan trọng làm quan hệ giữa các cường quốc ngày càng căng thẳng trước năm 1914?",
+    "answers": [
+      "Mọi tranh chấp lãnh thổ tại châu Âu đã được giải quyết",
+      "Các nước đồng loạt giải tán quân đội",
+      "Cạnh tranh thuộc địa, chạy đua vũ trang và các liên minh đối lập",
+      "Thuộc địa trên thế giới hoàn toàn biến mất"
+    ],
+    "correctAnswer": "Cạnh tranh thuộc địa, chạy đua vũ trang và các liên minh đối lập",
+    "explanation": "Đáp án đúng: Cạnh tranh thuộc địa, chạy đua vũ trang và các liên minh đối lập. Đầu thế kỷ XX, những mâu thuẫn về quyền lực, lãnh thổ và lợi ích giữa các cường quốc ngày càng sâu sắc, tạo nên một môi trường quốc tế rất bất ổn."
+  },
+  {
+    "id": "history-world-b04-044",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự nào sau đây đúng theo thời gian?",
+    "answers": [
+      "Thống nhất Đức → Hội nghị Vienna → Cách mạng 1848 → Minh Trị Duy Tân → Nội chiến Hoa Kỳ → Chiến tranh Nga - Nhật",
+      "Minh Trị Duy Tân → Hội nghị Vienna → Nội chiến Hoa Kỳ → Cách mạng 1848 → Chiến tranh Nga - Nhật → Thống nhất Đức",
+      "Hội nghị Vienna → Cách mạng 1848 → Nội chiến Hoa Kỳ → Minh Trị Duy Tân → Thống nhất Đức → Chiến tranh Nga - Nhật",
+      "Nội chiến Hoa Kỳ → Hội nghị Vienna → Thống nhất Đức → Cách mạng 1848 → Minh Trị Duy Tân → Chiến tranh Nga - Nhật"
+    ],
+    "correctAnswer": "Hội nghị Vienna → Cách mạng 1848 → Nội chiến Hoa Kỳ → Minh Trị Duy Tân → Thống nhất Đức → Chiến tranh Nga - Nhật",
+    "explanation": "Đáp án đúng: Hội nghị Vienna → Cách mạng 1848 → Nội chiến Hoa Kỳ → Minh Trị Duy Tân → Thống nhất Đức → Chiến tranh Nga - Nhật. Các mốc tương ứng là 1815, 1848, 1861 - 1865, 1868, 1871 và 1904 - 1905."
+  },
+  {
+    "id": "history-world-b04-045",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Thay đổi nào mô tả khái quát nhất thế giới trong giai đoạn từ năm 1815 đến trước năm 1914?",
+    "answers": [
+      "Thế giới quay trở lại hoàn toàn nền kinh tế săn bắt hái lượm",
+      "Công nghiệp hóa mạnh, hình thành nhiều quốc gia hiện đại và cạnh tranh giữa các cường quốc gia tăng",
+      "Công nghiệp và khoa học gần như không có thay đổi",
+      "Các đế quốc và quân đội trên thế giới đồng loạt biến mất"
+    ],
+    "correctAnswer": "Công nghiệp hóa mạnh, hình thành nhiều quốc gia hiện đại và cạnh tranh giữa các cường quốc gia tăng",
+    "explanation": "Đáp án đúng: Công nghiệp hóa mạnh, hình thành nhiều quốc gia hiện đại và cạnh tranh giữa các cường quốc gia tăng. Thế kỷ XIX chứng kiến những thay đổi sâu sắc về công nghiệp, khoa học, giao thông, chính trị và sức mạnh quân sự, đồng thời tạo ra nhiều mâu thuẫn dẫn thế giới tới những cuộc xung đột lớn của thế kỷ XX."
+  },
+  {
+    "id": "history-world-b05-001",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Chiến tranh thế giới thứ nhất bùng nổ vào năm nào?",
+    "answers": [
+      "1914",
+      "1905",
+      "1918",
+      "1939"
+    ],
+    "correctAnswer": "1914",
+    "explanation": "Đáp án đúng: năm 1914. Chiến tranh thế giới thứ nhất bùng nổ tại châu Âu vào mùa hè năm 1914 và nhanh chóng phát triển thành một cuộc chiến có quy mô toàn cầu."
+  },
+  {
+    "id": "history-world-b05-002",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sự kiện trực tiếp châm ngòi cho Chiến tranh thế giới thứ nhất là gì?",
+    "answers": [
+      "Đức tấn công Ba Lan",
+      "Thái tử Franz Ferdinand của Áo-Hung bị ám sát",
+      "Nhật Bản tấn công Trân Châu Cảng",
+      "Napoleon thất bại tại Waterloo"
+    ],
+    "correctAnswer": "Thái tử Franz Ferdinand của Áo-Hung bị ám sát",
+    "explanation": "Đáp án đúng: Thái tử Franz Ferdinand của Áo-Hung bị ám sát. Ngày 28/6/1914, Thái tử Franz Ferdinand và phu nhân bị ám sát tại Sarajevo. Sự kiện này kích hoạt cuộc khủng hoảng ngoại giao và hệ thống liên minh vốn đã rất căng thẳng tại châu Âu."
+  },
+  {
+    "id": "history-world-b05-003",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Thái tử Franz Ferdinand là người thừa kế ngai vàng của đế quốc nào?",
+    "answers": [
+      "Nga",
+      "Ottoman",
+      "Anh",
+      "Áo-Hung"
+    ],
+    "correctAnswer": "Áo-Hung",
+    "explanation": "Đáp án đúng: Đế quốc Áo-Hung. Franz Ferdinand là người thừa kế ngai vàng Áo-Hung. Vụ ám sát ông tại Sarajevo năm 1914 trở thành sự kiện trực tiếp dẫn đến cuộc khủng hoảng làm bùng nổ Chiến tranh thế giới thứ nhất."
+  },
+  {
+    "id": "history-world-b05-004",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Thành phố Sarajevo, nơi Thái tử Franz Ferdinand bị ám sát năm 1914, nằm tại khu vực nào của châu Âu?",
+    "answers": [
+      "Baltic",
+      "Balkan",
+      "Iberia",
+      "Scandinavia"
+    ],
+    "correctAnswer": "Balkan",
+    "explanation": "Đáp án đúng: Balkan. Khu vực Balkan trước năm 1914 tồn tại nhiều mâu thuẫn dân tộc và cạnh tranh giữa các cường quốc, vì vậy thường được xem là một trong những điểm nóng nguy hiểm nhất của châu Âu."
+  },
+  {
+    "id": "history-world-b05-005",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hình thức chiến đấu đặc trưng tại Mặt trận phía Tây trong Chiến tranh thế giới thứ nhất là gì?",
+    "answers": [
+      "Chiến tranh bằng tên lửa đạn đạo",
+      "Chiến tranh du kích trong rừng nhiệt đới",
+      "Chiến tranh chiến hào",
+      "Chiến tranh hoàn toàn trên biển"
+    ],
+    "correctAnswer": "Chiến tranh chiến hào",
+    "explanation": "Đáp án đúng: Chiến tranh chiến hào. Hai bên xây dựng những hệ thống chiến hào kéo dài hàng trăm kilômét, tạo nên một mặt trận giằng co với thương vong rất lớn."
+  },
+  {
+    "id": "history-world-b05-006",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Trận Verdun năm 1916 diễn ra chủ yếu giữa quân đội của hai quốc gia nào?",
+    "answers": [
+      "Anh và Nga",
+      "Ý và Ottoman",
+      "Mỹ và Nhật",
+      "Pháp và Đức"
+    ],
+    "correctAnswer": "Pháp và Đức",
+    "explanation": "Đáp án đúng: Pháp và Đức. Trận Verdun năm 1916 là một trong những trận chiến dài và khốc liệt nhất của Chiến tranh thế giới thứ nhất, để lại tổn thất rất lớn cho cả hai phía."
+  },
+  {
+    "id": "history-world-b05-007",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Trận Somme năm 1916 nổi tiếng trong lịch sử chủ yếu vì điều gì?",
+    "answers": [
+      "Kết thúc ngay Chiến tranh thế giới thứ nhất",
+      "Là trận hải chiến duy nhất của cuộc chiến",
+      "Thương vong cực kỳ lớn",
+      "Đức đầu hàng ngay sau trận đánh"
+    ],
+    "correctAnswer": "Thương vong cực kỳ lớn",
+    "explanation": "Đáp án đúng: Thương vong cực kỳ lớn. Trận Somme trở thành một biểu tượng cho mức độ khốc liệt của chiến tranh chiến hào và những tổn thất nặng nề trong Chiến tranh thế giới thứ nhất."
+  },
+  {
+    "id": "history-world-b05-008",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hoa Kỳ chính thức tham gia Chiến tranh thế giới thứ nhất vào năm nào?",
+    "answers": [
+      "1916",
+      "1917",
+      "1919",
+      "1914"
+    ],
+    "correctAnswer": "1917",
+    "explanation": "Đáp án đúng: năm 1917. Hoa Kỳ tuyên chiến với Đức vào tháng 4/1917 và việc lực lượng Mỹ tham chiến đã góp phần quan trọng làm thay đổi cán cân sức mạnh trên Mặt trận phía Tây."
+  },
+  {
+    "id": "history-world-b05-009",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Cách mạng Tháng Mười Nga diễn ra vào năm nào?",
+    "answers": [
+      "1905",
+      "1914",
+      "1922",
+      "1917"
+    ],
+    "correctAnswer": "1917",
+    "explanation": "Đáp án đúng: năm 1917. Cách mạng Tháng Mười Nga là một trong những biến cố chính trị có ảnh hưởng sâu rộng nhất của thế kỷ XX, đưa những người Bolshevik lên nắm chính quyền tại Nga."
+  },
+  {
+    "id": "history-world-b05-010",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhân vật lãnh đạo nổi bật của những người Bolshevik trong Cách mạng Nga năm 1917 là ai?",
+    "answers": [
+      "Mikhail Gorbachev",
+      "Vladimir Lenin",
+      "Nikita Khrushchev",
+      "Joseph Stalin"
+    ],
+    "correctAnswer": "Vladimir Lenin",
+    "explanation": "Đáp án đúng: Vladimir Lenin. Lenin là nhà lãnh đạo nổi bật của Đảng Bolshevik và giữ vai trò trung tâm trong Cách mạng Tháng Mười năm 1917 cũng như những năm đầu của chính quyền Xô viết."
+  },
+  {
+    "id": "history-world-b05-011",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Nga rút khỏi Chiến tranh thế giới thứ nhất sau khi ký hòa ước nào với các cường quốc Trung tâm?",
+    "answers": [
+      "Westphalia",
+      "Brest-Litovsk",
+      "Versailles",
+      "Tordesillas"
+    ],
+    "correctAnswer": "Brest-Litovsk",
+    "explanation": "Đáp án đúng: Hòa ước Brest-Litovsk. Chính quyền Bolshevik ký hòa ước với các cường quốc Trung tâm năm 1918, đưa Nga ra khỏi Chiến tranh thế giới thứ nhất."
+  },
+  {
+    "id": "history-world-b05-012",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Chiến tranh thế giới thứ nhất kết thúc vào năm nào?",
+    "answers": [
+      "1917",
+      "1914",
+      "1918",
+      "1922"
+    ],
+    "correctAnswer": "1918",
+    "explanation": "Đáp án đúng: năm 1918. Cuộc chiến kết thúc sau khi Đức ký hiệp định đình chiến ngày 11/11/1918, chấm dứt hơn bốn năm chiến tranh khốc liệt."
+  },
+  {
+    "id": "history-world-b05-013",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Ngày nào được xem là ngày chiến sự của Chiến tranh thế giới thứ nhất kết thúc trên Mặt trận phía Tây?",
+    "answers": [
+      "8/5/1945",
+      "11/11/1918",
+      "2/9/1945",
+      "1/9/1939"
+    ],
+    "correctAnswer": "11/11/1918",
+    "explanation": "Đáp án đúng: ngày 11/11/1918. Hiệp định đình chiến có hiệu lực vào 11 giờ ngày 11 tháng 11 năm 1918, chấm dứt chiến sự giữa Đức và phe Đồng minh trên Mặt trận phía Tây."
+  },
+  {
+    "id": "history-world-b05-014",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hòa ước nào năm 1919 đặt ra nhiều điều khoản đối với nước Đức sau Chiến tranh thế giới thứ nhất?",
+    "answers": [
+      "Hiệp định Yalta",
+      "Hòa ước Brest-Litovsk",
+      "Hòa ước Versailles",
+      "Hiệp định Potsdam"
+    ],
+    "correctAnswer": "Hòa ước Versailles",
+    "explanation": "Đáp án đúng: Hòa ước Versailles. Được ký năm 1919, hòa ước đặt ra nhiều điều khoản về lãnh thổ, quân sự và bồi thường đối với Đức sau Chiến tranh thế giới thứ nhất."
+  },
+  {
+    "id": "history-world-b05-015",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Tổ chức quốc tế nào được thành lập sau Chiến tranh thế giới thứ nhất với mục tiêu duy trì hòa bình?",
+    "answers": [
+      "Hội Quốc Liên",
+      "NATO",
+      "Liên minh châu Âu",
+      "Liên Hợp Quốc"
+    ],
+    "correctAnswer": "Hội Quốc Liên",
+    "explanation": "Đáp án đúng: Hội Quốc Liên. Tổ chức này được thành lập sau Chiến tranh thế giới thứ nhất với mong muốn thúc đẩy hợp tác quốc tế và ngăn ngừa các cuộc chiến tranh mới."
+  },
+  {
+    "id": "history-world-b05-016",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết được thành lập vào năm nào?",
+    "answers": [
+      "1917",
+      "1922",
+      "1929",
+      "1918"
+    ],
+    "correctAnswer": "1922",
+    "explanation": "Đáp án đúng: năm 1922. Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết, thường gọi là Liên Xô, chính thức được thành lập vào cuối năm 1922."
+  },
+  {
+    "id": "history-world-b05-017",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sau khi Lenin qua đời, nhân vật nào dần trở thành nhà lãnh đạo quyền lực nhất của Liên Xô?",
+    "answers": [
+      "Franklin Roosevelt",
+      "Winston Churchill",
+      "Charles de Gaulle",
+      "Joseph Stalin"
+    ],
+    "correctAnswer": "Joseph Stalin",
+    "explanation": "Đáp án đúng: Joseph Stalin. Sau khi Vladimir Lenin qua đời năm 1924, Stalin từng bước củng cố quyền lực và trở thành nhân vật lãnh đạo chủ chốt của Liên Xô trong nhiều thập niên."
+  },
+  {
+    "id": "history-world-b05-018",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Cuộc Đại khủng hoảng kinh tế thế giới bắt đầu vào năm nào?",
+    "answers": [
+      "1918",
+      "1939",
+      "1929",
+      "1933"
+    ],
+    "correctAnswer": "1929",
+    "explanation": "Đáp án đúng: năm 1929. Cuộc khủng hoảng bắt đầu tại Hoa Kỳ rồi lan rộng, gây suy giảm sản xuất, phá sản và thất nghiệp trên quy mô rất lớn tại nhiều quốc gia."
+  },
+  {
+    "id": "history-world-b05-019",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sự kiện sụp đổ thị trường chứng khoán năm 1929 gắn nổi bật với quốc gia nào?",
+    "answers": [
+      "Ấn Độ",
+      "Nhật Bản",
+      "Hoa Kỳ",
+      "Brazil"
+    ],
+    "correctAnswer": "Hoa Kỳ",
+    "explanation": "Đáp án đúng: Hoa Kỳ. Sự sụp đổ của thị trường chứng khoán Mỹ vào cuối tháng 10/1929 trở thành một biểu tượng của sự khởi đầu Đại khủng hoảng."
+  },
+  {
+    "id": "history-world-b05-020",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Chương trình New Deal nhằm đối phó Đại khủng hoảng gắn với Tổng thống Hoa Kỳ nào?",
+    "answers": [
+      "Woodrow Wilson",
+      "Abraham Lincoln",
+      "Harry Truman",
+      "Franklin D. Roosevelt"
+    ],
+    "correctAnswer": "Franklin D. Roosevelt",
+    "explanation": "Đáp án đúng: Tổng thống Franklin D. Roosevelt. Sau khi nhậm chức năm 1933, Tổng thống Roosevelt triển khai chương trình New Deal với nhiều chính sách kinh tế và xã hội nhằm đối phó hậu quả của Đại khủng hoảng."
+  },
+  {
+    "id": "history-world-b05-021",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Benito Mussolini lên nắm quyền tại quốc gia nào?",
+    "answers": [
+      "Pháp",
+      "Tây Ban Nha",
+      "Đức",
+      "Ý"
+    ],
+    "correctAnswer": "Ý",
+    "explanation": "Đáp án đúng: Ý. Benito Mussolini và phong trào Phát xít lên nắm quyền tại Ý từ năm 1922 và thiết lập một chế độ độc tài."
+  },
+  {
+    "id": "history-world-b05-022",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Adolf Hitler trở thành Thủ tướng Đức vào năm nào?",
+    "answers": [
+      "1939",
+      "1929",
+      "1936",
+      "1933"
+    ],
+    "correctAnswer": "1933",
+    "explanation": "Đáp án đúng: năm 1933. Adolf Hitler được bổ nhiệm làm Thủ tướng Đức ngày 30/1/1933 và sau đó nhanh chóng xây dựng chế độ độc tài Quốc xã."
+  },
+  {
+    "id": "history-world-b05-023",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đảng do Adolf Hitler lãnh đạo thường được gọi là gì?",
+    "answers": [
+      "Đảng Quốc xã",
+      "Đảng Jacobin",
+      "Đảng Bolshevik",
+      "Đảng Whig"
+    ],
+    "correctAnswer": "Đảng Quốc xã",
+    "explanation": "Đáp án đúng: Đảng Quốc xã. Adolf Hitler lãnh đạo Đảng Công nhân Đức Quốc gia Xã hội chủ nghĩa, thường được gọi là Đảng Quốc xã, lực lượng thiết lập chế độ độc tài tại Đức."
+  },
+  {
+    "id": "history-world-b05-024",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Chính sách của Đức Quốc xã đối với người Do Thái và nhiều nhóm khác cuối cùng dẫn tới tội ác lịch sử nào?",
+    "answers": [
+      "Phục Hưng",
+      "Cải cách Tin Lành",
+      "Cách mạng Công nghiệp",
+      "Holocaust"
+    ],
+    "correctAnswer": "Holocaust",
+    "explanation": "Đáp án đúng: Holocaust. Chế độ Đức Quốc xã tiến hành cuộc đàn áp và diệt chủng có hệ thống, sát hại khoảng sáu triệu người Do Thái cùng hàng triệu nạn nhân thuộc nhiều nhóm khác. Đây là một trong những tội ác nghiêm trọng nhất trong lịch sử nhân loại."
+  },
+  {
+    "id": "history-world-b05-025",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Năm 1931, Nhật Bản chiếm đóng khu vực nào ở Đông Bắc Trung Quốc?",
+    "answers": [
+      "Đài Loan",
+      "Tây Tạng",
+      "Mãn Châu",
+      "Hồng Kông"
+    ],
+    "correctAnswer": "Mãn Châu",
+    "explanation": "Đáp án đúng: Mãn Châu. Năm 1931, quân đội Nhật Bản chiếm Mãn Châu và sau đó thiết lập chính quyền Mãn Châu Quốc tại khu vực này."
+  },
+  {
+    "id": "history-world-b05-026",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Chiến tranh Trung - Nhật lần thứ hai bùng nổ toàn diện vào năm nào?",
+    "answers": [
+      "1931",
+      "1941",
+      "1939",
+      "1937"
+    ],
+    "correctAnswer": "1937",
+    "explanation": "Đáp án đúng: năm 1937. Xung đột Trung - Nhật mở rộng thành chiến tranh toàn diện từ năm 1937 và trở thành một phần quan trọng của cuộc chiến tại châu Á trong Thế chiến II."
+  },
+  {
+    "id": "history-world-b05-027",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Chiến tranh thế giới thứ hai tại châu Âu bùng nổ khi Đức tấn công quốc gia nào ngày 1/9/1939?",
+    "answers": [
+      "Liên Xô",
+      "Pháp",
+      "Ba Lan",
+      "Anh"
+    ],
+    "correctAnswer": "Ba Lan",
+    "explanation": "Đáp án đúng: Ba Lan. Ngày 1/9/1939, quân đội Đức Quốc xã tấn công Ba Lan. Hai ngày sau, Anh và Pháp tuyên chiến với Đức, đánh dấu sự bùng nổ của Chiến tranh thế giới thứ hai tại châu Âu."
+  },
+  {
+    "id": "history-world-b05-028",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Chiến tranh thế giới thứ hai diễn ra trong khoảng thời gian nào?",
+    "answers": [
+      "1947 - 1991",
+      "1914 - 1918",
+      "1929 - 1933",
+      "1939 - 1945"
+    ],
+    "correctAnswer": "1939 - 1945",
+    "explanation": "Đáp án đúng: 1939 - 1945. Chiến tranh thế giới thứ hai là cuộc chiến có quy mô rộng lớn và mức độ tàn phá đặc biệt nghiêm trọng, diễn ra trên nhiều chiến trường tại châu Âu, châu Á, châu Phi và các đại dương."
+  },
+  {
+    "id": "history-world-b05-029",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Ba quốc gia chủ chốt của phe Trục trong Chiến tranh thế giới thứ hai là những nước nào?",
+    "answers": [
+      "Anh, Pháp và Hoa Kỳ",
+      "Hoa Kỳ, Liên Xô và Anh",
+      "Đức, Ý và Nhật Bản",
+      "Canada, Brazil và Mexico"
+    ],
+    "correctAnswer": "Đức, Ý và Nhật Bản",
+    "explanation": "Đáp án đúng: Đức, Ý và Nhật Bản. Đây là ba cường quốc chủ chốt của phe Trục trong Chiến tranh thế giới thứ hai."
+  },
+  {
+    "id": "history-world-b05-030",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Quốc gia Tây Âu nào thất thủ trước quân Đức vào tháng 6/1940?",
+    "answers": [
+      "Pháp",
+      "Bồ Đào Nha",
+      "Anh",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Đáp án đúng: Pháp. Sau chiến dịch quân sự nhanh chóng của Đức vào Tây Âu, nước Pháp ký đình chiến vào tháng 6/1940."
+  },
+  {
+    "id": "history-world-b05-031",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Cuộc di tản lớn của quân Đồng minh khỏi bờ biển Pháp năm 1940 diễn ra tại đâu?",
+    "answers": [
+      "Verdun",
+      "Waterloo",
+      "Normandy",
+      "Dunkirk"
+    ],
+    "correctAnswer": "Dunkirk",
+    "explanation": "Đáp án đúng: Dunkirk. Cuối tháng 5 và đầu tháng 6/1940, một chiến dịch lớn đã đưa hàng trăm nghìn binh sĩ Đồng minh từ Dunkirk vượt eo biển trở về Anh."
+  },
+  {
+    "id": "history-world-b05-032",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thủ tướng Anh nổi tiếng với vai trò lãnh đạo đất nước trong phần lớn Chiến tranh thế giới thứ hai là ai?",
+    "answers": [
+      "Winston Churchill",
+      "Neville Chamberlain",
+      "Franklin Roosevelt",
+      "Charles de Gaulle"
+    ],
+    "correctAnswer": "Winston Churchill",
+    "explanation": "Đáp án đúng: Thủ tướng Winston Churchill. Ông trở thành Thủ tướng Anh năm 1940 và được ghi nhớ với vai trò lãnh đạo nước Anh trong những năm tháng đặc biệt khó khăn của Chiến tranh thế giới thứ hai."
+  },
+  {
+    "id": "history-world-b05-033",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Trận chiến nước Anh năm 1940 chủ yếu diễn ra trên môi trường nào?",
+    "answers": [
+      "Trên không",
+      "Trong sa mạc Sahara",
+      "Chỉ trên biển",
+      "Dưới lòng đất"
+    ],
+    "correctAnswer": "Trên không",
+    "explanation": "Đáp án đúng: Trên không. Trận chiến nước Anh là chiến dịch không quân lớn giữa Không quân Hoàng gia Anh và Không quân Đức trong năm 1940."
+  },
+  {
+    "id": "history-world-b05-034",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Chiến dịch Barbarossa năm 1941 là cuộc tấn công của Đức vào quốc gia nào?",
+    "answers": [
+      "Nhật Bản",
+      "Anh",
+      "Hoa Kỳ",
+      "Liên Xô"
+    ],
+    "correctAnswer": "Liên Xô",
+    "explanation": "Đáp án đúng: Liên Xô. Ngày 22/6/1941, Đức Quốc xã và các đồng minh phát động Chiến dịch Barbarossa, mở cuộc tấn công quy mô rất lớn vào lãnh thổ Liên Xô."
+  },
+  {
+    "id": "history-world-b05-035",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Cuộc vây hãm thành phố nào của Liên Xô kéo dài gần 900 ngày trong Chiến tranh thế giới thứ hai?",
+    "answers": [
+      "Kyiv",
+      "Leningrad",
+      "Minsk",
+      "Moscow"
+    ],
+    "correctAnswer": "Leningrad",
+    "explanation": "Đáp án đúng: Leningrad. Cuộc vây hãm Leningrad kéo dài từ năm 1941 đến đầu năm 1944, gây ra những tổn thất và đau thương vô cùng lớn cho người dân thành phố."
+  },
+  {
+    "id": "history-world-b05-036",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhật Bản tấn công Trân Châu Cảng vào ngày nào?",
+    "answers": [
+      "7/12/1941",
+      "1/9/1939",
+      "6/6/1944",
+      "8/5/1945"
+    ],
+    "correctAnswer": "7/12/1941",
+    "explanation": "Đáp án đúng: ngày 7/12/1941. Hải quân Nhật Bản bất ngờ tấn công căn cứ của Hoa Kỳ tại Trân Châu Cảng, Hawaii, làm thay đổi căn bản cục diện chiến tranh."
+  },
+  {
+    "id": "history-world-b05-037",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sự kiện Trân Châu Cảng dẫn trực tiếp đến việc quốc gia nào tham gia Chiến tranh thế giới thứ hai?",
+    "answers": [
+      "Thụy Sĩ",
+      "Hoa Kỳ",
+      "Tây Ban Nha",
+      "Thụy Điển"
+    ],
+    "correctAnswer": "Hoa Kỳ",
+    "explanation": "Đáp án đúng: Hoa Kỳ. Sau cuộc tấn công Trân Châu Cảng, Hoa Kỳ tuyên chiến với Nhật Bản ngày 8/12/1941 và chính thức tham gia Chiến tranh thế giới thứ hai."
+  },
+  {
+    "id": "history-world-b05-038",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Trận hải chiến Midway năm 1942 diễn ra chủ yếu giữa Hoa Kỳ và quốc gia nào?",
+    "answers": [
+      "Nhật Bản",
+      "Đức",
+      "Liên Xô",
+      "Ý"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Đáp án đúng: Nhật Bản. Trận Midway tháng 6/1942 là một chiến thắng quan trọng của Hải quân Hoa Kỳ và trở thành một bước ngoặt lớn của chiến tranh tại Thái Bình Dương."
+  },
+  {
+    "id": "history-world-b05-039",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Trận Stalingrad diễn ra chủ yếu giữa Đức Quốc xã và quốc gia nào?",
+    "answers": [
+      "Pháp",
+      "Liên Xô",
+      "Anh",
+      "Hoa Kỳ"
+    ],
+    "correctAnswer": "Liên Xô",
+    "explanation": "Đáp án đúng: Liên Xô. Trận Stalingrad diễn ra từ năm 1942 đến đầu năm 1943 giữa quân đội Đức và Liên Xô, trở thành một trong những trận chiến lớn và khốc liệt nhất trong lịch sử."
+  },
+  {
+    "id": "history-world-b05-040",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Trận Stalingrad thường được xem có ý nghĩa lớn nào trên Mặt trận phía Đông?",
+    "answers": [
+      "Một bước ngoặt quan trọng có lợi cho Liên Xô",
+      "Khiến Anh rút khỏi chiến tranh",
+      "Khiến Liên Xô đầu hàng",
+      "Kết thúc chiến tranh tại Thái Bình Dương"
+    ],
+    "correctAnswer": "Một bước ngoặt quan trọng có lợi cho Liên Xô",
+    "explanation": "Đáp án đúng: Một bước ngoặt quan trọng có lợi cho Liên Xô. Việc quân Đức thất bại tại Stalingrad đầu năm 1943 làm suy giảm nghiêm trọng sức mạnh của Đức trên Mặt trận phía Đông."
+  },
+  {
+    "id": "history-world-b05-041",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Cuộc đổ bộ Normandy, thường gọi là D-Day, diễn ra vào ngày nào?",
+    "answers": [
+      "7/12/1941",
+      "1/9/1939",
+      "8/5/1945",
+      "6/6/1944"
+    ],
+    "correctAnswer": "6/6/1944",
+    "explanation": "Đáp án đúng: ngày 6/6/1944. Quân Đồng minh tiến hành cuộc đổ bộ quy mô lớn lên bờ biển Normandy của Pháp, mở ra một mặt trận lớn tại Tây Âu."
+  },
+  {
+    "id": "history-world-b05-042",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Normandy, nơi quân Đồng minh đổ bộ trong D-Day, thuộc quốc gia nào?",
+    "answers": [
+      "Pháp",
+      "Đức",
+      "Ý",
+      "Bỉ"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Đáp án đúng: Pháp. Normandy nằm ở miền bắc nước Pháp. Cuộc đổ bộ tại đây năm 1944 tạo điều kiện cho quân Đồng minh tiến vào giải phóng Tây Âu khỏi sự chiếm đóng của Đức Quốc xã."
+  },
+  {
+    "id": "history-world-b05-043",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Quân đội quốc gia nào tiến vào Berlin từ phía Đông trong những ngày cuối của chiến tranh tại châu Âu?",
+    "answers": [
+      "Thổ Nhĩ Kỳ",
+      "Liên Xô",
+      "Tây Ban Nha",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Liên Xô",
+    "explanation": "Đáp án đúng: Liên Xô. Trong những tháng cuối của chiến tranh tại châu Âu, Hồng quân Liên Xô tiến từ phía Đông và mở trận đánh cuối cùng nhằm chiếm Berlin."
+  },
+  {
+    "id": "history-world-b05-044",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đức Quốc xã đầu hàng quân Đồng minh vào tháng nào năm 1945?",
+    "answers": [
+      "Tháng 5",
+      "Tháng 12",
+      "Tháng 8",
+      "Tháng 1"
+    ],
+    "correctAnswer": "Tháng 5",
+    "explanation": "Đáp án đúng: Tháng 5 năm 1945. Sau khi Berlin thất thủ và chế độ Đức Quốc xã sụp đổ, Đức ký văn kiện đầu hàng vô điều kiện, kết thúc chiến tranh tại châu Âu."
+  },
+  {
+    "id": "history-world-b05-045",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Ngày 8/5/1945 thường được gọi là ngày gì tại nhiều nước phương Tây?",
+    "answers": [
+      "Ngày bắt đầu Thế chiến II",
+      "Ngày Chiến thắng ở châu Âu",
+      "Ngày Trân Châu Cảng",
+      "Ngày D-Day"
+    ],
+    "correctAnswer": "Ngày Chiến thắng ở châu Âu",
+    "explanation": "Đáp án đúng: Ngày Chiến thắng ở châu Âu, thường gọi là VE Day. Ngày 8/5/1945 đánh dấu việc chiến tranh chống Đức Quốc xã tại châu Âu chính thức kết thúc."
+  },
+  {
+    "id": "history-world-b05-046",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thành phố nào của Nhật Bản bị ném bom nguyên tử ngày 6/8/1945?",
+    "answers": [
+      "Kyoto",
+      "Tokyo",
+      "Hiroshima",
+      "Osaka"
+    ],
+    "correctAnswer": "Hiroshima",
+    "explanation": "Đáp án đúng: Hiroshima. Ngày 6/8/1945, Hoa Kỳ thả một quả bom nguyên tử xuống Hiroshima, gây thương vong và sự tàn phá rất lớn đối với thành phố và dân thường."
+  },
+  {
+    "id": "history-world-b05-047",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thành phố nào của Nhật Bản bị ném bom nguyên tử ngày 9/8/1945?",
+    "answers": [
+      "Nagoya",
+      "Yokohama",
+      "Kobe",
+      "Nagasaki"
+    ],
+    "correctAnswer": "Nagasaki",
+    "explanation": "Đáp án đúng: Nagasaki. Ngày 9/8/1945, Hoa Kỳ thả quả bom nguyên tử thứ hai xuống thành phố Nagasaki, gây thương vong và tàn phá nghiêm trọng."
+  },
+  {
+    "id": "history-world-b05-048",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Quốc gia nào tuyên chiến với Nhật Bản và tiến quân vào Mãn Châu tháng 8/1945?",
+    "answers": [
+      "Liên Xô",
+      "Pháp",
+      "Tây Ban Nha",
+      "Ý"
+    ],
+    "correctAnswer": "Liên Xô",
+    "explanation": "Đáp án đúng: Liên Xô. Tháng 8/1945, Liên Xô tuyên chiến với Nhật Bản và mở cuộc tiến công quy mô lớn vào lực lượng Nhật tại Mãn Châu."
+  },
+  {
+    "id": "history-world-b05-049",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhật Bản tuyên bố chấp nhận đầu hàng vào tháng nào năm 1945?",
+    "answers": [
+      "Tháng 12",
+      "Tháng 1",
+      "Tháng 5",
+      "Tháng 8"
+    ],
+    "correctAnswer": "Tháng 8",
+    "explanation": "Đáp án đúng: Tháng 8 năm 1945. Ngày 15/8/1945, Nhật hoàng Hirohito phát thanh thông báo việc Nhật Bản chấp nhận các điều kiện đầu hàng của phe Đồng minh."
+  },
+  {
+    "id": "history-world-b05-050",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Văn kiện đầu hàng chính thức của Nhật Bản được ký ngày 2/9/1945 trên chiến hạm nào của Hoa Kỳ?",
+    "answers": [
+      "USS Arizona",
+      "USS Yorktown",
+      "USS Enterprise",
+      "USS Missouri"
+    ],
+    "correctAnswer": "USS Missouri",
+    "explanation": "Đáp án đúng: USS Missouri. Ngày 2/9/1945, đại diện Nhật Bản ký văn kiện đầu hàng chính thức trên chiến hạm USS Missouri tại vịnh Tokyo, chính thức khép lại Chiến tranh thế giới thứ hai."
+  },
+  {
+    "id": "history-world-b05-051",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Chiến tranh thế giới thứ hai kết thúc vào năm nào?",
+    "answers": [
+      "1944",
+      "1946",
+      "1945",
+      "1950"
+    ],
+    "correctAnswer": "1945",
+    "explanation": "Đáp án đúng: năm 1945. Sau khi Đức đầu hàng tại châu Âu và Nhật Bản đầu hàng tại châu Á - Thái Bình Dương, cuộc chiến tranh lớn nhất trong lịch sử nhân loại chính thức kết thúc."
+  },
+  {
+    "id": "history-world-b05-052",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Tổ chức quốc tế nào được thành lập năm 1945 nhằm thúc đẩy hòa bình và hợp tác quốc tế?",
+    "answers": [
+      "NATO",
+      "Liên Hợp Quốc",
+      "Khối Warsaw",
+      "Liên minh châu Âu"
+    ],
+    "correctAnswer": "Liên Hợp Quốc",
+    "explanation": "Đáp án đúng: Liên Hợp Quốc. Tổ chức Liên Hợp Quốc chính thức ra đời năm 1945 sau những hậu quả nặng nề của Chiến tranh thế giới thứ hai, với mục tiêu quan trọng là duy trì hòa bình và thúc đẩy hợp tác quốc tế."
+  },
+  {
+    "id": "history-world-b05-053",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự nào sau đây đúng theo thời gian?",
+    "answers": [
+      "Thế chiến I → Cách mạng Nga → Hòa ước Versailles → thành lập Liên Xô → Đại khủng hoảng → Hitler lên nắm quyền → Thế chiến II",
+      "Đại khủng hoảng → Thế chiến I → Cách mạng Nga → Hitler lên nắm quyền → thành lập Liên Xô → Thế chiến II",
+      "Thế chiến II → Thế chiến I → Hòa ước Versailles → Cách mạng Nga → Đại khủng hoảng",
+      "Cách mạng Nga → Thế chiến II → Thế chiến I → Đại khủng hoảng → thành lập Liên Xô"
+    ],
+    "correctAnswer": "Thế chiến I → Cách mạng Nga → Hòa ước Versailles → thành lập Liên Xô → Đại khủng hoảng → Hitler lên nắm quyền → Thế chiến II",
+    "explanation": "Đáp án đúng: Thế chiến I → Cách mạng Nga → Hòa ước Versailles → thành lập Liên Xô → Đại khủng hoảng → Hitler lên nắm quyền → Thế chiến II. Các mốc chính lần lượt là 1914, 1917, 1919, 1922, 1929, 1933 và 1939."
+  },
+  {
+    "id": "history-world-b05-054",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự nào phản ánh đúng các bước ngoặt lớn của Chiến tranh thế giới thứ hai?",
+    "answers": [
+      "Trân Châu Cảng → Đức tấn công Ba Lan → D-Day → Pháp thất thủ → Stalingrad → Berlin thất thủ",
+      "Đức tấn công Ba Lan → Pháp thất thủ → Đức tấn công Liên Xô → Trân Châu Cảng → Stalingrad → D-Day → Berlin thất thủ → Nhật Bản đầu hàng",
+      "Berlin thất thủ → Trân Châu Cảng → Stalingrad → Đức tấn công Ba Lan → D-Day",
+      "D-Day → Đức tấn công Liên Xô → Trân Châu Cảng → Đức tấn công Ba Lan → Nhật Bản đầu hàng"
+    ],
+    "correctAnswer": "Đức tấn công Ba Lan → Pháp thất thủ → Đức tấn công Liên Xô → Trân Châu Cảng → Stalingrad → D-Day → Berlin thất thủ → Nhật Bản đầu hàng",
+    "explanation": "Đáp án đúng: Đức tấn công Ba Lan → Pháp thất thủ → Đức tấn công Liên Xô → Trân Châu Cảng → Stalingrad → D-Day → Berlin thất thủ → Nhật Bản đầu hàng. Chuỗi sự kiện này khái quát những bước ngoặt quan trọng của cuộc chiến từ năm 1939 đến năm 1945."
+  },
+  {
+    "id": "history-world-b05-055",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Hai cuộc Chiến tranh thế giới trong nửa đầu thế kỷ XX diễn ra trong các khoảng thời gian nào?",
+    "answers": [
+      "1918 - 1922 và 1929 - 1933",
+      "1900 - 1905 và 1910 - 1915",
+      "1914 - 1918 và 1939 - 1945",
+      "1945 - 1950 và 1950 - 1953"
+    ],
+    "correctAnswer": "1914 - 1918 và 1939 - 1945",
+    "explanation": "Đáp án đúng: 1914 - 1918 và 1939 - 1945. Hai cuộc Chiến tranh thế giới đã gây những tổn thất đặc biệt to lớn về con người và vật chất, đồng thời làm thay đổi sâu sắc trật tự chính trị, kinh tế và xã hội của thế giới trong thế kỷ XX."
+  },
+  {
+    "id": "history-world-b06-001",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Tổ chức quốc tế nào chính thức được thành lập năm 1945 sau Chiến tranh thế giới thứ hai?",
+    "answers": [
+      "Liên minh châu Âu",
+      "NATO",
+      "Liên Hợp Quốc",
+      "Khối Warsaw"
+    ],
+    "correctAnswer": "Liên Hợp Quốc",
+    "explanation": "Đáp án đúng: Liên Hợp Quốc. Tổ chức Liên Hợp Quốc chính thức ra đời ngày 24/10/1945 với mục tiêu quan trọng là duy trì hòa bình, an ninh quốc tế và thúc đẩy sự hợp tác giữa các quốc gia."
+  },
+  {
+    "id": "history-world-b06-002",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Năm quốc gia nào là thành viên thường trực của Hội đồng Bảo an Liên Hợp Quốc?",
+    "answers": [
+      "Nga, Đức, Ý, Nhật Bản và Trung Quốc",
+      "Hoa Kỳ, Canada, Brazil, Anh và Pháp",
+      "Hoa Kỳ, Nga, Trung Quốc, Anh và Pháp",
+      "Hoa Kỳ, Đức, Nhật Bản, Anh và Pháp"
+    ],
+    "correctAnswer": "Hoa Kỳ, Nga, Trung Quốc, Anh và Pháp",
+    "explanation": "Đáp án đúng: Hoa Kỳ, Nga, Trung Quốc, Anh và Pháp. Đây là năm thành viên thường trực của Hội đồng Bảo an Liên Hợp Quốc và có quyền phủ quyết đối với các nghị quyết thực chất của Hội đồng."
+  },
+  {
+    "id": "history-world-b06-003",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hai siêu cường giữ vai trò trung tâm trong Chiến tranh Lạnh là những quốc gia nào?",
+    "answers": [
+      "Anh và Pháp",
+      "Trung Quốc và Ấn Độ",
+      "Hoa Kỳ và Liên Xô",
+      "Đức và Nhật Bản"
+    ],
+    "correctAnswer": "Hoa Kỳ và Liên Xô",
+    "explanation": "Đáp án đúng: Hoa Kỳ và Liên Xô. Sau Chiến tranh thế giới thứ hai, hai quốc gia này trở thành những siêu cường hàng đầu và đứng đầu hai hệ thống chính trị, kinh tế và quân sự đối lập."
+  },
+  {
+    "id": "history-world-b06-004",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thuật ngữ 'Chiến tranh Lạnh' chủ yếu chỉ sự đối đầu giữa hai siêu cường nào?",
+    "answers": [
+      "Hoa Kỳ và Liên Xô",
+      "Anh và Đức",
+      "Nhật Bản và Trung Quốc",
+      "Pháp và Ý"
+    ],
+    "correctAnswer": "Hoa Kỳ và Liên Xô",
+    "explanation": "Đáp án đúng: Hoa Kỳ và Liên Xô. Chiến tranh Lạnh là thời kỳ đối đầu kéo dài nhiều thập niên giữa hai siêu cường cùng các đồng minh, nhưng hai bên tránh một cuộc chiến tranh tổng lực trực tiếp với nhau."
+  },
+  {
+    "id": "history-world-b06-005",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Học thuyết Truman được Tổng thống Hoa Kỳ Harry Truman công bố vào năm nào?",
+    "answers": [
+      "1947",
+      "1955",
+      "1949",
+      "1945"
+    ],
+    "correctAnswer": "1947",
+    "explanation": "Đáp án đúng: năm 1947. Học thuyết Truman thường được xem là một dấu mốc quan trọng trong sự hình thành chính sách ngăn chặn của Hoa Kỳ trong thời kỳ Chiến tranh Lạnh."
+  },
+  {
+    "id": "history-world-b06-006",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Kế hoạch Marshall sau Chiến tranh thế giới thứ hai nhằm hỗ trợ chủ yếu cho khu vực nào?",
+    "answers": [
+      "Trung Phi",
+      "Nam Mỹ",
+      "Tây Âu",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Tây Âu",
+    "explanation": "Đáp án đúng: Tây Âu. Kế hoạch Marshall cung cấp viện trợ kinh tế của Hoa Kỳ nhằm hỗ trợ quá trình phục hồi của các quốc gia châu Âu sau những tàn phá nặng nề của chiến tranh."
+  },
+  {
+    "id": "history-world-b06-007",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Tổ chức Hiệp ước Bắc Đại Tây Dương NATO được thành lập vào năm nào?",
+    "answers": [
+      "1949",
+      "1945",
+      "1961",
+      "1955"
+    ],
+    "correctAnswer": "1949",
+    "explanation": "Đáp án đúng: năm 1949. NATO được thành lập bởi Hoa Kỳ, Canada và một số quốc gia Tây Âu trong bối cảnh căng thẳng ngày càng gia tăng của Chiến tranh Lạnh."
+  },
+  {
+    "id": "history-world-b06-008",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Khối Warsaw được thành lập năm 1955 dưới vai trò chủ đạo của quốc gia nào?",
+    "answers": [
+      "Hoa Kỳ",
+      "Liên Xô",
+      "Anh",
+      "Pháp"
+    ],
+    "correctAnswer": "Liên Xô",
+    "explanation": "Đáp án đúng: Liên Xô. Khối Warsaw được thành lập năm 1955 với Liên Xô và nhiều quốc gia xã hội chủ nghĩa Đông Âu, trở thành một liên minh quân sự đối trọng với NATO."
+  },
+  {
+    "id": "history-world-b06-009",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nước Cộng hòa Nhân dân Trung Hoa được thành lập vào năm nào?",
+    "answers": [
+      "1953",
+      "1949",
+      "1966",
+      "1945"
+    ],
+    "correctAnswer": "1949",
+    "explanation": "Đáp án đúng: năm 1949. Ngày 1/10/1949, nước Cộng hòa Nhân dân Trung Hoa được tuyên bố thành lập tại Bắc Kinh, đánh dấu một bước ngoặt lớn trong lịch sử Trung Quốc hiện đại."
+  },
+  {
+    "id": "history-world-b06-010",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhân vật tuyên bố thành lập nước Cộng hòa Nhân dân Trung Hoa năm 1949 là ai?",
+    "answers": [
+      "Đặng Tiểu Bình",
+      "Tưởng Giới Thạch",
+      "Mao Trạch Đông",
+      "Tôn Trung Sơn"
+    ],
+    "correctAnswer": "Mao Trạch Đông",
+    "explanation": "Đáp án đúng: Mao Trạch Đông. Ngày 1/10/1949 tại Quảng trường Thiên An Môn ở Bắc Kinh, Mao Trạch Đông tuyên bố thành lập nước Cộng hòa Nhân dân Trung Hoa."
+  },
+  {
+    "id": "history-world-b06-011",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Chiến tranh Triều Tiên diễn ra trong khoảng thời gian nào?",
+    "answers": [
+      "1950 - 1953",
+      "1955 - 1960",
+      "1961 - 1965",
+      "1945 - 1948"
+    ],
+    "correctAnswer": "1950 - 1953",
+    "explanation": "Đáp án đúng: 1950 - 1953. Chiến tranh Triều Tiên là một trong những cuộc xung đột quân sự lớn đầu tiên của thời kỳ Chiến tranh Lạnh."
+  },
+  {
+    "id": "history-world-b06-012",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Chiến tranh Triều Tiên năm 1953 kết thúc bằng hình thức nào?",
+    "answers": [
+      "Triều Tiên đầu hàng vô điều kiện",
+      "Một hiệp ước thống nhất hoàn toàn bán đảo",
+      "Hàn Quốc đầu hàng vô điều kiện",
+      "Hiệp định đình chiến"
+    ],
+    "correctAnswer": "Hiệp định đình chiến",
+    "explanation": "Đáp án đúng: Hiệp định đình chiến. Hiệp định đình chiến Triều Tiên được ký năm 1953, chấm dứt các hoạt động chiến đấu quy mô lớn nhưng không phải là một hiệp ước hòa bình chính thức."
+  },
+  {
+    "id": "history-world-b06-013",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sau Chiến tranh thế giới thứ hai, quá trình nào diễn ra mạnh mẽ tại châu Á và châu Phi?",
+    "answers": [
+      "Các quốc gia độc lập trở lại thành thuộc địa",
+      "Các đế quốc thuộc địa mở rộng không giới hạn",
+      "Phong trào giành độc lập và phi thực dân hóa",
+      "Toàn bộ các quốc gia hợp nhất thành một nước"
+    ],
+    "correctAnswer": "Phong trào giành độc lập và phi thực dân hóa",
+    "explanation": "Đáp án đúng: Phong trào giành độc lập và phi thực dân hóa. Sau năm 1945, nhiều dân tộc tại châu Á và châu Phi đấu tranh giành quyền tự quyết, làm hệ thống thuộc địa cũ dần tan rã."
+  },
+  {
+    "id": "history-world-b06-014",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Ấn Độ giành độc lập khỏi sự cai trị của Anh vào năm nào?",
+    "answers": [
+      "1947",
+      "1945",
+      "1960",
+      "1955"
+    ],
+    "correctAnswer": "1947",
+    "explanation": "Đáp án đúng: năm 1947. Ngày 15/8/1947, Ấn Độ giành được độc lập khỏi sự cai trị của Anh sau một quá trình đấu tranh lâu dài của nhân dân Ấn Độ."
+  },
+  {
+    "id": "history-world-b06-015",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhân vật nổi tiếng với đường lối đấu tranh bất bạo động trong phong trào độc lập của Ấn Độ là ai?",
+    "answers": [
+      "Winston Churchill",
+      "Mahatma Gandhi",
+      "Nelson Mandela",
+      "Charles de Gaulle"
+    ],
+    "correctAnswer": "Mahatma Gandhi",
+    "explanation": "Đáp án đúng: Mahatma Gandhi. Ông là một trong những nhân vật tiêu biểu của phong trào giành độc lập Ấn Độ và được thế giới biết đến rộng rãi với phương pháp đấu tranh bất bạo động."
+  },
+  {
+    "id": "history-world-b06-016",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Năm 1960 thường được gọi là 'Năm châu Phi' vì lý do nào?",
+    "answers": [
+      "Châu Phi thành lập NATO",
+      "Nhiều quốc gia châu Phi giành độc lập",
+      "Tất cả thuộc địa ở thế giới biến mất trong một ngày",
+      "Toàn bộ châu Phi trở thành một quốc gia"
+    ],
+    "correctAnswer": "Nhiều quốc gia châu Phi giành độc lập",
+    "explanation": "Đáp án đúng: Nhiều quốc gia châu Phi giành độc lập. Riêng trong năm 1960, một số lượng lớn các quốc gia châu Phi tuyên bố độc lập, đánh dấu bước phát triển mạnh của quá trình phi thực dân hóa."
+  },
+  {
+    "id": "history-world-b06-017",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Quốc gia nào phóng vệ tinh nhân tạo Sputnik 1 vào năm 1957?",
+    "answers": [
+      "Liên Xô",
+      "Anh",
+      "Hoa Kỳ",
+      "Pháp"
+    ],
+    "correctAnswer": "Liên Xô",
+    "explanation": "Đáp án đúng: Liên Xô. Ngày 4/10/1957, Liên Xô phóng thành công Sputnik 1, vệ tinh nhân tạo đầu tiên của nhân loại, mở ra thời đại không gian."
+  },
+  {
+    "id": "history-world-b06-018",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Người đầu tiên bay vào không gian là ai?",
+    "answers": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "John Glenn",
+      "Buzz Aldrin"
+    ],
+    "correctAnswer": "Yuri Gagarin",
+    "explanation": "Đáp án đúng: Yuri Gagarin. Ngày 12/4/1961, nhà du hành vũ trụ Liên Xô Yuri Gagarin thực hiện chuyến bay lịch sử trên tàu Vostok 1 và trở thành người đầu tiên bay vào không gian."
+  },
+  {
+    "id": "history-world-b06-019",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Người đầu tiên đặt chân lên Mặt Trăng là ai?",
+    "answers": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Alan Shepard",
+      "Yuri Gagarin"
+    ],
+    "correctAnswer": "Neil Armstrong",
+    "explanation": "Đáp án đúng: Neil Armstrong. Trong sứ mệnh Apollo 11 năm 1969, phi hành gia Hoa Kỳ Neil Armstrong trở thành người đầu tiên đặt chân lên bề mặt Mặt Trăng."
+  },
+  {
+    "id": "history-world-b06-020",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sứ mệnh Apollo 11 đưa con người lên Mặt Trăng vào năm nào?",
+    "answers": [
+      "1961",
+      "1957",
+      "1969",
+      "1975"
+    ],
+    "correctAnswer": "1969",
+    "explanation": "Đáp án đúng: năm 1969. Apollo 11 đưa Neil Armstrong và Buzz Aldrin xuống bề mặt Mặt Trăng, trở thành một trong những thành tựu khoa học và kỹ thuật nổi bật nhất của thế kỷ XX."
+  },
+  {
+    "id": "history-world-b06-021",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Bức tường Berlin được xây dựng vào năm nào?",
+    "answers": [
+      "1961",
+      "1989",
+      "1945",
+      "1955"
+    ],
+    "correctAnswer": "1961",
+    "explanation": "Đáp án đúng: năm 1961. Bức tường Berlin được xây dựng trong bối cảnh Chiến tranh Lạnh và trở thành một trong những biểu tượng nổi bật nhất của sự chia cắt Đông - Tây."
+  },
+  {
+    "id": "history-world-b06-022",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Khủng hoảng tên lửa Cuba diễn ra vào năm nào?",
+    "answers": [
+      "1956",
+      "1962",
+      "1973",
+      "1968"
+    ],
+    "correctAnswer": "1962",
+    "explanation": "Đáp án đúng: năm 1962. Khủng hoảng tên lửa Cuba là cuộc đối đầu đặc biệt căng thẳng giữa Hoa Kỳ và Liên Xô, đưa thế giới đến rất gần nguy cơ xảy ra chiến tranh hạt nhân."
+  },
+  {
+    "id": "history-world-b06-023",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hai nhà lãnh đạo giữ vai trò trung tâm trong Khủng hoảng tên lửa Cuba năm 1962 là ai?",
+    "answers": [
+      "Franklin Roosevelt và Joseph Stalin",
+      "Harry Truman và Vladimir Lenin",
+      "Ronald Reagan và Mikhail Gorbachev",
+      "John F. Kennedy và Nikita Khrushchev"
+    ],
+    "correctAnswer": "John F. Kennedy và Nikita Khrushchev",
+    "explanation": "Đáp án đúng: Tổng thống Hoa Kỳ John F. Kennedy và nhà lãnh đạo Liên Xô Nikita Khrushchev. Những quyết định của hai nhà lãnh đạo có vai trò đặc biệt quan trọng trong việc giải quyết cuộc khủng hoảng mà không dẫn tới chiến tranh hạt nhân."
+  },
+  {
+    "id": "history-world-b06-024",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhân vật nổi tiếng của phong trào dân quyền Hoa Kỳ với bài diễn văn 'I Have a Dream' là ai?",
+    "answers": [
+      "Malcolm X",
+      "Martin Luther King Jr.",
+      "John F. Kennedy",
+      "Abraham Lincoln"
+    ],
+    "correctAnswer": "Martin Luther King Jr.",
+    "explanation": "Đáp án đúng: Martin Luther King Jr. Ông là một trong những nhà lãnh đạo tiêu biểu của phong trào dân quyền Hoa Kỳ và nổi tiếng với phương pháp đấu tranh bất bạo động chống phân biệt chủng tộc."
+  },
+  {
+    "id": "history-world-b06-025",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Martin Luther King Jr. đọc bài diễn văn nổi tiếng 'I Have a Dream' vào năm nào?",
+    "answers": [
+      "1963",
+      "1968",
+      "1955",
+      "1975"
+    ],
+    "correctAnswer": "1963",
+    "explanation": "Đáp án đúng: năm 1963. Tiến sĩ Martin Luther King Jr. đọc bài diễn văn lịch sử 'I Have a Dream' tại Washington, kêu gọi bình đẳng và chấm dứt phân biệt chủng tộc."
+  },
+  {
+    "id": "history-world-b06-026",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Cuộc khủng hoảng dầu mỏ lớn gây ảnh hưởng mạnh tới kinh tế thế giới diễn ra vào năm nào?",
+    "answers": [
+      "1989",
+      "1991",
+      "1962",
+      "1973"
+    ],
+    "correctAnswer": "1973",
+    "explanation": "Đáp án đúng: năm 1973. Cuộc khủng hoảng dầu mỏ năm 1973 làm giá dầu tăng mạnh và gây ảnh hưởng sâu rộng tới nền kinh tế của nhiều quốc gia công nghiệp."
+  },
+  {
+    "id": "history-world-b06-027",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Công cuộc cải cách và mở cửa của Trung Quốc từ cuối thập niên 1970 gắn nổi bật với nhà lãnh đạo nào?",
+    "answers": [
+      "Tưởng Giới Thạch",
+      "Tôn Trung Sơn",
+      "Đặng Tiểu Bình",
+      "Mao Trạch Đông"
+    ],
+    "correctAnswer": "Đặng Tiểu Bình",
+    "explanation": "Đáp án đúng: Đặng Tiểu Bình. Từ cuối thập niên 1970, Trung Quốc triển khai chính sách cải cách và mở cửa, tạo ra những thay đổi kinh tế sâu rộng trong những thập niên tiếp theo."
+  },
+  {
+    "id": "history-world-b06-028",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Công cuộc cải cách và mở cửa của Trung Quốc được khởi động vào thời điểm nào?",
+    "answers": [
+      "Cuối thập niên 1970",
+      "Cuối thập niên 1940",
+      "Đầu thập niên 1960",
+      "Đầu thập niên 1950"
+    ],
+    "correctAnswer": "Cuối thập niên 1970",
+    "explanation": "Đáp án đúng: Cuối thập niên 1970. Từ năm 1978, Trung Quốc bắt đầu tiến hành các chính sách cải cách kinh tế và mở cửa, trở thành một bước ngoặt quan trọng trong lịch sử phát triển hiện đại của đất nước."
+  },
+  {
+    "id": "history-world-b06-029",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Liên Xô đưa quân vào Afghanistan vào năm nào?",
+    "answers": [
+      "1969",
+      "1991",
+      "1985",
+      "1979"
+    ],
+    "correctAnswer": "1979",
+    "explanation": "Đáp án đúng: năm 1979. Việc Liên Xô đưa quân vào Afghanistan mở đầu một cuộc chiến kéo dài gần một thập niên và làm căng thẳng quan hệ quốc tế trong giai đoạn cuối của Chiến tranh Lạnh."
+  },
+  {
+    "id": "history-world-b06-030",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Quân đội Liên Xô hoàn tất việc rút khỏi Afghanistan vào năm nào?",
+    "answers": [
+      "1989",
+      "1991",
+      "1985",
+      "1993"
+    ],
+    "correctAnswer": "1989",
+    "explanation": "Đáp án đúng: năm 1989. Quá trình rút quân của Liên Xô khỏi Afghanistan hoàn tất vào tháng 2/1989 sau gần một thập niên can thiệp quân sự."
+  },
+  {
+    "id": "history-world-b06-031",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Mikhail Gorbachev trở thành nhà lãnh đạo Liên Xô vào năm nào?",
+    "answers": [
+      "1991",
+      "1989",
+      "1979",
+      "1985"
+    ],
+    "correctAnswer": "1985",
+    "explanation": "Đáp án đúng: năm 1985. Mikhail Gorbachev trở thành Tổng Bí thư Đảng Cộng sản Liên Xô và sau đó tiến hành nhiều chính sách cải cách quan trọng."
+  },
+  {
+    "id": "history-world-b06-032",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hai chính sách nổi tiếng gắn với Mikhail Gorbachev là gì?",
+    "answers": [
+      "Détente và Blitzkrieg",
+      "New Deal và Marshall",
+      "Perestroika và Glasnost",
+      "Truman và Monroe"
+    ],
+    "correctAnswer": "Perestroika và Glasnost",
+    "explanation": "Đáp án đúng: Perestroika và Glasnost. Perestroika thường được hiểu là tái cơ cấu, còn Glasnost nhấn mạnh sự công khai và cởi mở hơn trong đời sống chính trị và xã hội Liên Xô."
+  },
+  {
+    "id": "history-world-b06-033",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Thảm họa hạt nhân Chernobyl xảy ra vào năm nào?",
+    "answers": [
+      "1979",
+      "1989",
+      "1991",
+      "1986"
+    ],
+    "correctAnswer": "1986",
+    "explanation": "Đáp án đúng: năm 1986. Ngày 26/4/1986, một lò phản ứng tại Nhà máy điện hạt nhân Chernobyl xảy ra tai nạn nghiêm trọng, trở thành một trong những thảm họa hạt nhân nghiêm trọng nhất trong lịch sử."
+  },
+  {
+    "id": "history-world-b06-034",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Nhà máy điện hạt nhân Chernobyl khi xảy ra thảm họa năm 1986 thuộc nước cộng hòa nào của Liên Xô?",
+    "answers": [
+      "Georgia",
+      "Ukraina",
+      "Belarus",
+      "Nga"
+    ],
+    "correctAnswer": "Ukraina",
+    "explanation": "Đáp án đúng: Ukraina. Nhà máy Chernobyl nằm gần thành phố Pripyat, thuộc Cộng hòa Xã hội chủ nghĩa Xô viết Ukraina khi thảm họa xảy ra năm 1986."
+  },
+  {
+    "id": "history-world-b06-035",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Bức tường Berlin sụp đổ vào năm nào?",
+    "answers": [
+      "1985",
+      "1991",
+      "1989",
+      "1990"
+    ],
+    "correctAnswer": "1989",
+    "explanation": "Đáp án đúng: năm 1989. Ngày 9/11/1989, các cửa khẩu tại Bức tường Berlin được mở và người dân hai phía tràn qua, tạo nên một trong những hình ảnh mang tính biểu tượng nhất về sự kết thúc của Chiến tranh Lạnh."
+  },
+  {
+    "id": "history-world-b06-036",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nước Đức chính thức thống nhất trở lại vào năm nào?",
+    "answers": [
+      "1993",
+      "1990",
+      "1991",
+      "1989"
+    ],
+    "correctAnswer": "1990",
+    "explanation": "Đáp án đúng: năm 1990. Ngày 3/10/1990, Cộng hòa Dân chủ Đức gia nhập Cộng hòa Liên bang Đức, chính thức hoàn thành quá trình thống nhất nước Đức."
+  },
+  {
+    "id": "history-world-b06-037",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Liên Xô chính thức tan rã vào năm nào?",
+    "answers": [
+      "1993",
+      "1989",
+      "1990",
+      "1991"
+    ],
+    "correctAnswer": "1991",
+    "explanation": "Đáp án đúng: năm 1991. Tháng 12/1991, Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết chấm dứt tồn tại, đánh dấu một bước ngoặt lớn của lịch sử thế giới cuối thế kỷ XX."
+  },
+  {
+    "id": "history-world-b06-038",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sự tan rã của Liên Xô năm 1991 thường được xem là dấu mốc kết thúc thời kỳ nào?",
+    "answers": [
+      "Cách mạng Công nghiệp",
+      "Chiến tranh thế giới thứ nhất",
+      "Chiến tranh Lạnh",
+      "Thời kỳ Phục Hưng"
+    ],
+    "correctAnswer": "Chiến tranh Lạnh",
+    "explanation": "Đáp án đúng: Chiến tranh Lạnh. Những biến động tại Đông Âu từ năm 1989 và sự tan rã của Liên Xô năm 1991 đánh dấu sự chấm dứt của trật tự hai cực tồn tại trong phần lớn nửa sau thế kỷ XX."
+  },
+  {
+    "id": "history-world-b06-039",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Hiệp ước Maastricht, nền tảng quan trọng cho sự hình thành Liên minh châu Âu, được ký vào năm nào?",
+    "answers": [
+      "1992",
+      "2002",
+      "1989",
+      "1995"
+    ],
+    "correctAnswer": "1992",
+    "explanation": "Đáp án đúng: năm 1992. Hiệp ước Maastricht được ký năm 1992 và có hiệu lực năm 1993, đánh dấu một bước phát triển quan trọng của quá trình liên kết châu Âu và sự hình thành Liên minh châu Âu."
+  },
+  {
+    "id": "history-world-b06-040",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Đồng tiền chung của nhiều quốc gia thuộc Liên minh châu Âu có tên là gì?",
+    "answers": [
+      "Yen",
+      "Pound",
+      "Dollar",
+      "Euro"
+    ],
+    "correctAnswer": "Euro",
+    "explanation": "Đáp án đúng: Euro. Đồng euro được đưa vào sử dụng cho các giao dịch không dùng tiền mặt từ năm 1999 và tiền giấy, tiền xu euro bắt đầu lưu hành năm 2002 tại các quốc gia tham gia."
+  },
+  {
+    "id": "history-world-b06-041",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Nhà khoa học máy tính Tim Berners-Lee nổi tiếng với việc phát minh ra hệ thống nào?",
+    "answers": [
+      "Radio",
+      "Máy hơi nước",
+      "World Wide Web",
+      "Điện thoại"
+    ],
+    "correctAnswer": "World Wide Web",
+    "explanation": "Đáp án đúng: World Wide Web. Nhà khoa học máy tính người Anh Tim Berners-Lee đề xuất hệ thống World Wide Web năm 1989 và phát triển những công nghệ nền tảng giúp việc truy cập thông tin trên Internet trở nên thuận tiện hơn."
+  },
+  {
+    "id": "history-world-b06-042",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Sự phát triển mạnh của Internet cuối thế kỷ XX mở đầu rõ nét cho thời đại nào?",
+    "answers": [
+      "Thời đại đồ đồng",
+      "Thời đại đồ đá",
+      "Thời đại hơi nước",
+      "Thời đại thông tin"
+    ],
+    "correctAnswer": "Thời đại thông tin",
+    "explanation": "Đáp án đúng: Thời đại thông tin. Internet và công nghệ số làm thay đổi sâu sắc cách con người giao tiếp, tiếp cận tri thức, kinh doanh và trao đổi thông tin trên phạm vi toàn cầu."
+  },
+  {
+    "id": "history-world-b06-043",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nhà lãnh đạo nổi tiếng trong cuộc đấu tranh chống chế độ Apartheid tại Nam Phi là ai?",
+    "answers": [
+      "Martin Luther King Jr.",
+      "Nelson Mandela",
+      "Kwame Nkrumah",
+      "Mahatma Gandhi"
+    ],
+    "correctAnswer": "Nelson Mandela",
+    "explanation": "Đáp án đúng: Nelson Mandela. Ông dành nhiều năm đấu tranh chống chế độ phân biệt chủng tộc Apartheid, chịu 27 năm tù và sau đó đóng vai trò quan trọng trong quá trình chuyển đổi hòa bình của Nam Phi."
+  },
+  {
+    "id": "history-world-b06-044",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Nelson Mandela trở thành Tổng thống Nam Phi vào năm nào?",
+    "answers": [
+      "1994",
+      "1991",
+      "2000",
+      "1990"
+    ],
+    "correctAnswer": "1994",
+    "explanation": "Đáp án đúng: năm 1994. Nelson Mandela trở thành Tổng thống da đen đầu tiên của Nam Phi sau cuộc bầu cử dân chủ đa chủng tộc lịch sử, đánh dấu bước chuyển lớn khỏi chế độ Apartheid."
+  },
+  {
+    "id": "history-world-b06-045",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Các vụ tấn công khủng bố ngày 11/9 xảy ra tại Hoa Kỳ vào năm nào?",
+    "answers": [
+      "2008",
+      "2001",
+      "1991",
+      "2003"
+    ],
+    "correctAnswer": "2001",
+    "explanation": "Đáp án đúng: năm 2001. Các vụ tấn công khủng bố ngày 11/9/2001 tại Hoa Kỳ khiến hàng nghìn người thiệt mạng và có ảnh hưởng sâu rộng tới chính trị, an ninh và quan hệ quốc tế đầu thế kỷ XXI."
+  },
+  {
+    "id": "history-world-b06-046",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Hai tòa tháp Trung tâm Thương mại Thế giới bị tấn công ngày 11/9/2001 nằm tại thành phố nào?",
+    "answers": [
+      "New York",
+      "Washington D.C.",
+      "Chicago",
+      "Los Angeles"
+    ],
+    "correctAnswer": "New York",
+    "explanation": "Đáp án đúng: New York. Hai tòa tháp của Trung tâm Thương mại Thế giới tại thành phố New York bị máy bay không tặc đâm vào và sụp đổ trong các vụ tấn công ngày 11/9/2001."
+  },
+  {
+    "id": "history-world-b06-047",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Cuộc khủng hoảng tài chính toàn cầu lớn đầu thế kỷ XXI đạt đỉnh vào năm nào?",
+    "answers": [
+      "2020",
+      "2012",
+      "2008",
+      "2001"
+    ],
+    "correctAnswer": "2008",
+    "explanation": "Đáp án đúng: năm 2008. Khủng hoảng tài chính năm 2008 bắt nguồn từ những vấn đề nghiêm trọng trong hệ thống tài chính Hoa Kỳ rồi lan rộng, gây suy thoái kinh tế tại nhiều quốc gia."
+  },
+  {
+    "id": "history-world-b06-048",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Sự phá sản của ngân hàng đầu tư nào năm 2008 trở thành biểu tượng của cuộc khủng hoảng tài chính toàn cầu?",
+    "answers": [
+      "Lehman Brothers",
+      "Federal Reserve",
+      "International Monetary Fund",
+      "World Bank"
+    ],
+    "correctAnswer": "Lehman Brothers",
+    "explanation": "Đáp án đúng: Lehman Brothers. Việc ngân hàng đầu tư Lehman Brothers phá sản tháng 9/2008 trở thành một trong những sự kiện nổi bật nhất của cuộc khủng hoảng tài chính toàn cầu."
+  },
+  {
+    "id": "history-world-b06-049",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "easy",
+    "question": "Tổ chức Y tế Thế giới tuyên bố COVID-19 là đại dịch toàn cầu vào năm nào?",
+    "answers": [
+      "2020",
+      "2022",
+      "2019",
+      "2018"
+    ],
+    "correctAnswer": "2020",
+    "explanation": "Đáp án đúng: năm 2020. Ngày 11/3/2020, Tổ chức Y tế Thế giới tuyên bố COVID-19 là đại dịch. Đại dịch gây ảnh hưởng sâu rộng đến sức khỏe, kinh tế và đời sống xã hội trên toàn thế giới."
+  },
+  {
+    "id": "history-world-b06-050",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "medium",
+    "question": "Đại dịch COVID-19 gây ra thay đổi toàn cầu lớn nào?",
+    "answers": [
+      "Làm Internet biến mất",
+      "Làm mọi quốc gia sử dụng chung một chính phủ",
+      "Ảnh hưởng sâu rộng tới y tế, kinh tế và đời sống xã hội",
+      "Chấm dứt hoàn toàn thương mại quốc tế"
+    ],
+    "correctAnswer": "Ảnh hưởng sâu rộng tới y tế, kinh tế và đời sống xã hội",
+    "explanation": "Đáp án đúng: Ảnh hưởng sâu rộng tới y tế, kinh tế và đời sống xã hội. COVID-19 trở thành một trong những biến cố toàn cầu quan trọng nhất đầu thế kỷ XXI."
+  },
+  {
+    "id": "history-world-b06-051",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự nào sau đây đúng theo thời gian?",
+    "answers": [
+      "Apollo 11 → Sputnik → NATO → Liên Hợp Quốc → Khủng hoảng tên lửa Cuba",
+      "Bức tường Berlin → Chiến tranh Triều Tiên → Liên Hợp Quốc → Sputnik → NATO",
+      "Sputnik → Liên Hợp Quốc → NATO → Apollo 11 → Chiến tranh Triều Tiên → Bức tường Berlin",
+      "Liên Hợp Quốc thành lập → NATO → Chiến tranh Triều Tiên → Sputnik → Bức tường Berlin → Khủng hoảng tên lửa Cuba → Apollo 11"
+    ],
+    "correctAnswer": "Liên Hợp Quốc thành lập → NATO → Chiến tranh Triều Tiên → Sputnik → Bức tường Berlin → Khủng hoảng tên lửa Cuba → Apollo 11",
+    "explanation": "Đáp án đúng: Liên Hợp Quốc thành lập → NATO → Chiến tranh Triều Tiên → Sputnik → Bức tường Berlin → Khủng hoảng tên lửa Cuba → Apollo 11. Các mốc lần lượt là 1945, 1949, 1950, 1957, 1961, 1962 và 1969."
+  },
+  {
+    "id": "history-world-b06-052",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự nào đúng đối với những sự kiện cuối Chiến tranh Lạnh?",
+    "answers": [
+      "Đức thống nhất → Chernobyl → Gorbachev lên lãnh đạo → Liên Xô tan rã → Bức tường Berlin sụp đổ",
+      "Bức tường Berlin sụp đổ → Gorbachev lên lãnh đạo → Chernobyl → Đức thống nhất → Liên Xô tan rã",
+      "Gorbachev lên lãnh đạo → Chernobyl → Bức tường Berlin sụp đổ → Đức thống nhất → Liên Xô tan rã",
+      "Liên Xô tan rã → Gorbachev lên lãnh đạo → Đức thống nhất → Chernobyl → Bức tường Berlin sụp đổ"
+    ],
+    "correctAnswer": "Gorbachev lên lãnh đạo → Chernobyl → Bức tường Berlin sụp đổ → Đức thống nhất → Liên Xô tan rã",
+    "explanation": "Đáp án đúng: Gorbachev lên lãnh đạo → Chernobyl → Bức tường Berlin sụp đổ → Đức thống nhất → Liên Xô tan rã. Các mốc tương ứng là 1985, 1986, 1989, 1990 và 1991."
+  },
+  {
+    "id": "history-world-b06-053",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Sự kiện nào diễn ra sớm nhất trong các sự kiện sau?",
+    "answers": [
+      "Bức tường Berlin sụp đổ",
+      "Thành lập Liên Hợp Quốc",
+      "Con người đặt chân lên Mặt Trăng",
+      "Liên Xô tan rã"
+    ],
+    "correctAnswer": "Thành lập Liên Hợp Quốc",
+    "explanation": "Đáp án đúng: Thành lập Liên Hợp Quốc. Liên Hợp Quốc được thành lập năm 1945; Apollo 11 lên Mặt Trăng năm 1969; Bức tường Berlin sụp đổ năm 1989 và Liên Xô tan rã năm 1991."
+  },
+  {
+    "id": "history-world-b06-054",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự lịch sử nào sau đây đúng?",
+    "answers": [
+      "Thế chiến II kết thúc → Chiến tranh Lạnh → con người lên Mặt Trăng → Bức tường Berlin sụp đổ → Liên Xô tan rã → Internet phát triển mạnh",
+      "Internet phát triển mạnh → Thế chiến II kết thúc → Chiến tranh Lạnh → Liên Xô tan rã",
+      "Liên Xô tan rã → Thế chiến II kết thúc → con người lên Mặt Trăng → Chiến tranh Lạnh",
+      "Bức tường Berlin sụp đổ → Thế chiến II kết thúc → Chiến tranh Lạnh → Apollo 11"
+    ],
+    "correctAnswer": "Thế chiến II kết thúc → Chiến tranh Lạnh → con người lên Mặt Trăng → Bức tường Berlin sụp đổ → Liên Xô tan rã → Internet phát triển mạnh",
+    "explanation": "Đáp án đúng: Thế chiến II kết thúc → Chiến tranh Lạnh → con người lên Mặt Trăng → Bức tường Berlin sụp đổ → Liên Xô tan rã → Internet phát triển mạnh. Chuỗi sự kiện phản ánh những thay đổi lớn của thế giới từ giữa đến cuối thế kỷ XX."
+  },
+  {
+    "id": "history-world-b06-055",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Trình tự nào đúng từ lịch sử cổ đại đến hiện đại?",
+    "answers": [
+      "Thế chiến I → La Mã cổ đại → Phục Hưng → Cách mạng Công nghiệp → Trung Cổ",
+      "Phục Hưng → Ai Cập cổ đại → Trung Cổ → Cách mạng Công nghiệp → Hy Lạp cổ đại",
+      "Đế quốc La Mã → Ai Cập cổ đại → Phục Hưng → Hy Lạp cổ đại → Thế chiến II",
+      "Ai Cập cổ đại → Hy Lạp cổ đại → Đế quốc La Mã → Trung Cổ → Phục Hưng → Cách mạng Công nghiệp → Thế chiến I → Thế chiến II → Chiến tranh Lạnh"
+    ],
+    "correctAnswer": "Ai Cập cổ đại → Hy Lạp cổ đại → Đế quốc La Mã → Trung Cổ → Phục Hưng → Cách mạng Công nghiệp → Thế chiến I → Thế chiến II → Chiến tranh Lạnh",
+    "explanation": "Đáp án đúng: Ai Cập cổ đại → Hy Lạp cổ đại → Đế quốc La Mã → Trung Cổ → Phục Hưng → Cách mạng Công nghiệp → Thế chiến I → Thế chiến II → Chiến tranh Lạnh. Đây là một trình tự khái quát các giai đoạn và biến cố lớn trong lịch sử thế giới."
+  },
+  {
+    "id": "history-world-b06-056",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Những cuộc cách mạng nào đã góp phần đặc biệt quan trọng vào việc hình thành thế giới hiện đại?",
+    "answers": [
+      "Không có cuộc cách mạng nào ảnh hưởng tới xã hội hiện đại",
+      "Cách mạng khoa học, Cách mạng Công nghiệp và các cuộc cách mạng chính trị lớn",
+      "Chỉ các cuộc chiến tranh thời cổ đại",
+      "Chỉ duy nhất một cuộc cách mạng trong lịch sử"
+    ],
+    "correctAnswer": "Cách mạng khoa học, Cách mạng Công nghiệp và các cuộc cách mạng chính trị lớn",
+    "explanation": "Đáp án đúng: Cách mạng khoa học, Cách mạng Công nghiệp và các cuộc cách mạng chính trị lớn. Những biến đổi về khoa học, công nghệ, sản xuất và tư tưởng chính trị trong nhiều thế kỷ đã góp phần định hình các quốc gia và xã hội hiện đại."
+  },
+  {
+    "id": "history-world-b06-057",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Thế kỷ XX được đánh dấu bởi những biến đổi lớn nào?",
+    "answers": [
+      "Chỉ có sự phát triển của nông nghiệp",
+      "Không có thay đổi lớn về chính trị",
+      "Hai cuộc thế chiến, phi thực dân hóa, Chiến tranh Lạnh và cách mạng khoa học - công nghệ",
+      "Không xuất hiện công nghệ mới"
+    ],
+    "correctAnswer": "Hai cuộc thế chiến, phi thực dân hóa, Chiến tranh Lạnh và cách mạng khoa học - công nghệ",
+    "explanation": "Đáp án đúng: Hai cuộc thế chiến, phi thực dân hóa, Chiến tranh Lạnh và cách mạng khoa học - công nghệ. Thế kỷ XX chứng kiến những cuộc chiến có quy mô chưa từng có, sự ra đời của hàng loạt quốc gia độc lập và những bước tiến vượt bậc của khoa học, công nghệ."
+  },
+  {
+    "id": "history-world-b06-058",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Đặc điểm nào mô tả phù hợp nhất thế giới từ cuối thế kỷ XX sang đầu thế kỷ XXI?",
+    "answers": [
+      "Thế giới quay trở lại nền kinh tế thời cổ đại",
+      "Thương mại quốc tế chấm dứt",
+      "Toàn cầu hóa và công nghệ thông tin phát triển mạnh",
+      "Internet hoàn toàn biến mất"
+    ],
+    "correctAnswer": "Toàn cầu hóa và công nghệ thông tin phát triển mạnh",
+    "explanation": "Đáp án đúng: Toàn cầu hóa và công nghệ thông tin phát triển mạnh. Sự phát triển của Internet, giao thông, thương mại và công nghệ số làm cho các nền kinh tế và xã hội trên thế giới ngày càng có mức độ kết nối cao."
+  },
+  {
+    "id": "history-world-b06-059",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Những tổ chức và cơ chế hợp tác quốc tế phát triển mạnh sau năm 1945 phản ánh nhu cầu lớn nào của nhân loại?",
+    "answers": [
+      "Duy trì hòa bình và tăng cường hợp tác giữa các quốc gia",
+      "Chấm dứt mọi hoạt động ngoại giao",
+      "Ngăn cấm trao đổi kinh tế",
+      "Xóa bỏ hoàn toàn mọi quốc gia"
+    ],
+    "correctAnswer": "Duy trì hòa bình và tăng cường hợp tác giữa các quốc gia",
+    "explanation": "Đáp án đúng: Duy trì hòa bình và tăng cường hợp tác giữa các quốc gia. Sau những tổn thất đặc biệt nghiêm trọng của hai cuộc chiến tranh thế giới, cộng đồng quốc tế ngày càng coi trọng các cơ chế hợp tác nhằm giải quyết tranh chấp và những vấn đề chung."
+  },
+  {
+    "id": "history-world-b06-060",
+    "category": "history",
+    "topic": "world",
+    "difficulty": "hard",
+    "question": "Bài học lớn có thể rút ra từ những cuộc chiến tranh lớn trong lịch sử nhân loại là gì?",
+    "answers": [
+      "Các quốc gia không cần hợp tác với nhau",
+      "Chiến tranh luôn là cách tốt nhất để giải quyết mọi tranh chấp",
+      "Hòa bình, đối thoại và hợp tác quốc tế có giá trị đặc biệt quan trọng",
+      "Lịch sử không có giá trị đối với hiện tại"
+    ],
+    "correctAnswer": "Hòa bình, đối thoại và hợp tác quốc tế có giá trị đặc biệt quan trọng",
+    "explanation": "Đáp án đúng: Hòa bình, đối thoại và hợp tác quốc tế có giá trị đặc biệt quan trọng. Những mất mát qua các cuộc chiến tranh cho thấy việc bảo vệ hòa bình, tôn trọng con người và giải quyết bất đồng bằng các biện pháp hòa bình là những giá trị cần được gìn giữ."
+  }
+]

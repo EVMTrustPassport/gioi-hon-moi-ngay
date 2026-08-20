@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "biology-b05-001",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "DNA là vật chất mang thông tin gì của sinh vật?",
+    "answers": [
+      "Nhiệt năng",
+      "Thông tin di truyền",
+      "Năng lượng ánh sáng",
+      "Âm thanh"
+    ],
+    "correctAnswer": "Thông tin di truyền",
+    "explanation": "Đáp án đúng: Thông tin di truyền. DNA lưu giữ thông tin cần thiết cho sự hình thành, hoạt động và truyền các đặc điểm di truyền của sinh vật qua các thế hệ."
+  },
+  {
+    "id": "biology-b05-002",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Đơn phân cấu tạo nên DNA được gọi là gì?",
+    "answers": [
+      "Glucose",
+      "Nucleotide",
+      "Amino acid",
+      "Acid béo"
+    ],
+    "correctAnswer": "Nucleotide",
+    "explanation": "Đáp án đúng: Nucleotide. Phân tử DNA được cấu tạo từ rất nhiều nucleotide liên kết với nhau thành các chuỗi dài."
+  },
+  {
+    "id": "biology-b05-003",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "DNA thường có cấu trúc gồm bao nhiêu mạch polynucleotide?",
+    "answers": [
+      "Ba mạch",
+      "Hai mạch",
+      "Một mạch",
+      "Bốn mạch"
+    ],
+    "correctAnswer": "Hai mạch",
+    "explanation": "Đáp án đúng: Hai mạch. Phân tử DNA điển hình gồm hai mạch polynucleotide chạy ngược chiều và xoắn quanh nhau tạo thành cấu trúc xoắn kép."
+  },
+  {
+    "id": "biology-b05-004",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Bốn loại base nitơ chính trong DNA là gì?",
+    "answers": [
+      "T, U, C, G",
+      "A, T, G, C",
+      "A, U, G, C",
+      "A, T, U, G"
+    ],
+    "correctAnswer": "A, T, G, C",
+    "explanation": "Đáp án đúng: A, T, G, C. DNA chứa bốn loại base nitơ là adenine, thymine, guanine và cytosine."
+  },
+  {
+    "id": "biology-b05-005",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Trong DNA, adenine (A) thường liên kết bổ sung với base nào?",
+    "answers": [
+      "Cytosine (C)",
+      "Uracil (U)",
+      "Thymine (T)",
+      "Guanine (G)"
+    ],
+    "correctAnswer": "Thymine (T)",
+    "explanation": "Đáp án đúng: Thymine (T). Trong DNA, adenine bắt cặp bổ sung với thymine."
+  },
+  {
+    "id": "biology-b05-006",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Trong DNA, guanine (G) liên kết bổ sung với base nào?",
+    "answers": [
+      "Adenine (A)",
+      "Uracil (U)",
+      "Cytosine (C)",
+      "Thymine (T)"
+    ],
+    "correctAnswer": "Cytosine (C)",
+    "explanation": "Đáp án đúng: Cytosine (C). Trong cấu trúc DNA, guanine bắt cặp bổ sung với cytosine."
+  },
+  {
+    "id": "biology-b05-007",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Liên kết giữa hai base A và T trong DNA gồm bao nhiêu liên kết hydro?",
+    "answers": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Đáp án đúng: 2. Một cặp adenine-thymine trong DNA được ổn định bởi hai liên kết hydro."
+  },
+  {
+    "id": "biology-b05-008",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Liên kết giữa hai base G và C trong DNA gồm bao nhiêu liên kết hydro?",
+    "answers": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Đáp án đúng: 3. Một cặp guanine-cytosine được ổn định bởi ba liên kết hydro."
+  },
+  {
+    "id": "biology-b05-009",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Mỗi nucleotide của DNA gồm những thành phần cơ bản nào?",
+    "answers": [
+      "Glucose, protein và lipid",
+      "Acid béo, glycerol và base nitơ",
+      "Đường deoxyribose, phosphate và base nitơ",
+      "Amino acid, phosphate và glucose"
+    ],
+    "correctAnswer": "Đường deoxyribose, phosphate và base nitơ",
+    "explanation": "Đáp án đúng: Đường deoxyribose, phosphate và base nitơ. Đây là ba thành phần cấu tạo cơ bản của một nucleotide DNA."
+  },
+  {
+    "id": "biology-b05-010",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Cấu trúc không gian đặc trưng của DNA thường được gọi là gì?",
+    "answers": [
+      "Xoắn đơn",
+      "Khối cầu đặc",
+      "Màng kép",
+      "Xoắn kép"
+    ],
+    "correctAnswer": "Xoắn kép",
+    "explanation": "Đáp án đúng: Xoắn kép. Hai mạch DNA xoắn quanh một trục chung tạo nên cấu trúc xoắn kép đặc trưng."
+  },
+  {
+    "id": "biology-b05-011",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Gene là gì?",
+    "answers": [
+      "Một đoạn DNA mang thông tin chức năng nhất định",
+      "Một loại lipid",
+      "Một loại tế bào",
+      "Một bào quan"
+    ],
+    "correctAnswer": "Một đoạn DNA mang thông tin chức năng nhất định",
+    "explanation": "Đáp án đúng: Một đoạn DNA mang thông tin chức năng nhất định. Gene là đơn vị thông tin di truyền có thể tạo ra một sản phẩm chức năng như RNA hoặc protein."
+  },
+  {
+    "id": "biology-b05-012",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Các gene nằm chủ yếu trên cấu trúc nào trong nhân tế bào nhân thực?",
+    "answers": [
+      "Màng tế bào",
+      "Nhiễm sắc thể",
+      "Không bào",
+      "Lysosome"
+    ],
+    "correctAnswer": "Nhiễm sắc thể",
+    "explanation": "Đáp án đúng: Nhiễm sắc thể. Phần lớn DNA trong tế bào nhân thực được tổ chức thành các nhiễm sắc thể nằm trong nhân."
+  },
+  {
+    "id": "biology-b05-013",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Các dạng khác nhau của cùng một gene được gọi là gì?",
+    "answers": [
+      "Organelle",
+      "Allele",
+      "Hormone",
+      "Enzyme"
+    ],
+    "correctAnswer": "Allele",
+    "explanation": "Đáp án đúng: Allele. Allele là các phiên bản khác nhau của cùng một gene và có thể góp phần tạo ra sự khác biệt về tính trạng."
+  },
+  {
+    "id": "biology-b05-014",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Vị trí xác định của một gene trên nhiễm sắc thể được gọi là gì?",
+    "answers": [
+      "Ribosome",
+      "Locus",
+      "Codon",
+      "Centromere"
+    ],
+    "correctAnswer": "Locus",
+    "explanation": "Đáp án đúng: Locus. Locus là vị trí cụ thể của một gene hoặc trình tự DNA trên nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-015",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Thông tin di truyền trong DNA phụ thuộc chủ yếu vào yếu tố nào?",
+    "answers": [
+      "Kích thước tế bào",
+      "Nhiệt độ cơ thể",
+      "Trình tự các nucleotide",
+      "Màu sắc của DNA"
+    ],
+    "correctAnswer": "Trình tự các nucleotide",
+    "explanation": "Đáp án đúng: Trình tự các nucleotide. Thứ tự của A, T, G và C tạo nên thông tin được mã hóa trong DNA."
+  },
+  {
+    "id": "biology-b05-016",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Quá trình DNA tạo ra một bản sao của chính nó được gọi là gì?",
+    "answers": [
+      "Nhân đôi DNA",
+      "Dịch mã",
+      "Hô hấp",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Nhân đôi DNA",
+    "explanation": "Đáp án đúng: Nhân đôi DNA. Trước khi tế bào phân chia, DNA thường được sao chép để các tế bào con có thể nhận được thông tin di truyền."
+  },
+  {
+    "id": "biology-b05-017",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Nguyên tắc bổ sung có vai trò quan trọng nào trong quá trình nhân đôi DNA?",
+    "answers": [
+      "Giúp xác định nucleotide được thêm vào mạch mới",
+      "Làm DNA biến thành lipid",
+      "Phá hủy toàn bộ gene",
+      "Ngăn tế bào phân chia"
+    ],
+    "correctAnswer": "Giúp xác định nucleotide được thêm vào mạch mới",
+    "explanation": "Đáp án đúng: Giúp xác định nucleotide được thêm vào mạch mới. Mỗi mạch DNA cũ có thể đóng vai trò khuôn để tổng hợp mạch bổ sung."
+  },
+  {
+    "id": "biology-b05-018",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nhân đôi DNA được gọi là bán bảo tồn vì lý do nào?",
+    "answers": [
+      "Chỉ một nửa gene được sao chép",
+      "Một nửa DNA bị phá hủy hoàn toàn",
+      "DNA con chỉ chứa nucleotide cũ",
+      "Mỗi DNA con chứa một mạch cũ và một mạch mới"
+    ],
+    "correctAnswer": "Mỗi DNA con chứa một mạch cũ và một mạch mới",
+    "explanation": "Đáp án đúng: Mỗi DNA con chứa một mạch cũ và một mạch mới. Đây là đặc điểm của cơ chế nhân đôi DNA theo nguyên tắc bán bảo tồn."
+  },
+  {
+    "id": "biology-b05-019",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Enzyme nào có vai trò chính trong việc tổng hợp mạch DNA mới?",
+    "answers": [
+      "DNA polymerase",
+      "Pepsin",
+      "Lipase",
+      "Amylase"
+    ],
+    "correctAnswer": "DNA polymerase",
+    "explanation": "Đáp án đúng: DNA polymerase. Enzyme này xúc tác việc gắn các nucleotide vào mạch DNA đang được tổng hợp."
+  },
+  {
+    "id": "biology-b05-020",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Enzyme helicase có vai trò gì trong nhân đôi DNA?",
+    "answers": [
+      "Tạo ATP trong ty thể",
+      "Tổng hợp protein",
+      "Phân giải glucose",
+      "Tách hai mạch DNA"
+    ],
+    "correctAnswer": "Tách hai mạch DNA",
+    "explanation": "Đáp án đúng: Tách hai mạch DNA. Helicase phá vỡ các liên kết hydro giữa các base bổ sung, giúp hai mạch DNA tách ra."
+  },
+  {
+    "id": "biology-b05-021",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "RNA khác DNA ở chỗ RNA thường chứa base nào thay cho thymine?",
+    "answers": [
+      "Cytosine",
+      "Guanine",
+      "Uracil",
+      "Adenine"
+    ],
+    "correctAnswer": "Uracil",
+    "explanation": "Đáp án đúng: Uracil. RNA sử dụng uracil, ký hiệu U, thay cho thymine thường gặp trong DNA."
+  },
+  {
+    "id": "biology-b05-022",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Đường có trong nucleotide RNA là gì?",
+    "answers": [
+      "Ribose",
+      "Glucose",
+      "Deoxyribose",
+      "Fructose"
+    ],
+    "correctAnswer": "Ribose",
+    "explanation": "Đáp án đúng: Ribose. RNA chứa đường ribose, trong khi DNA chứa đường deoxyribose."
+  },
+  {
+    "id": "biology-b05-023",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "RNA thường có cấu trúc như thế nào?",
+    "answers": [
+      "Bốn mạch",
+      "Một mạch",
+      "Không chứa nucleotide",
+      "Luôn hai mạch xoắn kép"
+    ],
+    "correctAnswer": "Một mạch",
+    "explanation": "Đáp án đúng: Một mạch. Phần lớn RNA tồn tại dưới dạng một chuỗi nucleotide, mặc dù chuỗi này có thể tự gấp tạo cấu trúc phức tạp."
+  },
+  {
+    "id": "biology-b05-024",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "mRNA là viết tắt của loại RNA nào?",
+    "answers": [
+      "DNA thông tin",
+      "RNA thông tin",
+      "RNA ribosome",
+      "RNA vận chuyển"
+    ],
+    "correctAnswer": "RNA thông tin",
+    "explanation": "Đáp án đúng: RNA thông tin. mRNA mang thông tin được phiên mã từ DNA tới bộ máy tổng hợp protein."
+  },
+  {
+    "id": "biology-b05-025",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Vai trò chính của tRNA trong quá trình tổng hợp protein là gì?",
+    "answers": [
+      "Vận chuyển amino acid đến ribosome",
+      "Phân giải lipid",
+      "Sao chép toàn bộ DNA",
+      "Mang oxy trong máu"
+    ],
+    "correctAnswer": "Vận chuyển amino acid đến ribosome",
+    "explanation": "Đáp án đúng: Vận chuyển amino acid đến ribosome. tRNA giúp đưa đúng amino acid tương ứng với thông tin codon trên mRNA."
+  },
+  {
+    "id": "biology-b05-026",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "rRNA là thành phần quan trọng của cấu trúc nào?",
+    "answers": [
+      "Màng tế bào",
+      "Trung thể",
+      "Ribosome",
+      "Lysosome"
+    ],
+    "correctAnswer": "Ribosome",
+    "explanation": "Đáp án đúng: Ribosome. rRNA kết hợp với protein tạo nên ribosome, nơi diễn ra quá trình dịch mã."
+  },
+  {
+    "id": "biology-b05-027",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Quá trình tạo RNA dựa trên khuôn DNA được gọi là gì?",
+    "answers": [
+      "Nhân đôi tế bào",
+      "Thụ tinh",
+      "Dịch mã",
+      "Phiên mã"
+    ],
+    "correctAnswer": "Phiên mã",
+    "explanation": "Đáp án đúng: Phiên mã. Trong quá trình này, thông tin của một vùng DNA được sử dụng để tổng hợp phân tử RNA."
+  },
+  {
+    "id": "biology-b05-028",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Enzyme chủ yếu tham gia tổng hợp RNA trong phiên mã là gì?",
+    "answers": [
+      "DNA ligase",
+      "Catalase",
+      "RNA polymerase",
+      "Pepsin"
+    ],
+    "correctAnswer": "RNA polymerase",
+    "explanation": "Đáp án đúng: RNA polymerase. Enzyme này sử dụng một mạch DNA làm khuôn để tổng hợp phân tử RNA."
+  },
+  {
+    "id": "biology-b05-029",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Quá trình sử dụng thông tin trên mRNA để tổng hợp protein được gọi là gì?",
+    "answers": [
+      "Dịch mã",
+      "Phiên mã",
+      "Nguyên phân",
+      "Nhân đôi"
+    ],
+    "correctAnswer": "Dịch mã",
+    "explanation": "Đáp án đúng: Dịch mã. Ribosome đọc thông tin trên mRNA và liên kết các amino acid theo đúng trình tự để tạo chuỗi polypeptide."
+  },
+  {
+    "id": "biology-b05-030",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Dịch mã diễn ra chủ yếu tại cấu trúc nào?",
+    "answers": [
+      "Ribosome",
+      "Lysosome",
+      "Không bào",
+      "Nhân con"
+    ],
+    "correctAnswer": "Ribosome",
+    "explanation": "Đáp án đúng: Ribosome. Ribosome là bộ máy phân tử trực tiếp thực hiện quá trình tổng hợp protein dựa trên thông tin của mRNA."
+  },
+  {
+    "id": "biology-b05-031",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một codon trên mRNA gồm bao nhiêu nucleotide?",
+    "answers": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Đáp án đúng: 3. Mỗi codon là một bộ ba nucleotide trên mRNA, thường quy định một amino acid hoặc tín hiệu kết thúc dịch mã."
+  },
+  {
+    "id": "biology-b05-032",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Codon mở đầu phổ biến trong quá trình dịch mã là gì?",
+    "answers": [
+      "UGA",
+      "UAA",
+      "UAG",
+      "AUG"
+    ],
+    "correctAnswer": "AUG",
+    "explanation": "Đáp án đúng: AUG. AUG thường đóng vai trò codon mở đầu và mã hóa amino acid methionine."
+  },
+  {
+    "id": "biology-b05-033",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nhóm nào gồm các codon kết thúc phổ biến?",
+    "answers": [
+      "AAA, CCC, GGG",
+      "AUG, UGG, AAA",
+      "UAA, UAG, UGA",
+      "AUG, AUG, AUG"
+    ],
+    "correctAnswer": "UAA, UAG, UGA",
+    "explanation": "Đáp án đúng: UAA, UAG, UGA. Đây là ba codon kết thúc chuẩn, báo hiệu cho bộ máy dịch mã dừng quá trình tổng hợp chuỗi polypeptide."
+  },
+  {
+    "id": "biology-b05-034",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Protein được cấu tạo từ các đơn phân nào?",
+    "answers": [
+      "Nucleotide",
+      "Monosaccharide",
+      "Amino acid",
+      "Acid béo"
+    ],
+    "correctAnswer": "Amino acid",
+    "explanation": "Đáp án đúng: Amino acid. Protein là các polymer được hình thành từ những amino acid liên kết với nhau."
+  },
+  {
+    "id": "biology-b05-035",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Liên kết nối các amino acid trong chuỗi protein được gọi là gì?",
+    "answers": [
+      "Liên kết peptide",
+      "Liên kết phosphodiester",
+      "Liên kết ion bắt buộc",
+      "Liên kết glycosidic"
+    ],
+    "correctAnswer": "Liên kết peptide",
+    "explanation": "Đáp án đúng: Liên kết peptide. Các amino acid liên kết với nhau bằng liên kết peptide để tạo nên chuỗi polypeptide."
+  },
+  {
+    "id": "biology-b05-036",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trình tự amino acid của một protein được quyết định trực tiếp bởi yếu tố nào?",
+    "answers": [
+      "Lượng nước bên ngoài tế bào",
+      "Màu sắc tế bào",
+      "Trình tự codon trên mRNA",
+      "Kích thước nhân"
+    ],
+    "correctAnswer": "Trình tự codon trên mRNA",
+    "explanation": "Đáp án đúng: Trình tự codon trên mRNA. Ribosome đọc các codon theo thứ tự và tRNA đưa các amino acid tương ứng đến để hình thành protein."
+  },
+  {
+    "id": "biology-b05-037",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Mối quan hệ truyền đạt thông tin di truyền cơ bản thường được mô tả như thế nào?",
+    "answers": [
+      "RNA → glucose → DNA",
+      "Lipid → DNA → nước",
+      "Protein → lipid → DNA",
+      "DNA → RNA → protein"
+    ],
+    "correctAnswer": "DNA → RNA → protein",
+    "explanation": "Đáp án đúng: DNA → RNA → protein. Thông tin trong DNA có thể được phiên mã thành RNA và thông tin trên mRNA được dịch mã thành protein."
+  },
+  {
+    "id": "biology-b05-038",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Protein có thể ảnh hưởng đến tính trạng của sinh vật vì lý do nào?",
+    "answers": [
+      "Mọi protein đều chỉ dùng để dự trữ nước",
+      "Protein không có chức năng trong tế bào",
+      "Protein thay thế hoàn toàn DNA",
+      "Protein tham gia cấu trúc và nhiều hoạt động sinh hóa của tế bào"
+    ],
+    "correctAnswer": "Protein tham gia cấu trúc và nhiều hoạt động sinh hóa của tế bào",
+    "explanation": "Đáp án đúng: Protein tham gia cấu trúc và nhiều hoạt động sinh hóa của tế bào. Vì vậy sự biểu hiện của gene thông qua protein có thể góp phần tạo nên tính trạng."
+  },
+  {
+    "id": "biology-b05-039",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Nhiễm sắc thể được cấu tạo chủ yếu từ DNA và thành phần nào?",
+    "answers": [
+      "Tinh bột",
+      "Glycogen",
+      "Protein",
+      "Cellulose"
+    ],
+    "correctAnswer": "Protein",
+    "explanation": "Đáp án đúng: Protein. Ở sinh vật nhân thực, DNA kết hợp với các protein, đặc biệt là histone, để tổ chức thành nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-040",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Protein histone có vai trò quan trọng nào?",
+    "answers": [
+      "Vận chuyển oxy trong máu",
+      "Tiêu hóa tinh bột",
+      "Tạo thành thành tế bào thực vật",
+      "Giúp đóng gói và tổ chức DNA"
+    ],
+    "correctAnswer": "Giúp đóng gói và tổ chức DNA",
+    "explanation": "Đáp án đúng: Giúp đóng gói và tổ chức DNA. DNA quấn quanh các protein histone, giúp lượng DNA rất dài có thể được sắp xếp trong nhân tế bào."
+  },
+  {
+    "id": "biology-b05-041",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Tế bào cơ thể bình thường của người có bao nhiêu nhiễm sắc thể?",
+    "answers": [
+      "48",
+      "46",
+      "44",
+      "23"
+    ],
+    "correctAnswer": "46",
+    "explanation": "Đáp án đúng: 46. Phần lớn tế bào soma của người có 46 nhiễm sắc thể, được tổ chức thành 23 cặp."
+  },
+  {
+    "id": "biology-b05-042",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "46 nhiễm sắc thể trong tế bào soma của người được tổ chức thành bao nhiêu cặp?",
+    "answers": [
+      "23 cặp",
+      "22 cặp",
+      "46 cặp",
+      "24 cặp"
+    ],
+    "correctAnswer": "23 cặp",
+    "explanation": "Đáp án đúng: 23 cặp. Mỗi tế bào soma người bình thường có 23 cặp nhiễm sắc thể, trong đó một bộ có nguồn gốc từ mẹ và một bộ từ bố."
+  },
+  {
+    "id": "biology-b05-043",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Giao tử bình thường của người chứa bao nhiêu nhiễm sắc thể?",
+    "answers": [
+      "46",
+      "23",
+      "92",
+      "44"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Đáp án đúng: 23. Trứng và tinh trùng bình thường của người là tế bào đơn bội, mỗi giao tử mang 23 nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-044",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trong 23 cặp nhiễm sắc thể của người, có bao nhiêu cặp nhiễm sắc thể thường?",
+    "answers": [
+      "23 cặp",
+      "1 cặp",
+      "21 cặp",
+      "22 cặp"
+    ],
+    "correctAnswer": "22 cặp",
+    "explanation": "Đáp án đúng: 22 cặp. Người có 22 cặp nhiễm sắc thể thường và một cặp nhiễm sắc thể giới tính."
+  },
+  {
+    "id": "biology-b05-045",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Cặp nhiễm sắc thể giới tính phổ biến ở nữ giới người là gì?",
+    "answers": [
+      "XX",
+      "XY",
+      "YY",
+      "XO bắt buộc"
+    ],
+    "correctAnswer": "XX",
+    "explanation": "Đáp án đúng: XX. Trong hệ xác định giới tính điển hình ở người, nữ giới thường có cặp nhiễm sắc thể giới tính XX."
+  },
+  {
+    "id": "biology-b05-046",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Cặp nhiễm sắc thể giới tính phổ biến ở nam giới người là gì?",
+    "answers": [
+      "XXX",
+      "XY",
+      "YY",
+      "XX"
+    ],
+    "correctAnswer": "XY",
+    "explanation": "Đáp án đúng: XY. Trong hệ xác định giới tính điển hình ở người, nam giới thường có một nhiễm sắc thể X và một nhiễm sắc thể Y."
+  },
+  {
+    "id": "biology-b05-047",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Nhiễm sắc thể tương đồng là hai nhiễm sắc thể có đặc điểm cơ bản nào?",
+    "answers": [
+      "Không chứa gene",
+      "Luôn có trình tự DNA giống nhau hoàn toàn",
+      "Luôn đến từ cùng một bố hoặc mẹ",
+      "Mang các gene tương ứng tại những locus tương ứng"
+    ],
+    "correctAnswer": "Mang các gene tương ứng tại những locus tương ứng",
+    "explanation": "Đáp án đúng: Mang các gene tương ứng tại những locus tương ứng. Một nhiễm sắc thể của cặp thường có nguồn gốc từ bố và chiếc còn lại từ mẹ."
+  },
+  {
+    "id": "biology-b05-048",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Hai chromatid chị em của một nhiễm sắc thể hình thành sau quá trình nào?",
+    "answers": [
+      "Nhân đôi DNA",
+      "Hô hấp tế bào",
+      "Thụ tinh",
+      "Dịch mã"
+    ],
+    "correctAnswer": "Nhân đôi DNA",
+    "explanation": "Đáp án đúng: Nhân đôi DNA. Sau khi DNA được sao chép, một nhiễm sắc thể đã nhân đôi gồm hai chromatid chị em gắn với nhau."
+  },
+  {
+    "id": "biology-b05-049",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Hai chromatid chị em thường được gắn với nhau rõ nhất tại vùng nào của nhiễm sắc thể?",
+    "answers": [
+      "Màng nhân",
+      "Ribosome",
+      "Lysosome",
+      "Tâm động"
+    ],
+    "correctAnswer": "Tâm động",
+    "explanation": "Đáp án đúng: Tâm động. Tâm động là vùng quan trọng giữ hai chromatid chị em và tham gia vào quá trình phân li nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-050",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trình tự nào mô tả hợp lý dòng thông tin từ gene đến biểu hiện của nhiều tính trạng?",
+    "answers": [
+      "Gene trên DNA → RNA → protein → ảnh hưởng tính trạng",
+      "Protein → gene → RNA → DNA",
+      "Tính trạng → protein → DNA → gene",
+      "RNA → lipid → gene → nhiễm sắc thể"
+    ],
+    "correctAnswer": "Gene trên DNA → RNA → protein → ảnh hưởng tính trạng",
+    "explanation": "Đáp án đúng: Gene trên DNA → RNA → protein → ảnh hưởng tính trạng. Nhiều gene biểu hiện thông qua việc tạo RNA và protein; các sản phẩm này tham gia cấu trúc hoặc hoạt động của tế bào, từ đó góp phần hình thành tính trạng."
+  },
+  {
+    "id": "biology-b05-051",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Nguyên phân tạo ra bao nhiêu tế bào con từ một tế bào mẹ?",
+    "answers": [
+      "4",
+      "1",
+      "8",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Đáp án đúng: 2. Sau một lần nguyên phân, một tế bào mẹ tạo thành hai tế bào con."
+  },
+  {
+    "id": "biology-b05-052",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Trong điều kiện bình thường, hai tế bào con được tạo ra từ nguyên phân có đặc điểm di truyền như thế nào?",
+    "answers": [
+      "Chỉ có một nửa số nhiễm sắc thể của tế bào mẹ",
+      "Hoàn toàn không chứa DNA",
+      "Luôn có số nhiễm sắc thể gấp đôi tế bào mẹ",
+      "Có bộ nhiễm sắc thể cơ bản giống tế bào mẹ"
+    ],
+    "correctAnswer": "Có bộ nhiễm sắc thể cơ bản giống tế bào mẹ",
+    "explanation": "Đáp án đúng: Có bộ nhiễm sắc thể cơ bản giống tế bào mẹ. Nguyên phân giúp duy trì tương đối ổn định bộ nhiễm sắc thể qua các thế hệ tế bào."
+  },
+  {
+    "id": "biology-b05-053",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Nguyên phân có vai trò quan trọng nào đối với cơ thể đa bào?",
+    "answers": [
+      "Giúp cơ thể sinh trưởng và thay thế tế bào",
+      "Làm giảm một nửa số nhiễm sắc thể",
+      "Luôn tạo giao tử",
+      "Chỉ tạo ra tế bào thần kinh"
+    ],
+    "correctAnswer": "Giúp cơ thể sinh trưởng và thay thế tế bào",
+    "explanation": "Đáp án đúng: Giúp cơ thể sinh trưởng và thay thế tế bào. Nguyên phân làm tăng số lượng tế bào và hỗ trợ sửa chữa các mô bị tổn thương."
+  },
+  {
+    "id": "biology-b05-054",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trước khi một tế bào bước vào nguyên phân, DNA thường trải qua quá trình nào?",
+    "answers": [
+      "Nhân đôi",
+      "Biến thành RNA",
+      "Dịch mã thành toàn bộ protein",
+      "Bị phá hủy hoàn toàn"
+    ],
+    "correctAnswer": "Nhân đôi",
+    "explanation": "Đáp án đúng: Nhân đôi. DNA được sao chép trước khi tế bào phân chia để mỗi tế bào con có thể nhận được một bộ thông tin di truyền."
+  },
+  {
+    "id": "biology-b05-055",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trong nguyên phân, các chromatid chị em tách nhau rõ rệt ở kỳ nào?",
+    "answers": [
+      "Kỳ sau",
+      "Kỳ trung gian",
+      "Kỳ giữa",
+      "Kỳ đầu"
+    ],
+    "correctAnswer": "Kỳ sau",
+    "explanation": "Đáp án đúng: Kỳ sau. Trong kỳ sau của nguyên phân, các chromatid chị em phân li và di chuyển về hai cực đối diện của tế bào."
+  },
+  {
+    "id": "biology-b05-056",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Ở kỳ giữa của nguyên phân, các nhiễm sắc thể thường tập trung ở đâu?",
+    "answers": [
+      "Bên ngoài màng tế bào",
+      "Trong lysosome",
+      "Chỉ tại một cực tế bào",
+      "Mặt phẳng xích đạo của tế bào"
+    ],
+    "correctAnswer": "Mặt phẳng xích đạo của tế bào",
+    "explanation": "Đáp án đúng: Mặt phẳng xích đạo của tế bào. Sự sắp xếp này tạo điều kiện cho các chromatid được phân li tương đối đồng đều về hai tế bào con."
+  },
+  {
+    "id": "biology-b05-057",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Thoi phân bào có vai trò quan trọng nào?",
+    "answers": [
+      "Tiêu hóa protein",
+      "Tham gia di chuyển và phân li nhiễm sắc thể",
+      "Tạo thành thành tế bào",
+      "Tổng hợp glucose"
+    ],
+    "correctAnswer": "Tham gia di chuyển và phân li nhiễm sắc thể",
+    "explanation": "Đáp án đúng: Tham gia di chuyển và phân li nhiễm sắc thể. Các vi ống của thoi phân bào tương tác với nhiễm sắc thể để đảm bảo sự phân chia vật chất di truyền."
+  },
+  {
+    "id": "biology-b05-058",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Giảm phân có vai trò chủ yếu trong quá trình hình thành loại tế bào nào ở động vật?",
+    "answers": [
+      "Giao tử",
+      "Tế bào cơ",
+      "Hồng cầu trưởng thành",
+      "Tế bào da"
+    ],
+    "correctAnswer": "Giao tử",
+    "explanation": "Đáp án đúng: Giao tử. Giảm phân tạo ra các tế bào đơn bội phục vụ sinh sản hữu tính."
+  },
+  {
+    "id": "biology-b05-059",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Một tế bào lưỡng bội trải qua giảm phân hoàn chỉnh thường tạo tối đa bao nhiêu tế bào đơn bội?",
+    "answers": [
+      "1",
+      "8",
+      "4",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Đáp án đúng: 4. Một tế bào mẹ trải qua hai lần phân chia của giảm phân thường tạo ra bốn tế bào đơn bội."
+  },
+  {
+    "id": "biology-b05-060",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Giảm phân làm số lượng nhiễm sắc thể trong tế bào con thay đổi như thế nào so với tế bào mẹ lưỡng bội?",
+    "answers": [
+      "Không thay đổi trong mọi trường hợp",
+      "Giảm về 0",
+      "Giảm còn một nửa",
+      "Tăng gấp đôi"
+    ],
+    "correctAnswer": "Giảm còn một nửa",
+    "explanation": "Đáp án đúng: Giảm còn một nửa. Đây là cơ chế quan trọng tạo ra giao tử đơn bội từ tế bào lưỡng bội."
+  },
+  {
+    "id": "biology-b05-061",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Giảm phân gồm bao nhiêu lần phân chia tế bào liên tiếp?",
+    "answers": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Đáp án đúng: 2. Giảm phân gồm giảm phân I và giảm phân II, nhưng DNA chỉ nhân đôi một lần trước khi bắt đầu quá trình."
+  },
+  {
+    "id": "biology-b05-062",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trong giảm phân I, thành phần nào phân li về hai tế bào con?",
+    "answers": [
+      "Các amino acid",
+      "Các nhiễm sắc thể tương đồng",
+      "Các ribosome",
+      "Các phân tử glucose"
+    ],
+    "correctAnswer": "Các nhiễm sắc thể tương đồng",
+    "explanation": "Đáp án đúng: Các nhiễm sắc thể tương đồng. Giảm phân I làm các cặp nhiễm sắc thể tương đồng phân li về hai tế bào khác nhau."
+  },
+  {
+    "id": "biology-b05-063",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trong giảm phân II, quá trình phân li nào xảy ra tương tự nguyên phân?",
+    "answers": [
+      "DNA nhân đôi lần thứ hai",
+      "Các gene biến mất",
+      "Các chromatid chị em phân li",
+      "Các nhiễm sắc thể tương đồng tiếp hợp"
+    ],
+    "correctAnswer": "Các chromatid chị em phân li",
+    "explanation": "Đáp án đúng: Các chromatid chị em phân li. Trong giảm phân II, các chromatid của mỗi nhiễm sắc thể được tách về các tế bào con."
+  },
+  {
+    "id": "biology-b05-064",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trao đổi chéo giữa các nhiễm sắc thể tương đồng thường xảy ra trong giai đoạn nào?",
+    "answers": [
+      "Trong dịch mã",
+      "Kỳ đầu I của giảm phân",
+      "Kỳ cuối của nguyên phân",
+      "Sau khi thụ tinh"
+    ],
+    "correctAnswer": "Kỳ đầu I của giảm phân",
+    "explanation": "Đáp án đúng: Kỳ đầu I của giảm phân. Các nhiễm sắc thể tương đồng tiếp hợp và có thể trao đổi những đoạn DNA tương ứng, tạo ra các tổ hợp allele mới."
+  },
+  {
+    "id": "biology-b05-065",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trao đổi chéo trong giảm phân góp phần chủ yếu vào hiện tượng nào?",
+    "answers": [
+      "Làm mọi giao tử giống nhau",
+      "Tăng biến dị tổ hợp",
+      "Loại bỏ toàn bộ gene",
+      "Ngăn sinh sản hữu tính"
+    ],
+    "correctAnswer": "Tăng biến dị tổ hợp",
+    "explanation": "Đáp án đúng: Tăng biến dị tổ hợp. Trao đổi các đoạn DNA giữa nhiễm sắc thể tương đồng tạo ra những tổ hợp allele mới trong giao tử."
+  },
+  {
+    "id": "biology-b05-066",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Sự phân li độc lập của các cặp nhiễm sắc thể trong giảm phân có ý nghĩa gì?",
+    "answers": [
+      "Tạo nhiều tổ hợp nhiễm sắc thể khác nhau trong giao tử",
+      "Ngăn sự hình thành giao tử",
+      "Làm mất toàn bộ DNA",
+      "Làm tất cả giao tử giống hệt nhau"
+    ],
+    "correctAnswer": "Tạo nhiều tổ hợp nhiễm sắc thể khác nhau trong giao tử",
+    "explanation": "Đáp án đúng: Tạo nhiều tổ hợp nhiễm sắc thể khác nhau trong giao tử. Đây là một nguồn quan trọng tạo nên đa dạng di truyền trong sinh sản hữu tính."
+  },
+  {
+    "id": "biology-b05-067",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Tế bào có hai bộ nhiễm sắc thể tương đồng được gọi là gì?",
+    "answers": [
+      "Giao tử bắt buộc",
+      "Tế bào lưỡng bội",
+      "Tế bào đơn bội",
+      "Tế bào không nhân"
+    ],
+    "correctAnswer": "Tế bào lưỡng bội",
+    "explanation": "Đáp án đúng: Tế bào lưỡng bội. Ký hiệu thường dùng là 2n, biểu thị tế bào có hai bộ nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-068",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Tế bào chỉ có một bộ nhiễm sắc thể được gọi là gì?",
+    "answers": [
+      "Tế bào lưỡng bội",
+      "Tế bào tứ bội bắt buộc",
+      "Tế bào không DNA",
+      "Tế bào đơn bội"
+    ],
+    "correctAnswer": "Tế bào đơn bội",
+    "explanation": "Đáp án đúng: Tế bào đơn bội. Tế bào đơn bội được ký hiệu là n và ở nhiều động vật, giao tử là các tế bào đơn bội."
+  },
+  {
+    "id": "biology-b05-069",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Tinh trùng của người bình thường chứa bao nhiêu nhiễm sắc thể?",
+    "answers": [
+      "44",
+      "92",
+      "46",
+      "23"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Đáp án đúng: 23. Tinh trùng là giao tử đơn bội và mang một bộ gồm 23 nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-070",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Trứng của người bình thường chứa bao nhiêu nhiễm sắc thể?",
+    "answers": [
+      "22",
+      "92",
+      "46",
+      "23"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Đáp án đúng: 23. Trứng người là giao tử đơn bội và mang 23 nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-071",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Khi một tinh trùng bình thường kết hợp với một trứng bình thường ở người, hợp tử thường có bao nhiêu nhiễm sắc thể?",
+    "answers": [
+      "92",
+      "23",
+      "46",
+      "22"
+    ],
+    "correctAnswer": "46",
+    "explanation": "Đáp án đúng: 46. Hai giao tử đơn bội, mỗi giao tử có 23 nhiễm sắc thể, kết hợp trong thụ tinh để khôi phục bộ nhiễm sắc thể lưỡng bội."
+  },
+  {
+    "id": "biology-b05-072",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Giảm phân và thụ tinh phối hợp giúp duy trì điều gì qua các thế hệ của loài sinh sản hữu tính?",
+    "answers": [
+      "Số lượng nhiễm sắc thể đặc trưng của loài",
+      "Mọi gene luôn ở trạng thái đồng hợp",
+      "Không xuất hiện biến dị",
+      "Mọi cá thể có DNA giống hệt nhau"
+    ],
+    "correctAnswer": "Số lượng nhiễm sắc thể đặc trưng của loài",
+    "explanation": "Đáp án đúng: Số lượng nhiễm sắc thể đặc trưng của loài. Giảm phân làm giảm số nhiễm sắc thể xuống một nửa, còn thụ tinh khôi phục trạng thái lưỡng bội."
+  },
+  {
+    "id": "biology-b05-073",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một nguyên nhân khiến anh chị em ruột thường không có kiểu gene hoàn toàn giống nhau là gì?",
+    "answers": [
+      "Giảm phân và thụ tinh tạo ra nhiều tổ hợp allele khác nhau",
+      "Con chỉ nhận DNA từ bố",
+      "Con chỉ nhận DNA từ mẹ",
+      "Mọi giao tử của bố mẹ đều giống nhau"
+    ],
+    "correctAnswer": "Giảm phân và thụ tinh tạo ra nhiều tổ hợp allele khác nhau",
+    "explanation": "Đáp án đúng: Giảm phân và thụ tinh tạo ra nhiều tổ hợp allele khác nhau. Phân li độc lập, trao đổi chéo và sự kết hợp ngẫu nhiên của giao tử góp phần tạo nên sự khác biệt di truyền."
+  },
+  {
+    "id": "biology-b05-074",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nếu một loài có 2n = 8, giao tử bình thường của loài đó có bao nhiêu nhiễm sắc thể?",
+    "answers": [
+      "4",
+      "8",
+      "16",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Đáp án đúng: 4. Vì tế bào lưỡng bội có 2n = 8 nên giao tử đơn bội có n = 4 nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-075",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nếu giao tử của một loài có n = 12, tế bào soma lưỡng bội bình thường của loài đó có bao nhiêu nhiễm sắc thể?",
+    "answers": [
+      "24",
+      "48",
+      "6",
+      "12"
+    ],
+    "correctAnswer": "24",
+    "explanation": "Đáp án đúng: 24. Tế bào soma lưỡng bội có hai bộ nhiễm sắc thể nên 2n = 2 × 12 = 24."
+  },
+  {
+    "id": "biology-b05-076",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Nhà khoa học nào nổi tiếng với các thí nghiệm trên cây đậu Hà Lan đặt nền móng cho di truyền học cổ điển?",
+    "answers": [
+      "Robert Hooke",
+      "Gregor Mendel",
+      "Charles Darwin",
+      "Louis Pasteur"
+    ],
+    "correctAnswer": "Gregor Mendel",
+    "explanation": "Đáp án đúng: Gregor Mendel. Thông qua các thí nghiệm lai cây đậu Hà Lan, Mendel phát hiện những quy luật cơ bản về sự di truyền của tính trạng."
+  },
+  {
+    "id": "biology-b05-077",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Mendel sử dụng sinh vật nào nổi tiếng nhất trong các thí nghiệm di truyền của mình?",
+    "answers": [
+      "Chuột",
+      "Vi khuẩn",
+      "Đậu Hà Lan",
+      "Ruồi giấm"
+    ],
+    "correctAnswer": "Đậu Hà Lan",
+    "explanation": "Đáp án đúng: Đậu Hà Lan. Loài cây này có nhiều tính trạng dễ phân biệt và có thể kiểm soát quá trình thụ phấn tương đối thuận lợi."
+  },
+  {
+    "id": "biology-b05-078",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Allele là gì?",
+    "answers": [
+      "Một loại protein duy nhất",
+      "Một nhiễm sắc thể hoàn chỉnh",
+      "Một loại tế bào",
+      "Một dạng khác nhau của cùng một gene"
+    ],
+    "correctAnswer": "Một dạng khác nhau của cùng một gene",
+    "explanation": "Đáp án đúng: Một dạng khác nhau của cùng một gene. Các allele có thể tạo ra những biểu hiện khác nhau của một tính trạng."
+  },
+  {
+    "id": "biology-b05-079",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Kiểu gene là gì?",
+    "answers": [
+      "Tổ hợp allele của một cá thể đối với gene hoặc các gene đang xét",
+      "Môi trường sống của sinh vật",
+      "Chỉ hình dạng bên ngoài của cơ thể",
+      "Tuổi của sinh vật"
+    ],
+    "correctAnswer": "Tổ hợp allele của một cá thể đối với gene hoặc các gene đang xét",
+    "explanation": "Đáp án đúng: Tổ hợp allele của một cá thể đối với gene hoặc các gene đang xét. Ví dụ AA, Aa và aa là các kiểu gene khác nhau của một locus có hai allele."
+  },
+  {
+    "id": "biology-b05-080",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Kiểu hình là gì?",
+    "answers": [
+      "Chỉ allele nhận từ bố",
+      "Chỉ trình tự DNA",
+      "Đặc điểm có thể quan sát hoặc đo được của sinh vật",
+      "Chỉ số lượng nhiễm sắc thể"
+    ],
+    "correctAnswer": "Đặc điểm có thể quan sát hoặc đo được của sinh vật",
+    "explanation": "Đáp án đúng: Đặc điểm có thể quan sát hoặc đo được của sinh vật. Kiểu hình hình thành từ sự tương tác giữa kiểu gene và môi trường."
+  },
+  {
+    "id": "biology-b05-081",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Cá thể có hai allele giống nhau của một gene được gọi là gì?",
+    "answers": [
+      "Đơn bội",
+      "Đồng hợp",
+      "Đa bội",
+      "Dị hợp"
+    ],
+    "correctAnswer": "Đồng hợp",
+    "explanation": "Đáp án đúng: Đồng hợp. Ví dụ AA hoặc aa là các kiểu gene đồng hợp vì hai allele tại locus đang xét giống nhau."
+  },
+  {
+    "id": "biology-b05-082",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Cá thể có hai allele khác nhau của cùng một gene được gọi là gì?",
+    "answers": [
+      "Không có gene",
+      "Dị hợp",
+      "Đơn bội",
+      "Đồng hợp"
+    ],
+    "correctAnswer": "Dị hợp",
+    "explanation": "Đáp án đúng: Dị hợp. Ví dụ kiểu gene Aa chứa hai allele khác nhau tại cùng một locus."
+  },
+  {
+    "id": "biology-b05-083",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Trong mô hình trội hoàn toàn, allele trội được biểu hiện khi kiểu gene nào xuất hiện?",
+    "answers": [
+      "Chỉ aa",
+      "AA hoặc Aa",
+      "Chỉ trong giao tử",
+      "Chỉ khi không có allele"
+    ],
+    "correctAnswer": "AA hoặc Aa",
+    "explanation": "Đáp án đúng: AA hoặc Aa. Với trội hoàn toàn, chỉ cần có một bản sao của allele trội thì kiểu hình trội có thể được biểu hiện."
+  },
+  {
+    "id": "biology-b05-084",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Trong mô hình trội hoàn toàn, kiểu hình lặn thường xuất hiện ở kiểu gene nào?",
+    "answers": [
+      "aa",
+      "Aa",
+      "AA",
+      "AA hoặc Aa"
+    ],
+    "correctAnswer": "aa",
+    "explanation": "Đáp án đúng: aa. Khi allele lặn chỉ biểu hiện ở trạng thái đồng hợp, cá thể cần mang hai allele lặn để có kiểu hình lặn."
+  },
+  {
+    "id": "biology-b05-085",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một cá thể có kiểu gene Aa có thể tạo những loại giao tử nào đối với gene đang xét?",
+    "answers": [
+      "Chỉ a",
+      "AA và aa",
+      "A và a",
+      "Chỉ A"
+    ],
+    "correctAnswer": "A và a",
+    "explanation": "Đáp án đúng: A và a. Hai allele của cặp gene phân li trong giảm phân nên các giao tử có thể nhận allele A hoặc allele a."
+  },
+  {
+    "id": "biology-b05-086",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một cá thể có kiểu gene AA tạo loại giao tử nào đối với gene A/a?",
+    "answers": [
+      "Chỉ a",
+      "A và a với tỷ lệ bằng nhau",
+      "AA",
+      "Chỉ A"
+    ],
+    "correctAnswer": "Chỉ A",
+    "explanation": "Đáp án đúng: Chỉ A. Vì cá thể đồng hợp AA chỉ có allele A tại locus đang xét nên các giao tử đều nhận allele A."
+  },
+  {
+    "id": "biology-b05-087",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một cá thể có kiểu gene aa tạo loại giao tử nào đối với gene A/a?",
+    "answers": [
+      "A và a",
+      "Chỉ A",
+      "Aa",
+      "Chỉ a"
+    ],
+    "correctAnswer": "Chỉ a",
+    "explanation": "Đáp án đúng: Chỉ a. Cá thể đồng hợp aa chỉ có allele a nên tất cả giao tử xét tại locus này đều mang allele a."
+  },
+  {
+    "id": "biology-b05-088",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Theo quy luật phân li của Mendel, hai allele của một gene trong cơ thể lưỡng bội phân li khi nào?",
+    "answers": [
+      "Chỉ sau khi cơ thể chết",
+      "Khi cơ thể ăn thức ăn",
+      "Khi hình thành giao tử",
+      "Khi protein bị tiêu hóa"
+    ],
+    "correctAnswer": "Khi hình thành giao tử",
+    "explanation": "Đáp án đúng: Khi hình thành giao tử. Hai allele của một cặp phân li vào các giao tử khác nhau trong quá trình giảm phân."
+  },
+  {
+    "id": "biology-b05-089",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Phép lai AA × aa tạo thế hệ con F1 có kiểu gene nào nếu xét một gene?",
+    "answers": [
+      "100% AA",
+      "100% aa",
+      "50% AA và 50% aa",
+      "100% Aa"
+    ],
+    "correctAnswer": "100% Aa",
+    "explanation": "Đáp án đúng: 100% Aa. Cơ thể AA chỉ tạo giao tử A còn cơ thể aa chỉ tạo giao tử a, vì vậy tất cả hợp tử đều có kiểu gene Aa."
+  },
+  {
+    "id": "biology-b05-090",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trong phép lai Aa × Aa, tỷ lệ kiểu gene dự kiến theo Mendel là gì?",
+    "answers": [
+      "1 AA : 2 Aa : 1 aa",
+      "1 AA : 1 aa",
+      "3 AA : 1 aa",
+      "100% Aa"
+    ],
+    "correctAnswer": "1 AA : 2 Aa : 1 aa",
+    "explanation": "Đáp án đúng: 1 AA : 2 Aa : 1 aa. Mỗi bố mẹ Aa tạo giao tử A và a, tạo bốn tổ hợp AA, Aa, Aa và aa."
+  },
+  {
+    "id": "biology-b05-091",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Nếu A trội hoàn toàn so với a, phép lai Aa × Aa cho tỷ lệ kiểu hình dự kiến nào?",
+    "answers": [
+      "1 trội : 3 lặn",
+      "1 trội : 1 lặn",
+      "3 trội : 1 lặn",
+      "100% lặn"
+    ],
+    "correctAnswer": "3 trội : 1 lặn",
+    "explanation": "Đáp án đúng: 3 trội : 1 lặn. Các kiểu gene AA và Aa biểu hiện kiểu hình trội, còn aa biểu hiện kiểu hình lặn."
+  },
+  {
+    "id": "biology-b05-092",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Phép lai Aa × aa cho tỷ lệ kiểu gene dự kiến nào?",
+    "answers": [
+      "100% Aa",
+      "1 Aa : 1 aa",
+      "3 Aa : 1 aa",
+      "1 AA : 1 aa"
+    ],
+    "correctAnswer": "1 Aa : 1 aa",
+    "explanation": "Đáp án đúng: 1 Aa : 1 aa. Cá thể Aa tạo hai loại giao tử A và a, còn cá thể aa chỉ tạo giao tử a."
+  },
+  {
+    "id": "biology-b05-093",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Nếu A trội hoàn toàn, phép lai Aa × aa cho tỷ lệ kiểu hình dự kiến nào?",
+    "answers": [
+      "1 trội : 1 lặn",
+      "100% trội",
+      "3 trội : 1 lặn",
+      "100% lặn"
+    ],
+    "correctAnswer": "1 trội : 1 lặn",
+    "explanation": "Đáp án đúng: 1 trội : 1 lặn. Một nửa con dự kiến có kiểu gene Aa biểu hiện tính trạng trội và một nửa có kiểu gene aa biểu hiện tính trạng lặn."
+  },
+  {
+    "id": "biology-b05-094",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Phép lai phân tích thường dùng cá thể cần xác định kiểu gene lai với cá thể nào?",
+    "answers": [
+      "Bất kỳ cá thể trội nào",
+      "Cá thể không có DNA",
+      "Đồng hợp lặn",
+      "Đồng hợp trội"
+    ],
+    "correctAnswer": "Đồng hợp lặn",
+    "explanation": "Đáp án đúng: Đồng hợp lặn. Phép lai với cá thể đồng hợp lặn có thể giúp xác định cá thể mang kiểu hình trội là đồng hợp trội hay dị hợp."
+  },
+  {
+    "id": "biology-b05-095",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Một cá thể có kiểu hình trội chưa biết là AA hay Aa được lai với aa. Nếu xuất hiện con có kiểu hình lặn, kiểu gene của cá thể trội ban đầu phải là gì?",
+    "answers": [
+      "aa",
+      "Không thể mang allele a",
+      "Aa",
+      "AA"
+    ],
+    "correctAnswer": "Aa",
+    "explanation": "Đáp án đúng: Aa. Con có kiểu hình lặn phải nhận allele a từ cả bố và mẹ, chứng tỏ cá thể có kiểu hình trội ban đầu mang allele a."
+  },
+  {
+    "id": "biology-b05-096",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trong phép lai Aa × Aa, xác suất sinh một cá thể có kiểu gene aa là bao nhiêu?",
+    "answers": [
+      "50%",
+      "25%",
+      "75%",
+      "100%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "Đáp án đúng: 25%. Bốn tổ hợp có khả năng như nhau là AA, Aa, Aa và aa, trong đó một tổ hợp là aa."
+  },
+  {
+    "id": "biology-b05-097",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trong phép lai Aa × Aa với trội hoàn toàn, xác suất một cá thể con có kiểu hình trội là bao nhiêu?",
+    "answers": [
+      "25%",
+      "100%",
+      "50%",
+      "75%"
+    ],
+    "correctAnswer": "75%",
+    "explanation": "Đáp án đúng: 75%. Các kiểu gene AA, Aa và Aa đều biểu hiện kiểu hình trội, chiếm ba trong bốn khả năng."
+  },
+  {
+    "id": "biology-b05-098",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trong phép lai Aa × Aa, xác suất cá thể con là dị hợp Aa bằng bao nhiêu?",
+    "answers": [
+      "50%",
+      "75%",
+      "100%",
+      "25%"
+    ],
+    "correctAnswer": "50%",
+    "explanation": "Đáp án đúng: 50%. Tỷ lệ kiểu gene là 1 AA : 2 Aa : 1 aa nên hai trong bốn tổ hợp là Aa."
+  },
+  {
+    "id": "biology-b05-099",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Sơ đồ Punnett được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Dự đoán các tổ hợp allele có thể xuất hiện ở đời con",
+      "Đo huyết áp",
+      "Quan sát trực tiếp cấu trúc nguyên tử",
+      "Đo tốc độ quang hợp"
+    ],
+    "correctAnswer": "Dự đoán các tổ hợp allele có thể xuất hiện ở đời con",
+    "explanation": "Đáp án đúng: Dự đoán các tổ hợp allele có thể xuất hiện ở đời con. Sơ đồ Punnett kết hợp các loại giao tử của bố mẹ để biểu diễn các kiểu gene có thể hình thành."
+  },
+  {
+    "id": "biology-b05-100",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Tại sao tỷ lệ 3 : 1 trong phép lai Aa × Aa không có nghĩa cứ sinh đúng bốn cá thể thì chắc chắn có ba cá thể trội và một cá thể lặn?",
+    "answers": [
+      "Tỷ lệ di truyền biểu thị xác suất và thường rõ hơn khi số lượng con đủ lớn",
+      "Vì allele lặn không thể truyền cho đời sau",
+      "Vì tất cả con thực tế đều phải có kiểu hình trội",
+      "Vì các quy luật di truyền không liên quan xác suất"
+    ],
+    "correctAnswer": "Tỷ lệ di truyền biểu thị xác suất và thường rõ hơn khi số lượng con đủ lớn",
+    "explanation": "Đáp án đúng: Tỷ lệ di truyền biểu thị xác suất và thường rõ hơn khi số lượng con đủ lớn. Mỗi lần thụ tinh là một sự kiện xác suất nên một nhóm nhỏ con sinh ra có thể lệch đáng kể so với tỷ lệ lý thuyết."
+  },
+  {
+    "id": "biology-b05-101",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một cá thể có kiểu gene AaBb có thể tạo tối đa bao nhiêu loại giao tử nếu hai cặp gene phân li độc lập?",
+    "answers": [
+      "16",
+      "2",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Đáp án đúng: 4. Cá thể AaBb có thể tạo bốn loại giao tử là AB, Ab, aB và ab khi hai cặp gene phân li độc lập."
+  },
+  {
+    "id": "biology-b05-102",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Bốn loại giao tử của cá thể AaBb khi hai cặp gene phân li độc lập là gì?",
+    "answers": [
+      "AB, Ab, aB, ab",
+      "AA, Aa, BB, Bb",
+      "Aa, Bb, AB, ab",
+      "AB, AA, BB, ab"
+    ],
+    "correctAnswer": "AB, Ab, aB, ab",
+    "explanation": "Đáp án đúng: AB, Ab, aB, ab. Mỗi giao tử nhận một allele từ cặp A/a và một allele từ cặp B/b."
+  },
+  {
+    "id": "biology-b05-103",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nếu hai cặp gene phân li độc lập và trội hoàn toàn, phép lai AaBb × AaBb có tỷ lệ kiểu hình kinh điển nào?",
+    "answers": [
+      "1 : 2 : 1",
+      "9 : 3 : 3 : 1",
+      "3 : 1",
+      "1 : 1 : 1 : 1"
+    ],
+    "correctAnswer": "9 : 3 : 3 : 1",
+    "explanation": "Đáp án đúng: 9 : 3 : 3 : 1. Đây là tỷ lệ kiểu hình kinh điển của phép lai hai cặp tính trạng dị hợp khi các gene phân li độc lập và trội hoàn toàn."
+  },
+  {
+    "id": "biology-b05-104",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Quy luật phân li độc lập của Mendel mô tả hiện tượng nào?",
+    "answers": [
+      "Các cặp allele của các gene khác nhau có thể phân li độc lập khi hình thành giao tử",
+      "Mọi gene luôn nằm trên cùng một nhiễm sắc thể",
+      "Tất cả giao tử đều có kiểu gene giống nhau",
+      "Mọi allele đều di truyền cùng nhau"
+    ],
+    "correctAnswer": "Các cặp allele của các gene khác nhau có thể phân li độc lập khi hình thành giao tử",
+    "explanation": "Đáp án đúng: Các cặp allele của các gene khác nhau có thể phân li độc lập khi hình thành giao tử. Điều này tạo ra nhiều tổ hợp allele khác nhau ở đời con."
+  },
+  {
+    "id": "biology-b05-105",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Cơ sở tế bào học quan trọng của quy luật phân li độc lập là gì?",
+    "answers": [
+      "Sự nhân đôi của ribosome",
+      "Quá trình dịch mã",
+      "Sự phân giải glucose",
+      "Sự sắp xếp và phân li độc lập của các cặp nhiễm sắc thể tương đồng trong giảm phân"
+    ],
+    "correctAnswer": "Sự sắp xếp và phân li độc lập của các cặp nhiễm sắc thể tương đồng trong giảm phân",
+    "explanation": "Đáp án đúng: Sự sắp xếp và phân li độc lập của các cặp nhiễm sắc thể tương đồng trong giảm phân. Đây là cơ sở tạo nên nhiều tổ hợp nhiễm sắc thể trong giao tử."
+  },
+  {
+    "id": "biology-b05-106",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một cá thể có kiểu gene AABB tạo được bao nhiêu loại giao tử đối với hai gene đang xét?",
+    "answers": [
+      "1",
+      "2",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Đáp án đúng: 1. Cá thể AABB chỉ có thể tạo giao tử AB đối với hai locus đang xét."
+  },
+  {
+    "id": "biology-b05-107",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một cá thể có kiểu gene Aabb có thể tạo những loại giao tử nào nếu các gene phân li độc lập?",
+    "answers": [
+      "Ab và ab",
+      "AB và ab",
+      "Ab và aB",
+      "AA và bb"
+    ],
+    "correctAnswer": "Ab và ab",
+    "explanation": "Đáp án đúng: Ab và ab. Locus B ở trạng thái bb nên mọi giao tử đều mang b, còn locus A/a có thể cung cấp A hoặc a."
+  },
+  {
+    "id": "biology-b05-108",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Một cá thể dị hợp về 3 cặp gene AaBbCc có thể tạo tối đa bao nhiêu loại giao tử nếu các gene phân li độc lập?",
+    "answers": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Đáp án đúng: 8. Với ba cặp gene dị hợp phân li độc lập, số loại giao tử tối đa là 2³ = 8."
+  },
+  {
+    "id": "biology-b05-109",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Cá thể dị hợp về n cặp gene phân li độc lập có thể tạo tối đa bao nhiêu loại giao tử?",
+    "answers": [
+      "n + 2",
+      "n²",
+      "2n",
+      "2^n"
+    ],
+    "correctAnswer": "2^n",
+    "explanation": "Đáp án đúng: 2^n. Mỗi cặp gene dị hợp tạo hai khả năng allele trong giao tử nên n cặp gene dị hợp tạo tối đa 2^n tổ hợp."
+  },
+  {
+    "id": "biology-b05-110",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trong phép lai AaBb × AaBb, nếu hai gene phân li độc lập, xác suất đời con có kiểu gene aabb là bao nhiêu?",
+    "answers": [
+      "1/16",
+      "1/4",
+      "1/8",
+      "3/16"
+    ],
+    "correctAnswer": "1/16",
+    "explanation": "Đáp án đúng: 1/16. Xác suất aa từ Aa × Aa là 1/4 và xác suất bb cũng là 1/4; hai sự kiện độc lập cho xác suất 1/4 × 1/4 = 1/16."
+  },
+  {
+    "id": "biology-b05-111",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trong phép lai AaBb × AaBb với trội hoàn toàn và phân li độc lập, xác suất có kiểu hình trội ở cả hai tính trạng là bao nhiêu?",
+    "answers": [
+      "9/16",
+      "12/16",
+      "1/16",
+      "3/16"
+    ],
+    "correctAnswer": "9/16",
+    "explanation": "Đáp án đúng: 9/16. Xác suất biểu hiện kiểu hình trội tại mỗi locus là 3/4 nên xác suất trội ở cả hai tính trạng là 3/4 × 3/4 = 9/16."
+  },
+  {
+    "id": "biology-b05-112",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Biến dị tổ hợp chủ yếu hình thành do nguyên nhân nào trong sinh sản hữu tính?",
+    "answers": [
+      "Sự tổ hợp lại các allele của bố và mẹ",
+      "Mọi giao tử đều giống nhau",
+      "Mọi gene đều biến mất",
+      "DNA không được truyền cho đời con"
+    ],
+    "correctAnswer": "Sự tổ hợp lại các allele của bố và mẹ",
+    "explanation": "Đáp án đúng: Sự tổ hợp lại các allele của bố và mẹ. Giảm phân và thụ tinh tạo ra những tổ hợp gene mới ở đời con."
+  },
+  {
+    "id": "biology-b05-113",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trội không hoàn toàn là hiện tượng nào?",
+    "answers": [
+      "Kiểu hình dị hợp nằm trung gian giữa hai kiểu hình đồng hợp",
+      "Allele trội làm allele lặn biến mất khỏi DNA",
+      "Chỉ allele lặn được biểu hiện",
+      "Hai allele không bao giờ cùng tồn tại"
+    ],
+    "correctAnswer": "Kiểu hình dị hợp nằm trung gian giữa hai kiểu hình đồng hợp",
+    "explanation": "Đáp án đúng: Kiểu hình dị hợp nằm trung gian giữa hai kiểu hình đồng hợp. Đây là đặc điểm điển hình của trội không hoàn toàn."
+  },
+  {
+    "id": "biology-b05-114",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Ở một loài hoa, RR cho hoa đỏ, rr cho hoa trắng và Rr cho hoa hồng. Đây là ví dụ của hiện tượng nào?",
+    "answers": [
+      "Đột biến nhiễm sắc thể",
+      "Trội hoàn toàn",
+      "Liên kết giới tính",
+      "Trội không hoàn toàn"
+    ],
+    "correctAnswer": "Trội không hoàn toàn",
+    "explanation": "Đáp án đúng: Trội không hoàn toàn. Kiểu gene dị hợp Rr tạo kiểu hình trung gian là hoa hồng giữa hoa đỏ và hoa trắng."
+  },
+  {
+    "id": "biology-b05-115",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Trong trường hợp trội không hoàn toàn, phép lai Rr × Rr thường cho tỷ lệ kiểu hình nào?",
+    "answers": [
+      "1 : 2 : 1",
+      "3 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 1"
+    ],
+    "correctAnswer": "1 : 2 : 1",
+    "explanation": "Đáp án đúng: 1 : 2 : 1. Vì mỗi kiểu gene RR, Rr và rr tạo một kiểu hình phân biệt nên tỷ lệ kiểu hình trùng với tỷ lệ kiểu gene."
+  },
+  {
+    "id": "biology-b05-116",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Đồng trội là hiện tượng nào?",
+    "answers": [
+      "Chỉ allele lặn hoạt động",
+      "Cả hai allele đều bị mất",
+      "Hai allele khác nhau đều được biểu hiện rõ ở cá thể dị hợp",
+      "Một allele hoàn toàn che lấp allele còn lại"
+    ],
+    "correctAnswer": "Hai allele khác nhau đều được biểu hiện rõ ở cá thể dị hợp",
+    "explanation": "Đáp án đúng: Hai allele khác nhau đều được biểu hiện rõ ở cá thể dị hợp. Không allele nào hoàn toàn che lấp allele còn lại."
+  },
+  {
+    "id": "biology-b05-117",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Hệ nhóm máu ABO ở người là ví dụ quen thuộc có hiện tượng nào giữa allele IA và IB?",
+    "answers": [
+      "Trội không hoàn toàn",
+      "Đồng trội",
+      "Cả hai đều lặn",
+      "Không di truyền"
+    ],
+    "correctAnswer": "Đồng trội",
+    "explanation": "Đáp án đúng: Đồng trội. Ở kiểu gene IAIB, cả allele IA và IB đều được biểu hiện, tạo nên nhóm máu AB."
+  },
+  {
+    "id": "biology-b05-118",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Hệ nhóm máu ABO ở người được quy định chủ yếu bởi bao nhiêu allele phổ biến?",
+    "answers": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Đáp án đúng: 3. Ba allele phổ biến của hệ ABO là IA, IB và i."
+  },
+  {
+    "id": "biology-b05-119",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Người có kiểu gene IAIA hoặc IAi thuộc nhóm máu nào?",
+    "answers": [
+      "O",
+      "A",
+      "B",
+      "AB"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Đáp án đúng: A. Allele IA trội so với allele i nên cả IAIA và IAi đều tạo kiểu hình nhóm máu A."
+  },
+  {
+    "id": "biology-b05-120",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Người có kiểu gene IBIB hoặc IBi thuộc nhóm máu nào?",
+    "answers": [
+      "AB",
+      "A",
+      "B",
+      "O"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đáp án đúng: B. Allele IB trội so với allele i nên hai kiểu gene IBIB và IBi đều biểu hiện nhóm máu B."
+  },
+  {
+    "id": "biology-b05-121",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Kiểu gene nào quy định nhóm máu AB?",
+    "answers": [
+      "IAIB",
+      "ii",
+      "IBi",
+      "IAi"
+    ],
+    "correctAnswer": "IAIB",
+    "explanation": "Đáp án đúng: IAIB. Hai allele IA và IB đồng trội nên cả kháng nguyên A và B đều được biểu hiện."
+  },
+  {
+    "id": "biology-b05-122",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Kiểu gene nào quy định nhóm máu O trong hệ ABO?",
+    "answers": [
+      "IAIB",
+      "IAi",
+      "ii",
+      "IBi"
+    ],
+    "correctAnswer": "ii",
+    "explanation": "Đáp án đúng: ii. Nhóm máu O trong hệ ABO xuất hiện khi cá thể mang hai allele i."
+  },
+  {
+    "id": "biology-b05-123",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Một người nhóm máu A có thể có những kiểu gene nào trong hệ ABO?",
+    "answers": [
+      "IBIB hoặc IBi",
+      "Chỉ IAIA",
+      "IAIA hoặc IAi",
+      "IAIB hoặc ii"
+    ],
+    "correctAnswer": "IAIA hoặc IAi",
+    "explanation": "Đáp án đúng: IAIA hoặc IAi. Vì IA trội so với i nên người nhóm máu A có thể đồng hợp IAIA hoặc dị hợp IAi."
+  },
+  {
+    "id": "biology-b05-124",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Một người nhóm máu B có thể có những kiểu gene nào trong hệ ABO?",
+    "answers": [
+      "Chỉ IBIB",
+      "IBIB hoặc IBi",
+      "IAIB hoặc ii",
+      "IAIA hoặc IAi"
+    ],
+    "correctAnswer": "IBIB hoặc IBi",
+    "explanation": "Đáp án đúng: IBIB hoặc IBi. Allele IB trội so với i nên cả hai kiểu gene đều tạo nhóm máu B."
+  },
+  {
+    "id": "biology-b05-125",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Cha có kiểu gene IAi và mẹ có kiểu gene IBi. Con của họ có thể thuộc những nhóm máu ABO nào?",
+    "answers": [
+      "Chỉ A và B",
+      "Chỉ AB",
+      "Chỉ O",
+      "A, B, AB hoặc O"
+    ],
+    "correctAnswer": "A, B, AB hoặc O",
+    "explanation": "Đáp án đúng: A, B, AB hoặc O. Các tổ hợp có thể hình thành là IAIB, IAi, IBi và ii, tương ứng với bốn nhóm máu AB, A, B và O."
+  },
+  {
+    "id": "biology-b05-126",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một người có nhóm máu AB mang bao nhiêu allele i trong kiểu gene ABO?",
+    "answers": [
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "0",
+    "explanation": "Đáp án đúng: 0. Người nhóm máu AB có kiểu gene IAIB nên không mang allele i tại locus ABO."
+  },
+  {
+    "id": "biology-b05-127",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Người nhóm máu O có thể truyền allele ABO nào cho con?",
+    "answers": [
+      "Chỉ IB",
+      "Chỉ i",
+      "IA hoặc IB",
+      "Chỉ IA"
+    ],
+    "correctAnswer": "Chỉ i",
+    "explanation": "Đáp án đúng: Chỉ i. Người nhóm máu O có kiểu gene ii nên mọi giao tử đều mang allele i."
+  },
+  {
+    "id": "biology-b05-128",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Gene nằm trên nhiễm sắc thể giới tính được gọi là gene gì?",
+    "answers": [
+      "Gene không di truyền",
+      "Gene liên kết giới tính",
+      "Gene tế bào chất bắt buộc",
+      "Gene ribosome"
+    ],
+    "correctAnswer": "Gene liên kết giới tính",
+    "explanation": "Đáp án đúng: Gene liên kết giới tính. Đây là những gene nằm trên các nhiễm sắc thể giới tính như X hoặc Y."
+  },
+  {
+    "id": "biology-b05-129",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Ở người, nhiều gene liên kết giới tính được nghiên cứu nằm trên nhiễm sắc thể nào?",
+    "answers": [
+      "Chỉ nhiễm sắc thể 1",
+      "X",
+      "Y",
+      "Chỉ nhiễm sắc thể 21"
+    ],
+    "correctAnswer": "X",
+    "explanation": "Đáp án đúng: X. Nhiễm sắc thể X lớn và chứa nhiều gene hơn nhiễm sắc thể Y, vì vậy có nhiều tính trạng liên kết X được biết đến."
+  },
+  {
+    "id": "biology-b05-130",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Nam giới điển hình có bao nhiêu bản sao của phần lớn gene nằm trên vùng không tương đồng của nhiễm sắc thể X?",
+    "answers": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Đáp án đúng: 1. Nam giới XY chỉ có một nhiễm sắc thể X nên phần lớn gene thuộc vùng đặc hiệu của X chỉ có một bản sao."
+  },
+  {
+    "id": "biology-b05-131",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Vì sao một allele lặn liên kết X có thể dễ biểu hiện ở nam giới XY hơn?",
+    "answers": [
+      "Nam giới có hai nhiễm sắc thể X",
+      "Nam giới không có DNA",
+      "Nhiễm sắc thể Y luôn làm allele lặn thành trội",
+      "Nam giới thường chỉ có một bản sao của gene đó trên nhiễm sắc thể X"
+    ],
+    "correctAnswer": "Nam giới thường chỉ có một bản sao của gene đó trên nhiễm sắc thể X",
+    "explanation": "Đáp án đúng: Nam giới thường chỉ có một bản sao của gene đó trên nhiễm sắc thể X. Vì không có allele tương ứng trên X thứ hai để che lấp, allele lặn có thể được biểu hiện."
+  },
+  {
+    "id": "biology-b05-132",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Bệnh mù màu đỏ - xanh lá thường được dùng làm ví dụ cho dạng di truyền nào?",
+    "answers": [
+      "Di truyền qua ty thể bắt buộc",
+      "Lặn liên kết nhiễm sắc thể X",
+      "Trội hoàn toàn trên Y",
+      "Không liên quan gene"
+    ],
+    "correctAnswer": "Lặn liên kết nhiễm sắc thể X",
+    "explanation": "Đáp án đúng: Lặn liên kết nhiễm sắc thể X. Một số dạng mù màu đỏ - xanh lá phổ biến liên quan đến các gene nằm trên nhiễm sắc thể X."
+  },
+  {
+    "id": "biology-b05-133",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Bệnh máu khó đông A ở người thường được dùng làm ví dụ của kiểu di truyền nào?",
+    "answers": [
+      "Đồng trội ABO",
+      "Lặn liên kết X",
+      "Trội không hoàn toàn",
+      "Trội liên kết Y"
+    ],
+    "correctAnswer": "Lặn liên kết X",
+    "explanation": "Đáp án đúng: Lặn liên kết X. Hemophilia A thường liên quan đến biến thể của gene F8 trên nhiễm sắc thể X."
+  },
+  {
+    "id": "biology-b05-134",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Người cha truyền nhiễm sắc thể X của mình cho đối tượng nào trong hệ XY điển hình?",
+    "answers": [
+      "Tất cả con đều nhận cả X và Y từ cha",
+      "Các con trai",
+      "Các con gái",
+      "Không truyền cho người con nào"
+    ],
+    "correctAnswer": "Các con gái",
+    "explanation": "Đáp án đúng: Các con gái. Trong hệ XY điển hình, con gái nhận nhiễm sắc thể X từ cha, còn con trai nhận nhiễm sắc thể Y từ cha."
+  },
+  {
+    "id": "biology-b05-135",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trong hệ XY điển hình, người cha truyền nhiễm sắc thể Y của mình cho ai?",
+    "answers": [
+      "Các con gái",
+      "Không truyền cho con",
+      "Tất cả các con",
+      "Các con trai"
+    ],
+    "correctAnswer": "Các con trai",
+    "explanation": "Đáp án đúng: Các con trai. Con trai nhận nhiễm sắc thể Y từ cha và nhiễm sắc thể X từ mẹ."
+  },
+  {
+    "id": "biology-b05-136",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Một tính trạng do gene nằm trên vùng đặc hiệu của nhiễm sắc thể Y thường có kiểu truyền nào?",
+    "answers": [
+      "Từ cha sang con trai",
+      "Từ mẹ sang mọi con trai",
+      "Từ mẹ sang mọi con gái",
+      "Từ cha sang mọi con gái"
+    ],
+    "correctAnswer": "Từ cha sang con trai",
+    "explanation": "Đáp án đúng: Từ cha sang con trai. Nhiễm sắc thể Y trong hệ XY được truyền theo dòng cha cho con trai."
+  },
+  {
+    "id": "biology-b05-137",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Một người mẹ mang allele lặn liên kết X nhưng không biểu hiện tính trạng thường được gọi là gì?",
+    "answers": [
+      "Người không có gene",
+      "Người đồng hợp trội bắt buộc",
+      "Người mang allele",
+      "Người chỉ có nhiễm sắc thể Y"
+    ],
+    "correctAnswer": "Người mang allele",
+    "explanation": "Đáp án đúng: Người mang allele. Cá thể dị hợp có thể mang allele lặn liên kết X mà không biểu hiện tính trạng nếu allele bình thường còn lại đủ tạo kiểu hình bình thường."
+  },
+  {
+    "id": "biology-b05-138",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nếu mẹ mang allele lặn liên kết X và cha không mang allele bệnh trên X, mỗi con trai có xác suất bao nhiêu nhận allele lặn từ mẹ?",
+    "answers": [
+      "25%",
+      "75%",
+      "100%",
+      "50%"
+    ],
+    "correctAnswer": "50%",
+    "explanation": "Đáp án đúng: 50%. Mỗi con trai nhận Y từ cha và một trong hai nhiễm sắc thể X của mẹ, nên có xác suất 1/2 nhận X mang allele lặn."
+  },
+  {
+    "id": "biology-b05-139",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Sơ đồ dùng để theo dõi sự xuất hiện của một tính trạng qua nhiều thế hệ trong một gia đình được gọi là gì?",
+    "answers": [
+      "Lưới thức ăn",
+      "Bản đồ địa hình",
+      "Đồ thị sinh trưởng",
+      "Phả hệ"
+    ],
+    "correctAnswer": "Phả hệ",
+    "explanation": "Đáp án đúng: Phả hệ. Phả hệ giúp các nhà di truyền học nghiên cứu cách một tính trạng hoặc bệnh di truyền xuất hiện qua nhiều thế hệ."
+  },
+  {
+    "id": "biology-b05-140",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Trong sơ đồ phả hệ chuẩn, hình vuông thường đại diện cho ai?",
+    "answers": [
+      "Nữ giới",
+      "Mọi người mắc bệnh",
+      "Nam giới",
+      "Mọi người đã tử vong"
+    ],
+    "correctAnswer": "Nam giới",
+    "explanation": "Đáp án đúng: Nam giới. Trong ký hiệu phả hệ phổ biến, hình vuông biểu thị nam và hình tròn biểu thị nữ."
+  },
+  {
+    "id": "biology-b05-141",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Trong sơ đồ phả hệ chuẩn, hình tròn thường đại diện cho ai?",
+    "answers": [
+      "Nam giới",
+      "Chỉ người mang allele lặn",
+      "Nữ giới",
+      "Chỉ trẻ em"
+    ],
+    "correctAnswer": "Nữ giới",
+    "explanation": "Đáp án đúng: Nữ giới. Hình tròn là ký hiệu thường dùng để biểu thị nữ trong sơ đồ phả hệ."
+  },
+  {
+    "id": "biology-b05-142",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trong phả hệ, ký hiệu được tô kín thường biểu thị điều gì?",
+    "answers": [
+      "Cá thể biểu hiện tính trạng đang nghiên cứu",
+      "Cá thể luôn là nữ",
+      "Cá thể chắc chắn không có gene",
+      "Cá thể luôn là nam"
+    ],
+    "correctAnswer": "Cá thể biểu hiện tính trạng đang nghiên cứu",
+    "explanation": "Đáp án đúng: Cá thể biểu hiện tính trạng đang nghiên cứu. Quy ước này giúp dễ dàng theo dõi sự xuất hiện của tính trạng qua các thế hệ."
+  },
+  {
+    "id": "biology-b05-143",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nếu hai bố mẹ đều không biểu hiện một tính trạng nhưng sinh con biểu hiện tính trạng đó, mô hình nào có thể phù hợp trong trường hợp gene trên nhiễm sắc thể thường?",
+    "answers": [
+      "Tính trạng lặn",
+      "Không thể liên quan di truyền",
+      "Gene chắc chắn nằm trên Y",
+      "Tính trạng trội bắt buộc"
+    ],
+    "correctAnswer": "Tính trạng lặn",
+    "explanation": "Đáp án đúng: Tính trạng lặn. Hai bố mẹ có kiểu hình bình thường có thể đều là người mang allele lặn và sinh con đồng hợp lặn biểu hiện tính trạng."
+  },
+  {
+    "id": "biology-b05-144",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một tính trạng trội trên nhiễm sắc thể thường thường có xu hướng nào trong phả hệ?",
+    "answers": [
+      "Luôn bỏ qua chính xác hai thế hệ",
+      "Chỉ truyền từ mẹ",
+      "Chỉ xuất hiện ở nam",
+      "Có thể xuất hiện liên tiếp qua nhiều thế hệ"
+    ],
+    "correctAnswer": "Có thể xuất hiện liên tiếp qua nhiều thế hệ",
+    "explanation": "Đáp án đúng: Có thể xuất hiện liên tiếp qua nhiều thế hệ. Tính trạng trội thường biểu hiện khi cá thể mang ít nhất một allele gây tính trạng."
+  },
+  {
+    "id": "biology-b05-145",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Tính trạng do gene trên nhiễm sắc thể thường có thể xuất hiện ở đối tượng nào?",
+    "answers": [
+      "Chỉ nam",
+      "Chỉ nữ",
+      "Chỉ trẻ sơ sinh",
+      "Cả nam và nữ"
+    ],
+    "correctAnswer": "Cả nam và nữ",
+    "explanation": "Đáp án đúng: Cả nam và nữ. Nhiễm sắc thể thường có mặt ở cả hai giới nên các gene trên đó có thể ảnh hưởng đến cả nam và nữ."
+  },
+  {
+    "id": "biology-b05-146",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Hai bố mẹ dị hợp Aa đối với một bệnh lặn trên nhiễm sắc thể thường có xác suất sinh một người con aa là bao nhiêu trong mỗi lần sinh?",
+    "answers": [
+      "100%",
+      "75%",
+      "50%",
+      "25%"
+    ],
+    "correctAnswer": "25%",
+    "explanation": "Đáp án đúng: 25%. Phép lai Aa × Aa tạo tỷ lệ kiểu gene 1 AA : 2 Aa : 1 aa nên xác suất aa là 1/4."
+  },
+  {
+    "id": "biology-b05-147",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nếu hai bố mẹ đều mang allele bệnh lặn Aa nhưng đã sinh một người con khỏe mạnh, xác suất người con tiếp theo có kiểu gene aa thay đổi thế nào?",
+    "answers": [
+      "Tăng thành 50%",
+      "Chắc chắn là 100%",
+      "Giảm về 0%",
+      "Vẫn là 25%"
+    ],
+    "correctAnswer": "Vẫn là 25%",
+    "explanation": "Đáp án đúng: Vẫn là 25%. Mỗi lần thụ tinh là một sự kiện xác suất mới; kết quả của lần sinh trước không làm thay đổi xác suất di truyền cơ bản của lần tiếp theo."
+  },
+  {
+    "id": "biology-b05-148",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một tính trạng của con người thường được quyết định bởi yếu tố nào?",
+    "answers": [
+      "Gene, môi trường hoặc sự tương tác giữa cả hai",
+      "Chỉ tuổi của bố",
+      "Chỉ một gene duy nhất trong mọi trường hợp",
+      "Chỉ môi trường trong mọi trường hợp"
+    ],
+    "correctAnswer": "Gene, môi trường hoặc sự tương tác giữa cả hai",
+    "explanation": "Đáp án đúng: Gene, môi trường hoặc sự tương tác giữa cả hai. Nhiều tính trạng của con người là kết quả phức tạp của yếu tố di truyền và điều kiện môi trường."
+  },
+  {
+    "id": "biology-b05-149",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Chiều cao của con người là ví dụ điển hình của loại tính trạng nào?",
+    "answers": [
+      "Chỉ do nhóm máu quyết định",
+      "Chỉ do một allele lặn duy nhất quyết định",
+      "Hoàn toàn không liên quan gene",
+      "Tính trạng chịu ảnh hưởng của nhiều gene và môi trường"
+    ],
+    "correctAnswer": "Tính trạng chịu ảnh hưởng của nhiều gene và môi trường",
+    "explanation": "Đáp án đúng: Tính trạng chịu ảnh hưởng của nhiều gene và môi trường. Chiều cao chịu tác động của nhiều biến thể di truyền đồng thời với dinh dưỡng, sức khỏe và các yếu tố môi trường khác."
+  },
+  {
+    "id": "biology-b05-150",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Vì sao hai người có cùng kiểu gene tại một locus vẫn có thể biểu hiện tính trạng không hoàn toàn giống nhau?",
+    "answers": [
+      "Kiểu hình còn có thể chịu ảnh hưởng của môi trường và các gene khác",
+      "Kiểu gene không liên quan đến kiểu hình",
+      "DNA của mọi tế bào luôn biến mất sau khi sinh",
+      "Allele không được truyền qua các thế hệ"
+    ],
+    "correctAnswer": "Kiểu hình còn có thể chịu ảnh hưởng của môi trường và các gene khác",
+    "explanation": "Đáp án đúng: Kiểu hình còn có thể chịu ảnh hưởng của môi trường và các gene khác. Sự biểu hiện của nhiều tính trạng là kết quả của tương tác phức tạp giữa nhiều yếu tố di truyền và môi trường."
+  },
+  {
+    "id": "biology-b05-151",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Đột biến gene là gì?",
+    "answers": [
+      "Sự thay đổi màu sắc môi trường",
+      "Sự thay đổi số lượng tế bào",
+      "Sự thay đổi trong trình tự nucleotide của gene",
+      "Sự tăng nhiệt độ cơ thể"
+    ],
+    "correctAnswer": "Sự thay đổi trong trình tự nucleotide của gene",
+    "explanation": "Đáp án đúng: Sự thay đổi trong trình tự nucleotide của gene. Đột biến gene có thể làm thay đổi thông tin di truyền và đôi khi ảnh hưởng tới sản phẩm protein hoặc RNA."
+  },
+  {
+    "id": "biology-b05-152",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Một đột biến thay một nucleotide bằng nucleotide khác được gọi là gì?",
+    "answers": [
+      "Đột biến thay thế",
+      "Trao đổi chéo",
+      "Đột biến mất đoạn nhiễm sắc thể",
+      "Đa bội hóa"
+    ],
+    "correctAnswer": "Đột biến thay thế",
+    "explanation": "Đáp án đúng: Đột biến thay thế. Đây là dạng đột biến điểm trong đó một nucleotide được thay bằng nucleotide khác."
+  },
+  {
+    "id": "biology-b05-153",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Đột biến thêm hoặc mất một số nucleotide không phải bội số của 3 trong vùng mã hóa có thể gây hiện tượng nào?",
+    "answers": [
+      "Dịch khung đọc",
+      "Không ảnh hưởng gì trong mọi trường hợp",
+      "Tạo thêm nhiễm sắc thể giới tính",
+      "Nhân đôi toàn bộ genome"
+    ],
+    "correctAnswer": "Dịch khung đọc",
+    "explanation": "Đáp án đúng: Dịch khung đọc. Việc thêm hoặc mất nucleotide không theo bội số của ba có thể làm thay đổi cách các codon được đọc từ vị trí đột biến trở về sau."
+  },
+  {
+    "id": "biology-b05-154",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Đột biến làm một codon mã hóa amino acid biến thành codon kết thúc được gọi là gì?",
+    "answers": [
+      "Đột biến im lặng bắt buộc",
+      "Đột biến đồng nghĩa",
+      "Đột biến đảo đoạn nhiễm sắc thể",
+      "Đột biến vô nghĩa"
+    ],
+    "correctAnswer": "Đột biến vô nghĩa",
+    "explanation": "Đáp án đúng: Đột biến vô nghĩa. Loại đột biến này có thể làm quá trình dịch mã dừng sớm và tạo protein ngắn hơn bình thường."
+  },
+  {
+    "id": "biology-b05-155",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Đột biến làm thay đổi codon nhưng không làm thay đổi amino acid được mã hóa thường được gọi là gì?",
+    "answers": [
+      "Đột biến dịch khung",
+      "Đột biến mất đoạn lớn",
+      "Đột biến đồng nghĩa",
+      "Đột biến vô nghĩa"
+    ],
+    "correctAnswer": "Đột biến đồng nghĩa",
+    "explanation": "Đáp án đúng: Đột biến đồng nghĩa. Do mã di truyền có tính thoái hóa, nhiều codon khác nhau có thể mã hóa cùng một amino acid."
+  },
+  {
+    "id": "biology-b05-156",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Đột biến làm một codon mã hóa amino acid này thành codon mã hóa amino acid khác được gọi là gì?",
+    "answers": [
+      "Đột biến vô nghĩa",
+      "Đột biến mất nhiễm sắc thể",
+      "Đột biến đồng nghĩa",
+      "Đột biến sai nghĩa"
+    ],
+    "correctAnswer": "Đột biến sai nghĩa",
+    "explanation": "Đáp án đúng: Đột biến sai nghĩa. Loại đột biến này làm thay đổi một amino acid trong chuỗi protein và mức độ ảnh hưởng tùy vị trí cũng như tính chất của amino acid thay thế."
+  },
+  {
+    "id": "biology-b05-157",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Đột biến có phải lúc nào cũng có hại không?",
+    "answers": [
+      "Có, luôn gây chết",
+      "Không",
+      "Có, luôn gây bệnh",
+      "Có, luôn luôn có hại"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Đột biến có thể có hại, trung tính hoặc đôi khi có lợi tùy loại đột biến và điều kiện môi trường."
+  },
+  {
+    "id": "biology-b05-158",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Vai trò quan trọng của đột biến đối với tiến hóa là gì?",
+    "answers": [
+      "Tạo nguồn biến dị di truyền mới",
+      "Ngăn chọn lọc tự nhiên",
+      "Làm mọi cá thể giống hệt nhau",
+      "Loại bỏ hoàn toàn allele mới"
+    ],
+    "correctAnswer": "Tạo nguồn biến dị di truyền mới",
+    "explanation": "Đáp án đúng: Tạo nguồn biến dị di truyền mới. Đột biến tạo ra các allele mới, cung cấp nguyên liệu cho chọn lọc tự nhiên và các quá trình tiến hóa."
+  },
+  {
+    "id": "biology-b05-159",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Tác nhân vật lý nào có thể làm tăng nguy cơ phát sinh đột biến DNA?",
+    "answers": [
+      "Áp suất khí quyển bình thường",
+      "Tia cực tím hoặc bức xạ ion hóa",
+      "Trọng lực",
+      "Âm thanh bình thường"
+    ],
+    "correctAnswer": "Tia cực tím hoặc bức xạ ion hóa",
+    "explanation": "Đáp án đúng: Tia cực tím hoặc bức xạ ion hóa. Một số dạng bức xạ có thể gây tổn thương DNA và làm tăng tần số đột biến nếu tổn thương không được sửa chữa chính xác."
+  },
+  {
+    "id": "biology-b05-160",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một số hóa chất làm tăng tần số đột biến được gọi chung là gì?",
+    "answers": [
+      "Tác nhân gây đột biến",
+      "Kháng thể",
+      "Enzyme tiêu hóa",
+      "Hormone"
+    ],
+    "correctAnswer": "Tác nhân gây đột biến",
+    "explanation": "Đáp án đúng: Tác nhân gây đột biến. Đây là các yếu tố vật lý, hóa học hoặc sinh học có thể làm tăng xác suất xuất hiện biến đổi trong DNA."
+  },
+  {
+    "id": "biology-b05-161",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Đột biến nhiễm sắc thể có thể liên quan đến điều gì?",
+    "answers": [
+      "Chỉ thay đổi lượng nước trong tế bào",
+      "Chỉ thay đổi protein mà không liên quan DNA",
+      "Chỉ thay đổi màu mắt",
+      "Thay đổi cấu trúc hoặc số lượng nhiễm sắc thể"
+    ],
+    "correctAnswer": "Thay đổi cấu trúc hoặc số lượng nhiễm sắc thể",
+    "explanation": "Đáp án đúng: Thay đổi cấu trúc hoặc số lượng nhiễm sắc thể. Đây là nhóm biến đổi lớn hơn so với nhiều đột biến điểm ở gene."
+  },
+  {
+    "id": "biology-b05-162",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Mất một đoạn của nhiễm sắc thể được gọi là dạng đột biến nào?",
+    "answers": [
+      "Đảo đoạn",
+      "Chuyển đoạn",
+      "Lặp đoạn",
+      "Mất đoạn"
+    ],
+    "correctAnswer": "Mất đoạn",
+    "explanation": "Đáp án đúng: Mất đoạn. Một phần nhiễm sắc thể bị mất, có thể làm mất một hoặc nhiều gene."
+  },
+  {
+    "id": "biology-b05-163",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một đoạn nhiễm sắc thể xuất hiện thêm một bản sao được gọi là gì?",
+    "answers": [
+      "Không phân li",
+      "Mất đoạn",
+      "Lặp đoạn",
+      "Đảo đoạn"
+    ],
+    "correctAnswer": "Lặp đoạn",
+    "explanation": "Đáp án đúng: Lặp đoạn. Một vùng của nhiễm sắc thể được sao chép thêm, làm tăng số bản sao của các gene nằm trong vùng đó."
+  },
+  {
+    "id": "biology-b05-164",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một đoạn nhiễm sắc thể bị đứt rồi gắn trở lại theo chiều ngược được gọi là gì?",
+    "answers": [
+      "Đảo đoạn",
+      "Đa bội",
+      "Lặp đoạn",
+      "Mất đoạn"
+    ],
+    "correctAnswer": "Đảo đoạn",
+    "explanation": "Đáp án đúng: Đảo đoạn. Trình tự gene trong đoạn bị đảo ngược so với cấu trúc ban đầu."
+  },
+  {
+    "id": "biology-b05-165",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Sự trao đổi đoạn giữa các nhiễm sắc thể không tương đồng được gọi là gì?",
+    "answers": [
+      "Phiên mã",
+      "Chuyển đoạn",
+      "Nguyên phân",
+      "Dịch mã"
+    ],
+    "correctAnswer": "Chuyển đoạn",
+    "explanation": "Đáp án đúng: Chuyển đoạn. Một đoạn nhiễm sắc thể có thể chuyển sang nhiễm sắc thể khác, đôi khi làm thay đổi vị trí hoặc hoạt động của gene."
+  },
+  {
+    "id": "biology-b05-166",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Hiện tượng các nhiễm sắc thể không phân li đúng trong giảm phân được gọi là gì?",
+    "answers": [
+      "Nhân đôi bán bảo tồn",
+      "Phiên mã",
+      "Trao đổi chéo",
+      "Không phân li"
+    ],
+    "correctAnswer": "Không phân li",
+    "explanation": "Đáp án đúng: Không phân li. Khi nhiễm sắc thể tương đồng hoặc chromatid chị em không tách đúng, giao tử có thể nhận thừa hoặc thiếu nhiễm sắc thể."
+  },
+  {
+    "id": "biology-b05-167",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Tình trạng tế bào có thừa hoặc thiếu một hay một số nhiễm sắc thể riêng lẻ được gọi chung là gì?",
+    "answers": [
+      "Đồng hợp",
+      "Đa bội",
+      "Dị hợp",
+      "Lệch bội"
+    ],
+    "correctAnswer": "Lệch bội",
+    "explanation": "Đáp án đúng: Lệch bội. Ví dụ thể ba có thêm một nhiễm sắc thể còn thể một thiếu một nhiễm sắc thể so với bộ bình thường."
+  },
+  {
+    "id": "biology-b05-168",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Thể ba nhiễm có nghĩa là gì?",
+    "answers": [
+      "Có ba bộ nhiễm sắc thể hoàn chỉnh",
+      "Chỉ có ba gene",
+      "Có ba bản sao của một nhiễm sắc thể thay vì hai",
+      "Có ba tế bào"
+    ],
+    "correctAnswer": "Có ba bản sao của một nhiễm sắc thể thay vì hai",
+    "explanation": "Đáp án đúng: Có ba bản sao của một nhiễm sắc thể thay vì hai. Đây là một dạng lệch bội."
+  },
+  {
+    "id": "biology-b05-169",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Hội chứng Down thường liên quan đến việc có thêm một bản sao của nhiễm sắc thể nào?",
+    "answers": [
+      "Nhiễm sắc thể X trong mọi trường hợp",
+      "Nhiễm sắc thể Y trong mọi trường hợp",
+      "Nhiễm sắc thể 1",
+      "Nhiễm sắc thể 21"
+    ],
+    "correctAnswer": "Nhiễm sắc thể 21",
+    "explanation": "Đáp án đúng: Nhiễm sắc thể 21. Phần lớn trường hợp hội chứng Down liên quan đến thể ba nhiễm sắc thể 21."
+  },
+  {
+    "id": "biology-b05-170",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Nguyên nhân phổ biến dẫn tới thể ba nhiễm sắc thể 21 là gì?",
+    "answers": [
+      "Protein bị tiêu hóa",
+      "Không phân li nhiễm sắc thể trong quá trình tạo giao tử",
+      "Thiếu glucose trong máu",
+      "Quang hợp giảm"
+    ],
+    "correctAnswer": "Không phân li nhiễm sắc thể trong quá trình tạo giao tử",
+    "explanation": "Đáp án đúng: Không phân li nhiễm sắc thể trong quá trình tạo giao tử. Giao tử bất thường có thể mang hai bản sao nhiễm sắc thể 21 và sau thụ tinh tạo hợp tử có ba bản sao."
+  },
+  {
+    "id": "biology-b05-171",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Đa bội là hiện tượng nào?",
+    "answers": [
+      "Có nhiều hơn hai bộ nhiễm sắc thể hoàn chỉnh",
+      "Chỉ có thêm một gene",
+      "Có một nhiễm sắc thể duy nhất",
+      "Thiếu một nucleotide"
+    ],
+    "correctAnswer": "Có nhiều hơn hai bộ nhiễm sắc thể hoàn chỉnh",
+    "explanation": "Đáp án đúng: Có nhiều hơn hai bộ nhiễm sắc thể hoàn chỉnh. Ví dụ thể tam bội có ba bộ nhiễm sắc thể và thể tứ bội có bốn bộ."
+  },
+  {
+    "id": "biology-b05-172",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Đa bội thường gặp phổ biến hơn ở nhóm sinh vật nào?",
+    "answers": [
+      "Chim",
+      "Con người",
+      "Thực vật",
+      "Động vật có vú"
+    ],
+    "correctAnswer": "Thực vật",
+    "explanation": "Đáp án đúng: Thực vật. Đa bội tương đối phổ biến trong tiến hóa và chọn giống thực vật."
+  },
+  {
+    "id": "biology-b05-173",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Một lợi ích tiềm năng của đa bội ở thực vật là gì?",
+    "answers": [
+      "Ngăn mọi hình thức sinh sản",
+      "Luôn làm thực vật chết ngay",
+      "Có thể tạo kích thước tế bào và cơ quan lớn hơn",
+      "Loại bỏ toàn bộ DNA"
+    ],
+    "correctAnswer": "Có thể tạo kích thước tế bào và cơ quan lớn hơn",
+    "explanation": "Đáp án đúng: Có thể tạo kích thước tế bào và cơ quan lớn hơn. Một số cây đa bội có kích thước tế bào, lá, hoa hoặc quả lớn hơn dạng lưỡng bội."
+  },
+  {
+    "id": "biology-b05-174",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Ty thể có chứa DNA riêng hay không?",
+    "answers": [
+      "Chỉ có ở thực vật",
+      "Chỉ có ở vi khuẩn",
+      "Có",
+      "Không"
+    ],
+    "correctAnswer": "Có",
+    "explanation": "Đáp án đúng: Có. Ty thể có genome riêng, mặc dù phần lớn protein của ty thể vẫn được mã hóa bởi DNA trong nhân."
+  },
+  {
+    "id": "biology-b05-175",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Ở người, DNA ty thể thường được truyền chủ yếu từ ai?",
+    "answers": [
+      "Cả bố và mẹ với tỷ lệ luôn bằng nhau",
+      "Cha",
+      "Không được di truyền",
+      "Mẹ"
+    ],
+    "correctAnswer": "Mẹ",
+    "explanation": "Đáp án đúng: Mẹ. Phần lớn ty thể của hợp tử có nguồn gốc từ tế bào trứng nên DNA ty thể thường được di truyền theo dòng mẹ."
+  },
+  {
+    "id": "biology-b05-176",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Genome là gì?",
+    "answers": [
+      "Chỉ một gene duy nhất",
+      "Toàn bộ vật chất di truyền của một sinh vật hoặc tế bào",
+      "Chỉ một nhiễm sắc thể",
+      "Chỉ một protein"
+    ],
+    "correctAnswer": "Toàn bộ vật chất di truyền của một sinh vật hoặc tế bào",
+    "explanation": "Đáp án đúng: Toàn bộ vật chất di truyền của một sinh vật hoặc tế bào. Genome bao gồm các gene cùng nhiều vùng DNA không mã hóa protein."
+  },
+  {
+    "id": "biology-b05-177",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Dự án Genome Người có mục tiêu lớn nào?",
+    "answers": [
+      "Làm con người không cần sinh sản",
+      "Tạo ra loài người mới",
+      "Loại bỏ mọi đột biến",
+      "Xác định trình tự DNA và lập bản đồ gene của người"
+    ],
+    "correctAnswer": "Xác định trình tự DNA và lập bản đồ gene của người",
+    "explanation": "Đáp án đúng: Xác định trình tự DNA và lập bản đồ gene của người. Dự án Genome Người tạo ra nguồn dữ liệu nền tảng lớn cho nghiên cứu di truyền và y sinh."
+  },
+  {
+    "id": "biology-b05-178",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "PCR là kỹ thuật dùng chủ yếu để làm gì?",
+    "answers": [
+      "Tạo protein trực tiếp từ lipid",
+      "Đo huyết áp",
+      "Khuếch đại một vùng DNA",
+      "Quan sát hành tinh"
+    ],
+    "correctAnswer": "Khuếch đại một vùng DNA",
+    "explanation": "Đáp án đúng: Khuếch đại một vùng DNA. PCR có thể tạo ra số lượng rất lớn bản sao của một đoạn DNA mục tiêu từ lượng DNA ban đầu nhỏ."
+  },
+  {
+    "id": "biology-b05-179",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "PCR là viết tắt của cụm từ nào?",
+    "answers": [
+      "Peptide Chain Regulation",
+      "Protein Cell Reaction",
+      "Primary Chromosome Replication",
+      "Polymerase Chain Reaction"
+    ],
+    "correctAnswer": "Polymerase Chain Reaction",
+    "explanation": "Đáp án đúng: Polymerase Chain Reaction. Tiếng Việt thường gọi là phản ứng chuỗi polymerase."
+  },
+  {
+    "id": "biology-b05-180",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Enzyme quan trọng nhất dùng để tổng hợp DNA mới trong PCR là gì?",
+    "answers": [
+      "Amylase",
+      "DNA polymerase chịu nhiệt",
+      "Lipase",
+      "Pepsin"
+    ],
+    "correctAnswer": "DNA polymerase chịu nhiệt",
+    "explanation": "Đáp án đúng: DNA polymerase chịu nhiệt. PCR cần enzyme có thể hoạt động qua nhiều chu kỳ nhiệt độ cao, điển hình là Taq polymerase."
+  },
+  {
+    "id": "biology-b05-181",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Primer trong PCR có vai trò gì?",
+    "answers": [
+      "Phá hủy toàn bộ DNA",
+      "Tạo amino acid",
+      "Xác định vùng DNA cần khuếch đại và cung cấp điểm bắt đầu cho polymerase",
+      "Thay thế hoàn toàn enzyme"
+    ],
+    "correctAnswer": "Xác định vùng DNA cần khuếch đại và cung cấp điểm bắt đầu cho polymerase",
+    "explanation": "Đáp án đúng: Xác định vùng DNA cần khuếch đại và cung cấp điểm bắt đầu cho polymerase. Hai primer thường được thiết kế bổ sung với các trình tự ở hai đầu vùng DNA mục tiêu."
+  },
+  {
+    "id": "biology-b05-182",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Ba bước cơ bản lặp lại trong một chu kỳ PCR thường là gì?",
+    "answers": [
+      "Biến tính → bắt cặp primer → kéo dài",
+      "Thụ tinh → giảm phân → nguyên phân",
+      "Hô hấp → quang hợp → tiêu hóa",
+      "Phiên mã → dịch mã → nguyên phân"
+    ],
+    "correctAnswer": "Biến tính → bắt cặp primer → kéo dài",
+    "explanation": "Đáp án đúng: Biến tính → bắt cặp primer → kéo dài. Chu kỳ nhiệt này được lặp lại nhiều lần để tăng nhanh số bản sao của đoạn DNA mục tiêu."
+  },
+  {
+    "id": "biology-b05-183",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Giải trình tự DNA nhằm xác định điều gì?",
+    "answers": [
+      "Thứ tự các nucleotide trong DNA",
+      "Khối lượng cơ thể",
+      "Nhịp tim",
+      "Nhiệt độ môi trường"
+    ],
+    "correctAnswer": "Thứ tự các nucleotide trong DNA",
+    "explanation": "Đáp án đúng: Thứ tự các nucleotide trong DNA. Kết quả giải trình tự cho biết cách các base A, T, G và C được sắp xếp trong mẫu DNA."
+  },
+  {
+    "id": "biology-b05-184",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Thông tin từ giải trình tự DNA có thể được sử dụng trong lĩnh vực nào?",
+    "answers": [
+      "Chỉ đo chiều cao",
+      "Chỉ đo nhiệt độ",
+      "Nghiên cứu bệnh di truyền và sinh học tiến hóa",
+      "Chỉ đo áp suất"
+    ],
+    "correctAnswer": "Nghiên cứu bệnh di truyền và sinh học tiến hóa",
+    "explanation": "Đáp án đúng: Nghiên cứu bệnh di truyền và sinh học tiến hóa. Trình tự DNA có thể giúp xác định biến thể, so sánh các cá thể và nghiên cứu quan hệ tiến hóa."
+  },
+  {
+    "id": "biology-b05-185",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "DNA tái tổ hợp là DNA có đặc điểm nào?",
+    "answers": [
+      "Được tạo bằng cách kết hợp các đoạn DNA từ những nguồn khác nhau",
+      "Không chứa nucleotide",
+      "Chỉ tồn tại tự nhiên trong người",
+      "Luôn là RNA"
+    ],
+    "correctAnswer": "Được tạo bằng cách kết hợp các đoạn DNA từ những nguồn khác nhau",
+    "explanation": "Đáp án đúng: Được tạo bằng cách kết hợp các đoạn DNA từ những nguồn khác nhau. Công nghệ DNA tái tổ hợp là nền tảng của nhiều ứng dụng công nghệ sinh học."
+  },
+  {
+    "id": "biology-b05-186",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Plasmid vi khuẩn thường được sử dụng trong công nghệ gene với vai trò gì?",
+    "answers": [
+      "Protein cấu trúc",
+      "Tế bào miễn dịch",
+      "Hormone",
+      "Vector mang DNA"
+    ],
+    "correctAnswer": "Vector mang DNA",
+    "explanation": "Đáp án đúng: Vector mang DNA. Plasmid có thể được thiết kế để mang gene mục tiêu vào tế bào vi khuẩn hoặc các hệ thống khác."
+  },
+  {
+    "id": "biology-b05-187",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Enzyme cắt giới hạn có chức năng gì trong công nghệ DNA?",
+    "answers": [
+      "Tổng hợp protein",
+      "Tiêu hóa tinh bột",
+      "Tạo ATP",
+      "Cắt DNA tại các trình tự đặc hiệu"
+    ],
+    "correctAnswer": "Cắt DNA tại các trình tự đặc hiệu",
+    "explanation": "Đáp án đúng: Cắt DNA tại các trình tự đặc hiệu. Restriction enzyme nhận biết các trình tự DNA nhất định và cắt tại hoặc gần các vị trí đó."
+  },
+  {
+    "id": "biology-b05-188",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "DNA ligase có vai trò gì?",
+    "answers": [
+      "Cắt protein",
+      "Nối các đoạn DNA",
+      "Tạo glucose",
+      "Phân giải RNA thành amino acid"
+    ],
+    "correctAnswer": "Nối các đoạn DNA",
+    "explanation": "Đáp án đúng: Nối các đoạn DNA. DNA ligase xúc tác hình thành liên kết phosphodiester giúp nối các đoạn DNA lại với nhau."
+  },
+  {
+    "id": "biology-b05-189",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Insulin người hiện nay có thể được sản xuất bằng công nghệ nào?",
+    "answers": [
+      "Quang hợp nhân tạo đơn giản",
+      "Tách trực tiếp từ thực vật bắt buộc",
+      "Không thể sản xuất bằng sinh học",
+      "Công nghệ DNA tái tổ hợp"
+    ],
+    "correctAnswer": "Công nghệ DNA tái tổ hợp",
+    "explanation": "Đáp án đúng: Công nghệ DNA tái tổ hợp. Gene liên quan đến insulin người có thể được biểu hiện trong các hệ thống sinh học thích hợp để sản xuất insulin dùng trong y học."
+  },
+  {
+    "id": "biology-b05-190",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "CRISPR-Cas9 được biết đến rộng rãi với vai trò nào?",
+    "answers": [
+      "Công cụ chỉnh sửa gene",
+      "Hormone điều hòa đường huyết",
+      "Enzyme tiêu hóa",
+      "Một loại tế bào máu"
+    ],
+    "correctAnswer": "Công cụ chỉnh sửa gene",
+    "explanation": "Đáp án đúng: Công cụ chỉnh sửa gene. Hệ CRISPR-Cas có thể được thiết kế để nhận biết và cắt DNA tại những vị trí mục tiêu."
+  },
+  {
+    "id": "biology-b05-191",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Trong hệ CRISPR-Cas9, RNA dẫn đường có chức năng chính nào?",
+    "answers": [
+      "Vận chuyển oxy",
+      "Hướng Cas9 tới trình tự DNA mục tiêu",
+      "Tạo ATP",
+      "Tạo thành màng tế bào"
+    ],
+    "correctAnswer": "Hướng Cas9 tới trình tự DNA mục tiêu",
+    "explanation": "Đáp án đúng: Hướng Cas9 tới trình tự DNA mục tiêu. Trình tự của RNA dẫn đường được thiết kế bổ sung với vùng DNA cần nhận biết."
+  },
+  {
+    "id": "biology-b05-192",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Cas9 trong hệ CRISPR-Cas9 hoạt động chủ yếu như loại enzyme nào?",
+    "answers": [
+      "Enzyme tiêu hóa protein",
+      "Enzyme tạo lipid",
+      "Enzyme cắt DNA",
+      "Enzyme tạo glucose"
+    ],
+    "correctAnswer": "Enzyme cắt DNA",
+    "explanation": "Đáp án đúng: Enzyme cắt DNA. Cas9 có thể tạo đứt gãy DNA tại vị trí được RNA dẫn đường xác định."
+  },
+  {
+    "id": "biology-b05-193",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Sau khi CRISPR-Cas9 cắt DNA, tế bào thường sử dụng hệ thống nào để xử lý vị trí đứt gãy?",
+    "answers": [
+      "Hệ tuần hoàn",
+      "Hệ tiêu hóa",
+      "Các cơ chế sửa chữa DNA của tế bào",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Các cơ chế sửa chữa DNA của tế bào",
+    "explanation": "Đáp án đúng: Các cơ chế sửa chữa DNA của tế bào. Nhà nghiên cứu có thể tận dụng các con đường sửa chữa này để bất hoạt, thay đổi hoặc chèn trình tự tại vị trí mục tiêu."
+  },
+  {
+    "id": "biology-b05-194",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Một ứng dụng tiềm năng của chỉnh sửa gene là gì?",
+    "answers": [
+      "Làm mọi sinh vật giống hệt nhau",
+      "Thay thế mọi loại thuốc ngay lập tức",
+      "Loại bỏ hoàn toàn tiến hóa",
+      "Nghiên cứu chức năng gene và phát triển một số liệu pháp"
+    ],
+    "correctAnswer": "Nghiên cứu chức năng gene và phát triển một số liệu pháp",
+    "explanation": "Đáp án đúng: Nghiên cứu chức năng gene và phát triển một số liệu pháp. Chỉnh sửa gene là công cụ mạnh nhưng cần đánh giá nghiêm ngặt về độ chính xác, an toàn và đạo đức."
+  },
+  {
+    "id": "biology-b05-195",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "easy",
+    "question": "Phân tích DNA có thể được sử dụng trong lĩnh vực pháp y để làm gì?",
+    "answers": [
+      "Đo nhiệt độ cơ thể",
+      "So sánh mẫu sinh học và hỗ trợ nhận dạng",
+      "Đo độ cao địa hình",
+      "Tính vận tốc ánh sáng"
+    ],
+    "correctAnswer": "So sánh mẫu sinh học và hỗ trợ nhận dạng",
+    "explanation": "Đáp án đúng: So sánh mẫu sinh học và hỗ trợ nhận dạng. Một số vùng DNA có mức biến đổi cao giữa các cá thể nên có thể dùng để so sánh mẫu trong điều tra pháp y."
+  },
+  {
+    "id": "biology-b05-196",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Xét nghiệm quan hệ huyết thống bằng DNA dựa trên nguyên tắc cơ bản nào?",
+    "answers": [
+      "Con chỉ nhận DNA từ mẹ",
+      "Mọi người có DNA hoàn toàn giống nhau",
+      "Con nhận vật chất di truyền từ bố và mẹ",
+      "Con không nhận DNA từ bố mẹ"
+    ],
+    "correctAnswer": "Con nhận vật chất di truyền từ bố và mẹ",
+    "explanation": "Đáp án đúng: Con nhận vật chất di truyền từ bố và mẹ. Việc so sánh nhiều marker di truyền có thể đánh giá mức độ phù hợp với một quan hệ sinh học."
+  },
+  {
+    "id": "biology-b05-197",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Biểu sinh học nghiên cứu chủ yếu điều gì?",
+    "answers": [
+      "Chỉ sự thay đổi số lượng nhiễm sắc thể",
+      "Những thay đổi trong hoạt động gene không nhất thiết làm thay đổi trình tự DNA",
+      "Chỉ cấu tạo lipid",
+      "Chỉ phản ứng quang hợp"
+    ],
+    "correctAnswer": "Những thay đổi trong hoạt động gene không nhất thiết làm thay đổi trình tự DNA",
+    "explanation": "Đáp án đúng: Những thay đổi trong hoạt động gene không nhất thiết làm thay đổi trình tự DNA. Các cơ chế biểu sinh có thể ảnh hưởng tới mức độ gene được bật hoặc tắt."
+  },
+  {
+    "id": "biology-b05-198",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "medium",
+    "question": "Methyl hóa DNA có thể ảnh hưởng tới điều gì?",
+    "answers": [
+      "Mức độ biểu hiện của gene",
+      "Chỉ số lượng amino acid trong thức ăn",
+      "Chỉ nhịp tim",
+      "Chỉ nhiệt độ cơ thể"
+    ],
+    "correctAnswer": "Mức độ biểu hiện của gene",
+    "explanation": "Đáp án đúng: Mức độ biểu hiện của gene. Methyl hóa DNA là một trong những cơ chế biểu sinh có thể góp phần điều hòa hoạt động của gene."
+  },
+  {
+    "id": "biology-b05-199",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Vì sao hiểu biết về di truyền học có ý nghĩa lớn trong y học?",
+    "answers": [
+      "Giúp nghiên cứu nguyên nhân di truyền của bệnh và phát triển phương pháp chẩn đoán, điều trị",
+      "Chỉ dùng để xác định màu mắt",
+      "Làm con người không cần bác sĩ",
+      "Giúp loại bỏ mọi bệnh ngay lập tức"
+    ],
+    "correctAnswer": "Giúp nghiên cứu nguyên nhân di truyền của bệnh và phát triển phương pháp chẩn đoán, điều trị",
+    "explanation": "Đáp án đúng: Giúp nghiên cứu nguyên nhân di truyền của bệnh và phát triển phương pháp chẩn đoán, điều trị. Di truyền học hiện đại đóng vai trò lớn trong y học chính xác, chẩn đoán phân tử và nghiên cứu thuốc."
+  },
+  {
+    "id": "biology-b05-200",
+    "category": "biology",
+    "topic": "genetics",
+    "difficulty": "hard",
+    "question": "Nhận định nào mô tả đầy đủ nhất vai trò của di truyền học?",
+    "answers": [
+      "Chỉ nghiên cứu tế bào máu",
+      "Chỉ nghiên cứu môi trường không liên quan gene",
+      "Chỉ nghiên cứu màu sắc của sinh vật",
+      "Nghiên cứu cách thông tin di truyền được lưu giữ, truyền lại, biến đổi và biểu hiện"
+    ],
+    "correctAnswer": "Nghiên cứu cách thông tin di truyền được lưu giữ, truyền lại, biến đổi và biểu hiện",
+    "explanation": "Đáp án đúng: Nghiên cứu cách thông tin di truyền được lưu giữ, truyền lại, biến đổi và biểu hiện. Di truyền học kết nối kiến thức từ DNA, gene, nhiễm sắc thể và phân bào tới biến dị, tiến hóa, y học và công nghệ sinh học."
+  }
+]

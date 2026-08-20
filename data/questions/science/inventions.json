@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "science-b05-001",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Một trong những phát minh quan trọng nhất giúp con người vận chuyển hàng hóa thời cổ đại là gì?",
+    "answers": [
+      "Radio",
+      "Điện thoại",
+      "Máy tính",
+      "Bánh xe"
+    ],
+    "correctAnswer": "Bánh xe",
+    "explanation": "Đáp án đúng: Bánh xe. Nó tạo nền tảng cho nhiều phương tiện và máy móc sau này."
+  },
+  {
+    "id": "science-b05-002",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Bánh xe xuất hiện vào khoảng thời gian nào?",
+    "answers": [
+      "Khoảng năm 1500",
+      "Khoảng thiên niên kỷ thứ 4 TCN",
+      "Khoảng năm 1800",
+      "Khoảng năm 1900"
+    ],
+    "correctAnswer": "Khoảng thiên niên kỷ thứ 4 TCN",
+    "explanation": "Đáp án đúng: Những bằng chứng bánh xe sớm xuất hiện vào khoảng thiên niên kỷ thứ 4 trước Công nguyên."
+  },
+  {
+    "id": "science-b05-003",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Những bánh xe đầu tiên được biết đến không nhất thiết được dùng cho phương tiện mà còn liên quan đến nghề nào?",
+    "answers": [
+      "Điện tử",
+      "Hàng không",
+      "Lập trình",
+      "Làm gốm"
+    ],
+    "correctAnswer": "Làm gốm",
+    "explanation": "Đáp án đúng: Bàn xoay của thợ gốm là một ứng dụng rất sớm của chuyển động quay."
+  },
+  {
+    "id": "science-b05-004",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Phát minh bánh xe giúp giảm khó khăn chủ yếu trong công việc nào?",
+    "answers": [
+      "Truyền tín hiệu radio",
+      "Chụp ảnh",
+      "Vận chuyển vật nặng",
+      "Tạo ra điện"
+    ],
+    "correctAnswer": "Vận chuyển vật nặng",
+    "explanation": "Đáp án đúng: Bánh xe giúp vận chuyển vật nặng hiệu quả hơn."
+  },
+  {
+    "id": "science-b05-005",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Cơ cấu bánh xe và trục gồm hai bộ phận chính nào?",
+    "answers": [
+      "Pin và dây dẫn",
+      "Piston và xi lanh",
+      "Bánh xe và trục",
+      "Rotor và stator"
+    ],
+    "correctAnswer": "Bánh xe và trục",
+    "explanation": "Đáp án đúng: Một bánh tròn quay quanh hoặc cùng với một trục."
+  },
+  {
+    "id": "science-b05-006",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Công cụ cổ đại nào dùng một thanh cứng và điểm tựa để nâng vật nặng?",
+    "answers": [
+      "Điện thoại",
+      "Pin",
+      "Máy phát điện",
+      "Đòn bẩy"
+    ],
+    "correctAnswer": "Đòn bẩy",
+    "explanation": "Đáp án đúng: Đòn bẩy là một trong các máy cơ đơn giản."
+  },
+  {
+    "id": "science-b05-007",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ròng rọc chủ yếu giúp con người làm gì?",
+    "answers": [
+      "Lưu dữ liệu",
+      "Truyền sóng radio",
+      "Tạo ánh sáng",
+      "Thay đổi hướng lực hoặc hỗ trợ nâng vật"
+    ],
+    "correctAnswer": "Thay đổi hướng lực hoặc hỗ trợ nâng vật",
+    "explanation": "Đáp án đúng: Ròng rọc giúp nâng vật thuận tiện và trong hệ nhiều ròng rọc có thể tạo lợi về lực."
+  },
+  {
+    "id": "science-b05-008",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Vít Archimedes được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Nâng nước",
+      "Truyền âm thanh",
+      "Đo thời gian",
+      "Phát điện hạt nhân"
+    ],
+    "correctAnswer": "Nâng nước",
+    "explanation": "Đáp án đúng: Vít Archimedes là thiết bị cổ dùng để nâng nước hoặc vật liệu."
+  },
+  {
+    "id": "science-b05-009",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Archimedes sống vào khoảng thế kỷ nào?",
+    "answers": [
+      "Thế kỷ XX",
+      "Thế kỷ III TCN",
+      "Thế kỷ XVIII",
+      "Thế kỷ XV"
+    ],
+    "correctAnswer": "Thế kỷ III TCN",
+    "explanation": "Đáp án đúng: Archimedes sống khoảng năm 287-212 TCN."
+  },
+  {
+    "id": "science-b05-010",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Công cụ nào thời cổ đại được sử dụng để xác định thời gian dựa vào bóng của Mặt Trời?",
+    "answers": [
+      "Đồng hồ Mặt Trời",
+      "Đồng hồ nguyên tử",
+      "Điện thoại",
+      "La bàn"
+    ],
+    "correctAnswer": "Đồng hồ Mặt Trời",
+    "explanation": "Đáp án đúng: Đồng hồ Mặt Trời sử dụng vị trí bóng để xác định thời gian."
+  },
+  {
+    "id": "science-b05-011",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Giấy được phát triển từ rất sớm tại nền văn minh nào?",
+    "answers": [
+      "Brazil",
+      "Australia",
+      "Trung Quốc",
+      "Hoa Kỳ"
+    ],
+    "correctAnswer": "Trung Quốc",
+    "explanation": "Đáp án đúng: Trung Quốc."
+  },
+  {
+    "id": "science-b05-012",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Nhân vật Trung Quốc thường được gắn với việc cải tiến kỹ thuật làm giấy vào năm 105 là ai?",
+    "answers": [
+      "Khổng Tử",
+      "Tần Thủy Hoàng",
+      "Trương Hành",
+      "Thái Luân"
+    ],
+    "correctAnswer": "Thái Luân",
+    "explanation": "Đáp án đúng: Thái Luân thường được ghi nhận với việc cải tiến và chuẩn hóa kỹ thuật làm giấy thời Đông Hán."
+  },
+  {
+    "id": "science-b05-013",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Thái Luân cải tiến kỹ thuật làm giấy vào khoảng thời kỳ nào?",
+    "answers": [
+      "Nhà Nguyên",
+      "Nhà Thanh",
+      "Đông Hán",
+      "Nhà Minh"
+    ],
+    "correctAnswer": "Đông Hán",
+    "explanation": "Đáp án đúng: Thời Đông Hán."
+  },
+  {
+    "id": "science-b05-014",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Trước khi giấy phổ biến, người Trung Quốc từng viết trên vật liệu nào?",
+    "answers": [
+      "Silicon",
+      "Nhôm",
+      "Thẻ tre và lụa",
+      "Nhựa plastic"
+    ],
+    "correctAnswer": "Thẻ tre và lụa",
+    "explanation": "Đáp án đúng: Thẻ tre, thẻ gỗ và lụa từng được sử dụng để ghi chép."
+  },
+  {
+    "id": "science-b05-015",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Một lợi thế quan trọng của giấy so với nhiều vật liệu ghi chép cổ là gì?",
+    "answers": [
+      "Có thể tự phát sáng",
+      "Không thể bị rách",
+      "Nhẹ và tương đối dễ sản xuất",
+      "Không bao giờ cháy"
+    ],
+    "correctAnswer": "Nhẹ và tương đối dễ sản xuất",
+    "explanation": "Đáp án đúng: Giấy nhẹ, dễ sử dụng và có thể sản xuất với quy mô lớn."
+  },
+  {
+    "id": "science-b05-016",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "La bàn hoạt động dựa chủ yếu vào hiện tượng nào?",
+    "answers": [
+      "Thủy triều",
+      "Phóng xạ",
+      "Nhiệt hạch",
+      "Từ tính"
+    ],
+    "correctAnswer": "Từ tính",
+    "explanation": "Đáp án đúng: Kim la bàn định hướng theo từ trường Trái Đất."
+  },
+  {
+    "id": "science-b05-017",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "La bàn từ được phát triển từ sớm tại quốc gia nào?",
+    "answers": [
+      "Canada",
+      "Trung Quốc",
+      "Brazil",
+      "Hoa Kỳ"
+    ],
+    "correctAnswer": "Trung Quốc",
+    "explanation": "Đáp án đúng: Trung Quốc có lịch sử sử dụng vật liệu từ tính và la bàn từ rất sớm."
+  },
+  {
+    "id": "science-b05-018",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Vật liệu từ tự nhiên được sử dụng trong các la bàn sơ khai là gì?",
+    "answers": [
+      "Thạch anh",
+      "Kim cương",
+      "Than đá",
+      "Đá nam châm"
+    ],
+    "correctAnswer": "Đá nam châm",
+    "explanation": "Đáp án đúng: Lodestone hay đá nam châm là magnetite có từ tính tự nhiên."
+  },
+  {
+    "id": "science-b05-019",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "La bàn đặc biệt quan trọng đối với lĩnh vực nào?",
+    "answers": [
+      "Hàng hải",
+      "Y học",
+      "Nông nghiệp duy nhất",
+      "Nấu ăn"
+    ],
+    "correctAnswer": "Hàng hải",
+    "explanation": "Đáp án đúng: La bàn giúp thủy thủ xác định phương hướng khi đi biển."
+  },
+  {
+    "id": "science-b05-020",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Kim la bàn thông thường có xu hướng nằm theo hướng nào?",
+    "answers": [
+      "Đông-Tây",
+      "Trên-Dưới",
+      "Luôn hướng về Mặt Trời",
+      "Bắc-Nam"
+    ],
+    "correctAnswer": "Bắc-Nam",
+    "explanation": "Đáp án đúng: Kim từ tự do có xu hướng định hướng gần theo trục Bắc-Nam từ."
+  },
+  {
+    "id": "science-b05-021",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Thuốc súng được phát minh đầu tiên tại đâu?",
+    "answers": [
+      "Nga",
+      "Trung Quốc",
+      "Anh",
+      "Hoa Kỳ"
+    ],
+    "correctAnswer": "Trung Quốc",
+    "explanation": "Đáp án đúng: Trung Quốc."
+  },
+  {
+    "id": "science-b05-022",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Thuốc súng xuất hiện tại Trung Quốc khoảng thời kỳ nào?",
+    "answers": [
+      "Khoảng thế kỷ IX",
+      "Thế kỷ XX",
+      "Thế kỷ XVIII",
+      "Thế kỷ I TCN"
+    ],
+    "correctAnswer": "Khoảng thế kỷ IX",
+    "explanation": "Đáp án đúng: Công thức thuốc súng xuất hiện trong thời kỳ nhà Đường, khoảng thế kỷ IX."
+  },
+  {
+    "id": "science-b05-023",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Thuốc súng đen truyền thống gồm ba thành phần chính nào?",
+    "answers": [
+      "Kali nitrat, than và lưu huỳnh",
+      "Sắt, đồng và vàng",
+      "Dầu, nước và muối",
+      "Oxy, hydro và helium"
+    ],
+    "correctAnswer": "Kali nitrat, than và lưu huỳnh",
+    "explanation": "Đáp án đúng: Thuốc súng đen truyền thống gồm chất oxy hóa kali nitrat cùng than và lưu huỳnh."
+  },
+  {
+    "id": "science-b05-024",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Một ứng dụng hòa bình phổ biến có nguồn gốc từ thuốc súng là gì?",
+    "answers": [
+      "Máy tính",
+      "Điện thoại",
+      "Pháo hoa",
+      "Tủ lạnh"
+    ],
+    "correctAnswer": "Pháo hoa",
+    "explanation": "Đáp án đúng: Pháo hoa phát triển từ các kỹ thuật sử dụng thuốc súng."
+  },
+  {
+    "id": "science-b05-025",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Tên lửa sơ khai sử dụng thuốc súng được phát triển từ sớm tại đâu?",
+    "answers": [
+      "Nam Cực",
+      "Canada",
+      "Trung Quốc",
+      "Australia"
+    ],
+    "correctAnswer": "Trung Quốc",
+    "explanation": "Đáp án đúng: Các loại hỏa tiễn sử dụng thuốc súng xuất hiện tại Trung Quốc."
+  },
+  {
+    "id": "science-b05-026",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ai nổi tiếng với việc phát triển máy in chữ rời cơ khí ở châu Âu?",
+    "answers": [
+      "Isaac Newton",
+      "Thomas Edison",
+      "James Watt",
+      "Johannes Gutenberg"
+    ],
+    "correctAnswer": "Johannes Gutenberg",
+    "explanation": "Đáp án đúng: Johannes Gutenberg."
+  },
+  {
+    "id": "science-b05-027",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Máy in của Gutenberg được phát triển vào khoảng thế kỷ nào?",
+    "answers": [
+      "Thế kỷ V",
+      "Thế kỷ XV",
+      "Thế kỷ XVIII",
+      "Thế kỷ XX"
+    ],
+    "correctAnswer": "Thế kỷ XV",
+    "explanation": "Đáp án đúng: Gutenberg phát triển hệ thống in chữ rời cơ khí ở châu Âu vào giữa thế kỷ XV."
+  },
+  {
+    "id": "science-b05-028",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Khoảng năm nào thường được nhắc tới đối với sự phát triển máy in của Gutenberg?",
+    "answers": [
+      "Khoảng 1950",
+      "Khoảng 1050",
+      "Khoảng 1750",
+      "Khoảng 1450"
+    ],
+    "correctAnswer": "Khoảng 1450",
+    "explanation": "Đáp án đúng: Khoảng những năm 1450."
+  },
+  {
+    "id": "science-b05-029",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Máy in đã làm giảm mạnh chi phí của hoạt động nào?",
+    "answers": [
+      "Bay vào vũ trụ",
+      "Luyện thép",
+      "Sản xuất điện",
+      "Sao chép sách"
+    ],
+    "correctAnswer": "Sao chép sách",
+    "explanation": "Đáp án đúng: In cơ khí cho phép sản xuất nhiều bản sách nhanh hơn việc chép tay."
+  },
+  {
+    "id": "science-b05-030",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Một trong những tác phẩm nổi tiếng nhất được in bằng hệ thống của Gutenberg là gì?",
+    "answers": [
+      "Principia",
+      "Kinh Thánh Gutenberg",
+      "Nguồn gốc các loài",
+      "Iliad bản gốc"
+    ],
+    "correctAnswer": "Kinh Thánh Gutenberg",
+    "explanation": "Đáp án đúng: Gutenberg Bible là một trong những sách nổi tiếng nhất của thời kỳ đầu in chữ rời ở châu Âu."
+  },
+  {
+    "id": "science-b05-031",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Trước Gutenberg, kỹ thuật in đã tồn tại từ lâu tại khu vực nào?",
+    "answers": [
+      "Bắc Cực",
+      "Đông Á",
+      "Nam Cực",
+      "Châu Mỹ hiện đại duy nhất"
+    ],
+    "correctAnswer": "Đông Á",
+    "explanation": "Đáp án đúng: Trung Quốc và các khu vực Đông Á đã sử dụng kỹ thuật in khắc gỗ từ nhiều thế kỷ trước."
+  },
+  {
+    "id": "science-b05-032",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ai thường được ghi nhận phát minh kỹ thuật chữ rời bằng đất nung tại Trung Quốc?",
+    "answers": [
+      "Trịnh Hòa",
+      "Trương Hành",
+      "Tất Thăng",
+      "Thái Luân"
+    ],
+    "correctAnswer": "Tất Thăng",
+    "explanation": "Đáp án đúng: Bi Sheng, tiếng Việt thường gọi Tất Thăng, phát triển chữ rời vào thế kỷ XI."
+  },
+  {
+    "id": "science-b05-033",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Đồng hồ cơ được tạo ra để đo đại lượng nào?",
+    "answers": [
+      "Khối lượng",
+      "Nhiệt độ",
+      "Thời gian",
+      "Điện áp"
+    ],
+    "correctAnswer": "Thời gian",
+    "explanation": "Đáp án đúng: Thời gian."
+  },
+  {
+    "id": "science-b05-034",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Đồng hồ cơ bắt đầu phát triển mạnh ở châu Âu vào khoảng thời kỳ nào?",
+    "answers": [
+      "Thế kỷ I",
+      "Cuối thế kỷ XIII",
+      "Thế kỷ XVIII TCN",
+      "Thế kỷ XX"
+    ],
+    "correctAnswer": "Cuối thế kỷ XIII",
+    "explanation": "Đáp án đúng: Những đồng hồ cơ lớn xuất hiện ở châu Âu vào khoảng cuối thế kỷ XIII."
+  },
+  {
+    "id": "science-b05-035",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ai chế tạo đồng hồ quả lắc thực dụng đầu tiên vào năm 1656?",
+    "answers": [
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Christiaan Huygens",
+      "James Watt"
+    ],
+    "correctAnswer": "Christiaan Huygens",
+    "explanation": "Đáp án đúng: Christiaan Huygens."
+  },
+  {
+    "id": "science-b05-036",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Đồng hồ quả lắc của Huygens được chế tạo vào năm nào?",
+    "answers": [
+      "1856",
+      "1756",
+      "1656",
+      "1456"
+    ],
+    "correctAnswer": "1656",
+    "explanation": "Đáp án đúng: 1656."
+  },
+  {
+    "id": "science-b05-037",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Loại đồng hồ nào hiện có thể đạt độ chính xác cực cao bằng cách sử dụng tần số chuyển mức của nguyên tử?",
+    "answers": [
+      "Đồng hồ nước",
+      "Đồng hồ Mặt Trời",
+      "Đồng hồ nguyên tử",
+      "Đồng hồ cát"
+    ],
+    "correctAnswer": "Đồng hồ nguyên tử",
+    "explanation": "Đáp án đúng: Đồng hồ nguyên tử."
+  },
+  {
+    "id": "science-b05-038",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Kính thiên văn quang học đầu tiên xuất hiện tại châu Âu vào khoảng năm nào?",
+    "answers": [
+      "1508",
+      "1808",
+      "1608",
+      "1708"
+    ],
+    "correctAnswer": "1608",
+    "explanation": "Đáp án đúng: Bằng sáng chế kính thiên văn nổi tiếng đầu tiên được nộp tại Hà Lan năm 1608."
+  },
+  {
+    "id": "science-b05-039",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ai thường được gắn với kính thiên văn đầu tiên được xin bằng sáng chế năm 1608?",
+    "answers": [
+      "Edwin Hubble",
+      "Hans Lippershey",
+      "Galileo Galilei",
+      "Isaac Newton"
+    ],
+    "correctAnswer": "Hans Lippershey",
+    "explanation": "Đáp án đúng: Hans Lippershey là một thợ chế tạo kính ở Hà Lan."
+  },
+  {
+    "id": "science-b05-040",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Nhà khoa học nào nổi tiếng vì cải tiến kính thiên văn và sử dụng nó quan sát bầu trời từ năm 1609?",
+    "answers": [
+      "Louis Pasteur",
+      "Charles Darwin",
+      "Galileo Galilei",
+      "Michael Faraday"
+    ],
+    "correctAnswer": "Galileo Galilei",
+    "explanation": "Đáp án đúng: Galileo Galilei."
+  },
+  {
+    "id": "science-b05-041",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Galileo quan sát bốn vệ tinh lớn của hành tinh nào?",
+    "answers": [
+      "Sao Hỏa",
+      "Sao Thổ",
+      "Sao Kim",
+      "Sao Mộc"
+    ],
+    "correctAnswer": "Sao Mộc",
+    "explanation": "Đáp án đúng: Sao Mộc."
+  },
+  {
+    "id": "science-b05-042",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Isaac Newton chế tạo loại kính thiên văn nổi tiếng nào?",
+    "answers": [
+      "Kính áp tròng",
+      "Kính laser",
+      "Kính hiển vi điện tử",
+      "Kính thiên văn phản xạ"
+    ],
+    "correctAnswer": "Kính thiên văn phản xạ",
+    "explanation": "Đáp án đúng: Newton chế tạo một kính thiên văn phản xạ thực dụng vào thế kỷ XVII."
+  },
+  {
+    "id": "science-b05-043",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Kính thiên văn phản xạ sử dụng bộ phận nào để thu và hội tụ ánh sáng?",
+    "answers": [
+      "Gương",
+      "Microphone",
+      "Nam châm",
+      "Pin"
+    ],
+    "correctAnswer": "Gương",
+    "explanation": "Đáp án đúng: Gương."
+  },
+  {
+    "id": "science-b05-044",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Kính thiên văn khúc xạ chủ yếu sử dụng gì?",
+    "answers": [
+      "Nam châm điện",
+      "Gương chính",
+      "Anten radio",
+      "Thấu kính"
+    ],
+    "correctAnswer": "Thấu kính",
+    "explanation": "Đáp án đúng: Kính khúc xạ sử dụng thấu kính để hội tụ ánh sáng."
+  },
+  {
+    "id": "science-b05-045",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Kính hiển vi được sử dụng để làm gì?",
+    "answers": [
+      "Đo tốc độ ô tô",
+      "Truyền sóng radio",
+      "Quan sát thiên hà xa",
+      "Quan sát các vật thể rất nhỏ"
+    ],
+    "correctAnswer": "Quan sát các vật thể rất nhỏ",
+    "explanation": "Đáp án đúng: Kính hiển vi phóng đại các vật thể quá nhỏ để mắt thường quan sát rõ."
+  },
+  {
+    "id": "science-b05-046",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Những kính hiển vi ghép đầu tiên xuất hiện vào khoảng cuối thế kỷ nào?",
+    "answers": [
+      "Thế kỷ XII",
+      "Thế kỷ XX",
+      "Thế kỷ XVI",
+      "Thế kỷ XIX"
+    ],
+    "correctAnswer": "Thế kỷ XVI",
+    "explanation": "Đáp án đúng: Các kính hiển vi ghép sơ khai thường được xác định vào cuối thế kỷ XVI."
+  },
+  {
+    "id": "science-b05-047",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ai nổi tiếng với việc sử dụng kính hiển vi để quan sát vi sinh vật vào thế kỷ XVII?",
+    "answers": [
+      "Nikola Tesla",
+      "James Watt",
+      "Antonie van Leeuwenhoek",
+      "Albert Einstein"
+    ],
+    "correctAnswer": "Antonie van Leeuwenhoek",
+    "explanation": "Đáp án đúng: Antonie van Leeuwenhoek."
+  },
+  {
+    "id": "science-b05-048",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Robert Hooke sử dụng từ 'cell' sau khi quan sát vật liệu nào?",
+    "answers": [
+      "Nước biển",
+      "Lát nút bần",
+      "Sắt",
+      "Vàng"
+    ],
+    "correctAnswer": "Lát nút bần",
+    "explanation": "Đáp án đúng: Hooke quan sát các khoang nhỏ trong lát nút bần."
+  },
+  {
+    "id": "science-b05-049",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Robert Hooke xuất bản Micrographia vào năm nào?",
+    "answers": [
+      "1665",
+      "1565",
+      "1865",
+      "1765"
+    ],
+    "correctAnswer": "1665",
+    "explanation": "Đáp án đúng: 1665."
+  },
+  {
+    "id": "science-b05-050",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Động cơ hơi nước biến năng lượng nhiệt thành dạng năng lượng chủ yếu nào?",
+    "answers": [
+      "Cơ năng",
+      "Ánh sáng",
+      "Năng lượng hạt nhân",
+      "Hóa năng"
+    ],
+    "correctAnswer": "Cơ năng",
+    "explanation": "Đáp án đúng: Hơi nước tạo áp lực để sinh công cơ học."
+  },
+  {
+    "id": "science-b05-051",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Thomas Newcomen nổi tiếng với loại máy nào?",
+    "answers": [
+      "Máy tính",
+      "Điện thoại",
+      "Radio",
+      "Động cơ hơi nước khí quyển"
+    ],
+    "correctAnswer": "Động cơ hơi nước khí quyển",
+    "explanation": "Đáp án đúng: Newcomen phát triển động cơ hơi nước khí quyển thực dụng."
+  },
+  {
+    "id": "science-b05-052",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Động cơ hơi nước Newcomen được đưa vào sử dụng thực tế khoảng năm nào?",
+    "answers": [
+      "1712",
+      "1612",
+      "1912",
+      "1812"
+    ],
+    "correctAnswer": "1712",
+    "explanation": "Đáp án đúng: Khoảng năm 1712."
+  },
+  {
+    "id": "science-b05-053",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ai nổi tiếng với những cải tiến lớn đối với động cơ hơi nước trong thế kỷ XVIII?",
+    "answers": [
+      "James Watt",
+      "Thomas Edison",
+      "Guglielmo Marconi",
+      "Alexander Bell"
+    ],
+    "correctAnswer": "James Watt",
+    "explanation": "Đáp án đúng: James Watt."
+  },
+  {
+    "id": "science-b05-054",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Cải tiến nổi tiếng của James Watt giúp động cơ hơi nước tiết kiệm nhiên liệu hơn là gì?",
+    "answers": [
+      "Anten radio",
+      "Bộ ngưng tụ riêng",
+      "Bugi",
+      "Pin lithium"
+    ],
+    "correctAnswer": "Bộ ngưng tụ riêng",
+    "explanation": "Đáp án đúng: Bộ ngưng tụ tách biệt giúp giảm thất thoát nhiệt."
+  },
+  {
+    "id": "science-b05-055",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Động cơ hơi nước đóng vai trò quan trọng trong cuộc cách mạng nào?",
+    "answers": [
+      "Cách mạng Công nghiệp",
+      "Cách mạng không gian",
+      "Cách mạng kỹ thuật số",
+      "Cách mạng Internet"
+    ],
+    "correctAnswer": "Cách mạng Công nghiệp",
+    "explanation": "Đáp án đúng: Động cơ hơi nước là công nghệ quan trọng của Cách mạng Công nghiệp."
+  },
+  {
+    "id": "science-b05-056",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Động cơ hơi nước từng được sử dụng rộng rãi trên loại phương tiện nào?",
+    "answers": [
+      "Máy bay phản lực",
+      "Điện thoại",
+      "Đầu máy xe lửa",
+      "Vệ tinh"
+    ],
+    "correctAnswer": "Đầu máy xe lửa",
+    "explanation": "Đáp án đúng: Đầu máy hơi nước đã thay đổi mạnh giao thông đường sắt."
+  },
+  {
+    "id": "science-b05-057",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Spinning Jenny là máy được sử dụng trong ngành nào?",
+    "answers": [
+      "Vũ trụ",
+      "Hàng không",
+      "Dệt may",
+      "Điện tử"
+    ],
+    "correctAnswer": "Dệt may",
+    "explanation": "Đáp án đúng: Spinning Jenny là máy kéo sợi."
+  },
+  {
+    "id": "science-b05-058",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ai phát triển Spinning Jenny?",
+    "answers": [
+      "James Hargreaves",
+      "James Watt",
+      "Michael Faraday",
+      "Eli Whitney"
+    ],
+    "correctAnswer": "James Hargreaves",
+    "explanation": "Đáp án đúng: James Hargreaves."
+  },
+  {
+    "id": "science-b05-059",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Spinning Jenny được phát triển vào khoảng thập niên nào?",
+    "answers": [
+      "1860",
+      "1760",
+      "1560",
+      "1960"
+    ],
+    "correctAnswer": "1760",
+    "explanation": "Đáp án đúng: Spinning Jenny được phát triển vào thập niên 1760."
+  },
+  {
+    "id": "science-b05-060",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Power loom là loại máy nào?",
+    "answers": [
+      "Máy bay",
+      "Máy dệt cơ giới",
+      "Máy phát điện",
+      "Máy in"
+    ],
+    "correctAnswer": "Máy dệt cơ giới",
+    "explanation": "Đáp án đúng: Power loom cơ giới hóa quá trình dệt."
+  },
+  {
+    "id": "science-b05-061",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ai gắn liền với việc phát minh power loom?",
+    "answers": [
+      "Edmund Cartwright",
+      "Henry Ford",
+      "Nikola Tesla",
+      "Alexander Bell"
+    ],
+    "correctAnswer": "Edmund Cartwright",
+    "explanation": "Đáp án đúng: Edmund Cartwright."
+  },
+  {
+    "id": "science-b05-062",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ai phát minh pin điện đầu tiên có khả năng cung cấp dòng điện liên tục?",
+    "answers": [
+      "Alessandro Volta",
+      "Isaac Newton",
+      "James Watt",
+      "Thomas Edison"
+    ],
+    "correctAnswer": "Alessandro Volta",
+    "explanation": "Đáp án đúng: Alessandro Volta."
+  },
+  {
+    "id": "science-b05-063",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Pin Volta được giới thiệu vào khoảng năm nào?",
+    "answers": [
+      "1800",
+      "1700",
+      "1600",
+      "1900"
+    ],
+    "correctAnswer": "1800",
+    "explanation": "Đáp án đúng: Năm 1800."
+  },
+  {
+    "id": "science-b05-064",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Thiết bị pin đầu tiên của Volta thường được gọi là gì?",
+    "answers": [
+      "Tesla coil",
+      "Electric wheel",
+      "Steam pile",
+      "Voltaic pile"
+    ],
+    "correctAnswer": "Voltaic pile",
+    "explanation": "Đáp án đúng: Voltaic pile."
+  },
+  {
+    "id": "science-b05-065",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Đơn vị điện áp volt được đặt theo tên ai?",
+    "answers": [
+      "James Watt",
+      "André-Marie Ampère",
+      "Alessandro Volta",
+      "Georg Ohm"
+    ],
+    "correctAnswer": "Alessandro Volta",
+    "explanation": "Đáp án đúng: Alessandro Volta."
+  },
+  {
+    "id": "science-b05-066",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Pin biến đổi chủ yếu dạng năng lượng nào thành điện năng?",
+    "answers": [
+      "Cơ năng",
+      "Âm năng",
+      "Năng lượng gió",
+      "Hóa năng"
+    ],
+    "correctAnswer": "Hóa năng",
+    "explanation": "Đáp án đúng: Các phản ứng điện hóa tạo ra điện năng."
+  },
+  {
+    "id": "science-b05-067",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Michael Faraday nổi tiếng với khám phá nào có vai trò nền tảng cho máy phát điện?",
+    "answers": [
+      "DNA",
+      "Cảm ứng điện từ",
+      "Phóng xạ",
+      "Thuyết tương đối"
+    ],
+    "correctAnswer": "Cảm ứng điện từ",
+    "explanation": "Đáp án đúng: Cảm ứng điện từ."
+  },
+  {
+    "id": "science-b05-068",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Faraday phát hiện cảm ứng điện từ vào năm nào?",
+    "answers": [
+      "1831",
+      "1731",
+      "1801",
+      "1931"
+    ],
+    "correctAnswer": "1831",
+    "explanation": "Đáp án đúng: 1831."
+  },
+  {
+    "id": "science-b05-069",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Máy phát điện biến cơ năng thành gì?",
+    "answers": [
+      "Điện năng",
+      "Hóa năng",
+      "Năng lượng hạt nhân",
+      "Khối lượng"
+    ],
+    "correctAnswer": "Điện năng",
+    "explanation": "Đáp án đúng: Máy phát điện chuyển cơ năng thành điện năng."
+  },
+  {
+    "id": "science-b05-070",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Động cơ điện thực hiện quá trình chuyển đổi chủ yếu nào?",
+    "answers": [
+      "Cơ năng thành điện năng",
+      "Ánh sáng thành âm thanh duy nhất",
+      "Nhiệt năng thành khối lượng",
+      "Điện năng thành cơ năng"
+    ],
+    "correctAnswer": "Điện năng thành cơ năng",
+    "explanation": "Đáp án đúng: Động cơ điện sử dụng điện để tạo chuyển động cơ học."
+  },
+  {
+    "id": "science-b05-071",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Điện báo cho phép con người làm gì?",
+    "answers": [
+      "Tạo năng lượng hạt nhân",
+      "Truyền thông tin nhanh qua khoảng cách xa bằng tín hiệu điện",
+      "Chụp ảnh X-quang",
+      "Bay vào không gian"
+    ],
+    "correctAnswer": "Truyền thông tin nhanh qua khoảng cách xa bằng tín hiệu điện",
+    "explanation": "Đáp án đúng: Điện báo cách mạng hóa liên lạc đường dài."
+  },
+  {
+    "id": "science-b05-072",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ai nổi tiếng với hệ thống điện báo và mã Morse?",
+    "answers": [
+      "Samuel Morse",
+      "Karl Benz",
+      "Louis Pasteur",
+      "James Watt"
+    ],
+    "correctAnswer": "Samuel Morse",
+    "explanation": "Đáp án đúng: Samuel Morse."
+  },
+  {
+    "id": "science-b05-073",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Mã Morse biểu diễn ký tự chủ yếu bằng gì?",
+    "answers": [
+      "Nhiệt độ",
+      "Các tín hiệu ngắn và dài",
+      "Màu sắc",
+      "Hình ảnh 3D"
+    ],
+    "correctAnswer": "Các tín hiệu ngắn và dài",
+    "explanation": "Đáp án đúng: Các tổ hợp tín hiệu ngắn và dài thường được biểu diễn bằng chấm và gạch."
+  },
+  {
+    "id": "science-b05-074",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Thông điệp điện báo nổi tiếng 'What hath God wrought' được gửi vào năm nào?",
+    "answers": [
+      "1944",
+      "1800",
+      "1744",
+      "1844"
+    ],
+    "correctAnswer": "1844",
+    "explanation": "Đáp án đúng: Năm 1844."
+  },
+  {
+    "id": "science-b05-075",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Tuyến điện báo năm 1844 của Morse kết nối Washington với thành phố nào?",
+    "answers": [
+      "Boston",
+      "Chicago",
+      "Los Angeles",
+      "Baltimore"
+    ],
+    "correctAnswer": "Baltimore",
+    "explanation": "Đáp án đúng: Washington và Baltimore."
+  },
+  {
+    "id": "science-b05-076",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ai nổi tiếng với bằng sáng chế điện thoại năm 1876?",
+    "answers": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "James Watt",
+      "Nikola Tesla"
+    ],
+    "correctAnswer": "Alexander Graham Bell",
+    "explanation": "Đáp án đúng: Alexander Graham Bell nhận bằng sáng chế điện thoại nổi tiếng năm 1876."
+  },
+  {
+    "id": "science-b05-077",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Bằng sáng chế điện thoại nổi tiếng của Alexander Graham Bell được cấp năm nào?",
+    "answers": [
+      "1850",
+      "1976",
+      "1876",
+      "1776"
+    ],
+    "correctAnswer": "1876",
+    "explanation": "Đáp án đúng: 1876."
+  },
+  {
+    "id": "science-b05-078",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Điện thoại ban đầu chuyển giọng nói thành dạng tín hiệu nào để truyền qua dây?",
+    "answers": [
+      "Tín hiệu điện",
+      "Tín hiệu ánh sáng duy nhất",
+      "Tín hiệu hấp dẫn",
+      "Tia X"
+    ],
+    "correctAnswer": "Tín hiệu điện",
+    "explanation": "Đáp án đúng: Dao động âm thanh được chuyển thành tín hiệu điện biến thiên."
+  },
+  {
+    "id": "science-b05-079",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Câu nói nổi tiếng trong một thí nghiệm điện thoại của Bell gọi người trợ lý nào?",
+    "answers": [
+      "Samuel Morse",
+      "James Watt",
+      "Thomas Watson",
+      "Thomas Edison"
+    ],
+    "correctAnswer": "Thomas Watson",
+    "explanation": "Đáp án đúng: Thomas A. Watson là trợ lý của Bell."
+  },
+  {
+    "id": "science-b05-080",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Điện thoại đã cải thiện lớn nhất điều gì so với thư truyền thống?",
+    "answers": [
+      "Tăng tốc độ tàu hỏa",
+      "Cho phép giao tiếp bằng giọng nói gần như tức thời từ xa",
+      "Sản xuất thép",
+      "Tạo điện"
+    ],
+    "correctAnswer": "Cho phép giao tiếp bằng giọng nói gần như tức thời từ xa",
+    "explanation": "Đáp án đúng: Điện thoại cho phép hai người ở xa giao tiếp trực tiếp bằng giọng nói."
+  },
+  {
+    "id": "science-b05-081",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Thomas Edison nổi tiếng với việc phát triển thương mại thành công loại thiết bị chiếu sáng nào?",
+    "answers": [
+      "Đèn sợi đốt",
+      "Đèn LED xanh",
+      "Đèn neon đầu tiên",
+      "Đèn laser"
+    ],
+    "correctAnswer": "Đèn sợi đốt",
+    "explanation": "Đáp án đúng: Edison và đội ngũ của ông phát triển hệ thống đèn sợi đốt thực dụng và thương mại."
+  },
+  {
+    "id": "science-b05-082",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Đèn sợi đốt thực dụng nổi tiếng của Edison được trình diễn vào khoảng năm nào?",
+    "answers": [
+      "1979",
+      "1859",
+      "1779",
+      "1879"
+    ],
+    "correctAnswer": "1879",
+    "explanation": "Đáp án đúng: Năm 1879."
+  },
+  {
+    "id": "science-b05-083",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Thomas Edison có phải là người đầu tiên duy nhất nghĩ ra ý tưởng đèn điện không?",
+    "answers": [
+      "Edison phát minh ra Mặt Trời",
+      "Có",
+      "Không",
+      "Không ai biết điện trước Edison"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Nhiều nhà phát minh đã phát triển đèn điện trước và cùng thời Edison; đóng góp lớn của Edison là hệ thống đèn sợi đốt thực dụng và thương mại."
+  },
+  {
+    "id": "science-b05-084",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Trong bóng đèn sợi đốt, ánh sáng được tạo ra chủ yếu bằng cách nào?",
+    "answers": [
+      "Phản ứng hạt nhân",
+      "Đốt xăng",
+      "Dòng điện làm dây tóc nóng đến mức phát sáng",
+      "Dùng sóng radio"
+    ],
+    "correctAnswer": "Dòng điện làm dây tóc nóng đến mức phát sáng",
+    "explanation": "Đáp án đúng: Hiện tượng phát sáng do nhiệt của dây tóc."
+  },
+  {
+    "id": "science-b05-085",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Vật liệu nào về sau được sử dụng phổ biến làm dây tóc bóng đèn sợi đốt?",
+    "answers": [
+      "Thủy tinh",
+      "Gỗ",
+      "Vonfram",
+      "Nhôm lá"
+    ],
+    "correctAnswer": "Vonfram",
+    "explanation": "Đáp án đúng: Vonfram có nhiệt độ nóng chảy rất cao."
+  },
+  {
+    "id": "science-b05-086",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Động cơ đốt trong đốt nhiên liệu chủ yếu ở đâu?",
+    "answers": [
+      "Bên trong động cơ",
+      "Trong bình xăng",
+      "Bên ngoài hoàn toàn động cơ",
+      "Trong bánh xe"
+    ],
+    "correctAnswer": "Bên trong động cơ",
+    "explanation": "Đáp án đúng: Quá trình cháy xảy ra trong buồng đốt của động cơ."
+  },
+  {
+    "id": "science-b05-087",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Nikolaus Otto nổi tiếng với loại chu trình động cơ nào?",
+    "answers": [
+      "Chu trình Otto",
+      "Chu trình Rankine",
+      "Chu trình Diesel",
+      "Chu trình Carnot duy nhất"
+    ],
+    "correctAnswer": "Chu trình Otto",
+    "explanation": "Đáp án đúng: Chu trình Otto gắn với động cơ đánh lửa cưỡng bức bốn kỳ."
+  },
+  {
+    "id": "science-b05-088",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Động cơ bốn kỳ thực dụng của Otto được phát triển vào năm nào?",
+    "answers": [
+      "1776",
+      "1876",
+      "1856",
+      "1976"
+    ],
+    "correctAnswer": "1876",
+    "explanation": "Đáp án đúng: Năm 1876."
+  },
+  {
+    "id": "science-b05-089",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Động cơ Diesel được đặt theo tên nhà phát minh nào?",
+    "answers": [
+      "James Watt",
+      "Karl Benz",
+      "Henry Ford",
+      "Rudolf Diesel"
+    ],
+    "correctAnswer": "Rudolf Diesel",
+    "explanation": "Đáp án đúng: Rudolf Diesel."
+  },
+  {
+    "id": "science-b05-090",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Điểm khác biệt quan trọng của động cơ diesel so với động cơ xăng truyền thống là gì?",
+    "answers": [
+      "Không cần nhiên liệu",
+      "Dùng nhiệt do nén cao để tự cháy nhiên liệu",
+      "Chỉ chạy bằng hơi nước",
+      "Không có piston"
+    ],
+    "correctAnswer": "Dùng nhiệt do nén cao để tự cháy nhiên liệu",
+    "explanation": "Đáp án đúng: Động cơ diesel sử dụng đánh lửa do nén thay vì bugi đánh lửa như động cơ xăng thông thường."
+  },
+  {
+    "id": "science-b05-091",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Máy ảnh được tạo ra để ghi lại chủ yếu loại thông tin nào?",
+    "answers": [
+      "Hình ảnh",
+      "Lực hấp dẫn",
+      "Mùi",
+      "Khối lượng"
+    ],
+    "correctAnswer": "Hình ảnh",
+    "explanation": "Đáp án đúng: Máy ảnh ghi lại hình ảnh thông qua ánh sáng."
+  },
+  {
+    "id": "science-b05-092",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ai tạo ra bức ảnh chụp bằng máy ảnh còn tồn tại lâu đời nhất được biết đến?",
+    "answers": [
+      "Nikola Tesla",
+      "Alexander Bell",
+      "Thomas Edison",
+      "Nicéphore Niépce"
+    ],
+    "correctAnswer": "Nicéphore Niépce",
+    "explanation": "Đáp án đúng: Nicéphore Niépce."
+  },
+  {
+    "id": "science-b05-093",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Bức ảnh lâu đời nổi tiếng của Niépce được tạo ra vào khoảng năm nào?",
+    "answers": [
+      "1626",
+      "1726",
+      "1926",
+      "1826 hoặc 1827"
+    ],
+    "correctAnswer": "1826 hoặc 1827",
+    "explanation": "Đáp án đúng: Bức View from the Window at Le Gras thường được xác định vào khoảng 1826 hoặc 1827."
+  },
+  {
+    "id": "science-b05-094",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Louis Daguerre nổi tiếng với quy trình nhiếp ảnh nào?",
+    "answers": [
+      "Telegraph",
+      "Daguerreotype",
+      "X-ray",
+      "Phonograph"
+    ],
+    "correctAnswer": "Daguerreotype",
+    "explanation": "Đáp án đúng: Daguerreotype."
+  },
+  {
+    "id": "science-b05-095",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Quy trình daguerreotype được công bố rộng rãi vào năm nào?",
+    "answers": [
+      "1739",
+      "1839",
+      "1939",
+      "1809"
+    ],
+    "correctAnswer": "1839",
+    "explanation": "Đáp án đúng: Năm 1839."
+  },
+  {
+    "id": "science-b05-096",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Phonograph là thiết bị dùng để làm gì?",
+    "answers": [
+      "Đo nhiệt độ",
+      "Chụp X-quang",
+      "Ghi và phát lại âm thanh",
+      "Phát điện"
+    ],
+    "correctAnswer": "Ghi và phát lại âm thanh",
+    "explanation": "Đáp án đúng: Phonograph có khả năng ghi và tái tạo âm thanh."
+  },
+  {
+    "id": "science-b05-097",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ai phát minh phonograph nổi tiếng năm 1877?",
+    "answers": [
+      "Samuel Morse",
+      "Thomas Edison",
+      "James Watt",
+      "Alexander Bell"
+    ],
+    "correctAnswer": "Thomas Edison",
+    "explanation": "Đáp án đúng: Thomas Edison."
+  },
+  {
+    "id": "science-b05-098",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Phonograph của Edison được phát minh vào năm nào?",
+    "answers": [
+      "1877",
+      "1777",
+      "1857",
+      "1977"
+    ],
+    "correctAnswer": "1877",
+    "explanation": "Đáp án đúng: 1877."
+  },
+  {
+    "id": "science-b05-099",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Radio truyền thông tin qua không gian chủ yếu bằng gì?",
+    "answers": [
+      "Sóng nước",
+      "Dòng nước",
+      "Trọng lực",
+      "Sóng điện từ"
+    ],
+    "correctAnswer": "Sóng điện từ",
+    "explanation": "Đáp án đúng: Radio sử dụng sóng điện từ."
+  },
+  {
+    "id": "science-b05-100",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ai nổi tiếng với việc phát triển hệ thống điện báo không dây và truyền thông radio cuối thế kỷ XIX?",
+    "answers": [
+      "Karl Benz",
+      "Charles Darwin",
+      "James Watt",
+      "Guglielmo Marconi"
+    ],
+    "correctAnswer": "Guglielmo Marconi",
+    "explanation": "Đáp án đúng: Guglielmo Marconi có vai trò quan trọng trong việc phát triển và thương mại hóa liên lạc vô tuyến."
+  },
+  {
+    "id": "science-b05-101",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "James Clerk Maxwell nổi tiếng với thành tựu nào liên quan đến sóng radio?",
+    "answers": [
+      "Phát minh điện thoại",
+      "Phát minh động cơ diesel",
+      "Xây dựng lý thuyết điện từ dự đoán sự tồn tại của sóng điện từ",
+      "Phát minh máy in"
+    ],
+    "correctAnswer": "Xây dựng lý thuyết điện từ dự đoán sự tồn tại của sóng điện từ",
+    "explanation": "Đáp án đúng: Maxwell thống nhất điện và từ trong hệ phương trình điện từ, từ đó dự đoán sóng điện từ."
+  },
+  {
+    "id": "science-b05-102",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Heinrich Hertz nổi tiếng với việc chứng minh thực nghiệm điều gì?",
+    "answers": [
+      "Phản ứng hạt nhân",
+      "Sự tồn tại của DNA",
+      "Thuyết tiến hóa",
+      "Sự tồn tại của sóng điện từ"
+    ],
+    "correctAnswer": "Sự tồn tại của sóng điện từ",
+    "explanation": "Đáp án đúng: Hertz tạo và phát hiện sóng điện từ trong phòng thí nghiệm vào cuối thế kỷ XIX."
+  },
+  {
+    "id": "science-b05-103",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Đơn vị hertz được đặt theo tên của nhà khoa học nào?",
+    "answers": [
+      "Georg Ohm",
+      "James Watt",
+      "Heinrich Hertz",
+      "Alessandro Volta"
+    ],
+    "correctAnswer": "Heinrich Hertz",
+    "explanation": "Đáp án đúng: Heinrich Hertz."
+  },
+  {
+    "id": "science-b05-104",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Marconi thực hiện truyền tín hiệu vô tuyến xuyên Đại Tây Dương nổi tiếng vào năm nào?",
+    "answers": [
+      "1901",
+      "1881",
+      "1951",
+      "1921"
+    ],
+    "correctAnswer": "1901",
+    "explanation": "Đáp án đúng: Năm 1901, Marconi nhận được tín hiệu vô tuyến xuyên Đại Tây Dương."
+  },
+  {
+    "id": "science-b05-105",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ưu điểm lớn của radio so với điện báo có dây là gì?",
+    "answers": [
+      "Không cần điện",
+      "Không cần dây nối trực tiếp giữa nơi phát và nơi nhận",
+      "Không cần anten",
+      "Không sử dụng sóng điện từ"
+    ],
+    "correctAnswer": "Không cần dây nối trực tiếp giữa nơi phát và nơi nhận",
+    "explanation": "Đáp án đúng: Sóng radio có thể truyền qua không gian mà không cần đường dây vật lý giữa hai điểm."
+  },
+  {
+    "id": "science-b05-106",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ai phát hiện tia X vào năm 1895?",
+    "answers": [
+      "Wilhelm Conrad Röntgen",
+      "Alexander Fleming",
+      "Albert Einstein",
+      "Marie Curie"
+    ],
+    "correctAnswer": "Wilhelm Conrad Röntgen",
+    "explanation": "Đáp án đúng: Wilhelm Conrad Röntgen phát hiện tia X năm 1895."
+  },
+  {
+    "id": "science-b05-107",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Tia X được phát hiện vào năm nào?",
+    "answers": [
+      "1865",
+      "1995",
+      "1795",
+      "1895"
+    ],
+    "correctAnswer": "1895",
+    "explanation": "Đáp án đúng: 1895."
+  },
+  {
+    "id": "science-b05-108",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ứng dụng nổi tiếng của tia X là gì?",
+    "answers": [
+      "Phát điện",
+      "Chụp hình cấu trúc bên trong cơ thể",
+      "Đo tốc độ ô tô",
+      "Truyền âm thanh"
+    ],
+    "correctAnswer": "Chụp hình cấu trúc bên trong cơ thể",
+    "explanation": "Đáp án đúng: Tia X xuyên qua mô mềm tốt hơn xương nên được sử dụng rộng rãi trong chẩn đoán hình ảnh."
+  },
+  {
+    "id": "science-b05-109",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Bức ảnh tia X nổi tiếng đầu tiên của Röntgen chụp bộ phận nào?",
+    "answers": [
+      "Bàn tay",
+      "Phổi",
+      "Não",
+      "Tim"
+    ],
+    "correctAnswer": "Bàn tay",
+    "explanation": "Đáp án đúng: Röntgen chụp bàn tay của vợ mình, cho thấy xương và chiếc nhẫn."
+  },
+  {
+    "id": "science-b05-110",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Nikola Tesla nổi tiếng với đóng góp lớn cho hệ thống điện nào?",
+    "answers": [
+      "Động cơ hơi nước",
+      "Điện xoay chiều",
+      "Pin nhiên liệu",
+      "Điện tĩnh duy nhất"
+    ],
+    "correctAnswer": "Điện xoay chiều",
+    "explanation": "Đáp án đúng: Tesla có nhiều đóng góp quan trọng cho hệ thống AC đa pha."
+  },
+  {
+    "id": "science-b05-111",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Động cơ cảm ứng của Tesla hoạt động chủ yếu nhờ gì?",
+    "answers": [
+      "Hơi nước",
+      "Đốt nhiên liệu",
+      "Tia X",
+      "Từ trường quay"
+    ],
+    "correctAnswer": "Từ trường quay",
+    "explanation": "Đáp án đúng: Dòng điện xoay chiều đa pha tạo từ trường quay làm rotor chuyển động."
+  },
+  {
+    "id": "science-b05-112",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Tesla nhận các bằng sáng chế quan trọng về hệ thống điện xoay chiều vào khoảng thập niên nào?",
+    "answers": [
+      "Thập niên 1980",
+      "Thập niên 1680",
+      "Thập niên 1880",
+      "Thập niên 1780"
+    ],
+    "correctAnswer": "Thập niên 1880",
+    "explanation": "Đáp án đúng: Nhiều bằng sáng chế AC quan trọng của Tesla được cấp vào cuối thập niên 1880."
+  },
+  {
+    "id": "science-b05-113",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "George Westinghouse nổi tiếng vì làm gì với công nghệ điện xoay chiều?",
+    "answers": [
+      "Phát minh điện thoại",
+      "Cấm sử dụng điện",
+      "Phát minh máy bay",
+      "Thương mại hóa và triển khai trên quy mô lớn"
+    ],
+    "correctAnswer": "Thương mại hóa và triển khai trên quy mô lớn",
+    "explanation": "Đáp án đúng: Westinghouse đóng vai trò lớn trong việc phổ biến hệ thống điện AC."
+  },
+  {
+    "id": "science-b05-114",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Nhà máy thủy điện Niagara Falls cuối thế kỷ XIX nổi tiếng vì ứng dụng hệ thống nào?",
+    "answers": [
+      "Radio FM",
+      "Điện thoại",
+      "Pin lithium",
+      "Điện xoay chiều"
+    ],
+    "correctAnswer": "Điện xoay chiều",
+    "explanation": "Đáp án đúng: Hệ thống AC được sử dụng để truyền điện từ Niagara Falls đi xa."
+  },
+  {
+    "id": "science-b05-115",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Hai anh em Wright thực hiện chuyến bay có động cơ nổi tiếng vào năm nào?",
+    "answers": [
+      "2003",
+      "1803",
+      "1903",
+      "1953"
+    ],
+    "correctAnswer": "1903",
+    "explanation": "Đáp án đúng: 1903."
+  },
+  {
+    "id": "science-b05-116",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Hai anh em Wright tên là gì?",
+    "answers": [
+      "James và John Wright",
+      "Thomas và George Wright",
+      "Henry và William Wright",
+      "Orville và Wilbur Wright"
+    ],
+    "correctAnswer": "Orville và Wilbur Wright",
+    "explanation": "Đáp án đúng: Orville và Wilbur Wright."
+  },
+  {
+    "id": "science-b05-117",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Chuyến bay Wright Flyer năm 1903 diễn ra tại đâu?",
+    "answers": [
+      "Paris",
+      "London",
+      "New York",
+      "Kitty Hawk, Bắc Carolina"
+    ],
+    "correctAnswer": "Kitty Hawk, Bắc Carolina",
+    "explanation": "Đáp án đúng: Khu vực Kill Devil Hills gần Kitty Hawk, Bắc Carolina."
+  },
+  {
+    "id": "science-b05-118",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Một yếu tố quan trọng trong thành công của anh em Wright là gì?",
+    "answers": [
+      "Sử dụng radar",
+      "Hệ thống điều khiển máy bay hiệu quả",
+      "Sử dụng động cơ phản lực",
+      "Sử dụng GPS"
+    ],
+    "correctAnswer": "Hệ thống điều khiển máy bay hiệu quả",
+    "explanation": "Đáp án đúng: Anh em Wright đặc biệt chú trọng khả năng điều khiển máy bay theo ba trục."
+  },
+  {
+    "id": "science-b05-119",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Máy bay đầu thế kỷ XX chủ yếu sử dụng loại động cơ nào?",
+    "answers": [
+      "Động cơ hạt nhân",
+      "Động cơ phản lực",
+      "Động cơ ion",
+      "Động cơ piston"
+    ],
+    "correctAnswer": "Động cơ piston",
+    "explanation": "Đáp án đúng: Máy bay giai đoạn đầu chủ yếu dùng động cơ piston quay cánh quạt."
+  },
+  {
+    "id": "science-b05-120",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Truyền hình được phát triển để truyền loại thông tin nào?",
+    "answers": [
+      "Chỉ mùi",
+      "Hình ảnh và âm thanh",
+      "Chỉ lực",
+      "Chỉ nhiệt"
+    ],
+    "correctAnswer": "Hình ảnh và âm thanh",
+    "explanation": "Đáp án đúng: Truyền hình truyền hình ảnh chuyển động cùng âm thanh."
+  },
+  {
+    "id": "science-b05-121",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "John Logie Baird nổi tiếng với sự phát triển loại hệ thống nào?",
+    "answers": [
+      "Truyền hình cơ học",
+      "Động cơ diesel",
+      "Máy tính điện tử",
+      "Radar"
+    ],
+    "correctAnswer": "Truyền hình cơ học",
+    "explanation": "Đáp án đúng: Baird thực hiện các trình diễn truyền hình cơ học trong thập niên 1920."
+  },
+  {
+    "id": "science-b05-122",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Philo Farnsworth nổi tiếng với đóng góp nào?",
+    "answers": [
+      "Phát minh radio AM",
+      "Phát minh động cơ hơi nước",
+      "Phát minh pin",
+      "Phát triển truyền hình điện tử"
+    ],
+    "correctAnswer": "Phát triển truyền hình điện tử",
+    "explanation": "Đáp án đúng: Farnsworth là một trong những người tiên phong của truyền hình điện tử."
+  },
+  {
+    "id": "science-b05-123",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Farnsworth truyền thành công hình ảnh điện tử vào khoảng năm nào?",
+    "answers": [
+      "1907",
+      "1927",
+      "1967",
+      "1947"
+    ],
+    "correctAnswer": "1927",
+    "explanation": "Đáp án đúng: 1927."
+  },
+  {
+    "id": "science-b05-124",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Truyền hình màu xuất hiện sau truyền hình nào?",
+    "answers": [
+      "Truyền hình Internet",
+      "Truyền hình 8K",
+      "Truyền hình vệ tinh",
+      "Truyền hình đen trắng"
+    ],
+    "correctAnswer": "Truyền hình đen trắng",
+    "explanation": "Đáp án đúng: Truyền hình đen trắng được thương mại hóa trước truyền hình màu."
+  },
+  {
+    "id": "science-b05-125",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Tủ lạnh có chức năng chính nào?",
+    "answers": [
+      "Tạo điện",
+      "Phát sóng radio",
+      "Tăng áp suất không khí",
+      "Giữ thực phẩm ở nhiệt độ thấp"
+    ],
+    "correctAnswer": "Giữ thực phẩm ở nhiệt độ thấp",
+    "explanation": "Đáp án đúng: Tủ lạnh chuyển nhiệt từ bên trong ra môi trường ngoài."
+  },
+  {
+    "id": "science-b05-126",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Máy lạnh cơ học hiện đại hoạt động phổ biến dựa trên chu trình nào?",
+    "answers": [
+      "Nhiệt hạch",
+      "Nén hơi môi chất lạnh",
+      "Đốt than",
+      "Phản ứng pin"
+    ],
+    "correctAnswer": "Nén hơi môi chất lạnh",
+    "explanation": "Đáp án đúng: Chu trình nén hơi là nguyên lý rất phổ biến của tủ lạnh và điều hòa."
+  },
+  {
+    "id": "science-b05-127",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Willis Carrier nổi tiếng với phát minh nào?",
+    "answers": [
+      "Radio",
+      "Pin lithium",
+      "Điều hòa không khí hiện đại",
+      "Máy bay"
+    ],
+    "correctAnswer": "Điều hòa không khí hiện đại",
+    "explanation": "Đáp án đúng: Willis Carrier phát triển hệ thống điều hòa hiện đại đầu thế kỷ XX."
+  },
+  {
+    "id": "science-b05-128",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Hệ thống điều hòa không khí của Carrier được phát triển vào khoảng năm nào?",
+    "answers": [
+      "1802",
+      "1902",
+      "2002",
+      "1952"
+    ],
+    "correctAnswer": "1902",
+    "explanation": "Đáp án đúng: 1902."
+  },
+  {
+    "id": "science-b05-129",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Radar sử dụng loại sóng nào để phát hiện vật thể?",
+    "answers": [
+      "Sóng địa chấn",
+      "Sóng nước",
+      "Sóng vô tuyến",
+      "Sóng âm trong mọi trường hợp"
+    ],
+    "correctAnswer": "Sóng vô tuyến",
+    "explanation": "Đáp án đúng: Radar phát sóng radio và phân tích tín hiệu phản xạ."
+  },
+  {
+    "id": "science-b05-130",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Radar có thể dùng để xác định gì?",
+    "answers": [
+      "Tuổi chính xác của con người",
+      "Khoảng cách và hướng của vật thể",
+      "Thành phần DNA",
+      "Nhóm máu"
+    ],
+    "correctAnswer": "Khoảng cách và hướng của vật thể",
+    "explanation": "Đáp án đúng: Radar có thể đo khoảng cách, hướng và trong nhiều hệ thống cả vận tốc."
+  },
+  {
+    "id": "science-b05-131",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Radar phát triển mạnh đặc biệt trong giai đoạn nào?",
+    "answers": [
+      "Thế kỷ XVII",
+      "Thế kỷ XV",
+      "Thập niên 1700",
+      "Thập niên 1930-1940"
+    ],
+    "correctAnswer": "Thập niên 1930-1940",
+    "explanation": "Đáp án đúng: Radar phát triển rất nhanh trước và trong Chiến tranh thế giới thứ hai."
+  },
+  {
+    "id": "science-b05-132",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Magnetron khoang có vai trò quan trọng trong sự phát triển của công nghệ nào?",
+    "answers": [
+      "Điện báo",
+      "Máy hơi nước",
+      "Pin Volta",
+      "Radar vi sóng"
+    ],
+    "correctAnswer": "Radar vi sóng",
+    "explanation": "Đáp án đúng: Magnetron công suất cao giúp radar vi sóng hoạt động hiệu quả."
+  },
+  {
+    "id": "science-b05-133",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Frank Whittle nổi tiếng với việc phát triển công nghệ nào?",
+    "answers": [
+      "Pin điện",
+      "Động cơ phản lực",
+      "Máy in",
+      "Động cơ hơi nước"
+    ],
+    "correctAnswer": "Động cơ phản lực",
+    "explanation": "Đáp án đúng: Frank Whittle là một trong những người tiên phong của động cơ turbojet."
+  },
+  {
+    "id": "science-b05-134",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Hans von Ohain cũng nổi tiếng trong lịch sử phát triển loại động cơ nào?",
+    "answers": [
+      "Động cơ Stirling",
+      "Động cơ hơi nước",
+      "Động cơ phản lực",
+      "Động cơ điện một chiều"
+    ],
+    "correctAnswer": "Động cơ phản lực",
+    "explanation": "Đáp án đúng: Von Ohain phát triển động cơ phản lực độc lập tại Đức."
+  },
+  {
+    "id": "science-b05-135",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Máy bay Heinkel He 178 thực hiện chuyến bay phản lực đầu tiên vào năm nào?",
+    "answers": [
+      "1959",
+      "1919",
+      "1979",
+      "1939"
+    ],
+    "correctAnswer": "1939",
+    "explanation": "Đáp án đúng: 1939."
+  },
+  {
+    "id": "science-b05-136",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Động cơ phản lực giúp hàng không đạt ưu thế lớn nào so với nhiều động cơ piston?",
+    "answers": [
+      "Không cần không khí",
+      "Không cần nhiên liệu",
+      "Khả năng bay nhanh và cao hơn",
+      "Không tạo lực đẩy"
+    ],
+    "correctAnswer": "Khả năng bay nhanh và cao hơn",
+    "explanation": "Đáp án đúng: Động cơ turbine khí mở đường cho máy bay tốc độ cao và hàng không phản lực thương mại."
+  },
+  {
+    "id": "science-b05-137",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Robert Goddard nổi tiếng với thành tựu nào?",
+    "answers": [
+      "Phát minh truyền hình",
+      "Phát minh bóng đèn",
+      "Phát minh radio",
+      "Phóng tên lửa nhiên liệu lỏng thành công"
+    ],
+    "correctAnswer": "Phóng tên lửa nhiên liệu lỏng thành công",
+    "explanation": "Đáp án đúng: Goddard là một trong những người tiên phong của tên lửa hiện đại."
+  },
+  {
+    "id": "science-b05-138",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Tên lửa nhiên liệu lỏng của Robert Goddard được phóng thành công năm nào?",
+    "answers": [
+      "1966",
+      "1946",
+      "1906",
+      "1926"
+    ],
+    "correctAnswer": "1926",
+    "explanation": "Đáp án đúng: 1926."
+  },
+  {
+    "id": "science-b05-139",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Konstantin Tsiolkovsky nổi tiếng với đóng góp nào?",
+    "answers": [
+      "Phát minh tủ lạnh",
+      "Phát minh điện thoại",
+      "Phát minh máy ảnh",
+      "Lý thuyết tên lửa và du hành không gian"
+    ],
+    "correctAnswer": "Lý thuyết tên lửa và du hành không gian",
+    "explanation": "Đáp án đúng: Tsiolkovsky phát triển nhiều ý tưởng nền tảng cho kỹ thuật tên lửa."
+  },
+  {
+    "id": "science-b05-140",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "hard",
+    "question": "Phương trình tên lửa nổi tiếng thường được gắn với tên ai?",
+    "answers": [
+      "Faraday",
+      "Tsiolkovsky",
+      "Volta",
+      "Maxwell"
+    ],
+    "correctAnswer": "Tsiolkovsky",
+    "explanation": "Đáp án đúng: Phương trình tên lửa Tsiolkovsky liên hệ thay đổi vận tốc với tỷ số khối lượng và vận tốc khí xả."
+  },
+  {
+    "id": "science-b05-141",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Blaise Pascal nổi tiếng với việc chế tạo thiết bị nào?",
+    "answers": [
+      "Radio",
+      "Máy tính cơ học",
+      "Điện thoại",
+      "Máy bay"
+    ],
+    "correctAnswer": "Máy tính cơ học",
+    "explanation": "Đáp án đúng: Pascal chế tạo Pascaline để hỗ trợ phép tính số học."
+  },
+  {
+    "id": "science-b05-142",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Pascaline được chế tạo vào khoảng thập niên nào?",
+    "answers": [
+      "1640",
+      "1940",
+      "1740",
+      "1840"
+    ],
+    "correctAnswer": "1640",
+    "explanation": "Đáp án đúng: Pascal phát triển máy tính cơ học trong thập niên 1640."
+  },
+  {
+    "id": "science-b05-143",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Gottfried Wilhelm Leibniz cải tiến máy tính cơ học để thực hiện thêm phép toán nào?",
+    "answers": [
+      "Chỉ cộng",
+      "Không thể tính toán",
+      "Nhân và chia",
+      "Chỉ trừ"
+    ],
+    "correctAnswer": "Nhân và chia",
+    "explanation": "Đáp án đúng: Máy Step Reckoner của Leibniz có thể hỗ trợ các phép tính phức tạp hơn."
+  },
+  {
+    "id": "science-b05-144",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Charles Babbage thường được gọi là gì trong lịch sử máy tính?",
+    "answers": [
+      "Cha đẻ của radio",
+      "Cha đẻ của máy tính",
+      "Cha đẻ của máy bay",
+      "Cha đẻ của điện thoại"
+    ],
+    "correctAnswer": "Cha đẻ của máy tính",
+    "explanation": "Đáp án đúng: Babbage thiết kế Difference Engine và Analytical Engine."
+  },
+  {
+    "id": "science-b05-145",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Analytical Engine của Charles Babbage có ý nghĩa gì?",
+    "answers": [
+      "Là máy bay đầu tiên",
+      "Là điện thoại đầu tiên",
+      "Là radio đầu tiên",
+      "Là thiết kế sớm có nhiều đặc điểm của máy tính đa dụng"
+    ],
+    "correctAnswer": "Là thiết kế sớm có nhiều đặc điểm của máy tính đa dụng",
+    "explanation": "Đáp án đúng: Analytical Engine có ý tưởng về bộ nhớ, xử lý và chương trình."
+  },
+  {
+    "id": "science-b05-146",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ada Lovelace nổi tiếng trong lịch sử máy tính vì điều gì?",
+    "answers": [
+      "Phát minh điện thoại",
+      "Phát minh radio",
+      "Viết thuật toán cho Analytical Engine",
+      "Phát minh transistor"
+    ],
+    "correctAnswer": "Viết thuật toán cho Analytical Engine",
+    "explanation": "Đáp án đúng: Ada Lovelace thường được nhắc đến như một trong những lập trình viên đầu tiên."
+  },
+  {
+    "id": "science-b05-147",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "ENIAC là gì?",
+    "answers": [
+      "Một tên lửa",
+      "Một máy tính điện tử số đời đầu",
+      "Một vệ tinh",
+      "Một loại radio"
+    ],
+    "correctAnswer": "Một máy tính điện tử số đời đầu",
+    "explanation": "Đáp án đúng: ENIAC là một máy tính điện tử đa dụng rất quan trọng trong lịch sử."
+  },
+  {
+    "id": "science-b05-148",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "ENIAC được hoàn thành vào khoảng năm nào?",
+    "answers": [
+      "1985",
+      "1925",
+      "1965",
+      "1945"
+    ],
+    "correctAnswer": "1945",
+    "explanation": "Đáp án đúng: ENIAC được hoàn thành năm 1945 và công bố năm 1946."
+  },
+  {
+    "id": "science-b05-149",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "ENIAC sử dụng số lượng rất lớn loại linh kiện điện tử nào?",
+    "answers": [
+      "Vi xử lý",
+      "Đèn chân không",
+      "LED",
+      "Transistor"
+    ],
+    "correctAnswer": "Đèn chân không",
+    "explanation": "Đáp án đúng: ENIAC sử dụng hàng chục nghìn đèn chân không."
+  },
+  {
+    "id": "science-b05-150",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "John von Neumann nổi tiếng với kiến trúc máy tính nào?",
+    "answers": [
+      "Kiến trúc radio",
+      "Kiến trúc hơi nước",
+      "Kiến trúc cơ khí duy nhất",
+      "Kiến trúc lưu chương trình trong bộ nhớ"
+    ],
+    "correctAnswer": "Kiến trúc lưu chương trình trong bộ nhớ",
+    "explanation": "Đáp án đúng: Kiến trúc von Neumann lưu dữ liệu và chương trình trong bộ nhớ."
+  },
+  {
+    "id": "science-b05-151",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Transistor có vai trò quan trọng nào trong điện tử?",
+    "answers": [
+      "Đốt nhiên liệu",
+      "Làm lạnh nước",
+      "Khuếch đại và chuyển mạch tín hiệu",
+      "Tạo trọng lực"
+    ],
+    "correctAnswer": "Khuếch đại và chuyển mạch tín hiệu",
+    "explanation": "Đáp án đúng: Transistor là linh kiện nền tảng của điện tử hiện đại."
+  },
+  {
+    "id": "science-b05-152",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Transistor đầu tiên tại Bell Labs được trình diễn vào năm nào?",
+    "answers": [
+      "1987",
+      "1927",
+      "1947",
+      "1967"
+    ],
+    "correctAnswer": "1947",
+    "explanation": "Đáp án đúng: 1947."
+  },
+  {
+    "id": "science-b05-153",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ba nhà khoa học gắn với phát minh transistor là John Bardeen, Walter Brattain và ai?",
+    "answers": [
+      "Nikola Tesla",
+      "William Shockley",
+      "Alan Turing",
+      "Thomas Edison"
+    ],
+    "correctAnswer": "William Shockley",
+    "explanation": "Đáp án đúng: William Shockley."
+  },
+  {
+    "id": "science-b05-154",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Transistor dần thay thế linh kiện nào trong nhiều thiết bị điện tử?",
+    "answers": [
+      "Đèn chân không",
+      "Bánh răng",
+      "Cánh quạt",
+      "Động cơ hơi nước"
+    ],
+    "correctAnswer": "Đèn chân không",
+    "explanation": "Đáp án đúng: Transistor nhỏ hơn, bền hơn và tiêu thụ ít điện hơn đèn chân không."
+  },
+  {
+    "id": "science-b05-155",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Sự ra đời của transistor giúp thiết bị điện tử trở nên như thế nào?",
+    "answers": [
+      "Không thể di động",
+      "Nặng hơn bắt buộc",
+      "Chỉ dùng cơ khí",
+      "Nhỏ hơn và tiết kiệm điện hơn"
+    ],
+    "correctAnswer": "Nhỏ hơn và tiết kiệm điện hơn",
+    "explanation": "Đáp án đúng: Transistor tạo nền tảng cho việc thu nhỏ thiết bị điện tử."
+  },
+  {
+    "id": "science-b05-156",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Integrated circuit thường được viết tắt là gì?",
+    "answers": [
+      "AC",
+      "AI",
+      "IC",
+      "DC"
+    ],
+    "correctAnswer": "IC",
+    "explanation": "Đáp án đúng: IC là Integrated Circuit."
+  },
+  {
+    "id": "science-b05-157",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Jack Kilby nổi tiếng với phát minh nào?",
+    "answers": [
+      "Động cơ phản lực",
+      "Mạch tích hợp",
+      "Điện thoại",
+      "Radio"
+    ],
+    "correctAnswer": "Mạch tích hợp",
+    "explanation": "Đáp án đúng: Kilby tạo một trong những mạch tích hợp đầu tiên tại Texas Instruments."
+  },
+  {
+    "id": "science-b05-158",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Robert Noyce cũng nổi tiếng với đóng góp lớn cho công nghệ nào?",
+    "answers": [
+      "Truyền hình",
+      "Động cơ hơi nước",
+      "Radar",
+      "Mạch tích hợp"
+    ],
+    "correctAnswer": "Mạch tích hợp",
+    "explanation": "Đáp án đúng: Noyce phát triển mạch tích hợp dựa trên công nghệ silicon planar."
+  },
+  {
+    "id": "science-b05-159",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Mạch tích hợp xuất hiện vào cuối thập niên nào?",
+    "answers": [
+      "1850",
+      "1950",
+      "1990",
+      "1750"
+    ],
+    "correctAnswer": "1950",
+    "explanation": "Đáp án đúng: Các IC đầu tiên xuất hiện vào năm 1958-1959."
+  },
+  {
+    "id": "science-b05-160",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Vi mạch cho phép tích hợp nhiều gì trên một miếng bán dẫn nhỏ?",
+    "answers": [
+      "Ống dẫn dầu",
+      "Bánh xe",
+      "Động cơ hơi nước",
+      "Transistor và linh kiện điện tử"
+    ],
+    "correctAnswer": "Transistor và linh kiện điện tử",
+    "explanation": "Đáp án đúng: IC tích hợp số lượng lớn linh kiện trên một chip."
+  },
+  {
+    "id": "science-b05-161",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Laser tạo ra loại ánh sáng có đặc điểm nổi bật nào?",
+    "answers": [
+      "Luôn là ánh sáng trắng",
+      "Không truyền trong chân không",
+      "Không có năng lượng",
+      "Tính định hướng và kết hợp cao"
+    ],
+    "correctAnswer": "Tính định hướng và kết hợp cao",
+    "explanation": "Đáp án đúng: Laser tạo chùm sáng có tính kết hợp cao và thường rất định hướng."
+  },
+  {
+    "id": "science-b05-162",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Laser hoạt động đầu tiên được Theodore Maiman trình diễn vào năm nào?",
+    "answers": [
+      "1980",
+      "1940",
+      "1960",
+      "2000"
+    ],
+    "correctAnswer": "1960",
+    "explanation": "Đáp án đúng: 1960."
+  },
+  {
+    "id": "science-b05-163",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Laser đầu tiên của Theodore Maiman sử dụng vật liệu nào?",
+    "answers": [
+      "Sắt",
+      "Ruby",
+      "Silicon",
+      "Than"
+    ],
+    "correctAnswer": "Ruby",
+    "explanation": "Đáp án đúng: Laser ruby."
+  },
+  {
+    "id": "science-b05-164",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Laser được sử dụng trong lĩnh vực nào?",
+    "answers": [
+      "Y học, truyền thông, đo lường và công nghiệp",
+      "Không có ứng dụng thực tế",
+      "Chỉ nông nghiệp",
+      "Chỉ hàng hải"
+    ],
+    "correctAnswer": "Y học, truyền thông, đo lường và công nghiệp",
+    "explanation": "Đáp án đúng: Laser có rất nhiều ứng dụng."
+  },
+  {
+    "id": "science-b05-165",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Đĩa CD và DVD sử dụng laser chủ yếu để làm gì?",
+    "answers": [
+      "Tạo sóng radio",
+      "Đọc dữ liệu",
+      "Làm quay đĩa bằng lực đẩy",
+      "Tạo điện"
+    ],
+    "correctAnswer": "Đọc dữ liệu",
+    "explanation": "Đáp án đúng: Laser đọc các cấu trúc rất nhỏ trên bề mặt đĩa quang."
+  },
+  {
+    "id": "science-b05-166",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Vệ tinh nhân tạo đầu tiên của thế giới là gì?",
+    "answers": [
+      "Sputnik 1",
+      "Voyager 1",
+      "Apollo 11",
+      "Hubble"
+    ],
+    "correctAnswer": "Sputnik 1",
+    "explanation": "Đáp án đúng: Sputnik 1."
+  },
+  {
+    "id": "science-b05-167",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Sputnik 1 được phóng vào năm nào?",
+    "answers": [
+      "1957",
+      "1977",
+      "1967",
+      "1947"
+    ],
+    "correctAnswer": "1957",
+    "explanation": "Đáp án đúng: 1957."
+  },
+  {
+    "id": "science-b05-168",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Sputnik 1 được phóng bởi quốc gia nào?",
+    "answers": [
+      "Liên Xô",
+      "Pháp",
+      "Hoa Kỳ",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Liên Xô",
+    "explanation": "Đáp án đúng: Liên Xô."
+  },
+  {
+    "id": "science-b05-169",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Vệ tinh nhân tạo có thể được sử dụng để làm gì?",
+    "answers": [
+      "Chỉ nấu ăn",
+      "Thông tin liên lạc, định vị, thời tiết và nghiên cứu",
+      "Chỉ đào mỏ",
+      "Chỉ vận chuyển người trên đường bộ"
+    ],
+    "correctAnswer": "Thông tin liên lạc, định vị, thời tiết và nghiên cứu",
+    "explanation": "Đáp án đúng: Vệ tinh có rất nhiều ứng dụng khoa học và dân sự."
+  },
+  {
+    "id": "science-b05-170",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Internet là gì?",
+    "answers": [
+      "Một vệ tinh duy nhất",
+      "Một máy tính duy nhất",
+      "Một hệ điều hành",
+      "Mạng lưới kết nối nhiều mạng máy tính"
+    ],
+    "correctAnswer": "Mạng lưới kết nối nhiều mạng máy tính",
+    "explanation": "Đáp án đúng: Internet là mạng của các mạng."
+  },
+  {
+    "id": "science-b05-171",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "ARPANET thường được xem là tiền thân quan trọng của gì?",
+    "answers": [
+      "Radio",
+      "Điện thoại",
+      "Truyền hình",
+      "Internet"
+    ],
+    "correctAnswer": "Internet",
+    "explanation": "Đáp án đúng: ARPANET là một mạng nghiên cứu rất quan trọng trong lịch sử Internet."
+  },
+  {
+    "id": "science-b05-172",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "ARPANET gửi thông điệp đầu tiên giữa hai máy tính vào năm nào?",
+    "answers": [
+      "1979",
+      "1969",
+      "1959",
+      "1989"
+    ],
+    "correctAnswer": "1969",
+    "explanation": "Đáp án đúng: 1969."
+  },
+  {
+    "id": "science-b05-173",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Thông điệp đầu tiên qua ARPANET dự định là từ nào?",
+    "answers": [
+      "INTERNET",
+      "EMAIL",
+      "HELLO",
+      "LOGIN"
+    ],
+    "correctAnswer": "LOGIN",
+    "explanation": "Đáp án đúng: Hệ thống bị lỗi sau hai ký tự đầu, nên thực tế chỉ truyền được 'LO' trước khi kết nối bị ngắt."
+  },
+  {
+    "id": "science-b05-174",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Hai giao thức nền tảng của Internet thường được gọi chung là gì?",
+    "answers": [
+      "TCP/IP",
+      "HTML/CSS",
+      "GPS/GSM",
+      "AM/FM"
+    ],
+    "correctAnswer": "TCP/IP",
+    "explanation": "Đáp án đúng: TCP/IP là bộ giao thức nền tảng của Internet."
+  },
+  {
+    "id": "science-b05-175",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Vint Cerf và Bob Kahn nổi tiếng với đóng góp nào?",
+    "answers": [
+      "Phát minh radio",
+      "Phát minh điện thoại",
+      "Phát triển TCP/IP",
+      "Phát minh transistor"
+    ],
+    "correctAnswer": "Phát triển TCP/IP",
+    "explanation": "Đáp án đúng: Cerf và Kahn đóng vai trò quan trọng trong việc phát triển các giao thức Internet."
+  },
+  {
+    "id": "science-b05-176",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "ARPANET chuyển sang sử dụng TCP/IP vào năm nào?",
+    "answers": [
+      "1993",
+      "1973",
+      "1983",
+      "2003"
+    ],
+    "correctAnswer": "1983",
+    "explanation": "Đáp án đúng: Ngày 1/1/1983 thường được xem là một cột mốc lớn của Internet hiện đại."
+  },
+  {
+    "id": "science-b05-177",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "GPS được dùng chủ yếu để làm gì?",
+    "answers": [
+      "Phát nhạc",
+      "Chụp X-quang",
+      "Xác định vị trí và thời gian",
+      "Tạo điện"
+    ],
+    "correctAnswer": "Xác định vị trí và thời gian",
+    "explanation": "Đáp án đúng: GPS sử dụng tín hiệu vệ tinh để xác định vị trí và thời gian chính xác."
+  },
+  {
+    "id": "science-b05-178",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "GPS được phát triển ban đầu bởi quốc gia nào?",
+    "answers": [
+      "Hoa Kỳ",
+      "Pháp",
+      "Nhật Bản",
+      "Brazil"
+    ],
+    "correctAnswer": "Hoa Kỳ",
+    "explanation": "Đáp án đúng: GPS được Bộ Quốc phòng Hoa Kỳ phát triển."
+  },
+  {
+    "id": "science-b05-179",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Vệ tinh GPS đầu tiên của hệ thống NAVSTAR được phóng vào năm nào?",
+    "answers": [
+      "1998",
+      "1988",
+      "1978",
+      "1968"
+    ],
+    "correctAnswer": "1978",
+    "explanation": "Đáp án đúng: 1978."
+  },
+  {
+    "id": "science-b05-180",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Máy thu GPS cần tín hiệu từ nhiều vệ tinh để làm gì?",
+    "answers": [
+      "Tạo nhiên liệu",
+      "Tạo sóng âm",
+      "Tạo trọng lực",
+      "Tính vị trí bằng đo thời gian truyền tín hiệu"
+    ],
+    "correctAnswer": "Tính vị trí bằng đo thời gian truyền tín hiệu",
+    "explanation": "Đáp án đúng: Máy thu dùng thời gian tín hiệu từ nhiều vệ tinh để xác định khoảng cách và vị trí."
+  },
+  {
+    "id": "science-b05-181",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Điện thoại di động cho phép người dùng làm gì mà điện thoại bàn truyền thống khó thực hiện?",
+    "answers": [
+      "Chụp tia X",
+      "Bay vào không gian",
+      "Tạo điện",
+      "Liên lạc khi đang di chuyển"
+    ],
+    "correctAnswer": "Liên lạc khi đang di chuyển",
+    "explanation": "Đáp án đúng: Điện thoại di động sử dụng mạng vô tuyến tế bào."
+  },
+  {
+    "id": "science-b05-182",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Martin Cooper nổi tiếng với sự kiện nào?",
+    "answers": [
+      "Thực hiện cuộc gọi bằng điện thoại di động cầm tay nổi tiếng đầu tiên",
+      "Phát minh Internet",
+      "Phát minh radio",
+      "Phát minh máy tính"
+    ],
+    "correctAnswer": "Thực hiện cuộc gọi bằng điện thoại di động cầm tay nổi tiếng đầu tiên",
+    "explanation": "Đáp án đúng: Martin Cooper của Motorola thực hiện cuộc gọi công khai nổi tiếng bằng điện thoại cầm tay."
+  },
+  {
+    "id": "science-b05-183",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Cuộc gọi điện thoại di động cầm tay nổi tiếng của Martin Cooper diễn ra năm nào?",
+    "answers": [
+      "1963",
+      "1993",
+      "1983",
+      "1973"
+    ],
+    "correctAnswer": "1973",
+    "explanation": "Đáp án đúng: 1973."
+  },
+  {
+    "id": "science-b05-184",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Mạng điện thoại di động chia vùng phục vụ thành các khu vực nhỏ gọi là gì?",
+    "answers": [
+      "Byte",
+      "Pixel",
+      "Bit",
+      "Cell"
+    ],
+    "correctAnswer": "Cell",
+    "explanation": "Đáp án đúng: Từ 'cellular' xuất phát từ việc mạng được chia thành nhiều cell."
+  },
+  {
+    "id": "science-b05-185",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Ai phát minh World Wide Web?",
+    "answers": [
+      "Bill Gates",
+      "Steve Jobs",
+      "Alan Turing",
+      "Tim Berners-Lee"
+    ],
+    "correctAnswer": "Tim Berners-Lee",
+    "explanation": "Đáp án đúng: Tim Berners-Lee."
+  },
+  {
+    "id": "science-b05-186",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Tim Berners-Lee đề xuất World Wide Web vào năm nào?",
+    "answers": [
+      "1989",
+      "1999",
+      "1969",
+      "1979"
+    ],
+    "correctAnswer": "1989",
+    "explanation": "Đáp án đúng: Berners-Lee đưa ra đề xuất web tại CERN năm 1989."
+  },
+  {
+    "id": "science-b05-187",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "World Wide Web và Internet có phải là cùng một thứ hoàn toàn không?",
+    "answers": [
+      "Internet chỉ là một trình duyệt",
+      "Không",
+      "Có",
+      "Web tồn tại trước Internet hàng nghìn năm"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Internet là hạ tầng mạng; Web là một dịch vụ hoạt động trên Internet."
+  },
+  {
+    "id": "science-b05-188",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "HTML được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Phát sóng radio",
+      "Cấu trúc nội dung trang web",
+      "Điều khiển động cơ",
+      "Định vị vệ tinh"
+    ],
+    "correctAnswer": "Cấu trúc nội dung trang web",
+    "explanation": "Đáp án đúng: HTML là ngôn ngữ đánh dấu dùng để cấu trúc nội dung web."
+  },
+  {
+    "id": "science-b05-189",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "HTTP được sử dụng chủ yếu trong hoạt động nào?",
+    "answers": [
+      "Điều khiển động cơ điện",
+      "Trao đổi tài nguyên trên Web",
+      "Định vị GPS",
+      "Phát điện"
+    ],
+    "correctAnswer": "Trao đổi tài nguyên trên Web",
+    "explanation": "Đáp án đúng: HTTP là giao thức truyền tải siêu văn bản."
+  },
+  {
+    "id": "science-b05-190",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Trình duyệt web có chức năng chính nào?",
+    "answers": [
+      "Tạo sóng radio",
+      "Điều khiển turbine",
+      "Hiển thị và tương tác với nội dung web",
+      "Tạo xăng"
+    ],
+    "correctAnswer": "Hiển thị và tương tác với nội dung web",
+    "explanation": "Đáp án đúng: Trình duyệt tải và hiển thị các tài nguyên web cho người dùng."
+  },
+  {
+    "id": "science-b05-191",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Smartphone kết hợp điện thoại với loại thiết bị nào?",
+    "answers": [
+      "Động cơ hơi nước",
+      "Máy tính cá nhân nhỏ",
+      "Máy in cơ khí",
+      "Turbine gió"
+    ],
+    "correctAnswer": "Máy tính cá nhân nhỏ",
+    "explanation": "Đáp án đúng: Smartphone kết hợp liên lạc di động với khả năng xử lý của máy tính."
+  },
+  {
+    "id": "science-b05-192",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "IBM Simon được bán ra năm 1994 và thường được nhắc tới như một trong những thiết bị đầu tiên thuộc loại nào?",
+    "answers": [
+      "Laptop",
+      "Máy ảnh số",
+      "Smartphone",
+      "Máy chơi game"
+    ],
+    "correctAnswer": "Smartphone",
+    "explanation": "Đáp án đúng: IBM Simon có điện thoại, màn hình cảm ứng và nhiều chức năng giống smartphone."
+  },
+  {
+    "id": "science-b05-193",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Màn hình cảm ứng trên smartphone cho phép người dùng làm gì?",
+    "answers": [
+      "Phát sóng vệ tinh",
+      "Tạo điện từ không khí",
+      "Điều khiển thiết bị trực tiếp bằng chạm",
+      "Làm pin tự sạc"
+    ],
+    "correctAnswer": "Điều khiển thiết bị trực tiếp bằng chạm",
+    "explanation": "Đáp án đúng: Màn hình cảm ứng kết hợp hiển thị và thiết bị nhập liệu."
+  },
+  {
+    "id": "science-b05-194",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Cảm biến gia tốc trong smartphone có thể phát hiện điều gì?",
+    "answers": [
+      "Gia tốc và thay đổi chuyển động",
+      "Thành phần hóa học máu",
+      "Khoảng cách tới Sao Hỏa",
+      "Tuổi của pin chính xác theo năm"
+    ],
+    "correctAnswer": "Gia tốc và thay đổi chuyển động",
+    "explanation": "Đáp án đúng: Accelerometer được dùng để phát hiện hướng, rung và chuyển động của thiết bị."
+  },
+  {
+    "id": "science-b05-195",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "easy",
+    "question": "Pin lithium-ion có ưu điểm quan trọng nào?",
+    "answers": [
+      "Không cần mạch điện",
+      "Không có phản ứng hóa học",
+      "Mật độ năng lượng cao và có thể sạc lại",
+      "Không cần lithium"
+    ],
+    "correctAnswer": "Mật độ năng lượng cao và có thể sạc lại",
+    "explanation": "Đáp án đúng: Đây là lý do lithium-ion được dùng rộng rãi trong thiết bị di động và xe điện."
+  },
+  {
+    "id": "science-b05-196",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Pin lithium-ion được thương mại hóa rộng rãi đầu tiên vào khoảng năm nào?",
+    "answers": [
+      "1951",
+      "2011",
+      "1971",
+      "1991"
+    ],
+    "correctAnswer": "1991",
+    "explanation": "Đáp án đúng: Sony thương mại hóa pin lithium-ion năm 1991."
+  },
+  {
+    "id": "science-b05-197",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Ba nhà khoa học nhận Nobel Hóa học năm 2019 vì phát triển pin lithium-ion là Whittingham, Goodenough và ai?",
+    "answers": [
+      "Alan Turing",
+      "Tim Berners-Lee",
+      "Akira Yoshino",
+      "Nikola Tesla"
+    ],
+    "correctAnswer": "Akira Yoshino",
+    "explanation": "Đáp án đúng: Akira Yoshino."
+  },
+  {
+    "id": "science-b05-198",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Phát minh nào tạo nền tảng trực tiếp cho việc thu nhỏ máy tính từ kích thước phòng xuống thiết bị cầm tay?",
+    "answers": [
+      "Động cơ hơi nước",
+      "La bàn",
+      "Transistor và mạch tích hợp",
+      "Máy in Gutenberg"
+    ],
+    "correctAnswer": "Transistor và mạch tích hợp",
+    "explanation": "Đáp án đúng: Transistor và IC cho phép tích hợp ngày càng nhiều linh kiện điện tử trong không gian rất nhỏ."
+  },
+  {
+    "id": "science-b05-199",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Chuỗi phát triển nào sau đây đúng theo thời gian từ sớm đến muộn?",
+    "answers": [
+      "Radio → bánh xe → điện thoại → Internet",
+      "Smartphone → radio → điện thoại → điện báo",
+      "Điện báo → điện thoại → radio → Internet → smartphone",
+      "Internet → điện báo → máy in → smartphone"
+    ],
+    "correctAnswer": "Điện báo → điện thoại → radio → Internet → smartphone",
+    "explanation": "Đáp án đúng: Điện báo phát triển mạnh thế kỷ XIX, tiếp đến điện thoại, radio, Internet rồi smartphone."
+  },
+  {
+    "id": "science-b05-200",
+    "category": "science",
+    "topic": "inventions",
+    "difficulty": "medium",
+    "question": "Điểm chung quan trọng của nhiều phát minh lớn trong lịch sử là gì?",
+    "answers": [
+      "Không dựa trên kiến thức trước đó",
+      "Luôn do đúng một người tạo ra hoàn chỉnh trong một ngày",
+      "Không bao giờ được cải tiến sau khi phát minh",
+      "Chúng thường phát triển từ nhiều khám phá và cải tiến nối tiếp nhau"
+    ],
+    "correctAnswer": "Chúng thường phát triển từ nhiều khám phá và cải tiến nối tiếp nhau",
+    "explanation": "Đáp án đúng: Nhiều công nghệ lớn là kết quả của cả quá trình nghiên cứu, thử nghiệm và cải tiến qua nhiều thế hệ."
+  }
+]

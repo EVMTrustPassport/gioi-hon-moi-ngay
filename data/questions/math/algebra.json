@@ -1,0 +1,7106 @@
+[
+  {
+    "id": "math-theory-algebra-variable",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-variable-definition",
+    "difficulty": "easy",
+    "question": "Trong đại số, biến thường dùng để biểu diễn điều gì?",
+    "answers": [
+      "Chỉ số 0",
+      "Chỉ số nguyên tố",
+      "Một đơn vị đo cố định",
+      "Một giá trị có thể thay đổi hoặc chưa biết"
+    ],
+    "correctAnswer": "Một giá trị có thể thay đổi hoặc chưa biết",
+    "explanation": "Biến là ký hiệu đại diện cho giá trị chưa biết hoặc có thể thay đổi."
+  },
+  {
+    "id": "math-theory-algebra-equation",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "equation-definition",
+    "difficulty": "easy",
+    "question": "Phương trình là gì?",
+    "answers": [
+      "Một hình hình học",
+      "Một đẳng thức chứa một hoặc nhiều ẩn",
+      "Một bất đẳng thức không có biến",
+      "Một phép cộng hai số"
+    ],
+    "correctAnswer": "Một đẳng thức chứa một hoặc nhiều ẩn",
+    "explanation": "Phương trình là đẳng thức chứa ẩn mà ta cần tìm giá trị làm cho đẳng thức đúng."
+  },
+  {
+    "id": "math-theory-algebra-equation-solution",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "equation-solution-definition",
+    "difficulty": "easy",
+    "question": "Nghiệm của một phương trình là gì?",
+    "answers": [
+      "Mọi số tự nhiên",
+      "Hệ số lớn nhất",
+      "Số đứng bên phải dấu bằng",
+      "Giá trị của ẩn làm phương trình trở thành đẳng thức đúng"
+    ],
+    "correctAnswer": "Giá trị của ẩn làm phương trình trở thành đẳng thức đúng",
+    "explanation": "Thay nghiệm vào phương trình sẽ tạo ra một đẳng thức đúng."
+  },
+  {
+    "id": "math-theory-algebra-distributive",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive-property",
+    "difficulty": "medium",
+    "question": "Công thức nào thể hiện tính chất phân phối của phép nhân đối với phép cộng?",
+    "answers": [
+      "a(b + c) = abc",
+      "a(b + c) = ab + ac",
+      "a(b + c) = ab + c",
+      "a(b + c) = a + bc"
+    ],
+    "correctAnswer": "a(b + c) = ab + ac",
+    "explanation": "Phép nhân phân phối đối với phép cộng: a(b+c)=ab+ac."
+  },
+  {
+    "id": "math-theory-algebra-commutative-addition",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-commutative-addition",
+    "difficulty": "easy",
+    "question": "Tính chất giao hoán của phép cộng được viết như thế nào?",
+    "answers": [
+      "a + b = b + a",
+      "a - b = b - a",
+      "a + b = ab",
+      "a + b = a - b"
+    ],
+    "correctAnswer": "a + b = b + a",
+    "explanation": "Đổi thứ tự các số hạng không làm thay đổi tổng."
+  },
+  {
+    "id": "math-theory-algebra-associative-addition",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-associative-addition",
+    "difficulty": "medium",
+    "question": "Công thức nào thể hiện tính chất kết hợp của phép cộng?",
+    "answers": [
+      "a(b + c) = ab + ac",
+      "(a + b) + c = a + (b + c)",
+      "(a + b)c = a + bc",
+      "a + b = b + a"
+    ],
+    "correctAnswer": "(a + b) + c = a + (b + c)",
+    "explanation": "Cách nhóm các số hạng trong phép cộng không làm thay đổi tổng."
+  },
+  {
+    "id": "math-theory-algebra-identity-addition",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-additive-identity",
+    "difficulty": "easy",
+    "question": "Phần tử trung hòa của phép cộng là số nào?",
+    "answers": [
+      "-1",
+      "10",
+      "0",
+      "1"
+    ],
+    "correctAnswer": "0",
+    "explanation": "Với mọi a, ta có a + 0 = a."
+  },
+  {
+    "id": "math-theory-algebra-identity-multiplication",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-multiplicative-identity",
+    "difficulty": "easy",
+    "question": "Phần tử đơn vị của phép nhân là số nào?",
+    "answers": [
+      "1",
+      "0",
+      "-1",
+      "2"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Với mọi a, ta có a × 1 = a."
+  },
+  {
+    "id": "math-theory-history-euler",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "history-euler",
+    "difficulty": "hard",
+    "question": "Ký hiệu e cho cơ số của logarithm tự nhiên gắn đặc biệt với nhà toán học nào?",
+    "answers": [
+      "Archimedes",
+      "Fibonacci",
+      "Leonhard Euler",
+      "Euclid"
+    ],
+    "correctAnswer": "Leonhard Euler",
+    "explanation": "Euler có đóng góp lớn trong việc chuẩn hóa và phổ biến nhiều ký hiệu toán học, trong đó có e."
+  },
+  {
+    "id": "math-algebra-add-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 4 = 6.",
+    "answers": [
+      "1",
+      "2",
+      "6",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "x = 6 − 4 = 2."
+  },
+  {
+    "id": "math-algebra-subtract-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 4 = -2.",
+    "answers": [
+      "6",
+      "3",
+      "2",
+      "-2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "x = -2 + 4 = 2."
+  },
+  {
+    "id": "math-algebra-multiply-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 4x = 8.",
+    "answers": [
+      "1",
+      "4",
+      "2",
+      "6"
+    ],
+    "correctAnswer": "2",
+    "explanation": "x = 8 ÷ 4 = 2."
+  },
+  {
+    "id": "math-algebra-linear-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 4x + 5 = 13.",
+    "answers": [
+      "7",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "4x = 13 − 5 = 8, nên x = 2."
+  },
+  {
+    "id": "math-algebra-linear-minus-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 4x − 5 = 3.",
+    "answers": [
+      "1",
+      "8",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "4x = 3 + 5 = 8, nên x = 2."
+  },
+  {
+    "id": "math-algebra-expression-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 2. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "8",
+      "12",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Thay x = 2: 3 × 2 + 2 = 8."
+  },
+  {
+    "id": "math-algebra-double-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 4. Số đó là bao nhiêu?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "0"
+    ],
+    "correctAnswer": "2",
+    "explanation": "4 ÷ 2 = 2."
+  },
+  {
+    "id": "math-algebra-triple-plus-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 11. Số đó là bao nhiêu?",
+    "answers": [
+      "6",
+      "2",
+      "7",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "explanation": "3x + 5 = 11 ⇒ 3x = 6 ⇒ x = 2."
+  },
+  {
+    "id": "math-algebra-consecutive-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 5. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "2 + 3 = 5."
+  },
+  {
+    "id": "math-algebra-perimeter-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 8 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "8 cm",
+      "2 cm",
+      "4 cm",
+      "6 cm"
+    ],
+    "correctAnswer": "2 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 8 ÷ 4 = 2 cm."
+  },
+  {
+    "id": "math-algebra-half-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 2. Số đó là bao nhiêu?",
+    "answers": [
+      "5",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Số cần tìm = 2 × 2 = 4."
+  },
+  {
+    "id": "math-algebra-square-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 2. x² bằng bao nhiêu?",
+    "answers": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "x² = 2 × 2 = 4."
+  },
+  {
+    "id": "math-algebra-two-variables-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 2, y = 4. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "10",
+    "explanation": "2 + 2 × 4 = 10."
+  },
+  {
+    "id": "math-algebra-distributive-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 6",
+      "3x + 2",
+      "x + 6",
+      "6x"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-2",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 4 = 6, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Trừ 4",
+      "Cộng 4",
+      "Nhân 4",
+      "Chia 4"
+    ],
+    "correctAnswer": "Trừ 4",
+    "explanation": "Phải trừ 4 ở cả hai vế để loại 4 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 5 = 8.",
+    "answers": [
+      "3",
+      "8",
+      "4",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "x = 8 − 5 = 3."
+  },
+  {
+    "id": "math-algebra-subtract-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 5 = -2.",
+    "answers": [
+      "-2",
+      "8",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "x = -2 + 5 = 3."
+  },
+  {
+    "id": "math-algebra-multiply-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 5x = 15.",
+    "answers": [
+      "8",
+      "2",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "x = 15 ÷ 5 = 3."
+  },
+  {
+    "id": "math-algebra-linear-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 5x + 6 = 21.",
+    "answers": [
+      "3",
+      "4",
+      "2",
+      "9"
+    ],
+    "correctAnswer": "3",
+    "explanation": "5x = 21 − 6 = 15, nên x = 3."
+  },
+  {
+    "id": "math-algebra-linear-minus-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 5x − 6 = 9.",
+    "answers": [
+      "4",
+      "2",
+      "15",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "5x = 9 + 6 = 15, nên x = 3."
+  },
+  {
+    "id": "math-algebra-expression-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 3. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "9",
+      "11",
+      "15",
+      "8"
+    ],
+    "correctAnswer": "11",
+    "explanation": "Thay x = 3: 3 × 3 + 2 = 11."
+  },
+  {
+    "id": "math-algebra-double-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 6. Số đó là bao nhiêu?",
+    "answers": [
+      "3",
+      "6",
+      "5",
+      "1"
+    ],
+    "correctAnswer": "3",
+    "explanation": "6 ÷ 2 = 3."
+  },
+  {
+    "id": "math-algebra-triple-plus-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 14. Số đó là bao nhiêu?",
+    "answers": [
+      "3",
+      "8",
+      "2",
+      "9"
+    ],
+    "correctAnswer": "3",
+    "explanation": "3x + 5 = 14 ⇒ 3x = 9 ⇒ x = 3."
+  },
+  {
+    "id": "math-algebra-consecutive-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 7. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "4",
+      "2",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "3 + 4 = 7."
+  },
+  {
+    "id": "math-algebra-perimeter-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 12 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "3 cm",
+      "6 cm",
+      "7 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "3 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 12 ÷ 4 = 3 cm."
+  },
+  {
+    "id": "math-algebra-half-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 3. Số đó là bao nhiêu?",
+    "answers": [
+      "6",
+      "1.5",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "6",
+    "explanation": "Số cần tìm = 3 × 2 = 6."
+  },
+  {
+    "id": "math-algebra-square-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 3. x² bằng bao nhiêu?",
+    "answers": [
+      "12",
+      "5",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "9",
+    "explanation": "x² = 3 × 3 = 9."
+  },
+  {
+    "id": "math-algebra-two-variables-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 3, y = 5. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "16",
+      "8",
+      "11",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "explanation": "3 + 2 × 5 = 13."
+  },
+  {
+    "id": "math-algebra-distributive-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "6x",
+      "3x + 6",
+      "3x + 2",
+      "x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-3",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 5 = 8, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Chia 5",
+      "Trừ 5",
+      "Cộng 5",
+      "Nhân 5"
+    ],
+    "correctAnswer": "Trừ 5",
+    "explanation": "Phải trừ 5 ở cả hai vế để loại 5 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 6 = 10.",
+    "answers": [
+      "10",
+      "5",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "x = 10 − 6 = 4."
+  },
+  {
+    "id": "math-algebra-subtract-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 6 = -2.",
+    "answers": [
+      "4",
+      "-2",
+      "10",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "x = -2 + 6 = 4."
+  },
+  {
+    "id": "math-algebra-multiply-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 6x = 24.",
+    "answers": [
+      "4",
+      "10",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "x = 24 ÷ 6 = 4."
+  },
+  {
+    "id": "math-algebra-linear-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 6x + 7 = 31.",
+    "answers": [
+      "5",
+      "3",
+      "11",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "6x = 31 − 7 = 24, nên x = 4."
+  },
+  {
+    "id": "math-algebra-linear-minus-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 6x − 7 = 17.",
+    "answers": [
+      "4",
+      "5",
+      "3",
+      "24"
+    ],
+    "correctAnswer": "4",
+    "explanation": "6x = 17 + 7 = 24, nên x = 4."
+  },
+  {
+    "id": "math-algebra-expression-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 4. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "9",
+      "12",
+      "14",
+      "18"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Thay x = 4: 3 × 4 + 2 = 14."
+  },
+  {
+    "id": "math-algebra-double-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 8. Số đó là bao nhiêu?",
+    "answers": [
+      "8",
+      "6",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "8 ÷ 2 = 4."
+  },
+  {
+    "id": "math-algebra-triple-plus-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 17. Số đó là bao nhiêu?",
+    "answers": [
+      "9",
+      "3",
+      "12",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "3x + 5 = 17 ⇒ 3x = 12 ⇒ x = 4."
+  },
+  {
+    "id": "math-algebra-consecutive-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 9. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "explanation": "4 + 5 = 9."
+  },
+  {
+    "id": "math-algebra-perimeter-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 16 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "8 cm",
+      "16 cm",
+      "5 cm",
+      "4 cm"
+    ],
+    "correctAnswer": "4 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 16 ÷ 4 = 4 cm."
+  },
+  {
+    "id": "math-algebra-half-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 4. Số đó là bao nhiêu?",
+    "answers": [
+      "2",
+      "6",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "Số cần tìm = 4 × 2 = 8."
+  },
+  {
+    "id": "math-algebra-square-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 4. x² bằng bao nhiêu?",
+    "answers": [
+      "6",
+      "16",
+      "8",
+      "20"
+    ],
+    "correctAnswer": "16",
+    "explanation": "x² = 4 × 4 = 16."
+  },
+  {
+    "id": "math-algebra-two-variables-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 4, y = 6. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "16",
+      "20",
+      "10",
+      "14"
+    ],
+    "correctAnswer": "16",
+    "explanation": "4 + 2 × 6 = 16."
+  },
+  {
+    "id": "math-algebra-distributive-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "x + 6",
+      "6x",
+      "3x + 6",
+      "3x + 2"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-4",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 6 = 10, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Nhân 6",
+      "Chia 6",
+      "Trừ 6",
+      "Cộng 6"
+    ],
+    "correctAnswer": "Trừ 6",
+    "explanation": "Phải trừ 6 ở cả hai vế để loại 6 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 2 = 7.",
+    "answers": [
+      "6",
+      "4",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "x = 7 − 2 = 5."
+  },
+  {
+    "id": "math-algebra-subtract-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 2 = 3.",
+    "answers": [
+      "6",
+      "5",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "explanation": "x = 3 + 2 = 5."
+  },
+  {
+    "id": "math-algebra-multiply-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 2x = 10.",
+    "answers": [
+      "2",
+      "5",
+      "7",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "x = 10 ÷ 2 = 5."
+  },
+  {
+    "id": "math-algebra-linear-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 2x + 8 = 18.",
+    "answers": [
+      "4",
+      "13",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "2x = 18 − 8 = 10, nên x = 5."
+  },
+  {
+    "id": "math-algebra-linear-minus-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 2x − 8 = 2.",
+    "answers": [
+      "10",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "2x = 2 + 8 = 10, nên x = 5."
+  },
+  {
+    "id": "math-algebra-expression-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 5. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "21",
+      "10",
+      "15",
+      "17"
+    ],
+    "correctAnswer": "17",
+    "explanation": "Thay x = 5: 3 × 5 + 2 = 17."
+  },
+  {
+    "id": "math-algebra-double-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 10. Số đó là bao nhiêu?",
+    "answers": [
+      "7",
+      "3",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "5",
+    "explanation": "10 ÷ 2 = 5."
+  },
+  {
+    "id": "math-algebra-triple-plus-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 20. Số đó là bao nhiêu?",
+    "answers": [
+      "4",
+      "15",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "5",
+    "explanation": "3x + 5 = 20 ⇒ 3x = 15 ⇒ x = 5."
+  },
+  {
+    "id": "math-algebra-consecutive-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 11. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "5 + 6 = 11."
+  },
+  {
+    "id": "math-algebra-perimeter-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 20 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "9 cm",
+      "20 cm",
+      "5 cm",
+      "10 cm"
+    ],
+    "correctAnswer": "5 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 20 ÷ 4 = 5 cm."
+  },
+  {
+    "id": "math-algebra-half-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 5. Số đó là bao nhiêu?",
+    "answers": [
+      "7",
+      "5",
+      "10",
+      "2.5"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Số cần tìm = 5 × 2 = 10."
+  },
+  {
+    "id": "math-algebra-square-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 5. x² bằng bao nhiêu?",
+    "answers": [
+      "25",
+      "10",
+      "30",
+      "7"
+    ],
+    "correctAnswer": "25",
+    "explanation": "x² = 5 × 5 = 25."
+  },
+  {
+    "id": "math-algebra-two-variables-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 5, y = 2. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "12",
+      "9",
+      "14",
+      "7"
+    ],
+    "correctAnswer": "9",
+    "explanation": "5 + 2 × 2 = 9."
+  },
+  {
+    "id": "math-algebra-distributive-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 2",
+      "x + 6",
+      "6x",
+      "3x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-5",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 2 = 7, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Cộng 2",
+      "Nhân 2",
+      "Chia 2",
+      "Trừ 2"
+    ],
+    "correctAnswer": "Trừ 2",
+    "explanation": "Phải trừ 2 ở cả hai vế để loại 2 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 3 = 9.",
+    "answers": [
+      "5",
+      "6",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "x = 9 − 3 = 6."
+  },
+  {
+    "id": "math-algebra-subtract-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 3 = 3.",
+    "answers": [
+      "9",
+      "7",
+      "6",
+      "3"
+    ],
+    "correctAnswer": "6",
+    "explanation": "x = 3 + 3 = 6."
+  },
+  {
+    "id": "math-algebra-multiply-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 3x = 18.",
+    "answers": [
+      "5",
+      "3",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "explanation": "x = 18 ÷ 3 = 6."
+  },
+  {
+    "id": "math-algebra-linear-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 3x + 9 = 27.",
+    "answers": [
+      "15",
+      "6",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "3x = 27 − 9 = 18, nên x = 6."
+  },
+  {
+    "id": "math-algebra-linear-minus-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 3x − 9 = 9.",
+    "answers": [
+      "5",
+      "18",
+      "6",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "3x = 9 + 9 = 18, nên x = 6."
+  },
+  {
+    "id": "math-algebra-expression-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 6. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "20",
+      "24",
+      "11",
+      "18"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Thay x = 6: 3 × 6 + 2 = 20."
+  },
+  {
+    "id": "math-algebra-double-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 12. Số đó là bao nhiêu?",
+    "answers": [
+      "4",
+      "6",
+      "12",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "explanation": "12 ÷ 2 = 6."
+  },
+  {
+    "id": "math-algebra-triple-plus-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 23. Số đó là bao nhiêu?",
+    "answers": [
+      "18",
+      "6",
+      "11",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "3x + 5 = 23 ⇒ 3x = 18 ⇒ x = 6."
+  },
+  {
+    "id": "math-algebra-consecutive-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 13. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "5",
+      "8",
+      "6",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "6 + 7 = 13."
+  },
+  {
+    "id": "math-algebra-perimeter-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 24 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "24 cm",
+      "6 cm",
+      "12 cm",
+      "10 cm"
+    ],
+    "correctAnswer": "6 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 24 ÷ 4 = 6 cm."
+  },
+  {
+    "id": "math-algebra-half-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 6. Số đó là bao nhiêu?",
+    "answers": [
+      "6",
+      "12",
+      "3",
+      "8"
+    ],
+    "correctAnswer": "12",
+    "explanation": "Số cần tìm = 6 × 2 = 12."
+  },
+  {
+    "id": "math-algebra-square-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 6. x² bằng bao nhiêu?",
+    "answers": [
+      "12",
+      "42",
+      "8",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "explanation": "x² = 6 × 6 = 36."
+  },
+  {
+    "id": "math-algebra-two-variables-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 6, y = 3. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "9",
+      "15",
+      "12",
+      "18"
+    ],
+    "correctAnswer": "12",
+    "explanation": "6 + 2 × 3 = 12."
+  },
+  {
+    "id": "math-algebra-distributive-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 6",
+      "3x + 2",
+      "x + 6",
+      "6x"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-6",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 3 = 9, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Trừ 3",
+      "Cộng 3",
+      "Nhân 3",
+      "Chia 3"
+    ],
+    "correctAnswer": "Trừ 3",
+    "explanation": "Phải trừ 3 ở cả hai vế để loại 3 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 4 = 11.",
+    "answers": [
+      "7",
+      "11",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "7",
+    "explanation": "x = 11 − 4 = 7."
+  },
+  {
+    "id": "math-algebra-subtract-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 4 = 3.",
+    "answers": [
+      "3",
+      "11",
+      "8",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "x = 3 + 4 = 7."
+  },
+  {
+    "id": "math-algebra-multiply-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 4x = 28.",
+    "answers": [
+      "11",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "x = 28 ÷ 4 = 7."
+  },
+  {
+    "id": "math-algebra-linear-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 4x + 3 = 31.",
+    "answers": [
+      "7",
+      "8",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "7",
+    "explanation": "4x = 31 − 3 = 28, nên x = 7."
+  },
+  {
+    "id": "math-algebra-linear-minus-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 4x − 3 = 25.",
+    "answers": [
+      "8",
+      "6",
+      "28",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "4x = 25 + 3 = 28, nên x = 7."
+  },
+  {
+    "id": "math-algebra-expression-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 7. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "21",
+      "23",
+      "27",
+      "12"
+    ],
+    "correctAnswer": "23",
+    "explanation": "Thay x = 7: 3 × 7 + 2 = 23."
+  },
+  {
+    "id": "math-algebra-double-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 14. Số đó là bao nhiêu?",
+    "answers": [
+      "7",
+      "14",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "7",
+    "explanation": "14 ÷ 2 = 7."
+  },
+  {
+    "id": "math-algebra-triple-plus-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 26. Số đó là bao nhiêu?",
+    "answers": [
+      "7",
+      "12",
+      "6",
+      "21"
+    ],
+    "correctAnswer": "7",
+    "explanation": "3x + 5 = 26 ⇒ 3x = 21 ⇒ x = 7."
+  },
+  {
+    "id": "math-algebra-consecutive-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 15. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "8",
+      "6",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "explanation": "7 + 8 = 15."
+  },
+  {
+    "id": "math-algebra-perimeter-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 28 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "7 cm",
+      "14 cm",
+      "11 cm",
+      "28 cm"
+    ],
+    "correctAnswer": "7 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 28 ÷ 4 = 7 cm."
+  },
+  {
+    "id": "math-algebra-half-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 7. Số đó là bao nhiêu?",
+    "answers": [
+      "14",
+      "3.5",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "14",
+    "explanation": "Số cần tìm = 7 × 2 = 14."
+  },
+  {
+    "id": "math-algebra-square-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 7. x² bằng bao nhiêu?",
+    "answers": [
+      "56",
+      "9",
+      "49",
+      "14"
+    ],
+    "correctAnswer": "49",
+    "explanation": "x² = 7 × 7 = 49."
+  },
+  {
+    "id": "math-algebra-two-variables-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 7, y = 4. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "22",
+      "11",
+      "18",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "7 + 2 × 4 = 15."
+  },
+  {
+    "id": "math-algebra-distributive-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "6x",
+      "3x + 6",
+      "3x + 2",
+      "x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-7",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 4 = 11, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Chia 4",
+      "Trừ 4",
+      "Cộng 4",
+      "Nhân 4"
+    ],
+    "correctAnswer": "Trừ 4",
+    "explanation": "Phải trừ 4 ở cả hai vế để loại 4 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 5 = 13.",
+    "answers": [
+      "13",
+      "9",
+      "7",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "x = 13 − 5 = 8."
+  },
+  {
+    "id": "math-algebra-subtract-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 5 = 3.",
+    "answers": [
+      "8",
+      "3",
+      "13",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "explanation": "x = 3 + 5 = 8."
+  },
+  {
+    "id": "math-algebra-multiply-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 5x = 40.",
+    "answers": [
+      "8",
+      "13",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "8",
+    "explanation": "x = 40 ÷ 5 = 8."
+  },
+  {
+    "id": "math-algebra-linear-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 5x + 4 = 44.",
+    "answers": [
+      "9",
+      "7",
+      "12",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "5x = 44 − 4 = 40, nên x = 8."
+  },
+  {
+    "id": "math-algebra-linear-minus-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 5x − 4 = 36.",
+    "answers": [
+      "8",
+      "9",
+      "7",
+      "40"
+    ],
+    "correctAnswer": "8",
+    "explanation": "5x = 36 + 4 = 40, nên x = 8."
+  },
+  {
+    "id": "math-algebra-expression-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 8. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "13",
+      "24",
+      "26",
+      "30"
+    ],
+    "correctAnswer": "26",
+    "explanation": "Thay x = 8: 3 × 8 + 2 = 26."
+  },
+  {
+    "id": "math-algebra-double-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 16. Số đó là bao nhiêu?",
+    "answers": [
+      "16",
+      "10",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "16 ÷ 2 = 8."
+  },
+  {
+    "id": "math-algebra-triple-plus-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 29. Số đó là bao nhiêu?",
+    "answers": [
+      "13",
+      "7",
+      "24",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "explanation": "3x + 5 = 29 ⇒ 3x = 24 ⇒ x = 8."
+  },
+  {
+    "id": "math-algebra-consecutive-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 17. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "explanation": "8 + 9 = 17."
+  },
+  {
+    "id": "math-algebra-perimeter-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 32 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "16 cm",
+      "12 cm",
+      "32 cm",
+      "8 cm"
+    ],
+    "correctAnswer": "8 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 32 ÷ 4 = 8 cm."
+  },
+  {
+    "id": "math-algebra-half-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 8. Số đó là bao nhiêu?",
+    "answers": [
+      "4",
+      "10",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "explanation": "Số cần tìm = 8 × 2 = 16."
+  },
+  {
+    "id": "math-algebra-square-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 8. x² bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "64",
+      "16",
+      "72"
+    ],
+    "correctAnswer": "64",
+    "explanation": "x² = 8 × 8 = 64."
+  },
+  {
+    "id": "math-algebra-two-variables-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 8, y = 5. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "18",
+      "26",
+      "13",
+      "21"
+    ],
+    "correctAnswer": "18",
+    "explanation": "8 + 2 × 5 = 18."
+  },
+  {
+    "id": "math-algebra-distributive-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "x + 6",
+      "6x",
+      "3x + 6",
+      "3x + 2"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-8",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 5 = 13, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Nhân 5",
+      "Chia 5",
+      "Trừ 5",
+      "Cộng 5"
+    ],
+    "correctAnswer": "Trừ 5",
+    "explanation": "Phải trừ 5 ở cả hai vế để loại 5 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 6 = 15.",
+    "answers": [
+      "10",
+      "8",
+      "9",
+      "15"
+    ],
+    "correctAnswer": "9",
+    "explanation": "x = 15 − 6 = 9."
+  },
+  {
+    "id": "math-algebra-subtract-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 6 = 3.",
+    "answers": [
+      "10",
+      "9",
+      "3",
+      "15"
+    ],
+    "correctAnswer": "9",
+    "explanation": "x = 3 + 6 = 9."
+  },
+  {
+    "id": "math-algebra-multiply-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 6x = 54.",
+    "answers": [
+      "6",
+      "9",
+      "15",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "x = 54 ÷ 6 = 9."
+  },
+  {
+    "id": "math-algebra-linear-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 6x + 5 = 59.",
+    "answers": [
+      "8",
+      "14",
+      "9",
+      "10"
+    ],
+    "correctAnswer": "9",
+    "explanation": "6x = 59 − 5 = 54, nên x = 9."
+  },
+  {
+    "id": "math-algebra-linear-minus-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 6x − 5 = 49.",
+    "answers": [
+      "54",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "6x = 49 + 5 = 54, nên x = 9."
+  },
+  {
+    "id": "math-algebra-expression-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 9. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "33",
+      "14",
+      "27",
+      "29"
+    ],
+    "correctAnswer": "29",
+    "explanation": "Thay x = 9: 3 × 9 + 2 = 29."
+  },
+  {
+    "id": "math-algebra-double-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 18. Số đó là bao nhiêu?",
+    "answers": [
+      "11",
+      "7",
+      "9",
+      "18"
+    ],
+    "correctAnswer": "9",
+    "explanation": "18 ÷ 2 = 9."
+  },
+  {
+    "id": "math-algebra-triple-plus-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 32. Số đó là bao nhiêu?",
+    "answers": [
+      "8",
+      "27",
+      "9",
+      "14"
+    ],
+    "correctAnswer": "9",
+    "explanation": "3x + 5 = 32 ⇒ 3x = 27 ⇒ x = 9."
+  },
+  {
+    "id": "math-algebra-consecutive-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 19. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "11",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "9",
+    "explanation": "9 + 10 = 19."
+  },
+  {
+    "id": "math-algebra-perimeter-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 36 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "13 cm",
+      "36 cm",
+      "9 cm",
+      "18 cm"
+    ],
+    "correctAnswer": "9 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 36 ÷ 4 = 9 cm."
+  },
+  {
+    "id": "math-algebra-half-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 9. Số đó là bao nhiêu?",
+    "answers": [
+      "11",
+      "9",
+      "18",
+      "4.5"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Số cần tìm = 9 × 2 = 18."
+  },
+  {
+    "id": "math-algebra-square-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 9. x² bằng bao nhiêu?",
+    "answers": [
+      "81",
+      "18",
+      "90",
+      "11"
+    ],
+    "correctAnswer": "81",
+    "explanation": "x² = 9 × 9 = 81."
+  },
+  {
+    "id": "math-algebra-two-variables-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 9, y = 6. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "24",
+      "21",
+      "30",
+      "15"
+    ],
+    "correctAnswer": "21",
+    "explanation": "9 + 2 × 6 = 21."
+  },
+  {
+    "id": "math-algebra-distributive-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 2",
+      "x + 6",
+      "6x",
+      "3x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-9",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 6 = 15, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Cộng 6",
+      "Nhân 6",
+      "Chia 6",
+      "Trừ 6"
+    ],
+    "correctAnswer": "Trừ 6",
+    "explanation": "Phải trừ 6 ở cả hai vế để loại 6 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 2 = 12.",
+    "answers": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "10",
+    "explanation": "x = 12 − 2 = 10."
+  },
+  {
+    "id": "math-algebra-subtract-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 2 = 8.",
+    "answers": [
+      "8",
+      "12",
+      "11",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "x = 8 + 2 = 10."
+  },
+  {
+    "id": "math-algebra-multiply-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 2x = 20.",
+    "answers": [
+      "12",
+      "9",
+      "2",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "x = 20 ÷ 2 = 10."
+  },
+  {
+    "id": "math-algebra-linear-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 2x + 6 = 26.",
+    "answers": [
+      "9",
+      "16",
+      "10",
+      "11"
+    ],
+    "correctAnswer": "10",
+    "explanation": "2x = 26 − 6 = 20, nên x = 10."
+  },
+  {
+    "id": "math-algebra-linear-minus-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 2x − 6 = 14.",
+    "answers": [
+      "11",
+      "9",
+      "20",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "2x = 14 + 6 = 20, nên x = 10."
+  },
+  {
+    "id": "math-algebra-expression-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 10. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "30",
+      "32",
+      "36",
+      "15"
+    ],
+    "correctAnswer": "32",
+    "explanation": "Thay x = 10: 3 × 10 + 2 = 32."
+  },
+  {
+    "id": "math-algebra-double-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 20. Số đó là bao nhiêu?",
+    "answers": [
+      "12",
+      "8",
+      "10",
+      "20"
+    ],
+    "correctAnswer": "10",
+    "explanation": "20 ÷ 2 = 10."
+  },
+  {
+    "id": "math-algebra-triple-plus-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 35. Số đó là bao nhiêu?",
+    "answers": [
+      "9",
+      "30",
+      "10",
+      "15"
+    ],
+    "correctAnswer": "10",
+    "explanation": "3x + 5 = 35 ⇒ 3x = 30 ⇒ x = 10."
+  },
+  {
+    "id": "math-algebra-consecutive-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 21. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "11",
+      "9",
+      "12",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "explanation": "10 + 11 = 21."
+  },
+  {
+    "id": "math-algebra-perimeter-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 40 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "14 cm",
+      "40 cm",
+      "10 cm",
+      "20 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 40 ÷ 4 = 10 cm."
+  },
+  {
+    "id": "math-algebra-half-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 10. Số đó là bao nhiêu?",
+    "answers": [
+      "12",
+      "10",
+      "20",
+      "5"
+    ],
+    "correctAnswer": "20",
+    "explanation": "Số cần tìm = 10 × 2 = 20."
+  },
+  {
+    "id": "math-algebra-square-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 10. x² bằng bao nhiêu?",
+    "answers": [
+      "100",
+      "20",
+      "110",
+      "12"
+    ],
+    "correctAnswer": "100",
+    "explanation": "x² = 10 × 10 = 100."
+  },
+  {
+    "id": "math-algebra-two-variables-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 10, y = 2. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "24",
+      "12",
+      "22",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "10 + 2 × 2 = 14."
+  },
+  {
+    "id": "math-algebra-distributive-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "6x",
+      "3x + 6",
+      "3x + 2",
+      "x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-10",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 2 = 12, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Chia 2",
+      "Trừ 2",
+      "Cộng 2",
+      "Nhân 2"
+    ],
+    "correctAnswer": "Trừ 2",
+    "explanation": "Phải trừ 2 ở cả hai vế để loại 2 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 3 = 14.",
+    "answers": [
+      "14",
+      "12",
+      "10",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "x = 14 − 3 = 11."
+  },
+  {
+    "id": "math-algebra-subtract-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 3 = 8.",
+    "answers": [
+      "14",
+      "12",
+      "11",
+      "8"
+    ],
+    "correctAnswer": "11",
+    "explanation": "x = 8 + 3 = 11."
+  },
+  {
+    "id": "math-algebra-multiply-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 3x = 33.",
+    "answers": [
+      "10",
+      "3",
+      "11",
+      "14"
+    ],
+    "correctAnswer": "11",
+    "explanation": "x = 33 ÷ 3 = 11."
+  },
+  {
+    "id": "math-algebra-linear-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 3x + 7 = 40.",
+    "answers": [
+      "12",
+      "10",
+      "18",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "3x = 40 − 7 = 33, nên x = 11."
+  },
+  {
+    "id": "math-algebra-linear-minus-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 3x − 7 = 26.",
+    "answers": [
+      "10",
+      "33",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "3x = 26 + 7 = 33, nên x = 11."
+  },
+  {
+    "id": "math-algebra-expression-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 11. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "35",
+      "39",
+      "16",
+      "33"
+    ],
+    "correctAnswer": "35",
+    "explanation": "Thay x = 11: 3 × 11 + 2 = 35."
+  },
+  {
+    "id": "math-algebra-double-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 22. Số đó là bao nhiêu?",
+    "answers": [
+      "22",
+      "13",
+      "9",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "22 ÷ 2 = 11."
+  },
+  {
+    "id": "math-algebra-triple-plus-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 38. Số đó là bao nhiêu?",
+    "answers": [
+      "16",
+      "10",
+      "33",
+      "11"
+    ],
+    "correctAnswer": "11",
+    "explanation": "3x + 5 = 38 ⇒ 3x = 33 ⇒ x = 11."
+  },
+  {
+    "id": "math-algebra-consecutive-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 23. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "10",
+      "13",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "explanation": "11 + 12 = 23."
+  },
+  {
+    "id": "math-algebra-perimeter-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 44 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "22 cm",
+      "15 cm",
+      "44 cm",
+      "11 cm"
+    ],
+    "correctAnswer": "11 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 44 ÷ 4 = 11 cm."
+  },
+  {
+    "id": "math-algebra-half-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 11. Số đó là bao nhiêu?",
+    "answers": [
+      "5.5",
+      "13",
+      "11",
+      "22"
+    ],
+    "correctAnswer": "22",
+    "explanation": "Số cần tìm = 11 × 2 = 22."
+  },
+  {
+    "id": "math-algebra-square-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 11. x² bằng bao nhiêu?",
+    "answers": [
+      "13",
+      "121",
+      "22",
+      "132"
+    ],
+    "correctAnswer": "121",
+    "explanation": "x² = 11 × 11 = 121."
+  },
+  {
+    "id": "math-algebra-two-variables-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 11, y = 3. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "14",
+      "25",
+      "17",
+      "28"
+    ],
+    "correctAnswer": "17",
+    "explanation": "11 + 2 × 3 = 17."
+  },
+  {
+    "id": "math-algebra-distributive-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 6",
+      "3x + 2",
+      "x + 6",
+      "6x"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-11",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 3 = 14, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Trừ 3",
+      "Cộng 3",
+      "Nhân 3",
+      "Chia 3"
+    ],
+    "correctAnswer": "Trừ 3",
+    "explanation": "Phải trừ 3 ở cả hai vế để loại 3 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 4 = 16.",
+    "answers": [
+      "12",
+      "16",
+      "13",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "x = 16 − 4 = 12."
+  },
+  {
+    "id": "math-algebra-subtract-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 4 = 8.",
+    "answers": [
+      "13",
+      "12",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "12",
+    "explanation": "x = 8 + 4 = 12."
+  },
+  {
+    "id": "math-algebra-multiply-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 4x = 48.",
+    "answers": [
+      "4",
+      "12",
+      "16",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "x = 48 ÷ 4 = 12."
+  },
+  {
+    "id": "math-algebra-linear-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 4x + 8 = 56.",
+    "answers": [
+      "12",
+      "13",
+      "11",
+      "20"
+    ],
+    "correctAnswer": "12",
+    "explanation": "4x = 56 − 8 = 48, nên x = 12."
+  },
+  {
+    "id": "math-algebra-linear-minus-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 4x − 8 = 40.",
+    "answers": [
+      "48",
+      "12",
+      "13",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "4x = 40 + 8 = 48, nên x = 12."
+  },
+  {
+    "id": "math-algebra-expression-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 12. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "42",
+      "17",
+      "36",
+      "38"
+    ],
+    "correctAnswer": "38",
+    "explanation": "Thay x = 12: 3 × 12 + 2 = 38."
+  },
+  {
+    "id": "math-algebra-double-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 24. Số đó là bao nhiêu?",
+    "answers": [
+      "12",
+      "24",
+      "14",
+      "10"
+    ],
+    "correctAnswer": "12",
+    "explanation": "24 ÷ 2 = 12."
+  },
+  {
+    "id": "math-algebra-triple-plus-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 41. Số đó là bao nhiêu?",
+    "answers": [
+      "12",
+      "17",
+      "11",
+      "36"
+    ],
+    "correctAnswer": "12",
+    "explanation": "3x + 5 = 41 ⇒ 3x = 36 ⇒ x = 12."
+  },
+  {
+    "id": "math-algebra-consecutive-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 25. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "14",
+      "12",
+      "13",
+      "11"
+    ],
+    "correctAnswer": "12",
+    "explanation": "12 + 13 = 25."
+  },
+  {
+    "id": "math-algebra-perimeter-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 48 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "12 cm",
+      "24 cm",
+      "16 cm",
+      "48 cm"
+    ],
+    "correctAnswer": "12 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 48 ÷ 4 = 12 cm."
+  },
+  {
+    "id": "math-algebra-half-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 12. Số đó là bao nhiêu?",
+    "answers": [
+      "24",
+      "6",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "24",
+    "explanation": "Số cần tìm = 12 × 2 = 24."
+  },
+  {
+    "id": "math-algebra-square-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 12. x² bằng bao nhiêu?",
+    "answers": [
+      "156",
+      "14",
+      "144",
+      "24"
+    ],
+    "correctAnswer": "144",
+    "explanation": "x² = 12 × 12 = 144."
+  },
+  {
+    "id": "math-algebra-two-variables-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 12, y = 4. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "28",
+      "20",
+      "32",
+      "16"
+    ],
+    "correctAnswer": "20",
+    "explanation": "12 + 2 × 4 = 20."
+  },
+  {
+    "id": "math-algebra-distributive-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 2",
+      "x + 6",
+      "6x",
+      "3x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-12",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 4 = 16, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Cộng 4",
+      "Nhân 4",
+      "Chia 4",
+      "Trừ 4"
+    ],
+    "correctAnswer": "Trừ 4",
+    "explanation": "Phải trừ 4 ở cả hai vế để loại 4 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 5 = 18.",
+    "answers": [
+      "12",
+      "13",
+      "18",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "x = 18 − 5 = 13."
+  },
+  {
+    "id": "math-algebra-subtract-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 5 = 8.",
+    "answers": [
+      "13",
+      "8",
+      "18",
+      "14"
+    ],
+    "correctAnswer": "13",
+    "explanation": "x = 8 + 5 = 13."
+  },
+  {
+    "id": "math-algebra-multiply-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 5x = 65.",
+    "answers": [
+      "13",
+      "18",
+      "12",
+      "5"
+    ],
+    "correctAnswer": "13",
+    "explanation": "x = 65 ÷ 5 = 13."
+  },
+  {
+    "id": "math-algebra-linear-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 5x + 9 = 74.",
+    "answers": [
+      "22",
+      "13",
+      "14",
+      "12"
+    ],
+    "correctAnswer": "13",
+    "explanation": "5x = 74 − 9 = 65, nên x = 13."
+  },
+  {
+    "id": "math-algebra-linear-minus-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 5x − 9 = 56.",
+    "answers": [
+      "13",
+      "14",
+      "12",
+      "65"
+    ],
+    "correctAnswer": "13",
+    "explanation": "5x = 56 + 9 = 65, nên x = 13."
+  },
+  {
+    "id": "math-algebra-expression-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 13. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "18",
+      "39",
+      "41",
+      "45"
+    ],
+    "correctAnswer": "41",
+    "explanation": "Thay x = 13: 3 × 13 + 2 = 41."
+  },
+  {
+    "id": "math-algebra-double-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 26. Số đó là bao nhiêu?",
+    "answers": [
+      "11",
+      "13",
+      "26",
+      "15"
+    ],
+    "correctAnswer": "13",
+    "explanation": "26 ÷ 2 = 13."
+  },
+  {
+    "id": "math-algebra-triple-plus-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 44. Số đó là bao nhiêu?",
+    "answers": [
+      "39",
+      "13",
+      "18",
+      "12"
+    ],
+    "correctAnswer": "13",
+    "explanation": "3x + 5 = 44 ⇒ 3x = 39 ⇒ x = 13."
+  },
+  {
+    "id": "math-algebra-consecutive-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 27. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "13",
+      "14",
+      "12",
+      "15"
+    ],
+    "correctAnswer": "13",
+    "explanation": "13 + 14 = 27."
+  },
+  {
+    "id": "math-algebra-perimeter-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 52 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "52 cm",
+      "13 cm",
+      "26 cm",
+      "17 cm"
+    ],
+    "correctAnswer": "13 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 52 ÷ 4 = 13 cm."
+  },
+  {
+    "id": "math-algebra-half-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 13. Số đó là bao nhiêu?",
+    "answers": [
+      "13",
+      "26",
+      "6.5",
+      "15"
+    ],
+    "correctAnswer": "26",
+    "explanation": "Số cần tìm = 13 × 2 = 26."
+  },
+  {
+    "id": "math-algebra-square-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 13. x² bằng bao nhiêu?",
+    "answers": [
+      "26",
+      "182",
+      "15",
+      "169"
+    ],
+    "correctAnswer": "169",
+    "explanation": "x² = 13 × 13 = 169."
+  },
+  {
+    "id": "math-algebra-two-variables-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 13, y = 5. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "23",
+      "36",
+      "18",
+      "31"
+    ],
+    "correctAnswer": "23",
+    "explanation": "13 + 2 × 5 = 23."
+  },
+  {
+    "id": "math-algebra-distributive-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "x + 6",
+      "6x",
+      "3x + 6",
+      "3x + 2"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-13",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 5 = 18, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Nhân 5",
+      "Chia 5",
+      "Trừ 5",
+      "Cộng 5"
+    ],
+    "correctAnswer": "Trừ 5",
+    "explanation": "Phải trừ 5 ở cả hai vế để loại 5 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 6 = 20.",
+    "answers": [
+      "15",
+      "13",
+      "14",
+      "20"
+    ],
+    "correctAnswer": "14",
+    "explanation": "x = 20 − 6 = 14."
+  },
+  {
+    "id": "math-algebra-subtract-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 6 = 8.",
+    "answers": [
+      "8",
+      "20",
+      "15",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "x = 8 + 6 = 14."
+  },
+  {
+    "id": "math-algebra-multiply-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 6x = 84.",
+    "answers": [
+      "20",
+      "13",
+      "6",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "x = 84 ÷ 6 = 14."
+  },
+  {
+    "id": "math-algebra-linear-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 6x + 3 = 87.",
+    "answers": [
+      "13",
+      "17",
+      "14",
+      "15"
+    ],
+    "correctAnswer": "14",
+    "explanation": "6x = 87 − 3 = 84, nên x = 14."
+  },
+  {
+    "id": "math-algebra-linear-minus-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 6x − 3 = 81.",
+    "answers": [
+      "15",
+      "13",
+      "84",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "6x = 81 + 3 = 84, nên x = 14."
+  },
+  {
+    "id": "math-algebra-expression-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 14. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "42",
+      "44",
+      "48",
+      "19"
+    ],
+    "correctAnswer": "44",
+    "explanation": "Thay x = 14: 3 × 14 + 2 = 44."
+  },
+  {
+    "id": "math-algebra-double-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 28. Số đó là bao nhiêu?",
+    "answers": [
+      "16",
+      "12",
+      "14",
+      "28"
+    ],
+    "correctAnswer": "14",
+    "explanation": "28 ÷ 2 = 14."
+  },
+  {
+    "id": "math-algebra-triple-plus-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 47. Số đó là bao nhiêu?",
+    "answers": [
+      "13",
+      "42",
+      "14",
+      "19"
+    ],
+    "correctAnswer": "14",
+    "explanation": "3x + 5 = 47 ⇒ 3x = 42 ⇒ x = 14."
+  },
+  {
+    "id": "math-algebra-consecutive-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 29. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "15",
+      "13",
+      "16",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "explanation": "14 + 15 = 29."
+  },
+  {
+    "id": "math-algebra-perimeter-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 56 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "18 cm",
+      "56 cm",
+      "14 cm",
+      "28 cm"
+    ],
+    "correctAnswer": "14 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 56 ÷ 4 = 14 cm."
+  },
+  {
+    "id": "math-algebra-half-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 14. Số đó là bao nhiêu?",
+    "answers": [
+      "16",
+      "14",
+      "28",
+      "7"
+    ],
+    "correctAnswer": "28",
+    "explanation": "Số cần tìm = 14 × 2 = 28."
+  },
+  {
+    "id": "math-algebra-square-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 14. x² bằng bao nhiêu?",
+    "answers": [
+      "196",
+      "28",
+      "210",
+      "16"
+    ],
+    "correctAnswer": "196",
+    "explanation": "x² = 14 × 14 = 196."
+  },
+  {
+    "id": "math-algebra-two-variables-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 14, y = 6. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "40",
+      "20",
+      "34",
+      "26"
+    ],
+    "correctAnswer": "26",
+    "explanation": "14 + 2 × 6 = 26."
+  },
+  {
+    "id": "math-algebra-distributive-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "6x",
+      "3x + 6",
+      "3x + 2",
+      "x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-14",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 6 = 20, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Chia 6",
+      "Trừ 6",
+      "Cộng 6",
+      "Nhân 6"
+    ],
+    "correctAnswer": "Trừ 6",
+    "explanation": "Phải trừ 6 ở cả hai vế để loại 6 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 2 = 17.",
+    "answers": [
+      "17",
+      "16",
+      "14",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "x = 17 − 2 = 15."
+  },
+  {
+    "id": "math-algebra-subtract-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 2 = 13.",
+    "answers": [
+      "17",
+      "16",
+      "15",
+      "13"
+    ],
+    "correctAnswer": "15",
+    "explanation": "x = 13 + 2 = 15."
+  },
+  {
+    "id": "math-algebra-multiply-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 2x = 30.",
+    "answers": [
+      "14",
+      "2",
+      "15",
+      "17"
+    ],
+    "correctAnswer": "15",
+    "explanation": "x = 30 ÷ 2 = 15."
+  },
+  {
+    "id": "math-algebra-linear-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 2x + 4 = 34.",
+    "answers": [
+      "16",
+      "14",
+      "19",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "2x = 34 − 4 = 30, nên x = 15."
+  },
+  {
+    "id": "math-algebra-linear-minus-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 2x − 4 = 26.",
+    "answers": [
+      "14",
+      "30",
+      "15",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "2x = 26 + 4 = 30, nên x = 15."
+  },
+  {
+    "id": "math-algebra-expression-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 15. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "47",
+      "51",
+      "20",
+      "45"
+    ],
+    "correctAnswer": "47",
+    "explanation": "Thay x = 15: 3 × 15 + 2 = 47."
+  },
+  {
+    "id": "math-algebra-double-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 30. Số đó là bao nhiêu?",
+    "answers": [
+      "30",
+      "17",
+      "13",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "30 ÷ 2 = 15."
+  },
+  {
+    "id": "math-algebra-triple-plus-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 50. Số đó là bao nhiêu?",
+    "answers": [
+      "20",
+      "14",
+      "45",
+      "15"
+    ],
+    "correctAnswer": "15",
+    "explanation": "3x + 5 = 50 ⇒ 3x = 45 ⇒ x = 15."
+  },
+  {
+    "id": "math-algebra-consecutive-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 31. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "14",
+      "17",
+      "15",
+      "16"
+    ],
+    "correctAnswer": "15",
+    "explanation": "15 + 16 = 31."
+  },
+  {
+    "id": "math-algebra-perimeter-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 60 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "30 cm",
+      "19 cm",
+      "60 cm",
+      "15 cm"
+    ],
+    "correctAnswer": "15 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 60 ÷ 4 = 15 cm."
+  },
+  {
+    "id": "math-algebra-half-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 15. Số đó là bao nhiêu?",
+    "answers": [
+      "7.5",
+      "17",
+      "15",
+      "30"
+    ],
+    "correctAnswer": "30",
+    "explanation": "Số cần tìm = 15 × 2 = 30."
+  },
+  {
+    "id": "math-algebra-square-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 15. x² bằng bao nhiêu?",
+    "answers": [
+      "17",
+      "225",
+      "30",
+      "240"
+    ],
+    "correctAnswer": "225",
+    "explanation": "x² = 15 × 15 = 225."
+  },
+  {
+    "id": "math-algebra-two-variables-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 15, y = 2. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "17",
+      "32",
+      "19",
+      "34"
+    ],
+    "correctAnswer": "19",
+    "explanation": "15 + 2 × 2 = 19."
+  },
+  {
+    "id": "math-algebra-distributive-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 6",
+      "3x + 2",
+      "x + 6",
+      "6x"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-15",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 2 = 17, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Trừ 2",
+      "Cộng 2",
+      "Nhân 2",
+      "Chia 2"
+    ],
+    "correctAnswer": "Trừ 2",
+    "explanation": "Phải trừ 2 ở cả hai vế để loại 2 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 3 = 19.",
+    "answers": [
+      "16",
+      "19",
+      "17",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "x = 19 − 3 = 16."
+  },
+  {
+    "id": "math-algebra-subtract-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 3 = 13.",
+    "answers": [
+      "17",
+      "16",
+      "13",
+      "19"
+    ],
+    "correctAnswer": "16",
+    "explanation": "x = 13 + 3 = 16."
+  },
+  {
+    "id": "math-algebra-multiply-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 3x = 48.",
+    "answers": [
+      "3",
+      "16",
+      "19",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "x = 48 ÷ 3 = 16."
+  },
+  {
+    "id": "math-algebra-linear-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 3x + 5 = 53.",
+    "answers": [
+      "16",
+      "17",
+      "15",
+      "21"
+    ],
+    "correctAnswer": "16",
+    "explanation": "3x = 53 − 5 = 48, nên x = 16."
+  },
+  {
+    "id": "math-algebra-linear-minus-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 3x − 5 = 43.",
+    "answers": [
+      "48",
+      "16",
+      "17",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "3x = 43 + 5 = 48, nên x = 16."
+  },
+  {
+    "id": "math-algebra-expression-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 16. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "54",
+      "21",
+      "48",
+      "50"
+    ],
+    "correctAnswer": "50",
+    "explanation": "Thay x = 16: 3 × 16 + 2 = 50."
+  },
+  {
+    "id": "math-algebra-double-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 32. Số đó là bao nhiêu?",
+    "answers": [
+      "16",
+      "32",
+      "18",
+      "14"
+    ],
+    "correctAnswer": "16",
+    "explanation": "32 ÷ 2 = 16."
+  },
+  {
+    "id": "math-algebra-triple-plus-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 53. Số đó là bao nhiêu?",
+    "answers": [
+      "16",
+      "21",
+      "15",
+      "48"
+    ],
+    "correctAnswer": "16",
+    "explanation": "3x + 5 = 53 ⇒ 3x = 48 ⇒ x = 16."
+  },
+  {
+    "id": "math-algebra-consecutive-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 33. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "18",
+      "16",
+      "17",
+      "15"
+    ],
+    "correctAnswer": "16",
+    "explanation": "16 + 17 = 33."
+  },
+  {
+    "id": "math-algebra-perimeter-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 64 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "16 cm",
+      "32 cm",
+      "20 cm",
+      "64 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 64 ÷ 4 = 16 cm."
+  },
+  {
+    "id": "math-algebra-half-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 16. Số đó là bao nhiêu?",
+    "answers": [
+      "32",
+      "8",
+      "18",
+      "16"
+    ],
+    "correctAnswer": "32",
+    "explanation": "Số cần tìm = 16 × 2 = 32."
+  },
+  {
+    "id": "math-algebra-square-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 16. x² bằng bao nhiêu?",
+    "answers": [
+      "272",
+      "18",
+      "256",
+      "32"
+    ],
+    "correctAnswer": "256",
+    "explanation": "x² = 16 × 16 = 256."
+  },
+  {
+    "id": "math-algebra-two-variables-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 16, y = 3. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "35",
+      "22",
+      "38",
+      "19"
+    ],
+    "correctAnswer": "22",
+    "explanation": "16 + 2 × 3 = 22."
+  },
+  {
+    "id": "math-algebra-distributive-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 2",
+      "x + 6",
+      "6x",
+      "3x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-16",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 3 = 19, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Cộng 3",
+      "Nhân 3",
+      "Chia 3",
+      "Trừ 3"
+    ],
+    "correctAnswer": "Trừ 3",
+    "explanation": "Phải trừ 3 ở cả hai vế để loại 3 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 4 = 21.",
+    "answers": [
+      "16",
+      "17",
+      "21",
+      "18"
+    ],
+    "correctAnswer": "17",
+    "explanation": "x = 21 − 4 = 17."
+  },
+  {
+    "id": "math-algebra-subtract-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 4 = 13.",
+    "answers": [
+      "17",
+      "13",
+      "21",
+      "18"
+    ],
+    "correctAnswer": "17",
+    "explanation": "x = 13 + 4 = 17."
+  },
+  {
+    "id": "math-algebra-multiply-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 4x = 68.",
+    "answers": [
+      "17",
+      "21",
+      "16",
+      "4"
+    ],
+    "correctAnswer": "17",
+    "explanation": "x = 68 ÷ 4 = 17."
+  },
+  {
+    "id": "math-algebra-linear-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 4x + 6 = 74.",
+    "answers": [
+      "23",
+      "17",
+      "18",
+      "16"
+    ],
+    "correctAnswer": "17",
+    "explanation": "4x = 74 − 6 = 68, nên x = 17."
+  },
+  {
+    "id": "math-algebra-linear-minus-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 4x − 6 = 62.",
+    "answers": [
+      "17",
+      "18",
+      "16",
+      "68"
+    ],
+    "correctAnswer": "17",
+    "explanation": "4x = 62 + 6 = 68, nên x = 17."
+  },
+  {
+    "id": "math-algebra-expression-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 17. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "22",
+      "51",
+      "53",
+      "57"
+    ],
+    "correctAnswer": "53",
+    "explanation": "Thay x = 17: 3 × 17 + 2 = 53."
+  },
+  {
+    "id": "math-algebra-double-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 34. Số đó là bao nhiêu?",
+    "answers": [
+      "15",
+      "17",
+      "34",
+      "19"
+    ],
+    "correctAnswer": "17",
+    "explanation": "34 ÷ 2 = 17."
+  },
+  {
+    "id": "math-algebra-triple-plus-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 56. Số đó là bao nhiêu?",
+    "answers": [
+      "51",
+      "17",
+      "22",
+      "16"
+    ],
+    "correctAnswer": "17",
+    "explanation": "3x + 5 = 56 ⇒ 3x = 51 ⇒ x = 17."
+  },
+  {
+    "id": "math-algebra-consecutive-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 35. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "17",
+      "18",
+      "16",
+      "19"
+    ],
+    "correctAnswer": "17",
+    "explanation": "17 + 18 = 35."
+  },
+  {
+    "id": "math-algebra-perimeter-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 68 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "68 cm",
+      "17 cm",
+      "34 cm",
+      "21 cm"
+    ],
+    "correctAnswer": "17 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 68 ÷ 4 = 17 cm."
+  },
+  {
+    "id": "math-algebra-half-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 17. Số đó là bao nhiêu?",
+    "answers": [
+      "17",
+      "34",
+      "8.5",
+      "19"
+    ],
+    "correctAnswer": "34",
+    "explanation": "Số cần tìm = 17 × 2 = 34."
+  },
+  {
+    "id": "math-algebra-square-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 17. x² bằng bao nhiêu?",
+    "answers": [
+      "34",
+      "306",
+      "19",
+      "289"
+    ],
+    "correctAnswer": "289",
+    "explanation": "x² = 17 × 17 = 289."
+  },
+  {
+    "id": "math-algebra-two-variables-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 17, y = 4. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "25",
+      "42",
+      "21",
+      "38"
+    ],
+    "correctAnswer": "25",
+    "explanation": "17 + 2 × 4 = 25."
+  },
+  {
+    "id": "math-algebra-distributive-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "x + 6",
+      "6x",
+      "3x + 6",
+      "3x + 2"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-17",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 4 = 21, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Nhân 4",
+      "Chia 4",
+      "Trừ 4",
+      "Cộng 4"
+    ],
+    "correctAnswer": "Trừ 4",
+    "explanation": "Phải trừ 4 ở cả hai vế để loại 4 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 5 = 23.",
+    "answers": [
+      "19",
+      "17",
+      "18",
+      "23"
+    ],
+    "correctAnswer": "18",
+    "explanation": "x = 23 − 5 = 18."
+  },
+  {
+    "id": "math-algebra-subtract-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 5 = 13.",
+    "answers": [
+      "13",
+      "23",
+      "19",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "x = 13 + 5 = 18."
+  },
+  {
+    "id": "math-algebra-multiply-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 5x = 90.",
+    "answers": [
+      "23",
+      "17",
+      "5",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "x = 90 ÷ 5 = 18."
+  },
+  {
+    "id": "math-algebra-linear-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 5x + 7 = 97.",
+    "answers": [
+      "17",
+      "25",
+      "18",
+      "19"
+    ],
+    "correctAnswer": "18",
+    "explanation": "5x = 97 − 7 = 90, nên x = 18."
+  },
+  {
+    "id": "math-algebra-linear-minus-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 5x − 7 = 83.",
+    "answers": [
+      "19",
+      "17",
+      "90",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "5x = 83 + 7 = 90, nên x = 18."
+  },
+  {
+    "id": "math-algebra-expression-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 18. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "54",
+      "56",
+      "60",
+      "23"
+    ],
+    "correctAnswer": "56",
+    "explanation": "Thay x = 18: 3 × 18 + 2 = 56."
+  },
+  {
+    "id": "math-algebra-double-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 36. Số đó là bao nhiêu?",
+    "answers": [
+      "20",
+      "16",
+      "18",
+      "36"
+    ],
+    "correctAnswer": "18",
+    "explanation": "36 ÷ 2 = 18."
+  },
+  {
+    "id": "math-algebra-triple-plus-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 59. Số đó là bao nhiêu?",
+    "answers": [
+      "17",
+      "54",
+      "18",
+      "23"
+    ],
+    "correctAnswer": "18",
+    "explanation": "3x + 5 = 59 ⇒ 3x = 54 ⇒ x = 18."
+  },
+  {
+    "id": "math-algebra-consecutive-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 37. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "19",
+      "17",
+      "20",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "18 + 19 = 37."
+  },
+  {
+    "id": "math-algebra-perimeter-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 72 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "22 cm",
+      "72 cm",
+      "18 cm",
+      "36 cm"
+    ],
+    "correctAnswer": "18 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 72 ÷ 4 = 18 cm."
+  },
+  {
+    "id": "math-algebra-half-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 18. Số đó là bao nhiêu?",
+    "answers": [
+      "20",
+      "18",
+      "36",
+      "9"
+    ],
+    "correctAnswer": "36",
+    "explanation": "Số cần tìm = 18 × 2 = 36."
+  },
+  {
+    "id": "math-algebra-square-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 18. x² bằng bao nhiêu?",
+    "answers": [
+      "324",
+      "36",
+      "342",
+      "20"
+    ],
+    "correctAnswer": "324",
+    "explanation": "x² = 18 × 18 = 324."
+  },
+  {
+    "id": "math-algebra-two-variables-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 18, y = 5. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "46",
+      "23",
+      "41",
+      "28"
+    ],
+    "correctAnswer": "28",
+    "explanation": "18 + 2 × 5 = 28."
+  },
+  {
+    "id": "math-algebra-distributive-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "6x",
+      "3x + 6",
+      "3x + 2",
+      "x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-18",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 5 = 23, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Chia 5",
+      "Trừ 5",
+      "Cộng 5",
+      "Nhân 5"
+    ],
+    "correctAnswer": "Trừ 5",
+    "explanation": "Phải trừ 5 ở cả hai vế để loại 5 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 6 = 25.",
+    "answers": [
+      "25",
+      "20",
+      "18",
+      "19"
+    ],
+    "correctAnswer": "19",
+    "explanation": "x = 25 − 6 = 19."
+  },
+  {
+    "id": "math-algebra-subtract-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 6 = 13.",
+    "answers": [
+      "25",
+      "20",
+      "19",
+      "13"
+    ],
+    "correctAnswer": "19",
+    "explanation": "x = 13 + 6 = 19."
+  },
+  {
+    "id": "math-algebra-multiply-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 6x = 114.",
+    "answers": [
+      "18",
+      "6",
+      "19",
+      "25"
+    ],
+    "correctAnswer": "19",
+    "explanation": "x = 114 ÷ 6 = 19."
+  },
+  {
+    "id": "math-algebra-linear-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 6x + 8 = 122.",
+    "answers": [
+      "20",
+      "18",
+      "27",
+      "19"
+    ],
+    "correctAnswer": "19",
+    "explanation": "6x = 122 − 8 = 114, nên x = 19."
+  },
+  {
+    "id": "math-algebra-linear-minus-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 6x − 8 = 106.",
+    "answers": [
+      "18",
+      "114",
+      "19",
+      "20"
+    ],
+    "correctAnswer": "19",
+    "explanation": "6x = 106 + 8 = 114, nên x = 19."
+  },
+  {
+    "id": "math-algebra-expression-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 19. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "59",
+      "63",
+      "24",
+      "57"
+    ],
+    "correctAnswer": "59",
+    "explanation": "Thay x = 19: 3 × 19 + 2 = 59."
+  },
+  {
+    "id": "math-algebra-double-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 38. Số đó là bao nhiêu?",
+    "answers": [
+      "38",
+      "21",
+      "17",
+      "19"
+    ],
+    "correctAnswer": "19",
+    "explanation": "38 ÷ 2 = 19."
+  },
+  {
+    "id": "math-algebra-triple-plus-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 62. Số đó là bao nhiêu?",
+    "answers": [
+      "24",
+      "18",
+      "57",
+      "19"
+    ],
+    "correctAnswer": "19",
+    "explanation": "3x + 5 = 62 ⇒ 3x = 57 ⇒ x = 19."
+  },
+  {
+    "id": "math-algebra-consecutive-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 39. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "18",
+      "21",
+      "19",
+      "20"
+    ],
+    "correctAnswer": "19",
+    "explanation": "19 + 20 = 39."
+  },
+  {
+    "id": "math-algebra-perimeter-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 76 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "38 cm",
+      "23 cm",
+      "76 cm",
+      "19 cm"
+    ],
+    "correctAnswer": "19 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 76 ÷ 4 = 19 cm."
+  },
+  {
+    "id": "math-algebra-half-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 19. Số đó là bao nhiêu?",
+    "answers": [
+      "9.5",
+      "21",
+      "19",
+      "38"
+    ],
+    "correctAnswer": "38",
+    "explanation": "Số cần tìm = 19 × 2 = 38."
+  },
+  {
+    "id": "math-algebra-square-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 19. x² bằng bao nhiêu?",
+    "answers": [
+      "21",
+      "361",
+      "38",
+      "380"
+    ],
+    "correctAnswer": "361",
+    "explanation": "x² = 19 × 19 = 361."
+  },
+  {
+    "id": "math-algebra-two-variables-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 19, y = 6. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "25",
+      "44",
+      "31",
+      "50"
+    ],
+    "correctAnswer": "31",
+    "explanation": "19 + 2 × 6 = 31."
+  },
+  {
+    "id": "math-algebra-distributive-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 6",
+      "3x + 2",
+      "x + 6",
+      "6x"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-19",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 6 = 25, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Trừ 6",
+      "Cộng 6",
+      "Nhân 6",
+      "Chia 6"
+    ],
+    "correctAnswer": "Trừ 6",
+    "explanation": "Phải trừ 6 ở cả hai vế để loại 6 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 2 = 22.",
+    "answers": [
+      "22",
+      "21",
+      "19",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "explanation": "x = 22 − 2 = 20."
+  },
+  {
+    "id": "math-algebra-subtract-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 2 = 18.",
+    "answers": [
+      "22",
+      "21",
+      "20",
+      "18"
+    ],
+    "correctAnswer": "20",
+    "explanation": "x = 18 + 2 = 20."
+  },
+  {
+    "id": "math-algebra-multiply-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 2x = 40.",
+    "answers": [
+      "19",
+      "2",
+      "20",
+      "22"
+    ],
+    "correctAnswer": "20",
+    "explanation": "x = 40 ÷ 2 = 20."
+  },
+  {
+    "id": "math-algebra-linear-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 2x + 9 = 49.",
+    "answers": [
+      "21",
+      "19",
+      "29",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "explanation": "2x = 49 − 9 = 40, nên x = 20."
+  },
+  {
+    "id": "math-algebra-linear-minus-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 2x − 9 = 31.",
+    "answers": [
+      "19",
+      "40",
+      "20",
+      "21"
+    ],
+    "correctAnswer": "20",
+    "explanation": "2x = 31 + 9 = 40, nên x = 20."
+  },
+  {
+    "id": "math-algebra-expression-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 20. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "62",
+      "66",
+      "25",
+      "60"
+    ],
+    "correctAnswer": "62",
+    "explanation": "Thay x = 20: 3 × 20 + 2 = 62."
+  },
+  {
+    "id": "math-algebra-double-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 40. Số đó là bao nhiêu?",
+    "answers": [
+      "40",
+      "22",
+      "18",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "explanation": "40 ÷ 2 = 20."
+  },
+  {
+    "id": "math-algebra-triple-plus-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 65. Số đó là bao nhiêu?",
+    "answers": [
+      "25",
+      "19",
+      "60",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "explanation": "3x + 5 = 65 ⇒ 3x = 60 ⇒ x = 20."
+  },
+  {
+    "id": "math-algebra-consecutive-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 41. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "19",
+      "22",
+      "20",
+      "21"
+    ],
+    "correctAnswer": "20",
+    "explanation": "20 + 21 = 41."
+  },
+  {
+    "id": "math-algebra-perimeter-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 80 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "40 cm",
+      "24 cm",
+      "80 cm",
+      "20 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 80 ÷ 4 = 20 cm."
+  },
+  {
+    "id": "math-algebra-half-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 20. Số đó là bao nhiêu?",
+    "answers": [
+      "10",
+      "22",
+      "20",
+      "40"
+    ],
+    "correctAnswer": "40",
+    "explanation": "Số cần tìm = 20 × 2 = 40."
+  },
+  {
+    "id": "math-algebra-square-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 20. x² bằng bao nhiêu?",
+    "answers": [
+      "22",
+      "400",
+      "40",
+      "420"
+    ],
+    "correctAnswer": "400",
+    "explanation": "x² = 20 × 20 = 400."
+  },
+  {
+    "id": "math-algebra-two-variables-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 20, y = 2. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "22",
+      "42",
+      "24",
+      "44"
+    ],
+    "correctAnswer": "24",
+    "explanation": "20 + 2 × 2 = 24."
+  },
+  {
+    "id": "math-algebra-distributive-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 6",
+      "3x + 2",
+      "x + 6",
+      "6x"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-20",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 2 = 22, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Trừ 2",
+      "Cộng 2",
+      "Nhân 2",
+      "Chia 2"
+    ],
+    "correctAnswer": "Trừ 2",
+    "explanation": "Phải trừ 2 ở cả hai vế để loại 2 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 3 = 24.",
+    "answers": [
+      "22",
+      "20",
+      "21",
+      "24"
+    ],
+    "correctAnswer": "21",
+    "explanation": "x = 24 − 3 = 21."
+  },
+  {
+    "id": "math-algebra-subtract-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 3 = 18.",
+    "answers": [
+      "18",
+      "24",
+      "22",
+      "21"
+    ],
+    "correctAnswer": "21",
+    "explanation": "x = 18 + 3 = 21."
+  },
+  {
+    "id": "math-algebra-multiply-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 3x = 63.",
+    "answers": [
+      "24",
+      "20",
+      "3",
+      "21"
+    ],
+    "correctAnswer": "21",
+    "explanation": "x = 63 ÷ 3 = 21."
+  },
+  {
+    "id": "math-algebra-linear-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 3x + 3 = 66.",
+    "answers": [
+      "20",
+      "24",
+      "21",
+      "22"
+    ],
+    "correctAnswer": "21",
+    "explanation": "3x = 66 − 3 = 63, nên x = 21."
+  },
+  {
+    "id": "math-algebra-linear-minus-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 3x − 3 = 60.",
+    "answers": [
+      "22",
+      "20",
+      "63",
+      "21"
+    ],
+    "correctAnswer": "21",
+    "explanation": "3x = 60 + 3 = 63, nên x = 21."
+  },
+  {
+    "id": "math-algebra-expression-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 21. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "63",
+      "65",
+      "69",
+      "26"
+    ],
+    "correctAnswer": "65",
+    "explanation": "Thay x = 21: 3 × 21 + 2 = 65."
+  },
+  {
+    "id": "math-algebra-double-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 42. Số đó là bao nhiêu?",
+    "answers": [
+      "23",
+      "19",
+      "21",
+      "42"
+    ],
+    "correctAnswer": "21",
+    "explanation": "42 ÷ 2 = 21."
+  },
+  {
+    "id": "math-algebra-triple-plus-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 68. Số đó là bao nhiêu?",
+    "answers": [
+      "20",
+      "63",
+      "21",
+      "26"
+    ],
+    "correctAnswer": "21",
+    "explanation": "3x + 5 = 68 ⇒ 3x = 63 ⇒ x = 21."
+  },
+  {
+    "id": "math-algebra-consecutive-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 43. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "22",
+      "20",
+      "23",
+      "21"
+    ],
+    "correctAnswer": "21",
+    "explanation": "21 + 22 = 43."
+  },
+  {
+    "id": "math-algebra-perimeter-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 84 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "25 cm",
+      "84 cm",
+      "21 cm",
+      "42 cm"
+    ],
+    "correctAnswer": "21 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 84 ÷ 4 = 21 cm."
+  },
+  {
+    "id": "math-algebra-half-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 21. Số đó là bao nhiêu?",
+    "answers": [
+      "23",
+      "21",
+      "42",
+      "10.5"
+    ],
+    "correctAnswer": "42",
+    "explanation": "Số cần tìm = 21 × 2 = 42."
+  },
+  {
+    "id": "math-algebra-square-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 21. x² bằng bao nhiêu?",
+    "answers": [
+      "441",
+      "42",
+      "462",
+      "23"
+    ],
+    "correctAnswer": "441",
+    "explanation": "x² = 21 × 21 = 441."
+  },
+  {
+    "id": "math-algebra-two-variables-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 21, y = 3. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "48",
+      "24",
+      "45",
+      "27"
+    ],
+    "correctAnswer": "27",
+    "explanation": "21 + 2 × 3 = 27."
+  },
+  {
+    "id": "math-algebra-distributive-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "6x",
+      "3x + 6",
+      "3x + 2",
+      "x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-21",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 3 = 24, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Chia 3",
+      "Trừ 3",
+      "Cộng 3",
+      "Nhân 3"
+    ],
+    "correctAnswer": "Trừ 3",
+    "explanation": "Phải trừ 3 ở cả hai vế để loại 3 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 4 = 26.",
+    "answers": [
+      "21",
+      "22",
+      "26",
+      "23"
+    ],
+    "correctAnswer": "22",
+    "explanation": "x = 26 − 4 = 22."
+  },
+  {
+    "id": "math-algebra-subtract-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 4 = 18.",
+    "answers": [
+      "22",
+      "18",
+      "26",
+      "23"
+    ],
+    "correctAnswer": "22",
+    "explanation": "x = 18 + 4 = 22."
+  },
+  {
+    "id": "math-algebra-multiply-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 4x = 88.",
+    "answers": [
+      "22",
+      "26",
+      "21",
+      "4"
+    ],
+    "correctAnswer": "22",
+    "explanation": "x = 88 ÷ 4 = 22."
+  },
+  {
+    "id": "math-algebra-linear-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 4x + 4 = 92.",
+    "answers": [
+      "26",
+      "22",
+      "23",
+      "21"
+    ],
+    "correctAnswer": "22",
+    "explanation": "4x = 92 − 4 = 88, nên x = 22."
+  },
+  {
+    "id": "math-algebra-linear-minus-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 4x − 4 = 84.",
+    "answers": [
+      "22",
+      "23",
+      "21",
+      "88"
+    ],
+    "correctAnswer": "22",
+    "explanation": "4x = 84 + 4 = 88, nên x = 22."
+  },
+  {
+    "id": "math-algebra-expression-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 22. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "27",
+      "66",
+      "68",
+      "72"
+    ],
+    "correctAnswer": "68",
+    "explanation": "Thay x = 22: 3 × 22 + 2 = 68."
+  },
+  {
+    "id": "math-algebra-double-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 44. Số đó là bao nhiêu?",
+    "answers": [
+      "20",
+      "22",
+      "44",
+      "24"
+    ],
+    "correctAnswer": "22",
+    "explanation": "44 ÷ 2 = 22."
+  },
+  {
+    "id": "math-algebra-triple-plus-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 71. Số đó là bao nhiêu?",
+    "answers": [
+      "66",
+      "22",
+      "27",
+      "21"
+    ],
+    "correctAnswer": "22",
+    "explanation": "3x + 5 = 71 ⇒ 3x = 66 ⇒ x = 22."
+  },
+  {
+    "id": "math-algebra-consecutive-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 45. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "22",
+      "23",
+      "21",
+      "24"
+    ],
+    "correctAnswer": "22",
+    "explanation": "22 + 23 = 45."
+  },
+  {
+    "id": "math-algebra-perimeter-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 88 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "88 cm",
+      "22 cm",
+      "44 cm",
+      "26 cm"
+    ],
+    "correctAnswer": "22 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 88 ÷ 4 = 22 cm."
+  },
+  {
+    "id": "math-algebra-half-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 22. Số đó là bao nhiêu?",
+    "answers": [
+      "22",
+      "44",
+      "11",
+      "24"
+    ],
+    "correctAnswer": "44",
+    "explanation": "Số cần tìm = 22 × 2 = 44."
+  },
+  {
+    "id": "math-algebra-square-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 22. x² bằng bao nhiêu?",
+    "answers": [
+      "44",
+      "506",
+      "24",
+      "484"
+    ],
+    "correctAnswer": "484",
+    "explanation": "x² = 22 × 22 = 484."
+  },
+  {
+    "id": "math-algebra-two-variables-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 22, y = 4. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "30",
+      "52",
+      "26",
+      "48"
+    ],
+    "correctAnswer": "30",
+    "explanation": "22 + 2 × 4 = 30."
+  },
+  {
+    "id": "math-algebra-distributive-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "x + 6",
+      "6x",
+      "3x + 6",
+      "3x + 2"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-22",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 4 = 26, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Nhân 4",
+      "Chia 4",
+      "Trừ 4",
+      "Cộng 4"
+    ],
+    "correctAnswer": "Trừ 4",
+    "explanation": "Phải trừ 4 ở cả hai vế để loại 4 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 5 = 28.",
+    "answers": [
+      "23",
+      "28",
+      "24",
+      "22"
+    ],
+    "correctAnswer": "23",
+    "explanation": "x = 28 − 5 = 23."
+  },
+  {
+    "id": "math-algebra-subtract-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 5 = 18.",
+    "answers": [
+      "24",
+      "23",
+      "18",
+      "28"
+    ],
+    "correctAnswer": "23",
+    "explanation": "x = 18 + 5 = 23."
+  },
+  {
+    "id": "math-algebra-multiply-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 5x = 115.",
+    "answers": [
+      "5",
+      "23",
+      "28",
+      "22"
+    ],
+    "correctAnswer": "23",
+    "explanation": "x = 115 ÷ 5 = 23."
+  },
+  {
+    "id": "math-algebra-linear-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 5x + 5 = 120.",
+    "answers": [
+      "23",
+      "24",
+      "22",
+      "28"
+    ],
+    "correctAnswer": "23",
+    "explanation": "5x = 120 − 5 = 115, nên x = 23."
+  },
+  {
+    "id": "math-algebra-linear-minus-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 5x − 5 = 110.",
+    "answers": [
+      "115",
+      "23",
+      "24",
+      "22"
+    ],
+    "correctAnswer": "23",
+    "explanation": "5x = 110 + 5 = 115, nên x = 23."
+  },
+  {
+    "id": "math-algebra-expression-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 23. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "75",
+      "28",
+      "69",
+      "71"
+    ],
+    "correctAnswer": "71",
+    "explanation": "Thay x = 23: 3 × 23 + 2 = 71."
+  },
+  {
+    "id": "math-algebra-double-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 46. Số đó là bao nhiêu?",
+    "answers": [
+      "23",
+      "46",
+      "25",
+      "21"
+    ],
+    "correctAnswer": "23",
+    "explanation": "46 ÷ 2 = 23."
+  },
+  {
+    "id": "math-algebra-triple-plus-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 74. Số đó là bao nhiêu?",
+    "answers": [
+      "23",
+      "28",
+      "22",
+      "69"
+    ],
+    "correctAnswer": "23",
+    "explanation": "3x + 5 = 74 ⇒ 3x = 69 ⇒ x = 23."
+  },
+  {
+    "id": "math-algebra-consecutive-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 47. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "25",
+      "23",
+      "24",
+      "22"
+    ],
+    "correctAnswer": "23",
+    "explanation": "23 + 24 = 47."
+  },
+  {
+    "id": "math-algebra-perimeter-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 92 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "23 cm",
+      "46 cm",
+      "27 cm",
+      "92 cm"
+    ],
+    "correctAnswer": "23 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 92 ÷ 4 = 23 cm."
+  },
+  {
+    "id": "math-algebra-half-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 23. Số đó là bao nhiêu?",
+    "answers": [
+      "46",
+      "11.5",
+      "25",
+      "23"
+    ],
+    "correctAnswer": "46",
+    "explanation": "Số cần tìm = 23 × 2 = 46."
+  },
+  {
+    "id": "math-algebra-square-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 23. x² bằng bao nhiêu?",
+    "answers": [
+      "552",
+      "25",
+      "529",
+      "46"
+    ],
+    "correctAnswer": "529",
+    "explanation": "x² = 23 × 23 = 529."
+  },
+  {
+    "id": "math-algebra-two-variables-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 23, y = 5. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "51",
+      "33",
+      "56",
+      "28"
+    ],
+    "correctAnswer": "33",
+    "explanation": "23 + 2 × 5 = 33."
+  },
+  {
+    "id": "math-algebra-distributive-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 2",
+      "x + 6",
+      "6x",
+      "3x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-23",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 5 = 28, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Cộng 5",
+      "Nhân 5",
+      "Chia 5",
+      "Trừ 5"
+    ],
+    "correctAnswer": "Trừ 5",
+    "explanation": "Phải trừ 5 ở cả hai vế để loại 5 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 6 = 30.",
+    "answers": [
+      "30",
+      "25",
+      "23",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "explanation": "x = 30 − 6 = 24."
+  },
+  {
+    "id": "math-algebra-subtract-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 6 = 18.",
+    "answers": [
+      "30",
+      "25",
+      "24",
+      "18"
+    ],
+    "correctAnswer": "24",
+    "explanation": "x = 18 + 6 = 24."
+  },
+  {
+    "id": "math-algebra-multiply-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 6x = 144.",
+    "answers": [
+      "23",
+      "6",
+      "24",
+      "30"
+    ],
+    "correctAnswer": "24",
+    "explanation": "x = 144 ÷ 6 = 24."
+  },
+  {
+    "id": "math-algebra-linear-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 6x + 6 = 150.",
+    "answers": [
+      "25",
+      "23",
+      "30",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "explanation": "6x = 150 − 6 = 144, nên x = 24."
+  },
+  {
+    "id": "math-algebra-linear-minus-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 6x − 6 = 138.",
+    "answers": [
+      "23",
+      "144",
+      "24",
+      "25"
+    ],
+    "correctAnswer": "24",
+    "explanation": "6x = 138 + 6 = 144, nên x = 24."
+  },
+  {
+    "id": "math-algebra-expression-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 24. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "74",
+      "78",
+      "29",
+      "72"
+    ],
+    "correctAnswer": "74",
+    "explanation": "Thay x = 24: 3 × 24 + 2 = 74."
+  },
+  {
+    "id": "math-algebra-double-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 48. Số đó là bao nhiêu?",
+    "answers": [
+      "48",
+      "26",
+      "22",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "explanation": "48 ÷ 2 = 24."
+  },
+  {
+    "id": "math-algebra-triple-plus-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 77. Số đó là bao nhiêu?",
+    "answers": [
+      "29",
+      "23",
+      "72",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "explanation": "3x + 5 = 77 ⇒ 3x = 72 ⇒ x = 24."
+  },
+  {
+    "id": "math-algebra-consecutive-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 49. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "23",
+      "26",
+      "24",
+      "25"
+    ],
+    "correctAnswer": "24",
+    "explanation": "24 + 25 = 49."
+  },
+  {
+    "id": "math-algebra-perimeter-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 96 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "48 cm",
+      "28 cm",
+      "96 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "24 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 96 ÷ 4 = 24 cm."
+  },
+  {
+    "id": "math-algebra-half-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 24. Số đó là bao nhiêu?",
+    "answers": [
+      "12",
+      "26",
+      "24",
+      "48"
+    ],
+    "correctAnswer": "48",
+    "explanation": "Số cần tìm = 24 × 2 = 48."
+  },
+  {
+    "id": "math-algebra-square-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 24. x² bằng bao nhiêu?",
+    "answers": [
+      "26",
+      "576",
+      "48",
+      "600"
+    ],
+    "correctAnswer": "576",
+    "explanation": "x² = 24 × 24 = 576."
+  },
+  {
+    "id": "math-algebra-two-variables-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 24, y = 6. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "30",
+      "54",
+      "36",
+      "60"
+    ],
+    "correctAnswer": "36",
+    "explanation": "24 + 2 × 6 = 36."
+  },
+  {
+    "id": "math-algebra-distributive-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 6",
+      "3x + 2",
+      "x + 6",
+      "6x"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-24",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 6 = 30, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Trừ 6",
+      "Cộng 6",
+      "Nhân 6",
+      "Chia 6"
+    ],
+    "correctAnswer": "Trừ 6",
+    "explanation": "Phải trừ 6 ở cả hai vế để loại 6 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 2 = 27.",
+    "answers": [
+      "26",
+      "24",
+      "25",
+      "27"
+    ],
+    "correctAnswer": "25",
+    "explanation": "x = 27 − 2 = 25."
+  },
+  {
+    "id": "math-algebra-subtract-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 2 = 23.",
+    "answers": [
+      "23",
+      "27",
+      "26",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "explanation": "x = 23 + 2 = 25."
+  },
+  {
+    "id": "math-algebra-multiply-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 2x = 50.",
+    "answers": [
+      "27",
+      "24",
+      "2",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "explanation": "x = 50 ÷ 2 = 25."
+  },
+  {
+    "id": "math-algebra-linear-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 2x + 7 = 57.",
+    "answers": [
+      "24",
+      "32",
+      "25",
+      "26"
+    ],
+    "correctAnswer": "25",
+    "explanation": "2x = 57 − 7 = 50, nên x = 25."
+  },
+  {
+    "id": "math-algebra-linear-minus-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 2x − 7 = 43.",
+    "answers": [
+      "26",
+      "24",
+      "50",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "explanation": "2x = 43 + 7 = 50, nên x = 25."
+  },
+  {
+    "id": "math-algebra-expression-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 25. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "75",
+      "77",
+      "81",
+      "30"
+    ],
+    "correctAnswer": "77",
+    "explanation": "Thay x = 25: 3 × 25 + 2 = 77."
+  },
+  {
+    "id": "math-algebra-double-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 50. Số đó là bao nhiêu?",
+    "answers": [
+      "27",
+      "23",
+      "25",
+      "50"
+    ],
+    "correctAnswer": "25",
+    "explanation": "50 ÷ 2 = 25."
+  },
+  {
+    "id": "math-algebra-triple-plus-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 80. Số đó là bao nhiêu?",
+    "answers": [
+      "24",
+      "75",
+      "25",
+      "30"
+    ],
+    "correctAnswer": "25",
+    "explanation": "3x + 5 = 80 ⇒ 3x = 75 ⇒ x = 25."
+  },
+  {
+    "id": "math-algebra-consecutive-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 51. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "26",
+      "24",
+      "27",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "explanation": "25 + 26 = 51."
+  },
+  {
+    "id": "math-algebra-perimeter-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 100 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "29 cm",
+      "100 cm",
+      "25 cm",
+      "50 cm"
+    ],
+    "correctAnswer": "25 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 100 ÷ 4 = 25 cm."
+  },
+  {
+    "id": "math-algebra-half-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 25. Số đó là bao nhiêu?",
+    "answers": [
+      "27",
+      "25",
+      "50",
+      "12.5"
+    ],
+    "correctAnswer": "50",
+    "explanation": "Số cần tìm = 25 × 2 = 50."
+  },
+  {
+    "id": "math-algebra-square-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 25. x² bằng bao nhiêu?",
+    "answers": [
+      "625",
+      "50",
+      "650",
+      "27"
+    ],
+    "correctAnswer": "625",
+    "explanation": "x² = 25 × 25 = 625."
+  },
+  {
+    "id": "math-algebra-two-variables-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 25, y = 2. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "54",
+      "27",
+      "52",
+      "29"
+    ],
+    "correctAnswer": "29",
+    "explanation": "25 + 2 × 2 = 29."
+  },
+  {
+    "id": "math-algebra-distributive-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "6x",
+      "3x + 6",
+      "3x + 2",
+      "x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-25",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 2 = 27, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Chia 2",
+      "Trừ 2",
+      "Cộng 2",
+      "Nhân 2"
+    ],
+    "correctAnswer": "Trừ 2",
+    "explanation": "Phải trừ 2 ở cả hai vế để loại 2 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 3 = 29.",
+    "answers": [
+      "25",
+      "26",
+      "29",
+      "27"
+    ],
+    "correctAnswer": "26",
+    "explanation": "x = 29 − 3 = 26."
+  },
+  {
+    "id": "math-algebra-subtract-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 3 = 23.",
+    "answers": [
+      "26",
+      "23",
+      "29",
+      "27"
+    ],
+    "correctAnswer": "26",
+    "explanation": "x = 23 + 3 = 26."
+  },
+  {
+    "id": "math-algebra-multiply-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 3x = 78.",
+    "answers": [
+      "26",
+      "29",
+      "25",
+      "3"
+    ],
+    "correctAnswer": "26",
+    "explanation": "x = 78 ÷ 3 = 26."
+  },
+  {
+    "id": "math-algebra-linear-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 3x + 8 = 86.",
+    "answers": [
+      "34",
+      "26",
+      "27",
+      "25"
+    ],
+    "correctAnswer": "26",
+    "explanation": "3x = 86 − 8 = 78, nên x = 26."
+  },
+  {
+    "id": "math-algebra-linear-minus-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 3x − 8 = 70.",
+    "answers": [
+      "26",
+      "27",
+      "25",
+      "78"
+    ],
+    "correctAnswer": "26",
+    "explanation": "3x = 70 + 8 = 78, nên x = 26."
+  },
+  {
+    "id": "math-algebra-expression-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 26. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "31",
+      "78",
+      "80",
+      "84"
+    ],
+    "correctAnswer": "80",
+    "explanation": "Thay x = 26: 3 × 26 + 2 = 80."
+  },
+  {
+    "id": "math-algebra-double-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 52. Số đó là bao nhiêu?",
+    "answers": [
+      "24",
+      "26",
+      "52",
+      "28"
+    ],
+    "correctAnswer": "26",
+    "explanation": "52 ÷ 2 = 26."
+  },
+  {
+    "id": "math-algebra-triple-plus-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 83. Số đó là bao nhiêu?",
+    "answers": [
+      "78",
+      "26",
+      "31",
+      "25"
+    ],
+    "correctAnswer": "26",
+    "explanation": "3x + 5 = 83 ⇒ 3x = 78 ⇒ x = 26."
+  },
+  {
+    "id": "math-algebra-consecutive-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 53. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "26",
+      "27",
+      "25",
+      "28"
+    ],
+    "correctAnswer": "26",
+    "explanation": "26 + 27 = 53."
+  },
+  {
+    "id": "math-algebra-perimeter-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 104 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "104 cm",
+      "26 cm",
+      "52 cm",
+      "30 cm"
+    ],
+    "correctAnswer": "26 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 104 ÷ 4 = 26 cm."
+  },
+  {
+    "id": "math-algebra-half-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 26. Số đó là bao nhiêu?",
+    "answers": [
+      "26",
+      "52",
+      "13",
+      "28"
+    ],
+    "correctAnswer": "52",
+    "explanation": "Số cần tìm = 26 × 2 = 52."
+  },
+  {
+    "id": "math-algebra-square-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 26. x² bằng bao nhiêu?",
+    "answers": [
+      "52",
+      "702",
+      "28",
+      "676"
+    ],
+    "correctAnswer": "676",
+    "explanation": "x² = 26 × 26 = 676."
+  },
+  {
+    "id": "math-algebra-two-variables-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 26, y = 3. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "32",
+      "58",
+      "29",
+      "55"
+    ],
+    "correctAnswer": "32",
+    "explanation": "26 + 2 × 3 = 32."
+  },
+  {
+    "id": "math-algebra-distributive-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "x + 6",
+      "6x",
+      "3x + 6",
+      "3x + 2"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-26",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 3 = 29, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Nhân 3",
+      "Chia 3",
+      "Trừ 3",
+      "Cộng 3"
+    ],
+    "correctAnswer": "Trừ 3",
+    "explanation": "Phải trừ 3 ở cả hai vế để loại 3 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 4 = 31.",
+    "answers": [
+      "27",
+      "31",
+      "28",
+      "26"
+    ],
+    "correctAnswer": "27",
+    "explanation": "x = 31 − 4 = 27."
+  },
+  {
+    "id": "math-algebra-subtract-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 4 = 23.",
+    "answers": [
+      "28",
+      "27",
+      "23",
+      "31"
+    ],
+    "correctAnswer": "27",
+    "explanation": "x = 23 + 4 = 27."
+  },
+  {
+    "id": "math-algebra-multiply-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 4x = 108.",
+    "answers": [
+      "4",
+      "27",
+      "31",
+      "26"
+    ],
+    "correctAnswer": "27",
+    "explanation": "x = 108 ÷ 4 = 27."
+  },
+  {
+    "id": "math-algebra-linear-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 4x + 9 = 117.",
+    "answers": [
+      "27",
+      "28",
+      "26",
+      "36"
+    ],
+    "correctAnswer": "27",
+    "explanation": "4x = 117 − 9 = 108, nên x = 27."
+  },
+  {
+    "id": "math-algebra-linear-minus-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 4x − 9 = 99.",
+    "answers": [
+      "108",
+      "27",
+      "28",
+      "26"
+    ],
+    "correctAnswer": "27",
+    "explanation": "4x = 99 + 9 = 108, nên x = 27."
+  },
+  {
+    "id": "math-algebra-expression-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 27. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "87",
+      "32",
+      "81",
+      "83"
+    ],
+    "correctAnswer": "83",
+    "explanation": "Thay x = 27: 3 × 27 + 2 = 83."
+  },
+  {
+    "id": "math-algebra-double-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 54. Số đó là bao nhiêu?",
+    "answers": [
+      "27",
+      "54",
+      "29",
+      "25"
+    ],
+    "correctAnswer": "27",
+    "explanation": "54 ÷ 2 = 27."
+  },
+  {
+    "id": "math-algebra-triple-plus-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 86. Số đó là bao nhiêu?",
+    "answers": [
+      "27",
+      "32",
+      "26",
+      "81"
+    ],
+    "correctAnswer": "27",
+    "explanation": "3x + 5 = 86 ⇒ 3x = 81 ⇒ x = 27."
+  },
+  {
+    "id": "math-algebra-consecutive-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 55. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "29",
+      "27",
+      "28",
+      "26"
+    ],
+    "correctAnswer": "27",
+    "explanation": "27 + 28 = 55."
+  },
+  {
+    "id": "math-algebra-perimeter-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 108 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "27 cm",
+      "54 cm",
+      "31 cm",
+      "108 cm"
+    ],
+    "correctAnswer": "27 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 108 ÷ 4 = 27 cm."
+  },
+  {
+    "id": "math-algebra-half-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 27. Số đó là bao nhiêu?",
+    "answers": [
+      "54",
+      "13.5",
+      "29",
+      "27"
+    ],
+    "correctAnswer": "54",
+    "explanation": "Số cần tìm = 27 × 2 = 54."
+  },
+  {
+    "id": "math-algebra-square-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 27. x² bằng bao nhiêu?",
+    "answers": [
+      "756",
+      "29",
+      "729",
+      "54"
+    ],
+    "correctAnswer": "729",
+    "explanation": "x² = 27 × 27 = 729."
+  },
+  {
+    "id": "math-algebra-two-variables-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 27, y = 4. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "58",
+      "35",
+      "62",
+      "31"
+    ],
+    "correctAnswer": "35",
+    "explanation": "27 + 2 × 4 = 35."
+  },
+  {
+    "id": "math-algebra-distributive-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 2",
+      "x + 6",
+      "6x",
+      "3x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-27",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 4 = 31, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Cộng 4",
+      "Nhân 4",
+      "Chia 4",
+      "Trừ 4"
+    ],
+    "correctAnswer": "Trừ 4",
+    "explanation": "Phải trừ 4 ở cả hai vế để loại 4 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 5 = 33.",
+    "answers": [
+      "33",
+      "29",
+      "27",
+      "28"
+    ],
+    "correctAnswer": "28",
+    "explanation": "x = 33 − 5 = 28."
+  },
+  {
+    "id": "math-algebra-subtract-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 5 = 23.",
+    "answers": [
+      "33",
+      "29",
+      "28",
+      "23"
+    ],
+    "correctAnswer": "28",
+    "explanation": "x = 23 + 5 = 28."
+  },
+  {
+    "id": "math-algebra-multiply-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 5x = 140.",
+    "answers": [
+      "27",
+      "5",
+      "28",
+      "33"
+    ],
+    "correctAnswer": "28",
+    "explanation": "x = 140 ÷ 5 = 28."
+  },
+  {
+    "id": "math-algebra-linear-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 5x + 3 = 143.",
+    "answers": [
+      "29",
+      "27",
+      "31",
+      "28"
+    ],
+    "correctAnswer": "28",
+    "explanation": "5x = 143 − 3 = 140, nên x = 28."
+  },
+  {
+    "id": "math-algebra-linear-minus-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 5x − 3 = 137.",
+    "answers": [
+      "27",
+      "140",
+      "28",
+      "29"
+    ],
+    "correctAnswer": "28",
+    "explanation": "5x = 137 + 3 = 140, nên x = 28."
+  },
+  {
+    "id": "math-algebra-expression-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 28. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "86",
+      "90",
+      "33",
+      "84"
+    ],
+    "correctAnswer": "86",
+    "explanation": "Thay x = 28: 3 × 28 + 2 = 86."
+  },
+  {
+    "id": "math-algebra-double-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 56. Số đó là bao nhiêu?",
+    "answers": [
+      "56",
+      "30",
+      "26",
+      "28"
+    ],
+    "correctAnswer": "28",
+    "explanation": "56 ÷ 2 = 28."
+  },
+  {
+    "id": "math-algebra-triple-plus-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 89. Số đó là bao nhiêu?",
+    "answers": [
+      "33",
+      "27",
+      "84",
+      "28"
+    ],
+    "correctAnswer": "28",
+    "explanation": "3x + 5 = 89 ⇒ 3x = 84 ⇒ x = 28."
+  },
+  {
+    "id": "math-algebra-consecutive-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 57. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "27",
+      "30",
+      "28",
+      "29"
+    ],
+    "correctAnswer": "28",
+    "explanation": "28 + 29 = 57."
+  },
+  {
+    "id": "math-algebra-perimeter-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 112 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "56 cm",
+      "32 cm",
+      "112 cm",
+      "28 cm"
+    ],
+    "correctAnswer": "28 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 112 ÷ 4 = 28 cm."
+  },
+  {
+    "id": "math-algebra-half-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 28. Số đó là bao nhiêu?",
+    "answers": [
+      "14",
+      "30",
+      "28",
+      "56"
+    ],
+    "correctAnswer": "56",
+    "explanation": "Số cần tìm = 28 × 2 = 56."
+  },
+  {
+    "id": "math-algebra-square-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 28. x² bằng bao nhiêu?",
+    "answers": [
+      "30",
+      "784",
+      "56",
+      "812"
+    ],
+    "correctAnswer": "784",
+    "explanation": "x² = 28 × 28 = 784."
+  },
+  {
+    "id": "math-algebra-two-variables-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 28, y = 5. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "33",
+      "61",
+      "38",
+      "66"
+    ],
+    "correctAnswer": "38",
+    "explanation": "28 + 2 × 5 = 38."
+  },
+  {
+    "id": "math-algebra-distributive-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 6",
+      "3x + 2",
+      "x + 6",
+      "6x"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-28",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 5 = 33, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Trừ 5",
+      "Cộng 5",
+      "Nhân 5",
+      "Chia 5"
+    ],
+    "correctAnswer": "Trừ 5",
+    "explanation": "Phải trừ 5 ở cả hai vế để loại 5 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 6 = 35.",
+    "answers": [
+      "30",
+      "28",
+      "29",
+      "35"
+    ],
+    "correctAnswer": "29",
+    "explanation": "x = 35 − 6 = 29."
+  },
+  {
+    "id": "math-algebra-subtract-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "medium",
+    "question": "Tìm x: x − 6 = 23.",
+    "answers": [
+      "23",
+      "35",
+      "30",
+      "29"
+    ],
+    "correctAnswer": "29",
+    "explanation": "x = 23 + 6 = 29."
+  },
+  {
+    "id": "math-algebra-multiply-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "easy",
+    "question": "Tìm x: 6x = 174.",
+    "answers": [
+      "35",
+      "28",
+      "6",
+      "29"
+    ],
+    "correctAnswer": "29",
+    "explanation": "x = 174 ÷ 6 = 29."
+  },
+  {
+    "id": "math-algebra-linear-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 6x + 4 = 178.",
+    "answers": [
+      "28",
+      "33",
+      "29",
+      "30"
+    ],
+    "correctAnswer": "29",
+    "explanation": "6x = 178 − 4 = 174, nên x = 29."
+  },
+  {
+    "id": "math-algebra-linear-minus-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 6x − 4 = 170.",
+    "answers": [
+      "30",
+      "28",
+      "174",
+      "29"
+    ],
+    "correctAnswer": "29",
+    "explanation": "6x = 170 + 4 = 174, nên x = 29."
+  },
+  {
+    "id": "math-algebra-expression-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 29. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "87",
+      "89",
+      "93",
+      "34"
+    ],
+    "correctAnswer": "89",
+    "explanation": "Thay x = 29: 3 × 29 + 2 = 89."
+  },
+  {
+    "id": "math-algebra-double-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "easy",
+    "question": "Hai lần một số bằng 58. Số đó là bao nhiêu?",
+    "answers": [
+      "31",
+      "27",
+      "29",
+      "58"
+    ],
+    "correctAnswer": "29",
+    "explanation": "58 ÷ 2 = 29."
+  },
+  {
+    "id": "math-algebra-triple-plus-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "medium",
+    "question": "Ba lần một số cộng thêm 5 bằng 92. Số đó là bao nhiêu?",
+    "answers": [
+      "28",
+      "87",
+      "29",
+      "34"
+    ],
+    "correctAnswer": "29",
+    "explanation": "3x + 5 = 92 ⇒ 3x = 87 ⇒ x = 29."
+  },
+  {
+    "id": "math-algebra-consecutive-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "easy",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 59. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "30",
+      "28",
+      "31",
+      "29"
+    ],
+    "correctAnswer": "29",
+    "explanation": "29 + 30 = 59."
+  },
+  {
+    "id": "math-algebra-perimeter-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "medium",
+    "question": "Một hình vuông có chu vi 116 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "33 cm",
+      "116 cm",
+      "29 cm",
+      "58 cm"
+    ],
+    "correctAnswer": "29 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 116 ÷ 4 = 29 cm."
+  },
+  {
+    "id": "math-algebra-half-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 29. Số đó là bao nhiêu?",
+    "answers": [
+      "31",
+      "29",
+      "58",
+      "14.5"
+    ],
+    "correctAnswer": "58",
+    "explanation": "Số cần tìm = 29 × 2 = 58."
+  },
+  {
+    "id": "math-algebra-square-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "medium",
+    "question": "Cho x = 29. x² bằng bao nhiêu?",
+    "answers": [
+      "841",
+      "58",
+      "870",
+      "31"
+    ],
+    "correctAnswer": "841",
+    "explanation": "x² = 29 × 29 = 841."
+  },
+  {
+    "id": "math-algebra-two-variables-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "easy",
+    "question": "Cho x = 29, y = 6. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "70",
+      "35",
+      "64",
+      "41"
+    ],
+    "correctAnswer": "41",
+    "explanation": "29 + 2 × 6 = 41."
+  },
+  {
+    "id": "math-algebra-distributive-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "medium",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "6x",
+      "3x + 6",
+      "3x + 2",
+      "x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-29",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "easy",
+    "question": "Nếu x + 6 = 35, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Chia 6",
+      "Trừ 6",
+      "Cộng 6",
+      "Nhân 6"
+    ],
+    "correctAnswer": "Trừ 6",
+    "explanation": "Phải trừ 6 ở cả hai vế để loại 6 khỏi vế chứa x."
+  },
+  {
+    "id": "math-algebra-add-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-plus-a",
+    "difficulty": "hard",
+    "question": "Tìm x: x + 2 = 32.",
+    "answers": [
+      "30",
+      "32",
+      "31",
+      "29"
+    ],
+    "correctAnswer": "30",
+    "explanation": "x = 32 − 2 = 30."
+  },
+  {
+    "id": "math-algebra-subtract-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-x-minus-a",
+    "difficulty": "easy",
+    "question": "Tìm x: x − 2 = 28.",
+    "answers": [
+      "31",
+      "30",
+      "28",
+      "32"
+    ],
+    "correctAnswer": "30",
+    "explanation": "x = 28 + 2 = 30."
+  },
+  {
+    "id": "math-algebra-multiply-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-equals-b",
+    "difficulty": "medium",
+    "question": "Tìm x: 2x = 60.",
+    "answers": [
+      "2",
+      "30",
+      "32",
+      "29"
+    ],
+    "correctAnswer": "30",
+    "explanation": "x = 60 ÷ 2 = 30."
+  },
+  {
+    "id": "math-algebra-linear-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-plus-b",
+    "difficulty": "easy",
+    "question": "Giải phương trình 2x + 5 = 65.",
+    "answers": [
+      "30",
+      "31",
+      "29",
+      "35"
+    ],
+    "correctAnswer": "30",
+    "explanation": "2x = 65 − 5 = 60, nên x = 30."
+  },
+  {
+    "id": "math-algebra-linear-minus-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-ax-minus-b",
+    "difficulty": "medium",
+    "question": "Giải phương trình 2x − 5 = 55.",
+    "answers": [
+      "60",
+      "30",
+      "31",
+      "29"
+    ],
+    "correctAnswer": "30",
+    "explanation": "2x = 55 + 5 = 60, nên x = 30."
+  },
+  {
+    "id": "math-algebra-expression-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-evaluate-expression",
+    "difficulty": "hard",
+    "question": "Cho x = 30. Giá trị của 3x + 2 bằng bao nhiêu?",
+    "answers": [
+      "96",
+      "35",
+      "90",
+      "92"
+    ],
+    "correctAnswer": "92",
+    "explanation": "Thay x = 30: 3 × 30 + 2 = 92."
+  },
+  {
+    "id": "math-algebra-double-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-double-number",
+    "difficulty": "medium",
+    "question": "Hai lần một số bằng 60. Số đó là bao nhiêu?",
+    "answers": [
+      "30",
+      "60",
+      "32",
+      "28"
+    ],
+    "correctAnswer": "30",
+    "explanation": "60 ÷ 2 = 30."
+  },
+  {
+    "id": "math-algebra-triple-plus-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-word-equation",
+    "difficulty": "easy",
+    "question": "Ba lần một số cộng thêm 5 bằng 95. Số đó là bao nhiêu?",
+    "answers": [
+      "30",
+      "35",
+      "29",
+      "90"
+    ],
+    "correctAnswer": "30",
+    "explanation": "3x + 5 = 95 ⇒ 3x = 90 ⇒ x = 30."
+  },
+  {
+    "id": "math-algebra-consecutive-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-consecutive-numbers",
+    "difficulty": "medium",
+    "question": "Hai số tự nhiên liên tiếp có tổng là 61. Số nhỏ hơn là bao nhiêu?",
+    "answers": [
+      "32",
+      "30",
+      "31",
+      "29"
+    ],
+    "correctAnswer": "30",
+    "explanation": "30 + 31 = 61."
+  },
+  {
+    "id": "math-algebra-perimeter-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-from-perimeter",
+    "difficulty": "easy",
+    "question": "Một hình vuông có chu vi 120 cm. Gọi cạnh là x. Giá trị x bằng bao nhiêu?",
+    "answers": [
+      "30 cm",
+      "60 cm",
+      "34 cm",
+      "120 cm"
+    ],
+    "correctAnswer": "30 cm",
+    "explanation": "Cạnh = chu vi ÷ 4 = 120 ÷ 4 = 30 cm."
+  },
+  {
+    "id": "math-algebra-half-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-half-number",
+    "difficulty": "hard",
+    "question": "Một nửa của một số bằng 30. Số đó là bao nhiêu?",
+    "answers": [
+      "60",
+      "15",
+      "32",
+      "30"
+    ],
+    "correctAnswer": "60",
+    "explanation": "Số cần tìm = 30 × 2 = 60."
+  },
+  {
+    "id": "math-algebra-square-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-square-value",
+    "difficulty": "easy",
+    "question": "Cho x = 30. x² bằng bao nhiêu?",
+    "answers": [
+      "930",
+      "32",
+      "900",
+      "60"
+    ],
+    "correctAnswer": "900",
+    "explanation": "x² = 30 × 30 = 900."
+  },
+  {
+    "id": "math-algebra-two-variables-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-two-variables",
+    "difficulty": "medium",
+    "question": "Cho x = 30, y = 2. Giá trị x + 2y bằng bao nhiêu?",
+    "answers": [
+      "62",
+      "34",
+      "64",
+      "32"
+    ],
+    "correctAnswer": "34",
+    "explanation": "30 + 2 × 2 = 34."
+  },
+  {
+    "id": "math-algebra-distributive-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-distributive",
+    "difficulty": "easy",
+    "question": "Biểu thức 3(x + 2) tương đương với biểu thức nào?",
+    "answers": [
+      "3x + 2",
+      "x + 6",
+      "6x",
+      "3x + 6"
+    ],
+    "correctAnswer": "3x + 6",
+    "explanation": "Theo tính chất phân phối: 3(x + 2) = 3x + 6."
+  },
+  {
+    "id": "math-algebra-balance-30",
+    "category": "math",
+    "topic": "algebra",
+    "questionType": "algebra-balance",
+    "difficulty": "medium",
+    "question": "Nếu x + 2 = 32, muốn cô lập x thì cần thực hiện phép toán nào ở cả hai vế?",
+    "answers": [
+      "Cộng 2",
+      "Nhân 2",
+      "Chia 2",
+      "Trừ 2"
+    ],
+    "correctAnswer": "Trừ 2",
+    "explanation": "Phải trừ 2 ở cả hai vế để loại 2 khỏi vế chứa x."
+  }
+]

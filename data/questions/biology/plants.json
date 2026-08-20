@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "biology-b03-001",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Ở thực vật có hoa, cơ thể thường gồm những cơ quan chính nào?",
+    "answers": [
+      "Tim, phổi, gan và thận",
+      "Đầu, ngực và bụng",
+      "Rễ, thân, lá, hoa, quả và hạt",
+      "Não, tủy sống và dây thần kinh"
+    ],
+    "correctAnswer": "Rễ, thân, lá, hoa, quả và hạt",
+    "explanation": "Đáp án đúng: Rễ, thân, lá, hoa, quả và hạt. Các cơ quan này đảm nhiệm những chức năng khác nhau như hấp thu nước, vận chuyển chất, quang hợp và sinh sản."
+  },
+  {
+    "id": "biology-b03-002",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Cơ quan nào của cây thường nằm dưới đất và hấp thu nước cùng muối khoáng?",
+    "answers": [
+      "Quả",
+      "Rễ",
+      "Lá",
+      "Hoa"
+    ],
+    "correctAnswer": "Rễ",
+    "explanation": "Đáp án đúng: Rễ. Rễ giúp cây bám vào đất đồng thời hấp thu nước và các ion khoáng cần thiết cho hoạt động sống."
+  },
+  {
+    "id": "biology-b03-003",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Cơ quan nào thường nâng đỡ lá, hoa và quả của cây?",
+    "answers": [
+      "Rễ",
+      "Thân",
+      "Khí khổng",
+      "Hạt"
+    ],
+    "correctAnswer": "Thân",
+    "explanation": "Đáp án đúng: Thân. Thân giúp nâng đỡ các cơ quan phía trên mặt đất và chứa hệ thống mô dẫn vận chuyển các chất trong cây."
+  },
+  {
+    "id": "biology-b03-004",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Cơ quan nào của cây thường là nơi diễn ra phần lớn quá trình quang hợp?",
+    "answers": [
+      "Rễ",
+      "Hạt",
+      "Lá",
+      "Hoa"
+    ],
+    "correctAnswer": "Lá",
+    "explanation": "Đáp án đúng: Lá. Lá thường có diện tích bề mặt lớn và chứa nhiều tế bào giàu lục lạp, rất phù hợp cho việc hấp thụ ánh sáng và quang hợp."
+  },
+  {
+    "id": "biology-b03-005",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Ngoài hấp thu nước và khoáng chất, rễ còn có chức năng quan trọng nào?",
+    "answers": [
+      "Bơm máu",
+      "Giữ cây bám vào đất",
+      "Tạo âm thanh",
+      "Điều khiển thần kinh"
+    ],
+    "correctAnswer": "Giữ cây bám vào đất",
+    "explanation": "Đáp án đúng: Giữ cây bám vào đất. Hệ rễ giúp cố định cây trong đất, góp phần giúp cây đứng vững trước tác động của môi trường."
+  },
+  {
+    "id": "biology-b03-006",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Cấu trúc nhỏ mọc từ tế bào biểu bì rễ giúp tăng diện tích hấp thu được gọi là gì?",
+    "answers": [
+      "Nhị hoa",
+      "Lông hút",
+      "Khí khổng",
+      "Bao phấn"
+    ],
+    "correctAnswer": "Lông hút",
+    "explanation": "Đáp án đúng: Lông hút. Lông hút làm tăng đáng kể diện tích tiếp xúc giữa rễ với đất, hỗ trợ quá trình hấp thu nước và các ion khoáng."
+  },
+  {
+    "id": "biology-b03-007",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Nước từ đất đi vào tế bào lông hút chủ yếu nhờ quá trình nào?",
+    "answers": [
+      "Nguyên phân",
+      "Thụ phấn",
+      "Thẩm thấu",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Thẩm thấu",
+    "explanation": "Đáp án đúng: Thẩm thấu. Nước có thể di chuyển qua màng tế bào lông hút theo chênh lệch thế nước giữa đất và tế bào rễ."
+  },
+  {
+    "id": "biology-b03-008",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Một số loại rễ như củ cà rốt còn có chức năng đặc biệt nào?",
+    "answers": [
+      "Dự trữ chất dinh dưỡng",
+      "Nghe âm thanh",
+      "Bắt ánh sáng cho mắt",
+      "Bơm máu"
+    ],
+    "correctAnswer": "Dự trữ chất dinh dưỡng",
+    "explanation": "Đáp án đúng: Dự trữ chất dinh dưỡng. Ở một số loài, rễ biến đổi thành cơ quan dự trữ carbohydrate và nhiều chất cần thiết cho cây."
+  },
+  {
+    "id": "biology-b03-009",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Thân cây có vai trò quan trọng nào đối với việc vận chuyển vật chất?",
+    "answers": [
+      "Chỉ hấp thu nước trực tiếp từ không khí",
+      "Chỉ tạo hạt",
+      "Chỉ hấp thu ánh sáng",
+      "Vận chuyển nước, khoáng và chất hữu cơ giữa các cơ quan"
+    ],
+    "correctAnswer": "Vận chuyển nước, khoáng và chất hữu cơ giữa các cơ quan",
+    "explanation": "Đáp án đúng: Vận chuyển nước, khoáng và chất hữu cơ giữa các cơ quan. Trong thân có hệ thống mạch dẫn giúp kết nối rễ, lá và các bộ phận khác."
+  },
+  {
+    "id": "biology-b03-010",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Mô dẫn nào chủ yếu vận chuyển nước và ion khoáng từ rễ lên các phần phía trên của cây?",
+    "answers": [
+      "Mô phân sinh",
+      "Mạch rây",
+      "Mạch gỗ",
+      "Biểu bì"
+    ],
+    "correctAnswer": "Mạch gỗ",
+    "explanation": "Đáp án đúng: Mạch gỗ. Mạch gỗ chủ yếu vận chuyển nước và các ion khoáng từ hệ rễ tới thân, lá và các bộ phận khác."
+  },
+  {
+    "id": "biology-b03-011",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Mô dẫn nào chủ yếu vận chuyển các sản phẩm hữu cơ của quang hợp?",
+    "answers": [
+      "Mạch rây",
+      "Biểu bì",
+      "Lông hút",
+      "Mạch gỗ"
+    ],
+    "correctAnswer": "Mạch rây",
+    "explanation": "Đáp án đúng: Mạch rây. Mạch rây vận chuyển các chất hữu cơ, đặc biệt là đường, từ cơ quan nguồn tới những bộ phận đang sử dụng hoặc dự trữ chúng."
+  },
+  {
+    "id": "biology-b03-012",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Điểm khác biệt cơ bản giữa chức năng của mạch gỗ và mạch rây là gì?",
+    "answers": [
+      "Mạch gỗ chỉ có ở hoa, mạch rây chỉ có ở quả",
+      "Mạch gỗ chủ yếu dẫn nước và khoáng, mạch rây chủ yếu dẫn chất hữu cơ",
+      "Cả hai chỉ vận chuyển oxy",
+      "Cả hai đều không tham gia vận chuyển"
+    ],
+    "correctAnswer": "Mạch gỗ chủ yếu dẫn nước và khoáng, mạch rây chủ yếu dẫn chất hữu cơ",
+    "explanation": "Đáp án đúng: Mạch gỗ chủ yếu dẫn nước và khoáng, mạch rây chủ yếu dẫn chất hữu cơ. Đây là hai hệ thống mô dẫn quan trọng giúp các bộ phận của cây trao đổi vật chất."
+  },
+  {
+    "id": "biology-b03-013",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Sắc tố khiến phần lớn lá cây có màu xanh là gì?",
+    "answers": [
+      "Diệp lục",
+      "Keratin",
+      "Hemoglobin",
+      "Melanin"
+    ],
+    "correctAnswer": "Diệp lục",
+    "explanation": "Đáp án đúng: Diệp lục. Diệp lục là sắc tố quang hợp quan trọng, hấp thụ mạnh ánh sáng ở một số vùng bước sóng và phản xạ nhiều ánh sáng xanh lục."
+  },
+  {
+    "id": "biology-b03-014",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Diệp lục nằm chủ yếu trong bào quan nào của tế bào thực vật?",
+    "answers": [
+      "Ribosome",
+      "Nhân",
+      "Ty thể",
+      "Lục lạp"
+    ],
+    "correctAnswer": "Lục lạp",
+    "explanation": "Đáp án đúng: Lục lạp. Trong lục lạp có hệ thống màng chứa các sắc tố quang hợp, bao gồm diệp lục."
+  },
+  {
+    "id": "biology-b03-015",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Bề mặt lá thường rộng và tương đối mỏng mang lại lợi ích chủ yếu nào?",
+    "answers": [
+      "Giúp lá không bao giờ mất nước",
+      "Ngăn mọi khí đi vào lá",
+      "Thu nhận ánh sáng và trao đổi khí hiệu quả",
+      "Loại bỏ hoàn toàn nhu cầu quang hợp"
+    ],
+    "correctAnswer": "Thu nhận ánh sáng và trao đổi khí hiệu quả",
+    "explanation": "Đáp án đúng: Thu nhận ánh sáng và trao đổi khí hiệu quả. Hình dạng của nhiều loại lá giúp tăng khả năng tiếp nhận ánh sáng và rút ngắn khoảng cách khuếch tán khí."
+  },
+  {
+    "id": "biology-b03-016",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Quá trình thực vật sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ được gọi là gì?",
+    "answers": [
+      "Hô hấp",
+      "Quang hợp",
+      "Thoát hơi nước",
+      "Thụ phấn"
+    ],
+    "correctAnswer": "Quang hợp",
+    "explanation": "Đáp án đúng: Quang hợp. Thực vật sử dụng năng lượng ánh sáng để chuyển đổi carbon dioxide và nước thành các chất hữu cơ, đồng thời giải phóng oxy."
+  },
+  {
+    "id": "biology-b03-017",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Khí nào từ không khí được thực vật sử dụng làm nguyên liệu cho quá trình quang hợp?",
+    "answers": [
+      "Hydro",
+      "Oxy",
+      "Heli",
+      "Carbon dioxide"
+    ],
+    "correctAnswer": "Carbon dioxide",
+    "explanation": "Đáp án đúng: Carbon dioxide. Carbon dioxide đi vào lá và cung cấp nguồn carbon để cây tổng hợp các hợp chất hữu cơ."
+  },
+  {
+    "id": "biology-b03-018",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Ngoài carbon dioxide, nguyên liệu quan trọng khác của quang hợp là gì?",
+    "answers": [
+      "Protein",
+      "Cellulose",
+      "Nước",
+      "Oxy nguyên chất"
+    ],
+    "correctAnswer": "Nước",
+    "explanation": "Đáp án đúng: Nước. Nước được rễ hấp thu và vận chuyển tới lá, nơi nó tham gia các phản ứng của quá trình quang hợp."
+  },
+  {
+    "id": "biology-b03-019",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Nguồn năng lượng chủ yếu cung cấp cho quá trình quang hợp của cây xanh ngoài tự nhiên là gì?",
+    "answers": [
+      "Trọng lực",
+      "Ánh sáng Mặt Trời",
+      "Từ trường Trái Đất",
+      "Âm thanh"
+    ],
+    "correctAnswer": "Ánh sáng Mặt Trời",
+    "explanation": "Đáp án đúng: Ánh sáng Mặt Trời. Các sắc tố quang hợp hấp thụ năng lượng ánh sáng và chuyển đổi nó thành dạng năng lượng hóa học."
+  },
+  {
+    "id": "biology-b03-020",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Khí nào được giải phóng như một sản phẩm của quang hợp tạo oxy?",
+    "answers": [
+      "Methane",
+      "Heli",
+      "Nitơ",
+      "Oxy"
+    ],
+    "correctAnswer": "Oxy",
+    "explanation": "Đáp án đúng: Oxy. Trong quang hợp tạo oxy, sự phân tách nước giải phóng oxy phân tử ra môi trường."
+  },
+  {
+    "id": "biology-b03-021",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Phương trình tổng quát đơn giản hóa nào mô tả đúng quá trình quang hợp?",
+    "answers": [
+      "CO₂ + H₂O + ánh sáng → chất hữu cơ + O₂",
+      "N₂ + O₂ → glucose",
+      "Protein + O₂ → ánh sáng",
+      "O₂ + ánh sáng → CO₂ + nước"
+    ],
+    "correctAnswer": "CO₂ + H₂O + ánh sáng → chất hữu cơ + O₂",
+    "explanation": "Đáp án đúng: CO₂ + H₂O + ánh sáng → chất hữu cơ + O₂. Đây là cách biểu diễn khái quát quá trình thực vật sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ."
+  },
+  {
+    "id": "biology-b03-022",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Vai trò quan trọng của quang hợp đối với sinh giới là gì?",
+    "answers": [
+      "Tạo chất hữu cơ và góp phần cung cấp oxy",
+      "Ngăn thực vật tạo năng lượng",
+      "Loại bỏ toàn bộ oxy khỏi khí quyển",
+      "Chỉ tạo nhiệt mà không tạo chất hữu cơ"
+    ],
+    "correctAnswer": "Tạo chất hữu cơ và góp phần cung cấp oxy",
+    "explanation": "Đáp án đúng: Tạo chất hữu cơ và góp phần cung cấp oxy. Quang hợp là nền tảng của phần lớn chuỗi thức ăn và đóng vai trò rất lớn trong chu trình carbon cũng như oxy của Trái Đất."
+  },
+  {
+    "id": "biology-b03-023",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Thực vật có thực hiện hô hấp tế bào hay không?",
+    "answers": [
+      "Không, thực vật chỉ quang hợp",
+      "Có, thực vật cũng thực hiện hô hấp tế bào",
+      "Chỉ rễ cây mới hô hấp",
+      "Chỉ hoa mới hô hấp"
+    ],
+    "correctAnswer": "Có, thực vật cũng thực hiện hô hấp tế bào",
+    "explanation": "Đáp án đúng: Có, thực vật cũng thực hiện hô hấp tế bào. Các tế bào thực vật cần ATP để hoạt động nên chúng cũng phân giải các chất hữu cơ thông qua hô hấp tế bào."
+  },
+  {
+    "id": "biology-b03-024",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Quang hợp và hô hấp tế bào ở thực vật có phải là cùng một quá trình không?",
+    "answers": [
+      "Cả hai đều chỉ diễn ra ở rễ",
+      "Có, hoàn toàn giống nhau",
+      "Chỉ khác tên gọi",
+      "Không, đây là hai quá trình khác nhau"
+    ],
+    "correctAnswer": "Không, đây là hai quá trình khác nhau",
+    "explanation": "Đáp án đúng: Không, đây là hai quá trình khác nhau. Quang hợp tích lũy năng lượng vào chất hữu cơ, trong khi hô hấp tế bào khai thác năng lượng hóa học để tạo ATP."
+  },
+  {
+    "id": "biology-b03-025",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Các lỗ nhỏ trên biểu bì lá giúp trao đổi khí được gọi là gì?",
+    "answers": [
+      "Khí khổng",
+      "Lông hút",
+      "Mạch gỗ",
+      "Bao phấn"
+    ],
+    "correctAnswer": "Khí khổng",
+    "explanation": "Đáp án đúng: Khí khổng. Khí khổng là các lỗ nhỏ trên biểu bì, cho phép carbon dioxide đi vào và oxy cùng hơi nước có thể đi ra khỏi lá."
+  },
+  {
+    "id": "biology-b03-026",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Hai tế bào chuyên hóa điều khiển độ mở của một khí khổng được gọi là gì?",
+    "answers": [
+      "Tế bào thần kinh",
+      "Tế bào khí khổng",
+      "Tế bào hồng cầu",
+      "Tế bào lông hút"
+    ],
+    "correctAnswer": "Tế bào khí khổng",
+    "explanation": "Đáp án đúng: Tế bào khí khổng. Hai tế bào khí khổng thay đổi trạng thái trương nước để điều chỉnh độ mở của lỗ khí khổng."
+  },
+  {
+    "id": "biology-b03-027",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Việc đóng khí khổng trong điều kiện khô hạn có lợi ích quan trọng nào?",
+    "answers": [
+      "Làm cây hấp thu vô hạn CO₂",
+      "Giảm mất nước",
+      "Làm rễ biến mất",
+      "Ngăn hoàn toàn hô hấp tế bào"
+    ],
+    "correctAnswer": "Giảm mất nước",
+    "explanation": "Đáp án đúng: Giảm mất nước. Khi khí khổng đóng, lượng hơi nước thoát khỏi lá giảm, giúp cây hạn chế mất nước trong điều kiện bất lợi."
+  },
+  {
+    "id": "biology-b03-028",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Quá trình nước mất khỏi các bộ phận trên mặt đất của cây dưới dạng hơi được gọi là gì?",
+    "answers": [
+      "Thụ phấn",
+      "Nảy mầm",
+      "Thoát hơi nước",
+      "Thụ tinh"
+    ],
+    "correctAnswer": "Thoát hơi nước",
+    "explanation": "Đáp án đúng: Thoát hơi nước. Phần lớn sự thoát hơi nước ở nhiều loài thực vật diễn ra qua khí khổng trên lá."
+  },
+  {
+    "id": "biology-b03-029",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Thoát hơi nước ở lá góp phần quan trọng vào quá trình nào?",
+    "answers": [
+      "Ngăn rễ hấp thu khoáng",
+      "Tạo lực kéo hỗ trợ vận chuyển nước từ rễ lên lá",
+      "Biến toàn bộ lá thành hoa",
+      "Tạo hạt mà không cần hoa"
+    ],
+    "correctAnswer": "Tạo lực kéo hỗ trợ vận chuyển nước từ rễ lên lá",
+    "explanation": "Đáp án đúng: Tạo lực kéo hỗ trợ vận chuyển nước từ rễ lên lá. Sự bay hơi nước ở lá tạo sức căng trong cột nước của mạch gỗ, góp phần kéo nước lên phía trên."
+  },
+  {
+    "id": "biology-b03-030",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Ở thực vật có hoa, hoa có chức năng chính liên quan đến quá trình nào?",
+    "answers": [
+      "Sinh sản",
+      "Hô hấp duy nhất",
+      "Giữ cây đứng thẳng",
+      "Hấp thu nước từ đất"
+    ],
+    "correctAnswer": "Sinh sản",
+    "explanation": "Đáp án đúng: Sinh sản. Hoa chứa các cấu trúc sinh sản giúp thực vật thực hiện thụ phấn, thụ tinh và sau đó hình thành hạt."
+  },
+  {
+    "id": "biology-b03-031",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Bộ phận sinh sản đực của hoa được gọi là gì?",
+    "answers": [
+      "Đài hoa",
+      "Nhụy",
+      "Nhị",
+      "Cánh hoa"
+    ],
+    "correctAnswer": "Nhị",
+    "explanation": "Đáp án đúng: Nhị. Nhị là cơ quan sinh sản đực của hoa, thường gồm chỉ nhị và bao phấn."
+  },
+  {
+    "id": "biology-b03-032",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Bao phấn của hoa có vai trò tạo ra cấu trúc nào?",
+    "answers": [
+      "Rễ",
+      "Lá",
+      "Quả",
+      "Hạt phấn"
+    ],
+    "correctAnswer": "Hạt phấn",
+    "explanation": "Đáp án đúng: Hạt phấn. Bao phấn là phần của nhị, nơi hình thành các hạt phấn mang thể giao tử đực ở thực vật có hoa."
+  },
+  {
+    "id": "biology-b03-033",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Bộ phận sinh sản cái của hoa thường được gọi là gì?",
+    "answers": [
+      "Đài hoa",
+      "Nhị",
+      "Nhụy",
+      "Cánh hoa"
+    ],
+    "correctAnswer": "Nhụy",
+    "explanation": "Đáp án đúng: Nhụy. Nhụy thường gồm đầu nhụy, vòi nhụy và bầu nhụy; bên trong bầu nhụy chứa các noãn."
+  },
+  {
+    "id": "biology-b03-034",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Noãn của thực vật có hoa nằm trong bộ phận nào?",
+    "answers": [
+      "Bầu nhụy",
+      "Cánh hoa",
+      "Bao phấn",
+      "Đài hoa"
+    ],
+    "correctAnswer": "Bầu nhụy",
+    "explanation": "Đáp án đúng: Bầu nhụy. Bầu nhụy chứa một hoặc nhiều noãn; sau thụ tinh, noãn có thể phát triển thành hạt."
+  },
+  {
+    "id": "biology-b03-035",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Sự chuyển hạt phấn từ bao phấn tới đầu nhụy được gọi là gì?",
+    "answers": [
+      "Thoát hơi nước",
+      "Thụ phấn",
+      "Nảy mầm",
+      "Thụ tinh"
+    ],
+    "correctAnswer": "Thụ phấn",
+    "explanation": "Đáp án đúng: Thụ phấn. Đây là bước quan trọng trong sinh sản hữu tính của thực vật có hoa, đưa hạt phấn tới vị trí thích hợp để tiếp tục quá trình sinh sản."
+  },
+  {
+    "id": "biology-b03-036",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Tác nhân nào có thể giúp vận chuyển hạt phấn giữa các hoa?",
+    "answers": [
+      "Chỉ có đất",
+      "Gió hoặc động vật",
+      "Chỉ có trọng lực",
+      "Chỉ có đá"
+    ],
+    "correctAnswer": "Gió hoặc động vật",
+    "explanation": "Đáp án đúng: Gió hoặc động vật. Nhiều loài thực vật nhờ gió, côn trùng, chim hoặc các động vật khác để vận chuyển hạt phấn."
+  },
+  {
+    "id": "biology-b03-037",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Hoa được thụ phấn nhờ côn trùng thường có đặc điểm nào giúp thu hút chúng?",
+    "answers": [
+      "Luôn hoàn toàn không có cánh",
+      "Luôn sống dưới lòng đất",
+      "Không bao giờ tạo hạt phấn",
+      "Có thể có màu sắc, mùi hoặc mật hoa hấp dẫn"
+    ],
+    "correctAnswer": "Có thể có màu sắc, mùi hoặc mật hoa hấp dẫn",
+    "explanation": "Đáp án đúng: Có thể có màu sắc, mùi hoặc mật hoa hấp dẫn. Những đặc điểm này có thể thu hút các loài thụ phấn tới hoa và hỗ trợ vận chuyển hạt phấn."
+  },
+  {
+    "id": "biology-b03-038",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Ong có vai trò sinh thái quan trọng nào đối với nhiều loài thực vật có hoa?",
+    "answers": [
+      "Tạo mạch gỗ",
+      "Giúp thụ phấn",
+      "Sản xuất diệp lục",
+      "Tạo rễ cho cây"
+    ],
+    "correctAnswer": "Giúp thụ phấn",
+    "explanation": "Đáp án đúng: Giúp thụ phấn. Khi ong tìm mật hoặc phấn hoa, hạt phấn có thể bám vào cơ thể chúng và được chuyển tới những hoa khác."
+  },
+  {
+    "id": "biology-b03-039",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Sau khi hạt phấn thích hợp nảy mầm trên đầu nhụy, cấu trúc nào phát triển hướng về phía noãn?",
+    "answers": [
+      "Ống phấn",
+      "Khí khổng",
+      "Rễ chính",
+      "Mạch gỗ"
+    ],
+    "correctAnswer": "Ống phấn",
+    "explanation": "Đáp án đúng: Ống phấn. Ống phấn phát triển qua vòi nhụy và tạo con đường để các tế bào tinh đi tới túi phôi trong noãn."
+  },
+  {
+    "id": "biology-b03-040",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Sau quá trình thụ tinh ở thực vật có hoa, noãn thường phát triển thành gì?",
+    "answers": [
+      "Hạt",
+      "Khí khổng",
+      "Thân",
+      "Rễ"
+    ],
+    "correctAnswer": "Hạt",
+    "explanation": "Đáp án đúng: Hạt. Sau thụ tinh, noãn phát triển thành hạt chứa phôi và các cấu trúc hỗ trợ cho sự phát triển của cây thế hệ mới."
+  },
+  {
+    "id": "biology-b03-041",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Sau thụ tinh, bầu nhụy của nhiều loài thực vật có hoa phát triển thành gì?",
+    "answers": [
+      "Quả",
+      "Lông hút",
+      "Rễ",
+      "Khí khổng"
+    ],
+    "correctAnswer": "Quả",
+    "explanation": "Đáp án đúng: Quả. Ở nhiều loài thực vật có hoa, bầu nhụy phát triển thành quả, trong khi các noãn bên trong phát triển thành hạt."
+  },
+  {
+    "id": "biology-b03-042",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Chức năng quan trọng của hạt là gì?",
+    "answers": [
+      "Hấp thu ánh sáng thay cho lá",
+      "Bơm nước lên lá",
+      "Chứa và bảo vệ phôi của cây thế hệ mới",
+      "Tạo khí khổng"
+    ],
+    "correctAnswer": "Chứa và bảo vệ phôi của cây thế hệ mới",
+    "explanation": "Đáp án đúng: Chứa và bảo vệ phôi của cây thế hệ mới. Hạt còn có thể chứa hoặc đi kèm nguồn dinh dưỡng giúp phôi phát triển trong giai đoạn đầu."
+  },
+  {
+    "id": "biology-b03-043",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Một chức năng quan trọng của quả đối với nhiều loài thực vật là gì?",
+    "answers": [
+      "Tạo toàn bộ nước cho cây",
+      "Thực hiện chức năng của mạch gỗ",
+      "Thay thế hoàn toàn rễ",
+      "Bảo vệ và hỗ trợ phát tán hạt"
+    ],
+    "correctAnswer": "Bảo vệ và hỗ trợ phát tán hạt",
+    "explanation": "Đáp án đúng: Bảo vệ và hỗ trợ phát tán hạt. Quả bao quanh hạt và ở nhiều loài còn giúp hạt được phát tán nhờ động vật, gió, nước hoặc các cơ chế khác."
+  },
+  {
+    "id": "biology-b03-044",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Hạt và quả có thể được phát tán nhờ những tác nhân nào?",
+    "answers": [
+      "Chỉ nhiệt độ",
+      "Chỉ ánh sáng",
+      "Chỉ đất",
+      "Gió, nước và động vật"
+    ],
+    "correctAnswer": "Gió, nước và động vật",
+    "explanation": "Đáp án đúng: Gió, nước và động vật. Thực vật có nhiều cơ chế phát tán khác nhau giúp hạt rời khỏi cây mẹ và mở rộng khu vực sinh sống."
+  },
+  {
+    "id": "biology-b03-045",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Hạt có cấu trúc nhẹ hoặc dạng cánh thường thích nghi với hình thức phát tán nào?",
+    "answers": [
+      "Nhờ mạch gỗ",
+      "Nhờ gió",
+      "Nhờ động đất",
+      "Nhờ ánh sáng"
+    ],
+    "correctAnswer": "Nhờ gió",
+    "explanation": "Đáp án đúng: Nhờ gió. Khối lượng nhỏ và các cấu trúc giúp tăng lực cản không khí có thể khiến hạt được gió mang đi xa."
+  },
+  {
+    "id": "biology-b03-046",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Quả có thịt ngọt thường có thể hỗ trợ phát tán hạt theo cách nào?",
+    "answers": [
+      "Biến hạt thành khí",
+      "Làm hạt biến thành rễ ngay lập tức",
+      "Thu hút động vật ăn quả và mang hạt đi nơi khác",
+      "Ngăn mọi động vật tới gần"
+    ],
+    "correctAnswer": "Thu hút động vật ăn quả và mang hạt đi nơi khác",
+    "explanation": "Đáp án đúng: Thu hút động vật ăn quả và mang hạt đi nơi khác. Đây là một chiến lược phát tán phổ biến ở nhiều loài thực vật."
+  },
+  {
+    "id": "biology-b03-047",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Quá trình phôi trong hạt bắt đầu phát triển thành cây con được gọi là gì?",
+    "answers": [
+      "Thoát hơi nước",
+      "Thụ phấn",
+      "Nảy mầm",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Nảy mầm",
+    "explanation": "Đáp án đúng: Nảy mầm. Khi gặp điều kiện thích hợp, phôi trong hạt tiếp tục phát triển và hình thành cây con."
+  },
+  {
+    "id": "biology-b03-048",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Điều kiện nào thường cần thiết để nhiều loại hạt nảy mầm?",
+    "answers": [
+      "Không cần oxy",
+      "Không cần nước",
+      "Nước, oxy và nhiệt độ thích hợp",
+      "Chỉ ánh sáng cực mạnh"
+    ],
+    "correctAnswer": "Nước, oxy và nhiệt độ thích hợp",
+    "explanation": "Đáp án đúng: Nước, oxy và nhiệt độ thích hợp. Nước kích hoạt nhiều quá trình chuyển hóa, oxy phục vụ hô hấp và nhiệt độ thích hợp giúp enzyme hoạt động hiệu quả."
+  },
+  {
+    "id": "biology-b03-049",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Trong giai đoạn đầu nảy mầm, cây con lấy phần lớn năng lượng từ đâu trước khi quang hợp mạnh?",
+    "answers": [
+      "Đất tạo ATP trực tiếp",
+      "Mạch gỗ của cây khác",
+      "Không khí tạo glucose trực tiếp",
+      "Chất dự trữ trong hạt"
+    ],
+    "correctAnswer": "Chất dự trữ trong hạt",
+    "explanation": "Đáp án đúng: Chất dự trữ trong hạt. Trước khi lá phát triển đầy đủ và quang hợp hiệu quả, cây con sử dụng nguồn chất dinh dưỡng dự trữ trong hạt."
+  },
+  {
+    "id": "biology-b03-050",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Cây mới hình thành từ thân, rễ hoặc lá của cây mẹ mà không qua sự kết hợp giao tử thuộc hình thức sinh sản nào?",
+    "answers": [
+      "Sinh sản sinh dưỡng",
+      "Giảm phân בלבד",
+      "Thụ phấn chéo",
+      "Sinh sản hữu tính"
+    ],
+    "correctAnswer": "Sinh sản sinh dưỡng",
+    "explanation": "Đáp án đúng: Sinh sản sinh dưỡng. Đây là một dạng sinh sản vô tính ở thực vật, trong đó cây mới phát triển từ các cơ quan sinh dưỡng của cây mẹ."
+  },
+  {
+    "id": "biology-b03-051",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Khoai tây có thể sinh sản sinh dưỡng tự nhiên thông qua bộ phận nào?",
+    "answers": [
+      "Củ thân",
+      "Hoa בלבד",
+      "Khí khổng",
+      "Hạt phấn בלבד"
+    ],
+    "correctAnswer": "Củ thân",
+    "explanation": "Đáp án đúng: Củ thân. Củ khoai tây là thân biến đổi có các mắt chứa chồi, từ đó có thể phát triển thành cây mới."
+  },
+  {
+    "id": "biology-b03-052",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Phương pháp nhân giống bằng cách cắt một phần thân cây rồi cho hình thành rễ mới được gọi là gì?",
+    "answers": [
+      "Thụ phấn",
+      "Nảy mầm",
+      "Giâm cành",
+      "Thụ tinh"
+    ],
+    "correctAnswer": "Giâm cành",
+    "explanation": "Đáp án đúng: Giâm cành. Người trồng lấy một đoạn thân hoặc cành thích hợp và tạo điều kiện để nó hình thành rễ, từ đó phát triển thành cây mới."
+  },
+  {
+    "id": "biology-b03-053",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "easy",
+    "question": "Hiện tượng thân cây có xu hướng sinh trưởng về phía ánh sáng được gọi là gì?",
+    "answers": [
+      "Thoát hơi nước",
+      "Hướng sáng",
+      "Hướng trọng lực",
+      "Thụ tinh"
+    ],
+    "correctAnswer": "Hướng sáng",
+    "explanation": "Đáp án đúng: Hướng sáng. Hướng sáng là phản ứng sinh trưởng định hướng của thực vật trước tác nhân ánh sáng."
+  },
+  {
+    "id": "biology-b03-054",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Rễ cây thường sinh trưởng theo hướng của trọng lực. Hiện tượng này được gọi là gì?",
+    "answers": [
+      "Hướng sáng dương",
+      "Quang hợp âm",
+      "Thụ phấn chéo",
+      "Hướng trọng lực dương"
+    ],
+    "correctAnswer": "Hướng trọng lực dương",
+    "explanation": "Đáp án đúng: Hướng trọng lực dương. Rễ chính của nhiều loài có xu hướng sinh trưởng theo chiều tác dụng của trọng lực."
+  },
+  {
+    "id": "biology-b03-055",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Thân cây thường có xu hướng sinh trưởng ngược chiều trọng lực, được gọi là gì?",
+    "answers": [
+      "Thụ phấn",
+      "Hướng trọng lực âm",
+      "Hướng nước dương",
+      "Hướng trọng lực dương"
+    ],
+    "correctAnswer": "Hướng trọng lực âm",
+    "explanation": "Đáp án đúng: Hướng trọng lực âm. Chồi và thân của nhiều loài thường phát triển ngược chiều tác dụng của trọng lực, giúp cây vươn lên phía trên."
+  },
+  {
+    "id": "biology-b03-056",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Rễ cây có xu hướng sinh trưởng về vùng đất có độ ẩm thích hợp thể hiện dạng hướng động nào?",
+    "answers": [
+      "Hướng nước",
+      "Hướng âm thanh",
+      "Hướng tiếp xúc",
+      "Hướng sáng"
+    ],
+    "correctAnswer": "Hướng nước",
+    "explanation": "Đáp án đúng: Hướng nước. Hướng nước giúp hệ rễ điều chỉnh sinh trưởng theo sự phân bố của nước trong môi trường đất."
+  },
+  {
+    "id": "biology-b03-057",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Tua cuốn của một số cây quấn quanh giá đỡ khi tiếp xúc là ví dụ của hiện tượng nào?",
+    "answers": [
+      "Thụ phấn",
+      "Hướng tiếp xúc",
+      "Hướng sáng",
+      "Hướng nước"
+    ],
+    "correctAnswer": "Hướng tiếp xúc",
+    "explanation": "Đáp án đúng: Hướng tiếp xúc. Kích thích cơ học do tiếp xúc với vật thể có thể làm thay đổi tốc độ sinh trưởng ở các phía của tua cuốn, khiến nó quấn quanh giá đỡ."
+  },
+  {
+    "id": "biology-b03-058",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Nhóm hormone thực vật nào nổi tiếng với vai trò điều hòa sự kéo dài tế bào và hướng sáng?",
+    "answers": [
+      "Testosterone",
+      "Insulin",
+      "Adrenaline",
+      "Auxin"
+    ],
+    "correctAnswer": "Auxin",
+    "explanation": "Đáp án đúng: Auxin. Auxin là nhóm hormone thực vật quan trọng tham gia điều hòa sinh trưởng, kéo dài tế bào và nhiều phản ứng hướng động."
+  },
+  {
+    "id": "biology-b03-059",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Hormone thực vật nào thường liên quan mạnh đến quá trình chín của nhiều loại quả?",
+    "answers": [
+      "Insulin",
+      "Adrenaline",
+      "Ethylene",
+      "Thyroxine"
+    ],
+    "correctAnswer": "Ethylene",
+    "explanation": "Đáp án đúng: Ethylene. Ethylene là hormone thực vật dạng khí có vai trò quan trọng trong quá trình chín của nhiều loại quả và nhiều phản ứng phát triển khác."
+  },
+  {
+    "id": "biology-b03-060",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Hormone abscisic acid (ABA) có vai trò nổi bật nào khi cây gặp điều kiện thiếu nước?",
+    "answers": [
+      "Thúc đẩy đóng khí khổng để hạn chế mất nước",
+      "Làm khí khổng luôn mở tối đa",
+      "Biến lá thành rễ",
+      "Ngăn rễ hấp thu nước"
+    ],
+    "correctAnswer": "Thúc đẩy đóng khí khổng để hạn chế mất nước",
+    "explanation": "Đáp án đúng: Thúc đẩy đóng khí khổng để hạn chế mất nước. ABA là hormone quan trọng trong phản ứng của cây trước stress thiếu nước."
+  },
+  {
+    "id": "biology-b03-061",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Thứ tự nào mô tả hợp lý đường vận chuyển nước từ đất tới không khí qua cây?",
+    "answers": [
+      "Không khí → rễ → quả → đất",
+      "Đất → hạt → bao phấn → không khí",
+      "Đất → rễ → mạch gỗ → lá → khí khổng → không khí",
+      "Đất → hoa → mạch rây → rễ → không khí"
+    ],
+    "correctAnswer": "Đất → rễ → mạch gỗ → lá → khí khổng → không khí",
+    "explanation": "Đáp án đúng: Đất → rễ → mạch gỗ → lá → khí khổng → không khí. Nước được rễ hấp thu, vận chuyển chủ yếu qua mạch gỗ tới lá rồi phần lớn thoát ra ngoài dưới dạng hơi nước."
+  },
+  {
+    "id": "biology-b03-062",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Nếu một cây không thể hấp thu đủ nước từ đất trong thời gian dài, hiện tượng nào dễ xảy ra?",
+    "answers": [
+      "Cây tạo ra nước vô hạn",
+      "Quang hợp tăng vô hạn",
+      "Rễ biến thành hoa ngay lập tức",
+      "Cây mất sức trương và có thể héo"
+    ],
+    "correctAnswer": "Cây mất sức trương và có thể héo",
+    "explanation": "Đáp án đúng: Cây mất sức trương và có thể héo. Thiếu nước làm giảm sức trương của tế bào và ảnh hưởng đến quang hợp, vận chuyển chất cùng nhiều hoạt động sinh lý khác."
+  },
+  {
+    "id": "biology-b03-063",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Tại sao cây cần ánh sáng nhưng cũng cần nước và carbon dioxide để quang hợp?",
+    "answers": [
+      "Ánh sáng cung cấp năng lượng còn nước và CO₂ cung cấp nguyên liệu cho quá trình",
+      "Nước chỉ dùng để làm mát và không liên quan quang hợp",
+      "CO₂ chỉ dùng để tạo rễ",
+      "Ánh sáng tự biến hoàn toàn thành glucose mà không cần nguyên liệu"
+    ],
+    "correctAnswer": "Ánh sáng cung cấp năng lượng còn nước và CO₂ cung cấp nguyên liệu cho quá trình",
+    "explanation": "Đáp án đúng: Ánh sáng cung cấp năng lượng còn nước và CO₂ cung cấp nguyên liệu cho quá trình. Quang hợp cần đồng thời nguồn năng lượng và các nguyên liệu hóa học để tổng hợp chất hữu cơ."
+  },
+  {
+    "id": "biology-b03-064",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Nếu khí khổng đóng trong thời gian dài, quá trình quang hợp có thể giảm chủ yếu vì nguyên nhân nào?",
+    "answers": [
+      "Mạch gỗ lập tức biến mất",
+      "Lượng CO₂ đi vào lá bị hạn chế",
+      "Cây mất toàn bộ DNA",
+      "Lục lạp biến thành ty thể"
+    ],
+    "correctAnswer": "Lượng CO₂ đi vào lá bị hạn chế",
+    "explanation": "Đáp án đúng: Lượng CO₂ đi vào lá bị hạn chế. Đóng khí khổng giúp giảm mất nước nhưng đồng thời hạn chế sự khuếch tán carbon dioxide vào lá, từ đó có thể làm giảm tốc độ quang hợp."
+  },
+  {
+    "id": "biology-b03-065",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Sự phối hợp nào giúp cây vận chuyển sản phẩm quang hợp từ lá tới các cơ quan cần sử dụng hoặc dự trữ?",
+    "answers": [
+      "Hạt tạo CO₂ và lông hút vận chuyển CO₂",
+      "Rễ tạo ánh sáng và mạch gỗ vận chuyển ánh sáng",
+      "Hoa tạo nước và khí khổng vận chuyển nước",
+      "Lá tạo chất hữu cơ và mạch rây vận chuyển chúng"
+    ],
+    "correctAnswer": "Lá tạo chất hữu cơ và mạch rây vận chuyển chúng",
+    "explanation": "Đáp án đúng: Lá tạo chất hữu cơ và mạch rây vận chuyển chúng. Các cơ quan quang hợp như lá có thể đóng vai trò nguồn, còn mạch rây phân phối đường tới rễ, quả, hạt và các mô đang sinh trưởng."
+  },
+  {
+    "id": "biology-b03-066",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Thứ tự cơ bản nào đúng trong quá trình sinh sản hữu tính của nhiều thực vật có hoa?",
+    "answers": [
+      "Ra hoa → thụ phấn → thụ tinh → hình thành hạt và quả",
+      "Thụ tinh → ra hoa → tạo rễ → thụ phấn",
+      "Nảy mầm → thụ tinh → ra hoa → thụ phấn",
+      "Tạo quả → tạo hoa → thụ phấn → tạo rễ"
+    ],
+    "correctAnswer": "Ra hoa → thụ phấn → thụ tinh → hình thành hạt và quả",
+    "explanation": "Đáp án đúng: Ra hoa → thụ phấn → thụ tinh → hình thành hạt và quả. Sau khi hoa hình thành, quá trình thụ phấn đưa hạt phấn tới đầu nhụy, tiếp theo là thụ tinh và sự phát triển của hạt cùng quả."
+  },
+  {
+    "id": "biology-b03-067",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Vì sao hệ rễ phát triển rộng có thể mang lại lợi thế cho cây?",
+    "answers": [
+      "Loại bỏ nhu cầu quang hợp",
+      "Giúp cây không cần hô hấp",
+      "Tăng khả năng khai thác nước và khoáng trong đất",
+      "Giúp cây không cần lá"
+    ],
+    "correctAnswer": "Tăng khả năng khai thác nước và khoáng trong đất",
+    "explanation": "Đáp án đúng: Tăng khả năng khai thác nước và khoáng trong đất. Hệ rễ phân nhánh rộng tạo diện tích tiếp xúc lớn với đất và giúp cây tiếp cận nguồn tài nguyên ở nhiều vị trí."
+  },
+  {
+    "id": "biology-b03-068",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "medium",
+    "question": "Tại sao cây xanh có vai trò quan trọng trong nhiều hệ sinh thái?",
+    "answers": [
+      "Chúng chỉ tiêu thụ chất hữu cơ từ động vật",
+      "Chúng không tham gia chuỗi thức ăn",
+      "Chúng tạo chất hữu cơ từ năng lượng ánh sáng và là nguồn thức ăn cho nhiều sinh vật",
+      "Chúng không trao đổi vật chất với môi trường"
+    ],
+    "correctAnswer": "Chúng tạo chất hữu cơ từ năng lượng ánh sáng và là nguồn thức ăn cho nhiều sinh vật",
+    "explanation": "Đáp án đúng: Chúng tạo chất hữu cơ từ năng lượng ánh sáng và là nguồn thức ăn cho nhiều sinh vật. Thực vật là nhóm sinh vật sản xuất quan trọng, tạo nền tảng năng lượng cho rất nhiều chuỗi và lưới thức ăn."
+  },
+  {
+    "id": "biology-b03-069",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Nguồn carbon tạo nên phần lớn chất hữu cơ của cây xanh ban đầu đến chủ yếu từ đâu?",
+    "answers": [
+      "Khoáng chất trong đất",
+      "Ánh sáng Mặt Trời",
+      "Carbon dioxide trong môi trường",
+      "Oxy trong đất"
+    ],
+    "correctAnswer": "Carbon dioxide trong môi trường",
+    "explanation": "Đáp án đúng: Carbon dioxide trong môi trường. Carbon trong CO₂ được cố định trong quá trình quang hợp và trở thành thành phần của carbohydrate cùng nhiều hợp chất hữu cơ khác của cây."
+  },
+  {
+    "id": "biology-b03-070",
+    "category": "biology",
+    "topic": "plants",
+    "difficulty": "hard",
+    "question": "Nhận định nào mô tả đầy đủ nhất sự phối hợp giữa rễ, thân và lá?",
+    "answers": [
+      "Ba cơ quan hoạt động hoàn toàn độc lập",
+      "Rễ chỉ giữ cây, thân không vận chuyển chất, lá chỉ chứa nước",
+      "Rễ quang hợp thay lá, thân tạo hạt, lá hút khoáng từ đất",
+      "Rễ hấp thu nước và khoáng, thân chứa hệ dẫn, lá quang hợp và trao đổi khí"
+    ],
+    "correctAnswer": "Rễ hấp thu nước và khoáng, thân chứa hệ dẫn, lá quang hợp và trao đổi khí",
+    "explanation": "Đáp án đúng: Rễ hấp thu nước và khoáng, thân chứa hệ dẫn, lá quang hợp và trao đổi khí. Các cơ quan sinh dưỡng của thực vật phối hợp thành một hệ thống thống nhất giúp cây thu nhận tài nguyên, vận chuyển vật chất, tạo chất hữu cơ và duy trì sự sống."
+  }
+]

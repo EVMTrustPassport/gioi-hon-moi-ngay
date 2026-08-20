@@ -1,0 +1,7042 @@
+[
+  {
+    "id": "math-theory-practical-kilometer-meter",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "unit-length-km-m",
+    "difficulty": "easy",
+    "question": "Một kilômét bằng bao nhiêu mét?",
+    "answers": [
+      "10 mét",
+      "10000 mét",
+      "1000 mét",
+      "100 mét"
+    ],
+    "correctAnswer": "1000 mét",
+    "explanation": "1 km = 1000 m."
+  },
+  {
+    "id": "math-theory-practical-meter-centimeter",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "unit-length-m-cm",
+    "difficulty": "easy",
+    "question": "Một mét bằng bao nhiêu xentimét?",
+    "answers": [
+      "1000 cm",
+      "1 cm",
+      "100 cm",
+      "10 cm"
+    ],
+    "correctAnswer": "100 cm",
+    "explanation": "1 m = 100 cm."
+  },
+  {
+    "id": "math-theory-practical-kilogram-gram",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "unit-mass-kg-g",
+    "difficulty": "easy",
+    "question": "Một kilôgam bằng bao nhiêu gam?",
+    "answers": [
+      "10 g",
+      "10000 g",
+      "1000 g",
+      "100 g"
+    ],
+    "correctAnswer": "1000 g",
+    "explanation": "1 kg = 1000 g."
+  },
+  {
+    "id": "math-theory-practical-hour-minute",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "unit-time-hour-minute",
+    "difficulty": "easy",
+    "question": "Một giờ bằng bao nhiêu phút?",
+    "answers": [
+      "100 phút",
+      "30 phút",
+      "24 phút",
+      "60 phút"
+    ],
+    "correctAnswer": "60 phút",
+    "explanation": "1 giờ = 60 phút."
+  },
+  {
+    "id": "math-theory-practical-minute-second",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "unit-time-minute-second",
+    "difficulty": "easy",
+    "question": "Một phút bằng bao nhiêu giây?",
+    "answers": [
+      "24 giây",
+      "60 giây",
+      "100 giây",
+      "30 giây"
+    ],
+    "correctAnswer": "60 giây",
+    "explanation": "1 phút = 60 giây."
+  },
+  {
+    "id": "math-practical-shopping-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 20.000 đồng. Mua 4 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "60.000 đồng",
+      "80.000 đồng",
+      "24.000 đồng",
+      "100.000 đồng"
+    ],
+    "correctAnswer": "80.000 đồng",
+    "explanation": "20.000 × 4 = 80.000 đồng."
+  },
+  {
+    "id": "math-practical-change-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 80.000 đồng. Khách đưa 130.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "25.000 đồng",
+      "50.000 đồng",
+      "80.000 đồng",
+      "130.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "130.000 − 80.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 88.000 đồng được chia đều cho 4 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "88.000 đồng",
+      "26.000 đồng",
+      "21.000 đồng",
+      "22.000 đồng"
+    ],
+    "correctAnswer": "22.000 đồng",
+    "explanation": "88.000 ÷ 4 = 22.000 đồng."
+  },
+  {
+    "id": "math-practical-time-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "3 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "300 phút",
+      "63 phút",
+      "180 phút",
+      "90 phút"
+    ],
+    "correctAnswer": "180 phút",
+    "explanation": "1 giờ = 60 phút, nên 3 giờ = 180 phút."
+  },
+  {
+    "id": "math-practical-distance-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 32 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "64 km",
+      "34 km",
+      "32 km",
+      "96 km"
+    ],
+    "correctAnswer": "64 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 32 × 2 = 64 km."
+  },
+  {
+    "id": "math-practical-find-time-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 160 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "4 giờ",
+      "5 giờ",
+      "3 giờ",
+      "40 giờ"
+    ],
+    "correctAnswer": "4 giờ",
+    "explanation": "Thời gian = 160 ÷ 40 = 4 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "3000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "0.3 km",
+      "3 km",
+      "30 km",
+      "300 km"
+    ],
+    "correctAnswer": "3 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "3 kg bằng bao nhiêu gam?",
+    "answers": [
+      "300 g",
+      "30 g",
+      "1003 g",
+      "3000 g"
+    ],
+    "correctAnswer": "3000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "3 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "300 ml",
+      "30 ml",
+      "1003 ml",
+      "3000 ml"
+    ],
+    "correctAnswer": "3000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 12 sản phẩm mỗi ngày. Trong 4 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "48",
+      "16",
+      "60",
+      "12"
+    ],
+    "correctAnswer": "48",
+    "explanation": "12 × 4 = 48 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 20 chiếc bánh chia đều cho 4 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "5",
+      "4",
+      "6",
+      "16"
+    ],
+    "correctAnswer": "5",
+    "explanation": "20 ÷ 4 = 5."
+  },
+  {
+    "id": "math-practical-age-future-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 12 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "22",
+      "12",
+      "17",
+      "7"
+    ],
+    "correctAnswer": "17",
+    "explanation": "12 + 5 = 17."
+  },
+  {
+    "id": "math-practical-weeks-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "3 tuần có bao nhiêu ngày?",
+    "answers": [
+      "30 ngày",
+      "10 ngày",
+      "21 ngày",
+      "15 ngày"
+    ],
+    "correctAnswer": "21 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 3 tuần = 21 ngày."
+  },
+  {
+    "id": "math-practical-saving-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 22.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "28.000 đồng",
+      "110.000 đồng",
+      "22.000 đồng",
+      "132.000 đồng"
+    ],
+    "correctAnswer": "132.000 đồng",
+    "explanation": "22.000 × 6 = 132.000 đồng."
+  },
+  {
+    "id": "math-practical-room-2",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 6 m, rộng 5 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "30 m²",
+      "22 m²",
+      "11 m²",
+      "35 m²"
+    ],
+    "correctAnswer": "30 m²",
+    "explanation": "Diện tích = 6 × 5 = 30 m²."
+  },
+  {
+    "id": "math-practical-shopping-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 25.000 đồng. Mua 5 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "125.000 đồng",
+      "30.000 đồng",
+      "150.000 đồng",
+      "100.000 đồng"
+    ],
+    "correctAnswer": "125.000 đồng",
+    "explanation": "25.000 × 5 = 125.000 đồng."
+  },
+  {
+    "id": "math-practical-change-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 125.000 đồng. Khách đưa 175.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "125.000 đồng",
+      "175.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "175.000 − 125.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 115.000 đồng được chia đều cho 5 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "28.000 đồng",
+      "22.000 đồng",
+      "23.000 đồng",
+      "115.000 đồng"
+    ],
+    "correctAnswer": "23.000 đồng",
+    "explanation": "115.000 ÷ 5 = 23.000 đồng."
+  },
+  {
+    "id": "math-practical-time-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "4 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "120 phút",
+      "400 phút",
+      "64 phút",
+      "240 phút"
+    ],
+    "correctAnswer": "240 phút",
+    "explanation": "1 giờ = 60 phút, nên 4 giờ = 240 phút."
+  },
+  {
+    "id": "math-practical-distance-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 33 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "99 km",
+      "66 km",
+      "35 km",
+      "33 km"
+    ],
+    "correctAnswer": "66 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 33 × 2 = 66 km."
+  },
+  {
+    "id": "math-practical-find-time-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 200 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "40 giờ",
+      "5 giờ",
+      "6 giờ",
+      "4 giờ"
+    ],
+    "correctAnswer": "5 giờ",
+    "explanation": "Thời gian = 200 ÷ 40 = 5 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "4000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "4 km",
+      "40 km",
+      "400 km",
+      "0.4 km"
+    ],
+    "correctAnswer": "4 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "4 kg bằng bao nhiêu gam?",
+    "answers": [
+      "40 g",
+      "1004 g",
+      "4000 g",
+      "400 g"
+    ],
+    "correctAnswer": "4000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "4 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "40 ml",
+      "1004 ml",
+      "4000 ml",
+      "400 ml"
+    ],
+    "correctAnswer": "4000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 13 sản phẩm mỗi ngày. Trong 5 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "13",
+      "65",
+      "18",
+      "78"
+    ],
+    "correctAnswer": "65",
+    "explanation": "13 × 5 = 65 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 30 chiếc bánh chia đều cho 5 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "25",
+      "6",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "30 ÷ 5 = 6."
+  },
+  {
+    "id": "math-practical-age-future-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 13 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "8",
+      "23",
+      "13",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "explanation": "13 + 5 = 18."
+  },
+  {
+    "id": "math-practical-weeks-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "4 tuần có bao nhiêu ngày?",
+    "answers": [
+      "20 ngày",
+      "40 ngày",
+      "11 ngày",
+      "28 ngày"
+    ],
+    "correctAnswer": "28 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 4 tuần = 28 ngày."
+  },
+  {
+    "id": "math-practical-saving-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 23.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "115.000 đồng",
+      "23.000 đồng",
+      "138.000 đồng",
+      "29.000 đồng"
+    ],
+    "correctAnswer": "138.000 đồng",
+    "explanation": "23.000 × 6 = 138.000 đồng."
+  },
+  {
+    "id": "math-practical-room-3",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 7 m, rộng 6 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "48 m²",
+      "42 m²",
+      "26 m²",
+      "13 m²"
+    ],
+    "correctAnswer": "42 m²",
+    "explanation": "Diện tích = 7 × 6 = 42 m²."
+  },
+  {
+    "id": "math-practical-shopping-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 30.000 đồng. Mua 6 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "36.000 đồng",
+      "210.000 đồng",
+      "150.000 đồng",
+      "180.000 đồng"
+    ],
+    "correctAnswer": "180.000 đồng",
+    "explanation": "30.000 × 6 = 180.000 đồng."
+  },
+  {
+    "id": "math-practical-change-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 180.000 đồng. Khách đưa 230.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "180.000 đồng",
+      "230.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "230.000 − 180.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 144.000 đồng được chia đều cho 6 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "23.000 đồng",
+      "24.000 đồng",
+      "144.000 đồng",
+      "30.000 đồng"
+    ],
+    "correctAnswer": "24.000 đồng",
+    "explanation": "144.000 ÷ 6 = 24.000 đồng."
+  },
+  {
+    "id": "math-practical-time-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "5 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "300 phút",
+      "150 phút",
+      "500 phút",
+      "65 phút"
+    ],
+    "correctAnswer": "300 phút",
+    "explanation": "1 giờ = 60 phút, nên 5 giờ = 300 phút."
+  },
+  {
+    "id": "math-practical-distance-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 34 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "34 km",
+      "102 km",
+      "68 km",
+      "36 km"
+    ],
+    "correctAnswer": "68 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 34 × 2 = 68 km."
+  },
+  {
+    "id": "math-practical-find-time-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 80 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "1 giờ",
+      "40 giờ",
+      "2 giờ",
+      "3 giờ"
+    ],
+    "correctAnswer": "2 giờ",
+    "explanation": "Thời gian = 80 ÷ 40 = 2 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "5000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "50 km",
+      "500 km",
+      "0.5 km",
+      "5 km"
+    ],
+    "correctAnswer": "5 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "5 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1005 g",
+      "5000 g",
+      "500 g",
+      "50 g"
+    ],
+    "correctAnswer": "5000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "5 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1005 ml",
+      "5000 ml",
+      "500 ml",
+      "50 ml"
+    ],
+    "correctAnswer": "5000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 14 sản phẩm mỗi ngày. Trong 6 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "98",
+      "14",
+      "84",
+      "20"
+    ],
+    "correctAnswer": "84",
+    "explanation": "14 × 6 = 84 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 18 chiếc bánh chia đều cho 6 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "4",
+      "12",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "18 ÷ 6 = 3."
+  },
+  {
+    "id": "math-practical-age-future-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 14 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "19",
+      "9",
+      "24",
+      "14"
+    ],
+    "correctAnswer": "19",
+    "explanation": "14 + 5 = 19."
+  },
+  {
+    "id": "math-practical-weeks-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "5 tuần có bao nhiêu ngày?",
+    "answers": [
+      "35 ngày",
+      "25 ngày",
+      "50 ngày",
+      "12 ngày"
+    ],
+    "correctAnswer": "35 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 5 tuần = 35 ngày."
+  },
+  {
+    "id": "math-practical-saving-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 24.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "24.000 đồng",
+      "144.000 đồng",
+      "30.000 đồng",
+      "120.000 đồng"
+    ],
+    "correctAnswer": "144.000 đồng",
+    "explanation": "24.000 × 6 = 144.000 đồng."
+  },
+  {
+    "id": "math-practical-room-4",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 8 m, rộng 3 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "11 m²",
+      "27 m²",
+      "24 m²",
+      "22 m²"
+    ],
+    "correctAnswer": "24 m²",
+    "explanation": "Diện tích = 8 × 3 = 24 m²."
+  },
+  {
+    "id": "math-practical-shopping-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 35.000 đồng. Mua 2 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "105.000 đồng",
+      "35.000 đồng",
+      "70.000 đồng",
+      "37.000 đồng"
+    ],
+    "correctAnswer": "70.000 đồng",
+    "explanation": "35.000 × 2 = 70.000 đồng."
+  },
+  {
+    "id": "math-practical-change-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 70.000 đồng. Khách đưa 120.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "120.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng",
+      "70.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "120.000 − 70.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 175.000 đồng được chia đều cho 7 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "25.000 đồng",
+      "175.000 đồng",
+      "32.000 đồng",
+      "24.000 đồng"
+    ],
+    "correctAnswer": "25.000 đồng",
+    "explanation": "175.000 ÷ 7 = 25.000 đồng."
+  },
+  {
+    "id": "math-practical-time-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "1 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "61 phút",
+      "60 phút",
+      "30 phút",
+      "100 phút"
+    ],
+    "correctAnswer": "60 phút",
+    "explanation": "1 giờ = 60 phút, nên 1 giờ = 60 phút."
+  },
+  {
+    "id": "math-practical-distance-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 35 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "37 km",
+      "35 km",
+      "105 km",
+      "70 km"
+    ],
+    "correctAnswer": "70 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 35 × 2 = 70 km."
+  },
+  {
+    "id": "math-practical-find-time-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 120 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "4 giờ",
+      "2 giờ",
+      "40 giờ",
+      "3 giờ"
+    ],
+    "correctAnswer": "3 giờ",
+    "explanation": "Thời gian = 120 ÷ 40 = 3 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "6000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "600 km",
+      "0.6 km",
+      "6 km",
+      "60 km"
+    ],
+    "correctAnswer": "6 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "6 kg bằng bao nhiêu gam?",
+    "answers": [
+      "6000 g",
+      "600 g",
+      "60 g",
+      "1006 g"
+    ],
+    "correctAnswer": "6000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "6 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "6000 ml",
+      "600 ml",
+      "60 ml",
+      "1006 ml"
+    ],
+    "correctAnswer": "6000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 15 sản phẩm mỗi ngày. Trong 7 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "22",
+      "120",
+      "15",
+      "105"
+    ],
+    "correctAnswer": "105",
+    "explanation": "15 × 7 = 105 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 28 chiếc bánh chia đều cho 7 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "7",
+      "5",
+      "21",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "28 ÷ 7 = 4."
+  },
+  {
+    "id": "math-practical-age-future-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 15 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "15",
+      "20",
+      "10",
+      "25"
+    ],
+    "correctAnswer": "20",
+    "explanation": "15 + 5 = 20."
+  },
+  {
+    "id": "math-practical-weeks-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "6 tuần có bao nhiêu ngày?",
+    "answers": [
+      "13 ngày",
+      "42 ngày",
+      "30 ngày",
+      "60 ngày"
+    ],
+    "correctAnswer": "42 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 6 tuần = 42 ngày."
+  },
+  {
+    "id": "math-practical-saving-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 25.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "150.000 đồng",
+      "31.000 đồng",
+      "125.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "150.000 đồng",
+    "explanation": "25.000 × 6 = 150.000 đồng."
+  },
+  {
+    "id": "math-practical-room-5",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 9 m, rộng 4 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "26 m²",
+      "13 m²",
+      "40 m²",
+      "36 m²"
+    ],
+    "correctAnswer": "36 m²",
+    "explanation": "Diện tích = 9 × 4 = 36 m²."
+  },
+  {
+    "id": "math-practical-shopping-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 40.000 đồng. Mua 3 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "80.000 đồng",
+      "120.000 đồng",
+      "43.000 đồng",
+      "160.000 đồng"
+    ],
+    "correctAnswer": "120.000 đồng",
+    "explanation": "40.000 × 3 = 120.000 đồng."
+  },
+  {
+    "id": "math-practical-change-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 120.000 đồng. Khách đưa 170.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "25.000 đồng",
+      "50.000 đồng",
+      "120.000 đồng",
+      "170.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "170.000 − 120.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 52.000 đồng được chia đều cho 2 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "52.000 đồng",
+      "28.000 đồng",
+      "25.000 đồng",
+      "26.000 đồng"
+    ],
+    "correctAnswer": "26.000 đồng",
+    "explanation": "52.000 ÷ 2 = 26.000 đồng."
+  },
+  {
+    "id": "math-practical-time-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "2 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "200 phút",
+      "62 phút",
+      "120 phút",
+      "60 phút"
+    ],
+    "correctAnswer": "120 phút",
+    "explanation": "1 giờ = 60 phút, nên 2 giờ = 120 phút."
+  },
+  {
+    "id": "math-practical-distance-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 36 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "72 km",
+      "38 km",
+      "36 km",
+      "108 km"
+    ],
+    "correctAnswer": "72 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 36 × 2 = 72 km."
+  },
+  {
+    "id": "math-practical-find-time-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 160 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "4 giờ",
+      "5 giờ",
+      "3 giờ",
+      "40 giờ"
+    ],
+    "correctAnswer": "4 giờ",
+    "explanation": "Thời gian = 160 ÷ 40 = 4 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "7000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "0.7 km",
+      "7 km",
+      "70 km",
+      "700 km"
+    ],
+    "correctAnswer": "7 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "7 kg bằng bao nhiêu gam?",
+    "answers": [
+      "700 g",
+      "70 g",
+      "1007 g",
+      "7000 g"
+    ],
+    "correctAnswer": "7000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "7 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "700 ml",
+      "70 ml",
+      "1007 ml",
+      "7000 ml"
+    ],
+    "correctAnswer": "7000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 16 sản phẩm mỗi ngày. Trong 2 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "32",
+      "18",
+      "48",
+      "16"
+    ],
+    "correctAnswer": "32",
+    "explanation": "16 × 2 = 32 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 10 chiếc bánh chia đều cho 2 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "5",
+      "2",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "5",
+    "explanation": "10 ÷ 2 = 5."
+  },
+  {
+    "id": "math-practical-age-future-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 16 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "26",
+      "16",
+      "21",
+      "11"
+    ],
+    "correctAnswer": "21",
+    "explanation": "16 + 5 = 21."
+  },
+  {
+    "id": "math-practical-weeks-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "7 tuần có bao nhiêu ngày?",
+    "answers": [
+      "70 ngày",
+      "14 ngày",
+      "49 ngày",
+      "35 ngày"
+    ],
+    "correctAnswer": "49 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 7 tuần = 49 ngày."
+  },
+  {
+    "id": "math-practical-saving-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 26.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "32.000 đồng",
+      "130.000 đồng",
+      "26.000 đồng",
+      "156.000 đồng"
+    ],
+    "correctAnswer": "156.000 đồng",
+    "explanation": "26.000 × 6 = 156.000 đồng."
+  },
+  {
+    "id": "math-practical-room-6",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 4 m, rộng 5 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "20 m²",
+      "18 m²",
+      "9 m²",
+      "25 m²"
+    ],
+    "correctAnswer": "20 m²",
+    "explanation": "Diện tích = 4 × 5 = 20 m²."
+  },
+  {
+    "id": "math-practical-shopping-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 45.000 đồng. Mua 4 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "180.000 đồng",
+      "49.000 đồng",
+      "225.000 đồng",
+      "135.000 đồng"
+    ],
+    "correctAnswer": "180.000 đồng",
+    "explanation": "45.000 × 4 = 180.000 đồng."
+  },
+  {
+    "id": "math-practical-change-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 180.000 đồng. Khách đưa 230.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "180.000 đồng",
+      "230.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "230.000 − 180.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 81.000 đồng được chia đều cho 3 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "30.000 đồng",
+      "26.000 đồng",
+      "27.000 đồng",
+      "81.000 đồng"
+    ],
+    "correctAnswer": "27.000 đồng",
+    "explanation": "81.000 ÷ 3 = 27.000 đồng."
+  },
+  {
+    "id": "math-practical-time-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "3 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "90 phút",
+      "300 phút",
+      "63 phút",
+      "180 phút"
+    ],
+    "correctAnswer": "180 phút",
+    "explanation": "1 giờ = 60 phút, nên 3 giờ = 180 phút."
+  },
+  {
+    "id": "math-practical-distance-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 37 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "111 km",
+      "74 km",
+      "39 km",
+      "37 km"
+    ],
+    "correctAnswer": "74 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 37 × 2 = 74 km."
+  },
+  {
+    "id": "math-practical-find-time-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 200 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "40 giờ",
+      "5 giờ",
+      "6 giờ",
+      "4 giờ"
+    ],
+    "correctAnswer": "5 giờ",
+    "explanation": "Thời gian = 200 ÷ 40 = 5 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "8000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "8 km",
+      "80 km",
+      "800 km",
+      "0.8 km"
+    ],
+    "correctAnswer": "8 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "8 kg bằng bao nhiêu gam?",
+    "answers": [
+      "80 g",
+      "1008 g",
+      "8000 g",
+      "800 g"
+    ],
+    "correctAnswer": "8000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "8 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "80 ml",
+      "1008 ml",
+      "8000 ml",
+      "800 ml"
+    ],
+    "correctAnswer": "8000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 17 sản phẩm mỗi ngày. Trong 3 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "17",
+      "51",
+      "20",
+      "68"
+    ],
+    "correctAnswer": "51",
+    "explanation": "17 × 3 = 51 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 18 chiếc bánh chia đều cho 3 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "15",
+      "6",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "explanation": "18 ÷ 3 = 6."
+  },
+  {
+    "id": "math-practical-age-future-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 17 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "12",
+      "27",
+      "17",
+      "22"
+    ],
+    "correctAnswer": "22",
+    "explanation": "17 + 5 = 22."
+  },
+  {
+    "id": "math-practical-weeks-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "8 tuần có bao nhiêu ngày?",
+    "answers": [
+      "40 ngày",
+      "80 ngày",
+      "15 ngày",
+      "56 ngày"
+    ],
+    "correctAnswer": "56 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 8 tuần = 56 ngày."
+  },
+  {
+    "id": "math-practical-saving-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 27.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "135.000 đồng",
+      "27.000 đồng",
+      "162.000 đồng",
+      "33.000 đồng"
+    ],
+    "correctAnswer": "162.000 đồng",
+    "explanation": "27.000 × 6 = 162.000 đồng."
+  },
+  {
+    "id": "math-practical-room-7",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 5 m, rộng 6 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "36 m²",
+      "30 m²",
+      "22 m²",
+      "11 m²"
+    ],
+    "correctAnswer": "30 m²",
+    "explanation": "Diện tích = 5 × 6 = 30 m²."
+  },
+  {
+    "id": "math-practical-shopping-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 50.000 đồng. Mua 5 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "55.000 đồng",
+      "300.000 đồng",
+      "200.000 đồng",
+      "250.000 đồng"
+    ],
+    "correctAnswer": "250.000 đồng",
+    "explanation": "50.000 × 5 = 250.000 đồng."
+  },
+  {
+    "id": "math-practical-change-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 250.000 đồng. Khách đưa 300.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "250.000 đồng",
+      "300.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "300.000 − 250.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 112.000 đồng được chia đều cho 4 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "27.000 đồng",
+      "28.000 đồng",
+      "112.000 đồng",
+      "32.000 đồng"
+    ],
+    "correctAnswer": "28.000 đồng",
+    "explanation": "112.000 ÷ 4 = 28.000 đồng."
+  },
+  {
+    "id": "math-practical-time-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "4 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "240 phút",
+      "120 phút",
+      "400 phút",
+      "64 phút"
+    ],
+    "correctAnswer": "240 phút",
+    "explanation": "1 giờ = 60 phút, nên 4 giờ = 240 phút."
+  },
+  {
+    "id": "math-practical-distance-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 38 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "38 km",
+      "114 km",
+      "76 km",
+      "40 km"
+    ],
+    "correctAnswer": "76 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 38 × 2 = 76 km."
+  },
+  {
+    "id": "math-practical-find-time-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 80 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "1 giờ",
+      "40 giờ",
+      "2 giờ",
+      "3 giờ"
+    ],
+    "correctAnswer": "2 giờ",
+    "explanation": "Thời gian = 80 ÷ 40 = 2 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "9000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "90 km",
+      "900 km",
+      "0.9 km",
+      "9 km"
+    ],
+    "correctAnswer": "9 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "9 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1009 g",
+      "9000 g",
+      "900 g",
+      "90 g"
+    ],
+    "correctAnswer": "9000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "9 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1009 ml",
+      "9000 ml",
+      "900 ml",
+      "90 ml"
+    ],
+    "correctAnswer": "9000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 18 sản phẩm mỗi ngày. Trong 4 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "90",
+      "18",
+      "72",
+      "22"
+    ],
+    "correctAnswer": "72",
+    "explanation": "18 × 4 = 72 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 12 chiếc bánh chia đều cho 4 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "8",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "12 ÷ 4 = 3."
+  },
+  {
+    "id": "math-practical-age-future-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 18 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "23",
+      "13",
+      "28",
+      "18"
+    ],
+    "correctAnswer": "23",
+    "explanation": "18 + 5 = 23."
+  },
+  {
+    "id": "math-practical-weeks-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "1 tuần có bao nhiêu ngày?",
+    "answers": [
+      "7 ngày",
+      "5 ngày",
+      "10 ngày",
+      "8 ngày"
+    ],
+    "correctAnswer": "7 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 1 tuần = 7 ngày."
+  },
+  {
+    "id": "math-practical-saving-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 28.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "28.000 đồng",
+      "168.000 đồng",
+      "34.000 đồng",
+      "140.000 đồng"
+    ],
+    "correctAnswer": "168.000 đồng",
+    "explanation": "28.000 × 6 = 168.000 đồng."
+  },
+  {
+    "id": "math-practical-room-8",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 6 m, rộng 3 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "21 m²",
+      "19 m²",
+      "18 m²",
+      "9 m²"
+    ],
+    "correctAnswer": "18 m²",
+    "explanation": "Diện tích = 6 × 3 = 18 m²."
+  },
+  {
+    "id": "math-practical-shopping-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 55.000 đồng. Mua 6 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "385.000 đồng",
+      "275.000 đồng",
+      "330.000 đồng",
+      "61.000 đồng"
+    ],
+    "correctAnswer": "330.000 đồng",
+    "explanation": "55.000 × 6 = 330.000 đồng."
+  },
+  {
+    "id": "math-practical-change-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 330.000 đồng. Khách đưa 380.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "380.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng",
+      "330.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "380.000 − 330.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 145.000 đồng được chia đều cho 5 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "29.000 đồng",
+      "145.000 đồng",
+      "34.000 đồng",
+      "28.000 đồng"
+    ],
+    "correctAnswer": "29.000 đồng",
+    "explanation": "145.000 ÷ 5 = 29.000 đồng."
+  },
+  {
+    "id": "math-practical-time-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "5 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "65 phút",
+      "300 phút",
+      "150 phút",
+      "500 phút"
+    ],
+    "correctAnswer": "300 phút",
+    "explanation": "1 giờ = 60 phút, nên 5 giờ = 300 phút."
+  },
+  {
+    "id": "math-practical-distance-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 39 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "41 km",
+      "39 km",
+      "117 km",
+      "78 km"
+    ],
+    "correctAnswer": "78 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 39 × 2 = 78 km."
+  },
+  {
+    "id": "math-practical-find-time-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 120 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "4 giờ",
+      "2 giờ",
+      "40 giờ",
+      "3 giờ"
+    ],
+    "correctAnswer": "3 giờ",
+    "explanation": "Thời gian = 120 ÷ 40 = 3 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "10000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "1000 km",
+      "1 km",
+      "10 km",
+      "100 km"
+    ],
+    "correctAnswer": "10 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "10 kg bằng bao nhiêu gam?",
+    "answers": [
+      "10000 g",
+      "1000 g",
+      "100 g",
+      "1010 g"
+    ],
+    "correctAnswer": "10000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "10 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "10000 ml",
+      "1000 ml",
+      "100 ml",
+      "1010 ml"
+    ],
+    "correctAnswer": "10000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 19 sản phẩm mỗi ngày. Trong 5 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "24",
+      "114",
+      "19",
+      "95"
+    ],
+    "correctAnswer": "95",
+    "explanation": "19 × 5 = 95 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 20 chiếc bánh chia đều cho 5 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "5",
+      "15",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "20 ÷ 5 = 4."
+  },
+  {
+    "id": "math-practical-age-future-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 19 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "19",
+      "24",
+      "14",
+      "29"
+    ],
+    "correctAnswer": "24",
+    "explanation": "19 + 5 = 24."
+  },
+  {
+    "id": "math-practical-weeks-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "2 tuần có bao nhiêu ngày?",
+    "answers": [
+      "9 ngày",
+      "14 ngày",
+      "10 ngày",
+      "20 ngày"
+    ],
+    "correctAnswer": "14 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 2 tuần = 14 ngày."
+  },
+  {
+    "id": "math-practical-saving-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 29.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "174.000 đồng",
+      "35.000 đồng",
+      "145.000 đồng",
+      "29.000 đồng"
+    ],
+    "correctAnswer": "174.000 đồng",
+    "explanation": "29.000 × 6 = 174.000 đồng."
+  },
+  {
+    "id": "math-practical-room-9",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 7 m, rộng 4 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "22 m²",
+      "11 m²",
+      "32 m²",
+      "28 m²"
+    ],
+    "correctAnswer": "28 m²",
+    "explanation": "Diện tích = 7 × 4 = 28 m²."
+  },
+  {
+    "id": "math-practical-shopping-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 60.000 đồng. Mua 2 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "180.000 đồng",
+      "60.000 đồng",
+      "120.000 đồng",
+      "62.000 đồng"
+    ],
+    "correctAnswer": "120.000 đồng",
+    "explanation": "60.000 × 2 = 120.000 đồng."
+  },
+  {
+    "id": "math-practical-change-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 120.000 đồng. Khách đưa 170.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "170.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng",
+      "120.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "170.000 − 120.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 180.000 đồng được chia đều cho 6 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "30.000 đồng",
+      "180.000 đồng",
+      "36.000 đồng",
+      "29.000 đồng"
+    ],
+    "correctAnswer": "30.000 đồng",
+    "explanation": "180.000 ÷ 6 = 30.000 đồng."
+  },
+  {
+    "id": "math-practical-time-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "1 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "30 phút",
+      "100 phút",
+      "61 phút",
+      "60 phút"
+    ],
+    "correctAnswer": "60 phút",
+    "explanation": "1 giờ = 60 phút, nên 1 giờ = 60 phút."
+  },
+  {
+    "id": "math-practical-distance-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 40 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "120 km",
+      "80 km",
+      "42 km",
+      "40 km"
+    ],
+    "correctAnswer": "80 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 40 × 2 = 80 km."
+  },
+  {
+    "id": "math-practical-find-time-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 160 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "40 giờ",
+      "4 giờ",
+      "5 giờ",
+      "3 giờ"
+    ],
+    "correctAnswer": "4 giờ",
+    "explanation": "Thời gian = 160 ÷ 40 = 4 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "1000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "100 km",
+      "0.1 km",
+      "1 km",
+      "10 km"
+    ],
+    "correctAnswer": "1 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "11 kg bằng bao nhiêu gam?",
+    "answers": [
+      "11000 g",
+      "1100 g",
+      "110 g",
+      "1011 g"
+    ],
+    "correctAnswer": "11000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "1 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1000 ml",
+      "100 ml",
+      "10 ml",
+      "1001 ml"
+    ],
+    "correctAnswer": "1000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 20 sản phẩm mỗi ngày. Trong 6 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "20",
+      "120",
+      "26",
+      "140"
+    ],
+    "correctAnswer": "120",
+    "explanation": "20 × 6 = 120 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 30 chiếc bánh chia đều cho 6 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "4",
+      "5",
+      "6",
+      "24"
+    ],
+    "correctAnswer": "5",
+    "explanation": "30 ÷ 6 = 5."
+  },
+  {
+    "id": "math-practical-age-future-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 20 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "15",
+      "30",
+      "20",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "explanation": "20 + 5 = 25."
+  },
+  {
+    "id": "math-practical-weeks-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "3 tuần có bao nhiêu ngày?",
+    "answers": [
+      "15 ngày",
+      "30 ngày",
+      "10 ngày",
+      "21 ngày"
+    ],
+    "correctAnswer": "21 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 3 tuần = 21 ngày."
+  },
+  {
+    "id": "math-practical-saving-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 30.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "180.000 đồng",
+      "36.000 đồng",
+      "150.000 đồng",
+      "30.000 đồng"
+    ],
+    "correctAnswer": "180.000 đồng",
+    "explanation": "30.000 × 6 = 180.000 đồng."
+  },
+  {
+    "id": "math-practical-room-10",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 8 m, rộng 5 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "45 m²",
+      "40 m²",
+      "26 m²",
+      "13 m²"
+    ],
+    "correctAnswer": "40 m²",
+    "explanation": "Diện tích = 8 × 5 = 40 m²."
+  },
+  {
+    "id": "math-practical-shopping-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 65.000 đồng. Mua 3 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "68.000 đồng",
+      "260.000 đồng",
+      "130.000 đồng",
+      "195.000 đồng"
+    ],
+    "correctAnswer": "195.000 đồng",
+    "explanation": "65.000 × 3 = 195.000 đồng."
+  },
+  {
+    "id": "math-practical-change-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 195.000 đồng. Khách đưa 245.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "195.000 đồng",
+      "245.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "245.000 − 195.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 217.000 đồng được chia đều cho 7 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "30.000 đồng",
+      "31.000 đồng",
+      "217.000 đồng",
+      "38.000 đồng"
+    ],
+    "correctAnswer": "31.000 đồng",
+    "explanation": "217.000 ÷ 7 = 31.000 đồng."
+  },
+  {
+    "id": "math-practical-time-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "2 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "200 phút",
+      "62 phút",
+      "120 phút",
+      "60 phút"
+    ],
+    "correctAnswer": "120 phút",
+    "explanation": "1 giờ = 60 phút, nên 2 giờ = 120 phút."
+  },
+  {
+    "id": "math-practical-distance-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 41 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "82 km",
+      "43 km",
+      "41 km",
+      "123 km"
+    ],
+    "correctAnswer": "82 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 41 × 2 = 82 km."
+  },
+  {
+    "id": "math-practical-find-time-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 200 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "5 giờ",
+      "6 giờ",
+      "4 giờ",
+      "40 giờ"
+    ],
+    "correctAnswer": "5 giờ",
+    "explanation": "Thời gian = 200 ÷ 40 = 5 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "2000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "20 km",
+      "200 km",
+      "0.2 km",
+      "2 km"
+    ],
+    "correctAnswer": "2 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "12 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1012 g",
+      "12000 g",
+      "1200 g",
+      "120 g"
+    ],
+    "correctAnswer": "12000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "2 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1002 ml",
+      "2000 ml",
+      "200 ml",
+      "20 ml"
+    ],
+    "correctAnswer": "2000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 21 sản phẩm mỗi ngày. Trong 7 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "147",
+      "28",
+      "168",
+      "21"
+    ],
+    "correctAnswer": "147",
+    "explanation": "21 × 7 = 147 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 42 chiếc bánh chia đều cho 7 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "6",
+      "7",
+      "35",
+      "5"
+    ],
+    "correctAnswer": "6",
+    "explanation": "42 ÷ 7 = 6."
+  },
+  {
+    "id": "math-practical-age-future-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 21 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "31",
+      "21",
+      "26",
+      "16"
+    ],
+    "correctAnswer": "26",
+    "explanation": "21 + 5 = 26."
+  },
+  {
+    "id": "math-practical-weeks-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "4 tuần có bao nhiêu ngày?",
+    "answers": [
+      "40 ngày",
+      "11 ngày",
+      "28 ngày",
+      "20 ngày"
+    ],
+    "correctAnswer": "28 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 4 tuần = 28 ngày."
+  },
+  {
+    "id": "math-practical-saving-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 31.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "31.000 đồng",
+      "186.000 đồng",
+      "37.000 đồng",
+      "155.000 đồng"
+    ],
+    "correctAnswer": "186.000 đồng",
+    "explanation": "31.000 × 6 = 186.000 đồng."
+  },
+  {
+    "id": "math-practical-room-11",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 9 m, rộng 6 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "54 m²",
+      "30 m²",
+      "15 m²",
+      "60 m²"
+    ],
+    "correctAnswer": "54 m²",
+    "explanation": "Diện tích = 9 × 6 = 54 m²."
+  },
+  {
+    "id": "math-practical-shopping-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 70.000 đồng. Mua 4 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "280.000 đồng",
+      "74.000 đồng",
+      "350.000 đồng",
+      "210.000 đồng"
+    ],
+    "correctAnswer": "280.000 đồng",
+    "explanation": "70.000 × 4 = 280.000 đồng."
+  },
+  {
+    "id": "math-practical-change-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 280.000 đồng. Khách đưa 330.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "280.000 đồng",
+      "330.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "330.000 − 280.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 64.000 đồng được chia đều cho 2 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "34.000 đồng",
+      "31.000 đồng",
+      "32.000 đồng",
+      "64.000 đồng"
+    ],
+    "correctAnswer": "32.000 đồng",
+    "explanation": "64.000 ÷ 2 = 32.000 đồng."
+  },
+  {
+    "id": "math-practical-time-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "3 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "63 phút",
+      "180 phút",
+      "90 phút",
+      "300 phút"
+    ],
+    "correctAnswer": "180 phút",
+    "explanation": "1 giờ = 60 phút, nên 3 giờ = 180 phút."
+  },
+  {
+    "id": "math-practical-distance-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 42 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "44 km",
+      "42 km",
+      "126 km",
+      "84 km"
+    ],
+    "correctAnswer": "84 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 42 × 2 = 84 km."
+  },
+  {
+    "id": "math-practical-find-time-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 80 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "3 giờ",
+      "1 giờ",
+      "40 giờ",
+      "2 giờ"
+    ],
+    "correctAnswer": "2 giờ",
+    "explanation": "Thời gian = 80 ÷ 40 = 2 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "3000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "3 km",
+      "30 km",
+      "300 km",
+      "0.3 km"
+    ],
+    "correctAnswer": "3 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "13 kg bằng bao nhiêu gam?",
+    "answers": [
+      "130 g",
+      "1013 g",
+      "13000 g",
+      "1300 g"
+    ],
+    "correctAnswer": "13000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "3 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "30 ml",
+      "1003 ml",
+      "3000 ml",
+      "300 ml"
+    ],
+    "correctAnswer": "3000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 22 sản phẩm mỗi ngày. Trong 2 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "24",
+      "66",
+      "22",
+      "44"
+    ],
+    "correctAnswer": "44",
+    "explanation": "22 × 2 = 44 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 6 chiếc bánh chia đều cho 2 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "6 ÷ 2 = 3."
+  },
+  {
+    "id": "math-practical-age-future-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 22 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "22",
+      "27",
+      "17",
+      "32"
+    ],
+    "correctAnswer": "27",
+    "explanation": "22 + 5 = 27."
+  },
+  {
+    "id": "math-practical-weeks-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "5 tuần có bao nhiêu ngày?",
+    "answers": [
+      "12 ngày",
+      "35 ngày",
+      "25 ngày",
+      "50 ngày"
+    ],
+    "correctAnswer": "35 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 5 tuần = 35 ngày."
+  },
+  {
+    "id": "math-practical-saving-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 32.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "160.000 đồng",
+      "32.000 đồng",
+      "192.000 đồng",
+      "38.000 đồng"
+    ],
+    "correctAnswer": "192.000 đồng",
+    "explanation": "32.000 × 6 = 192.000 đồng."
+  },
+  {
+    "id": "math-practical-room-12",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 4 m, rộng 3 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "14 m²",
+      "7 m²",
+      "15 m²",
+      "12 m²"
+    ],
+    "correctAnswer": "12 m²",
+    "explanation": "Diện tích = 4 × 3 = 12 m²."
+  },
+  {
+    "id": "math-practical-shopping-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 75.000 đồng. Mua 5 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "300.000 đồng",
+      "375.000 đồng",
+      "80.000 đồng",
+      "450.000 đồng"
+    ],
+    "correctAnswer": "375.000 đồng",
+    "explanation": "75.000 × 5 = 375.000 đồng."
+  },
+  {
+    "id": "math-practical-change-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 375.000 đồng. Khách đưa 425.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "25.000 đồng",
+      "50.000 đồng",
+      "375.000 đồng",
+      "425.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "425.000 − 375.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 99.000 đồng được chia đều cho 3 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "99.000 đồng",
+      "36.000 đồng",
+      "32.000 đồng",
+      "33.000 đồng"
+    ],
+    "correctAnswer": "33.000 đồng",
+    "explanation": "99.000 ÷ 3 = 33.000 đồng."
+  },
+  {
+    "id": "math-practical-time-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "4 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "240 phút",
+      "120 phút",
+      "400 phút",
+      "64 phút"
+    ],
+    "correctAnswer": "240 phút",
+    "explanation": "1 giờ = 60 phút, nên 4 giờ = 240 phút."
+  },
+  {
+    "id": "math-practical-distance-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 43 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "43 km",
+      "129 km",
+      "86 km",
+      "45 km"
+    ],
+    "correctAnswer": "86 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 43 × 2 = 86 km."
+  },
+  {
+    "id": "math-practical-find-time-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 120 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "2 giờ",
+      "40 giờ",
+      "3 giờ",
+      "4 giờ"
+    ],
+    "correctAnswer": "3 giờ",
+    "explanation": "Thời gian = 120 ÷ 40 = 3 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "4000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "0.4 km",
+      "4 km",
+      "40 km",
+      "400 km"
+    ],
+    "correctAnswer": "4 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "14 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1400 g",
+      "140 g",
+      "1014 g",
+      "14000 g"
+    ],
+    "correctAnswer": "14000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "4 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "400 ml",
+      "40 ml",
+      "1004 ml",
+      "4000 ml"
+    ],
+    "correctAnswer": "4000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 23 sản phẩm mỗi ngày. Trong 3 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "92",
+      "23",
+      "69",
+      "26"
+    ],
+    "correctAnswer": "69",
+    "explanation": "23 × 3 = 69 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 12 chiếc bánh chia đều cho 3 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "5",
+      "9",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "12 ÷ 3 = 4."
+  },
+  {
+    "id": "math-practical-age-future-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 23 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "28",
+      "18",
+      "33",
+      "23"
+    ],
+    "correctAnswer": "28",
+    "explanation": "23 + 5 = 28."
+  },
+  {
+    "id": "math-practical-weeks-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "6 tuần có bao nhiêu ngày?",
+    "answers": [
+      "42 ngày",
+      "30 ngày",
+      "60 ngày",
+      "13 ngày"
+    ],
+    "correctAnswer": "42 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 6 tuần = 42 ngày."
+  },
+  {
+    "id": "math-practical-saving-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 33.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "39.000 đồng",
+      "165.000 đồng",
+      "33.000 đồng",
+      "198.000 đồng"
+    ],
+    "correctAnswer": "198.000 đồng",
+    "explanation": "33.000 × 6 = 198.000 đồng."
+  },
+  {
+    "id": "math-practical-room-13",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 5 m, rộng 4 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "9 m²",
+      "24 m²",
+      "20 m²",
+      "18 m²"
+    ],
+    "correctAnswer": "20 m²",
+    "explanation": "Diện tích = 5 × 4 = 20 m²."
+  },
+  {
+    "id": "math-practical-shopping-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 80.000 đồng. Mua 6 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "560.000 đồng",
+      "400.000 đồng",
+      "480.000 đồng",
+      "86.000 đồng"
+    ],
+    "correctAnswer": "480.000 đồng",
+    "explanation": "80.000 × 6 = 480.000 đồng."
+  },
+  {
+    "id": "math-practical-change-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 480.000 đồng. Khách đưa 530.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "530.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng",
+      "480.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "530.000 − 480.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 136.000 đồng được chia đều cho 4 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "34.000 đồng",
+      "136.000 đồng",
+      "38.000 đồng",
+      "33.000 đồng"
+    ],
+    "correctAnswer": "34.000 đồng",
+    "explanation": "136.000 ÷ 4 = 34.000 đồng."
+  },
+  {
+    "id": "math-practical-time-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "5 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "150 phút",
+      "500 phút",
+      "65 phút",
+      "300 phút"
+    ],
+    "correctAnswer": "300 phút",
+    "explanation": "1 giờ = 60 phút, nên 5 giờ = 300 phút."
+  },
+  {
+    "id": "math-practical-distance-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 44 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "132 km",
+      "88 km",
+      "46 km",
+      "44 km"
+    ],
+    "correctAnswer": "88 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 44 × 2 = 88 km."
+  },
+  {
+    "id": "math-practical-find-time-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 160 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "40 giờ",
+      "4 giờ",
+      "5 giờ",
+      "3 giờ"
+    ],
+    "correctAnswer": "4 giờ",
+    "explanation": "Thời gian = 160 ÷ 40 = 4 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "5000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "500 km",
+      "0.5 km",
+      "5 km",
+      "50 km"
+    ],
+    "correctAnswer": "5 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "15 kg bằng bao nhiêu gam?",
+    "answers": [
+      "15000 g",
+      "1500 g",
+      "150 g",
+      "1015 g"
+    ],
+    "correctAnswer": "15000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "5 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "5000 ml",
+      "500 ml",
+      "50 ml",
+      "1005 ml"
+    ],
+    "correctAnswer": "5000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 24 sản phẩm mỗi ngày. Trong 4 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "24",
+      "96",
+      "28",
+      "120"
+    ],
+    "correctAnswer": "96",
+    "explanation": "24 × 4 = 96 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 20 chiếc bánh chia đều cho 4 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "16",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "20 ÷ 4 = 5."
+  },
+  {
+    "id": "math-practical-age-future-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 24 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "19",
+      "34",
+      "24",
+      "29"
+    ],
+    "correctAnswer": "29",
+    "explanation": "24 + 5 = 29."
+  },
+  {
+    "id": "math-practical-weeks-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "7 tuần có bao nhiêu ngày?",
+    "answers": [
+      "35 ngày",
+      "70 ngày",
+      "14 ngày",
+      "49 ngày"
+    ],
+    "correctAnswer": "49 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 7 tuần = 49 ngày."
+  },
+  {
+    "id": "math-practical-saving-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 34.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "204.000 đồng",
+      "40.000 đồng",
+      "170.000 đồng",
+      "34.000 đồng"
+    ],
+    "correctAnswer": "204.000 đồng",
+    "explanation": "34.000 × 6 = 204.000 đồng."
+  },
+  {
+    "id": "math-practical-room-14",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 6 m, rộng 5 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "35 m²",
+      "30 m²",
+      "22 m²",
+      "11 m²"
+    ],
+    "correctAnswer": "30 m²",
+    "explanation": "Diện tích = 6 × 5 = 30 m²."
+  },
+  {
+    "id": "math-practical-shopping-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 85.000 đồng. Mua 2 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "87.000 đồng",
+      "255.000 đồng",
+      "85.000 đồng",
+      "170.000 đồng"
+    ],
+    "correctAnswer": "170.000 đồng",
+    "explanation": "85.000 × 2 = 170.000 đồng."
+  },
+  {
+    "id": "math-practical-change-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 170.000 đồng. Khách đưa 220.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "170.000 đồng",
+      "220.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "220.000 − 170.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 175.000 đồng được chia đều cho 5 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "34.000 đồng",
+      "35.000 đồng",
+      "175.000 đồng",
+      "40.000 đồng"
+    ],
+    "correctAnswer": "35.000 đồng",
+    "explanation": "175.000 ÷ 5 = 35.000 đồng."
+  },
+  {
+    "id": "math-practical-time-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "1 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "100 phút",
+      "61 phút",
+      "60 phút",
+      "30 phút"
+    ],
+    "correctAnswer": "60 phút",
+    "explanation": "1 giờ = 60 phút, nên 1 giờ = 60 phút."
+  },
+  {
+    "id": "math-practical-distance-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 45 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "90 km",
+      "47 km",
+      "45 km",
+      "135 km"
+    ],
+    "correctAnswer": "90 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 45 × 2 = 90 km."
+  },
+  {
+    "id": "math-practical-find-time-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 200 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "5 giờ",
+      "6 giờ",
+      "4 giờ",
+      "40 giờ"
+    ],
+    "correctAnswer": "5 giờ",
+    "explanation": "Thời gian = 200 ÷ 40 = 5 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "6000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "60 km",
+      "600 km",
+      "0.6 km",
+      "6 km"
+    ],
+    "correctAnswer": "6 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "16 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1016 g",
+      "16000 g",
+      "1600 g",
+      "160 g"
+    ],
+    "correctAnswer": "16000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "6 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1006 ml",
+      "6000 ml",
+      "600 ml",
+      "60 ml"
+    ],
+    "correctAnswer": "6000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 25 sản phẩm mỗi ngày. Trong 5 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "125",
+      "30",
+      "150",
+      "25"
+    ],
+    "correctAnswer": "125",
+    "explanation": "25 × 5 = 125 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 30 chiếc bánh chia đều cho 5 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "6",
+      "5",
+      "7",
+      "25"
+    ],
+    "correctAnswer": "6",
+    "explanation": "30 ÷ 5 = 6."
+  },
+  {
+    "id": "math-practical-age-future-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 25 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "35",
+      "25",
+      "30",
+      "20"
+    ],
+    "correctAnswer": "30",
+    "explanation": "25 + 5 = 30."
+  },
+  {
+    "id": "math-practical-weeks-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "8 tuần có bao nhiêu ngày?",
+    "answers": [
+      "80 ngày",
+      "15 ngày",
+      "56 ngày",
+      "40 ngày"
+    ],
+    "correctAnswer": "56 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 8 tuần = 56 ngày."
+  },
+  {
+    "id": "math-practical-saving-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 35.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "35.000 đồng",
+      "210.000 đồng",
+      "41.000 đồng",
+      "175.000 đồng"
+    ],
+    "correctAnswer": "210.000 đồng",
+    "explanation": "35.000 × 6 = 210.000 đồng."
+  },
+  {
+    "id": "math-practical-room-15",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 7 m, rộng 6 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "42 m²",
+      "26 m²",
+      "13 m²",
+      "48 m²"
+    ],
+    "correctAnswer": "42 m²",
+    "explanation": "Diện tích = 7 × 6 = 42 m²."
+  },
+  {
+    "id": "math-practical-shopping-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 90.000 đồng. Mua 3 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "270.000 đồng",
+      "93.000 đồng",
+      "360.000 đồng",
+      "180.000 đồng"
+    ],
+    "correctAnswer": "270.000 đồng",
+    "explanation": "90.000 × 3 = 270.000 đồng."
+  },
+  {
+    "id": "math-practical-change-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 270.000 đồng. Khách đưa 320.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "270.000 đồng",
+      "320.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "320.000 − 270.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 216.000 đồng được chia đều cho 6 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "42.000 đồng",
+      "35.000 đồng",
+      "36.000 đồng",
+      "216.000 đồng"
+    ],
+    "correctAnswer": "36.000 đồng",
+    "explanation": "216.000 ÷ 6 = 36.000 đồng."
+  },
+  {
+    "id": "math-practical-time-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "2 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "62 phút",
+      "120 phút",
+      "60 phút",
+      "200 phút"
+    ],
+    "correctAnswer": "120 phút",
+    "explanation": "1 giờ = 60 phút, nên 2 giờ = 120 phút."
+  },
+  {
+    "id": "math-practical-distance-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 46 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "48 km",
+      "46 km",
+      "138 km",
+      "92 km"
+    ],
+    "correctAnswer": "92 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 46 × 2 = 92 km."
+  },
+  {
+    "id": "math-practical-find-time-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 80 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "3 giờ",
+      "1 giờ",
+      "40 giờ",
+      "2 giờ"
+    ],
+    "correctAnswer": "2 giờ",
+    "explanation": "Thời gian = 80 ÷ 40 = 2 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "7000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "7 km",
+      "70 km",
+      "700 km",
+      "0.7 km"
+    ],
+    "correctAnswer": "7 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "17 kg bằng bao nhiêu gam?",
+    "answers": [
+      "170 g",
+      "1017 g",
+      "17000 g",
+      "1700 g"
+    ],
+    "correctAnswer": "17000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "7 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "70 ml",
+      "1007 ml",
+      "7000 ml",
+      "700 ml"
+    ],
+    "correctAnswer": "7000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 26 sản phẩm mỗi ngày. Trong 6 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "32",
+      "182",
+      "26",
+      "156"
+    ],
+    "correctAnswer": "156",
+    "explanation": "26 × 6 = 156 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 18 chiếc bánh chia đều cho 6 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "6",
+      "4",
+      "12",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "explanation": "18 ÷ 6 = 3."
+  },
+  {
+    "id": "math-practical-age-future-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 26 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "26",
+      "31",
+      "21",
+      "36"
+    ],
+    "correctAnswer": "31",
+    "explanation": "26 + 5 = 31."
+  },
+  {
+    "id": "math-practical-weeks-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "1 tuần có bao nhiêu ngày?",
+    "answers": [
+      "8 ngày",
+      "7 ngày",
+      "5 ngày",
+      "10 ngày"
+    ],
+    "correctAnswer": "7 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 1 tuần = 7 ngày."
+  },
+  {
+    "id": "math-practical-saving-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 36.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "180.000 đồng",
+      "36.000 đồng",
+      "216.000 đồng",
+      "42.000 đồng"
+    ],
+    "correctAnswer": "216.000 đồng",
+    "explanation": "36.000 × 6 = 216.000 đồng."
+  },
+  {
+    "id": "math-practical-room-16",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 8 m, rộng 3 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "22 m²",
+      "11 m²",
+      "27 m²",
+      "24 m²"
+    ],
+    "correctAnswer": "24 m²",
+    "explanation": "Diện tích = 8 × 3 = 24 m²."
+  },
+  {
+    "id": "math-practical-shopping-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 95.000 đồng. Mua 4 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "285.000 đồng",
+      "380.000 đồng",
+      "99.000 đồng",
+      "475.000 đồng"
+    ],
+    "correctAnswer": "380.000 đồng",
+    "explanation": "95.000 × 4 = 380.000 đồng."
+  },
+  {
+    "id": "math-practical-change-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 380.000 đồng. Khách đưa 430.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "25.000 đồng",
+      "50.000 đồng",
+      "380.000 đồng",
+      "430.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "430.000 − 380.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 259.000 đồng được chia đều cho 7 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "259.000 đồng",
+      "44.000 đồng",
+      "36.000 đồng",
+      "37.000 đồng"
+    ],
+    "correctAnswer": "37.000 đồng",
+    "explanation": "259.000 ÷ 7 = 37.000 đồng."
+  },
+  {
+    "id": "math-practical-time-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "3 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "180 phút",
+      "90 phút",
+      "300 phút",
+      "63 phút"
+    ],
+    "correctAnswer": "180 phút",
+    "explanation": "1 giờ = 60 phút, nên 3 giờ = 180 phút."
+  },
+  {
+    "id": "math-practical-distance-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 47 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "47 km",
+      "141 km",
+      "94 km",
+      "49 km"
+    ],
+    "correctAnswer": "94 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 47 × 2 = 94 km."
+  },
+  {
+    "id": "math-practical-find-time-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 120 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "2 giờ",
+      "40 giờ",
+      "3 giờ",
+      "4 giờ"
+    ],
+    "correctAnswer": "3 giờ",
+    "explanation": "Thời gian = 120 ÷ 40 = 3 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "8000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "0.8 km",
+      "8 km",
+      "80 km",
+      "800 km"
+    ],
+    "correctAnswer": "8 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "18 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1800 g",
+      "180 g",
+      "1018 g",
+      "18000 g"
+    ],
+    "correctAnswer": "18000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "8 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "800 ml",
+      "80 ml",
+      "1008 ml",
+      "8000 ml"
+    ],
+    "correctAnswer": "8000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 27 sản phẩm mỗi ngày. Trong 7 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "216",
+      "27",
+      "189",
+      "34"
+    ],
+    "correctAnswer": "189",
+    "explanation": "27 × 7 = 189 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 28 chiếc bánh chia đều cho 7 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "5",
+      "21",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "4",
+    "explanation": "28 ÷ 7 = 4."
+  },
+  {
+    "id": "math-practical-age-future-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 27 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "32",
+      "22",
+      "37",
+      "27"
+    ],
+    "correctAnswer": "32",
+    "explanation": "27 + 5 = 32."
+  },
+  {
+    "id": "math-practical-weeks-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "2 tuần có bao nhiêu ngày?",
+    "answers": [
+      "14 ngày",
+      "10 ngày",
+      "20 ngày",
+      "9 ngày"
+    ],
+    "correctAnswer": "14 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 2 tuần = 14 ngày."
+  },
+  {
+    "id": "math-practical-saving-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 37.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "43.000 đồng",
+      "185.000 đồng",
+      "37.000 đồng",
+      "222.000 đồng"
+    ],
+    "correctAnswer": "222.000 đồng",
+    "explanation": "37.000 × 6 = 222.000 đồng."
+  },
+  {
+    "id": "math-practical-room-17",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 9 m, rộng 4 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "13 m²",
+      "40 m²",
+      "36 m²",
+      "26 m²"
+    ],
+    "correctAnswer": "36 m²",
+    "explanation": "Diện tích = 9 × 4 = 36 m²."
+  },
+  {
+    "id": "math-practical-shopping-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 100.000 đồng. Mua 5 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "600.000 đồng",
+      "400.000 đồng",
+      "500.000 đồng",
+      "105.000 đồng"
+    ],
+    "correctAnswer": "500.000 đồng",
+    "explanation": "100.000 × 5 = 500.000 đồng."
+  },
+  {
+    "id": "math-practical-change-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 500.000 đồng. Khách đưa 550.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "550.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng",
+      "500.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "550.000 − 500.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 76.000 đồng được chia đều cho 2 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "38.000 đồng",
+      "76.000 đồng",
+      "40.000 đồng",
+      "37.000 đồng"
+    ],
+    "correctAnswer": "38.000 đồng",
+    "explanation": "76.000 ÷ 2 = 38.000 đồng."
+  },
+  {
+    "id": "math-practical-time-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "4 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "120 phút",
+      "400 phút",
+      "64 phút",
+      "240 phút"
+    ],
+    "correctAnswer": "240 phút",
+    "explanation": "1 giờ = 60 phút, nên 4 giờ = 240 phút."
+  },
+  {
+    "id": "math-practical-distance-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 48 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "144 km",
+      "96 km",
+      "50 km",
+      "48 km"
+    ],
+    "correctAnswer": "96 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 48 × 2 = 96 km."
+  },
+  {
+    "id": "math-practical-find-time-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 160 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "40 giờ",
+      "4 giờ",
+      "5 giờ",
+      "3 giờ"
+    ],
+    "correctAnswer": "4 giờ",
+    "explanation": "Thời gian = 160 ÷ 40 = 4 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "9000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "900 km",
+      "0.9 km",
+      "9 km",
+      "90 km"
+    ],
+    "correctAnswer": "9 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "19 kg bằng bao nhiêu gam?",
+    "answers": [
+      "19000 g",
+      "1900 g",
+      "190 g",
+      "1019 g"
+    ],
+    "correctAnswer": "19000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "9 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "9000 ml",
+      "900 ml",
+      "90 ml",
+      "1009 ml"
+    ],
+    "correctAnswer": "9000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 28 sản phẩm mỗi ngày. Trong 2 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "28",
+      "56",
+      "30",
+      "84"
+    ],
+    "correctAnswer": "56",
+    "explanation": "28 × 2 = 56 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 10 chiếc bánh chia đều cho 2 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "8",
+      "5",
+      "2",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "10 ÷ 2 = 5."
+  },
+  {
+    "id": "math-practical-age-future-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 28 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "23",
+      "38",
+      "28",
+      "33"
+    ],
+    "correctAnswer": "33",
+    "explanation": "28 + 5 = 33."
+  },
+  {
+    "id": "math-practical-weeks-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "3 tuần có bao nhiêu ngày?",
+    "answers": [
+      "15 ngày",
+      "30 ngày",
+      "10 ngày",
+      "21 ngày"
+    ],
+    "correctAnswer": "21 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 3 tuần = 21 ngày."
+  },
+  {
+    "id": "math-practical-saving-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 38.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "228.000 đồng",
+      "44.000 đồng",
+      "190.000 đồng",
+      "38.000 đồng"
+    ],
+    "correctAnswer": "228.000 đồng",
+    "explanation": "38.000 × 6 = 228.000 đồng."
+  },
+  {
+    "id": "math-practical-room-18",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 4 m, rộng 5 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "25 m²",
+      "20 m²",
+      "18 m²",
+      "9 m²"
+    ],
+    "correctAnswer": "20 m²",
+    "explanation": "Diện tích = 4 × 5 = 20 m²."
+  },
+  {
+    "id": "math-practical-shopping-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 105.000 đồng. Mua 6 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "111.000 đồng",
+      "735.000 đồng",
+      "525.000 đồng",
+      "630.000 đồng"
+    ],
+    "correctAnswer": "630.000 đồng",
+    "explanation": "105.000 × 6 = 630.000 đồng."
+  },
+  {
+    "id": "math-practical-change-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 630.000 đồng. Khách đưa 680.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "630.000 đồng",
+      "680.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "680.000 − 630.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 117.000 đồng được chia đều cho 3 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "38.000 đồng",
+      "39.000 đồng",
+      "117.000 đồng",
+      "42.000 đồng"
+    ],
+    "correctAnswer": "39.000 đồng",
+    "explanation": "117.000 ÷ 3 = 39.000 đồng."
+  },
+  {
+    "id": "math-practical-time-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "5 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "500 phút",
+      "65 phút",
+      "300 phút",
+      "150 phút"
+    ],
+    "correctAnswer": "300 phút",
+    "explanation": "1 giờ = 60 phút, nên 5 giờ = 300 phút."
+  },
+  {
+    "id": "math-practical-distance-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 49 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "98 km",
+      "51 km",
+      "49 km",
+      "147 km"
+    ],
+    "correctAnswer": "98 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 49 × 2 = 98 km."
+  },
+  {
+    "id": "math-practical-find-time-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 200 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "5 giờ",
+      "6 giờ",
+      "4 giờ",
+      "40 giờ"
+    ],
+    "correctAnswer": "5 giờ",
+    "explanation": "Thời gian = 200 ÷ 40 = 5 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "10000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "100 km",
+      "1000 km",
+      "1 km",
+      "10 km"
+    ],
+    "correctAnswer": "10 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "20 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1020 g",
+      "20000 g",
+      "2000 g",
+      "200 g"
+    ],
+    "correctAnswer": "20000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "10 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1010 ml",
+      "10000 ml",
+      "1000 ml",
+      "100 ml"
+    ],
+    "correctAnswer": "10000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 29 sản phẩm mỗi ngày. Trong 3 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "87",
+      "32",
+      "116",
+      "29"
+    ],
+    "correctAnswer": "87",
+    "explanation": "29 × 3 = 87 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 18 chiếc bánh chia đều cho 3 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "6",
+      "3",
+      "7",
+      "15"
+    ],
+    "correctAnswer": "6",
+    "explanation": "18 ÷ 3 = 6."
+  },
+  {
+    "id": "math-practical-age-future-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 29 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "39",
+      "29",
+      "34",
+      "24"
+    ],
+    "correctAnswer": "34",
+    "explanation": "29 + 5 = 34."
+  },
+  {
+    "id": "math-practical-weeks-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "4 tuần có bao nhiêu ngày?",
+    "answers": [
+      "40 ngày",
+      "11 ngày",
+      "28 ngày",
+      "20 ngày"
+    ],
+    "correctAnswer": "28 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 4 tuần = 28 ngày."
+  },
+  {
+    "id": "math-practical-saving-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 39.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "39.000 đồng",
+      "234.000 đồng",
+      "45.000 đồng",
+      "195.000 đồng"
+    ],
+    "correctAnswer": "234.000 đồng",
+    "explanation": "39.000 × 6 = 234.000 đồng."
+  },
+  {
+    "id": "math-practical-room-19",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 5 m, rộng 6 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "30 m²",
+      "22 m²",
+      "11 m²",
+      "36 m²"
+    ],
+    "correctAnswer": "30 m²",
+    "explanation": "Diện tích = 5 × 6 = 30 m²."
+  },
+  {
+    "id": "math-practical-shopping-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 110.000 đồng. Mua 2 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "112.000 đồng",
+      "330.000 đồng",
+      "110.000 đồng",
+      "220.000 đồng"
+    ],
+    "correctAnswer": "220.000 đồng",
+    "explanation": "110.000 × 2 = 220.000 đồng."
+  },
+  {
+    "id": "math-practical-change-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 220.000 đồng. Khách đưa 270.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "220.000 đồng",
+      "270.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "270.000 − 220.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 160.000 đồng được chia đều cho 4 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "39.000 đồng",
+      "40.000 đồng",
+      "160.000 đồng",
+      "44.000 đồng"
+    ],
+    "correctAnswer": "40.000 đồng",
+    "explanation": "160.000 ÷ 4 = 40.000 đồng."
+  },
+  {
+    "id": "math-practical-time-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "1 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "100 phút",
+      "61 phút",
+      "60 phút",
+      "30 phút"
+    ],
+    "correctAnswer": "60 phút",
+    "explanation": "1 giờ = 60 phút, nên 1 giờ = 60 phút."
+  },
+  {
+    "id": "math-practical-distance-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 50 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "100 km",
+      "52 km",
+      "50 km",
+      "150 km"
+    ],
+    "correctAnswer": "100 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 50 × 2 = 100 km."
+  },
+  {
+    "id": "math-practical-find-time-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 80 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "2 giờ",
+      "3 giờ",
+      "1 giờ",
+      "40 giờ"
+    ],
+    "correctAnswer": "2 giờ",
+    "explanation": "Thời gian = 80 ÷ 40 = 2 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "1000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "10 km",
+      "100 km",
+      "0.1 km",
+      "1 km"
+    ],
+    "correctAnswer": "1 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "1 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1001 g",
+      "1000 g",
+      "100 g",
+      "10 g"
+    ],
+    "correctAnswer": "1000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "1 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1001 ml",
+      "1000 ml",
+      "100 ml",
+      "10 ml"
+    ],
+    "correctAnswer": "1000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 30 sản phẩm mỗi ngày. Trong 4 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "120",
+      "34",
+      "150",
+      "30"
+    ],
+    "correctAnswer": "120",
+    "explanation": "30 × 4 = 120 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 12 chiếc bánh chia đều cho 4 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "3",
+      "4",
+      "8",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "explanation": "12 ÷ 4 = 3."
+  },
+  {
+    "id": "math-practical-age-future-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 30 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "40",
+      "30",
+      "35",
+      "25"
+    ],
+    "correctAnswer": "35",
+    "explanation": "30 + 5 = 35."
+  },
+  {
+    "id": "math-practical-weeks-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "5 tuần có bao nhiêu ngày?",
+    "answers": [
+      "50 ngày",
+      "12 ngày",
+      "35 ngày",
+      "25 ngày"
+    ],
+    "correctAnswer": "35 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 5 tuần = 35 ngày."
+  },
+  {
+    "id": "math-practical-saving-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 40.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "40.000 đồng",
+      "240.000 đồng",
+      "46.000 đồng",
+      "200.000 đồng"
+    ],
+    "correctAnswer": "240.000 đồng",
+    "explanation": "40.000 × 6 = 240.000 đồng."
+  },
+  {
+    "id": "math-practical-room-20",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 6 m, rộng 3 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "18 m²",
+      "9 m²",
+      "21 m²",
+      "19 m²"
+    ],
+    "correctAnswer": "18 m²",
+    "explanation": "Diện tích = 6 × 3 = 18 m²."
+  },
+  {
+    "id": "math-practical-shopping-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 115.000 đồng. Mua 3 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "460.000 đồng",
+      "230.000 đồng",
+      "345.000 đồng",
+      "118.000 đồng"
+    ],
+    "correctAnswer": "345.000 đồng",
+    "explanation": "115.000 × 3 = 345.000 đồng."
+  },
+  {
+    "id": "math-practical-change-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 345.000 đồng. Khách đưa 395.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "395.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng",
+      "345.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "395.000 − 345.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 205.000 đồng được chia đều cho 5 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "41.000 đồng",
+      "205.000 đồng",
+      "46.000 đồng",
+      "40.000 đồng"
+    ],
+    "correctAnswer": "41.000 đồng",
+    "explanation": "205.000 ÷ 5 = 41.000 đồng."
+  },
+  {
+    "id": "math-practical-time-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "2 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "60 phút",
+      "200 phút",
+      "62 phút",
+      "120 phút"
+    ],
+    "correctAnswer": "120 phút",
+    "explanation": "1 giờ = 60 phút, nên 2 giờ = 120 phút."
+  },
+  {
+    "id": "math-practical-distance-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 51 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "153 km",
+      "102 km",
+      "53 km",
+      "51 km"
+    ],
+    "correctAnswer": "102 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 51 × 2 = 102 km."
+  },
+  {
+    "id": "math-practical-find-time-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 120 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "40 giờ",
+      "3 giờ",
+      "4 giờ",
+      "2 giờ"
+    ],
+    "correctAnswer": "3 giờ",
+    "explanation": "Thời gian = 120 ÷ 40 = 3 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "2000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "200 km",
+      "0.2 km",
+      "2 km",
+      "20 km"
+    ],
+    "correctAnswer": "2 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "2 kg bằng bao nhiêu gam?",
+    "answers": [
+      "2000 g",
+      "200 g",
+      "20 g",
+      "1002 g"
+    ],
+    "correctAnswer": "2000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "2 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "2000 ml",
+      "200 ml",
+      "20 ml",
+      "1002 ml"
+    ],
+    "correctAnswer": "2000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 31 sản phẩm mỗi ngày. Trong 5 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "31",
+      "155",
+      "36",
+      "186"
+    ],
+    "correctAnswer": "155",
+    "explanation": "31 × 5 = 155 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 20 chiếc bánh chia đều cho 5 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "3",
+      "4",
+      "5",
+      "15"
+    ],
+    "correctAnswer": "4",
+    "explanation": "20 ÷ 5 = 4."
+  },
+  {
+    "id": "math-practical-age-future-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 31 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "26",
+      "41",
+      "31",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "explanation": "31 + 5 = 36."
+  },
+  {
+    "id": "math-practical-weeks-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "6 tuần có bao nhiêu ngày?",
+    "answers": [
+      "30 ngày",
+      "60 ngày",
+      "13 ngày",
+      "42 ngày"
+    ],
+    "correctAnswer": "42 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 6 tuần = 42 ngày."
+  },
+  {
+    "id": "math-practical-saving-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 41.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "246.000 đồng",
+      "47.000 đồng",
+      "205.000 đồng",
+      "41.000 đồng"
+    ],
+    "correctAnswer": "246.000 đồng",
+    "explanation": "41.000 × 6 = 246.000 đồng."
+  },
+  {
+    "id": "math-practical-room-21",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 7 m, rộng 4 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "32 m²",
+      "28 m²",
+      "22 m²",
+      "11 m²"
+    ],
+    "correctAnswer": "28 m²",
+    "explanation": "Diện tích = 7 × 4 = 28 m²."
+  },
+  {
+    "id": "math-practical-shopping-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 120.000 đồng. Mua 4 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "360.000 đồng",
+      "480.000 đồng",
+      "124.000 đồng",
+      "600.000 đồng"
+    ],
+    "correctAnswer": "480.000 đồng",
+    "explanation": "120.000 × 4 = 480.000 đồng."
+  },
+  {
+    "id": "math-practical-change-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 480.000 đồng. Khách đưa 530.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "25.000 đồng",
+      "50.000 đồng",
+      "480.000 đồng",
+      "530.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "530.000 − 480.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 252.000 đồng được chia đều cho 6 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "252.000 đồng",
+      "48.000 đồng",
+      "41.000 đồng",
+      "42.000 đồng"
+    ],
+    "correctAnswer": "42.000 đồng",
+    "explanation": "252.000 ÷ 6 = 42.000 đồng."
+  },
+  {
+    "id": "math-practical-time-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "3 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "180 phút",
+      "90 phút",
+      "300 phút",
+      "63 phút"
+    ],
+    "correctAnswer": "180 phút",
+    "explanation": "1 giờ = 60 phút, nên 3 giờ = 180 phút."
+  },
+  {
+    "id": "math-practical-distance-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 52 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "52 km",
+      "156 km",
+      "104 km",
+      "54 km"
+    ],
+    "correctAnswer": "104 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 52 × 2 = 104 km."
+  },
+  {
+    "id": "math-practical-find-time-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 160 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "3 giờ",
+      "40 giờ",
+      "4 giờ",
+      "5 giờ"
+    ],
+    "correctAnswer": "4 giờ",
+    "explanation": "Thời gian = 160 ÷ 40 = 4 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "3000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "0.3 km",
+      "3 km",
+      "30 km",
+      "300 km"
+    ],
+    "correctAnswer": "3 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "3 kg bằng bao nhiêu gam?",
+    "answers": [
+      "300 g",
+      "30 g",
+      "1003 g",
+      "3000 g"
+    ],
+    "correctAnswer": "3000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "3 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "300 ml",
+      "30 ml",
+      "1003 ml",
+      "3000 ml"
+    ],
+    "correctAnswer": "3000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 32 sản phẩm mỗi ngày. Trong 6 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "224",
+      "32",
+      "192",
+      "38"
+    ],
+    "correctAnswer": "192",
+    "explanation": "32 × 6 = 192 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 30 chiếc bánh chia đều cho 6 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "24",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "explanation": "30 ÷ 6 = 5."
+  },
+  {
+    "id": "math-practical-age-future-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 32 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "37",
+      "27",
+      "42",
+      "32"
+    ],
+    "correctAnswer": "37",
+    "explanation": "32 + 5 = 37."
+  },
+  {
+    "id": "math-practical-weeks-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "7 tuần có bao nhiêu ngày?",
+    "answers": [
+      "49 ngày",
+      "35 ngày",
+      "70 ngày",
+      "14 ngày"
+    ],
+    "correctAnswer": "49 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 7 tuần = 49 ngày."
+  },
+  {
+    "id": "math-practical-saving-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 42.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "48.000 đồng",
+      "210.000 đồng",
+      "42.000 đồng",
+      "252.000 đồng"
+    ],
+    "correctAnswer": "252.000 đồng",
+    "explanation": "42.000 × 6 = 252.000 đồng."
+  },
+  {
+    "id": "math-practical-room-22",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 8 m, rộng 5 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "13 m²",
+      "45 m²",
+      "40 m²",
+      "26 m²"
+    ],
+    "correctAnswer": "40 m²",
+    "explanation": "Diện tích = 8 × 5 = 40 m²."
+  },
+  {
+    "id": "math-practical-shopping-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 125.000 đồng. Mua 5 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "625.000 đồng",
+      "130.000 đồng",
+      "750.000 đồng",
+      "500.000 đồng"
+    ],
+    "correctAnswer": "625.000 đồng",
+    "explanation": "125.000 × 5 = 625.000 đồng."
+  },
+  {
+    "id": "math-practical-change-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 625.000 đồng. Khách đưa 675.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "625.000 đồng",
+      "675.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "675.000 − 625.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 301.000 đồng được chia đều cho 7 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "42.000 đồng",
+      "43.000 đồng",
+      "301.000 đồng"
+    ],
+    "correctAnswer": "43.000 đồng",
+    "explanation": "301.000 ÷ 7 = 43.000 đồng."
+  },
+  {
+    "id": "math-practical-time-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "4 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "64 phút",
+      "240 phút",
+      "120 phút",
+      "400 phút"
+    ],
+    "correctAnswer": "240 phút",
+    "explanation": "1 giờ = 60 phút, nên 4 giờ = 240 phút."
+  },
+  {
+    "id": "math-practical-distance-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 53 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "55 km",
+      "53 km",
+      "159 km",
+      "106 km"
+    ],
+    "correctAnswer": "106 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 53 × 2 = 106 km."
+  },
+  {
+    "id": "math-practical-find-time-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 200 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "6 giờ",
+      "4 giờ",
+      "40 giờ",
+      "5 giờ"
+    ],
+    "correctAnswer": "5 giờ",
+    "explanation": "Thời gian = 200 ÷ 40 = 5 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "4000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "4 km",
+      "40 km",
+      "400 km",
+      "0.4 km"
+    ],
+    "correctAnswer": "4 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "4 kg bằng bao nhiêu gam?",
+    "answers": [
+      "40 g",
+      "1004 g",
+      "4000 g",
+      "400 g"
+    ],
+    "correctAnswer": "4000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "4 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "40 ml",
+      "1004 ml",
+      "4000 ml",
+      "400 ml"
+    ],
+    "correctAnswer": "4000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 33 sản phẩm mỗi ngày. Trong 7 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "40",
+      "264",
+      "33",
+      "231"
+    ],
+    "correctAnswer": "231",
+    "explanation": "33 × 7 = 231 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 42 chiếc bánh chia đều cho 7 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "7",
+      "35",
+      "5",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "42 ÷ 7 = 6."
+  },
+  {
+    "id": "math-practical-age-future-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 33 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "33",
+      "38",
+      "28",
+      "43"
+    ],
+    "correctAnswer": "38",
+    "explanation": "33 + 5 = 38."
+  },
+  {
+    "id": "math-practical-weeks-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "8 tuần có bao nhiêu ngày?",
+    "answers": [
+      "15 ngày",
+      "56 ngày",
+      "40 ngày",
+      "80 ngày"
+    ],
+    "correctAnswer": "56 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 8 tuần = 56 ngày."
+  },
+  {
+    "id": "math-practical-saving-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 43.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "215.000 đồng",
+      "43.000 đồng",
+      "258.000 đồng",
+      "49.000 đồng"
+    ],
+    "correctAnswer": "258.000 đồng",
+    "explanation": "43.000 × 6 = 258.000 đồng."
+  },
+  {
+    "id": "math-practical-room-23",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 9 m, rộng 6 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "30 m²",
+      "15 m²",
+      "60 m²",
+      "54 m²"
+    ],
+    "correctAnswer": "54 m²",
+    "explanation": "Diện tích = 9 × 6 = 54 m²."
+  },
+  {
+    "id": "math-practical-shopping-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 130.000 đồng. Mua 6 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "136.000 đồng",
+      "910.000 đồng",
+      "650.000 đồng",
+      "780.000 đồng"
+    ],
+    "correctAnswer": "780.000 đồng",
+    "explanation": "130.000 × 6 = 780.000 đồng."
+  },
+  {
+    "id": "math-practical-change-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 780.000 đồng. Khách đưa 830.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "780.000 đồng",
+      "830.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "830.000 − 780.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 88.000 đồng được chia đều cho 2 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "43.000 đồng",
+      "44.000 đồng",
+      "88.000 đồng",
+      "46.000 đồng"
+    ],
+    "correctAnswer": "44.000 đồng",
+    "explanation": "88.000 ÷ 2 = 44.000 đồng."
+  },
+  {
+    "id": "math-practical-time-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "5 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "500 phút",
+      "65 phút",
+      "300 phút",
+      "150 phút"
+    ],
+    "correctAnswer": "300 phút",
+    "explanation": "1 giờ = 60 phút, nên 5 giờ = 300 phút."
+  },
+  {
+    "id": "math-practical-distance-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 54 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "108 km",
+      "56 km",
+      "54 km",
+      "162 km"
+    ],
+    "correctAnswer": "108 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 54 × 2 = 108 km."
+  },
+  {
+    "id": "math-practical-find-time-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 80 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "2 giờ",
+      "3 giờ",
+      "1 giờ",
+      "40 giờ"
+    ],
+    "correctAnswer": "2 giờ",
+    "explanation": "Thời gian = 80 ÷ 40 = 2 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "5000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "50 km",
+      "500 km",
+      "0.5 km",
+      "5 km"
+    ],
+    "correctAnswer": "5 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "5 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1005 g",
+      "5000 g",
+      "500 g",
+      "50 g"
+    ],
+    "correctAnswer": "5000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "5 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1005 ml",
+      "5000 ml",
+      "500 ml",
+      "50 ml"
+    ],
+    "correctAnswer": "5000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 34 sản phẩm mỗi ngày. Trong 2 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "68",
+      "36",
+      "102",
+      "34"
+    ],
+    "correctAnswer": "68",
+    "explanation": "34 × 2 = 68 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 6 chiếc bánh chia đều cho 2 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "explanation": "6 ÷ 2 = 3."
+  },
+  {
+    "id": "math-practical-age-future-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 34 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "44",
+      "34",
+      "39",
+      "29"
+    ],
+    "correctAnswer": "39",
+    "explanation": "34 + 5 = 39."
+  },
+  {
+    "id": "math-practical-weeks-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "1 tuần có bao nhiêu ngày?",
+    "answers": [
+      "10 ngày",
+      "8 ngày",
+      "7 ngày",
+      "5 ngày"
+    ],
+    "correctAnswer": "7 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 1 tuần = 7 ngày."
+  },
+  {
+    "id": "math-practical-saving-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 44.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "44.000 đồng",
+      "264.000 đồng",
+      "50.000 đồng",
+      "220.000 đồng"
+    ],
+    "correctAnswer": "264.000 đồng",
+    "explanation": "44.000 × 6 = 264.000 đồng."
+  },
+  {
+    "id": "math-practical-room-24",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 4 m, rộng 3 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "12 m²",
+      "14 m²",
+      "7 m²",
+      "15 m²"
+    ],
+    "correctAnswer": "12 m²",
+    "explanation": "Diện tích = 4 × 3 = 12 m²."
+  },
+  {
+    "id": "math-practical-shopping-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 135.000 đồng. Mua 2 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "405.000 đồng",
+      "135.000 đồng",
+      "270.000 đồng",
+      "137.000 đồng"
+    ],
+    "correctAnswer": "270.000 đồng",
+    "explanation": "135.000 × 2 = 270.000 đồng."
+  },
+  {
+    "id": "math-practical-change-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 270.000 đồng. Khách đưa 320.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "320.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng",
+      "270.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "320.000 − 270.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 135.000 đồng được chia đều cho 3 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "45.000 đồng",
+      "135.000 đồng",
+      "48.000 đồng",
+      "44.000 đồng"
+    ],
+    "correctAnswer": "45.000 đồng",
+    "explanation": "135.000 ÷ 3 = 45.000 đồng."
+  },
+  {
+    "id": "math-practical-time-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "1 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "30 phút",
+      "100 phút",
+      "61 phút",
+      "60 phút"
+    ],
+    "correctAnswer": "60 phút",
+    "explanation": "1 giờ = 60 phút, nên 1 giờ = 60 phút."
+  },
+  {
+    "id": "math-practical-distance-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 55 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "165 km",
+      "110 km",
+      "57 km",
+      "55 km"
+    ],
+    "correctAnswer": "110 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 55 × 2 = 110 km."
+  },
+  {
+    "id": "math-practical-find-time-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 120 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "40 giờ",
+      "3 giờ",
+      "4 giờ",
+      "2 giờ"
+    ],
+    "correctAnswer": "3 giờ",
+    "explanation": "Thời gian = 120 ÷ 40 = 3 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "6000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "600 km",
+      "0.6 km",
+      "6 km",
+      "60 km"
+    ],
+    "correctAnswer": "6 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "6 kg bằng bao nhiêu gam?",
+    "answers": [
+      "6000 g",
+      "600 g",
+      "60 g",
+      "1006 g"
+    ],
+    "correctAnswer": "6000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "6 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "6000 ml",
+      "600 ml",
+      "60 ml",
+      "1006 ml"
+    ],
+    "correctAnswer": "6000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 35 sản phẩm mỗi ngày. Trong 3 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "35",
+      "105",
+      "38",
+      "140"
+    ],
+    "correctAnswer": "105",
+    "explanation": "35 × 3 = 105 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 12 chiếc bánh chia đều cho 3 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "9",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "12 ÷ 3 = 4."
+  },
+  {
+    "id": "math-practical-age-future-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 35 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "30",
+      "45",
+      "35",
+      "40"
+    ],
+    "correctAnswer": "40",
+    "explanation": "35 + 5 = 40."
+  },
+  {
+    "id": "math-practical-weeks-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "2 tuần có bao nhiêu ngày?",
+    "answers": [
+      "10 ngày",
+      "20 ngày",
+      "9 ngày",
+      "14 ngày"
+    ],
+    "correctAnswer": "14 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 2 tuần = 14 ngày."
+  },
+  {
+    "id": "math-practical-saving-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 45.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "270.000 đồng",
+      "51.000 đồng",
+      "225.000 đồng",
+      "45.000 đồng"
+    ],
+    "correctAnswer": "270.000 đồng",
+    "explanation": "45.000 × 6 = 270.000 đồng."
+  },
+  {
+    "id": "math-practical-room-25",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 5 m, rộng 4 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "24 m²",
+      "20 m²",
+      "18 m²",
+      "9 m²"
+    ],
+    "correctAnswer": "20 m²",
+    "explanation": "Diện tích = 5 × 4 = 20 m²."
+  },
+  {
+    "id": "math-practical-shopping-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 140.000 đồng. Mua 3 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "280.000 đồng",
+      "420.000 đồng",
+      "143.000 đồng",
+      "560.000 đồng"
+    ],
+    "correctAnswer": "420.000 đồng",
+    "explanation": "140.000 × 3 = 420.000 đồng."
+  },
+  {
+    "id": "math-practical-change-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 420.000 đồng. Khách đưa 470.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "25.000 đồng",
+      "50.000 đồng",
+      "420.000 đồng",
+      "470.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "470.000 − 420.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 184.000 đồng được chia đều cho 4 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "184.000 đồng",
+      "50.000 đồng",
+      "45.000 đồng",
+      "46.000 đồng"
+    ],
+    "correctAnswer": "46.000 đồng",
+    "explanation": "184.000 ÷ 4 = 46.000 đồng."
+  },
+  {
+    "id": "math-practical-time-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "2 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "120 phút",
+      "60 phút",
+      "200 phút",
+      "62 phút"
+    ],
+    "correctAnswer": "120 phút",
+    "explanation": "1 giờ = 60 phút, nên 2 giờ = 120 phút."
+  },
+  {
+    "id": "math-practical-distance-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 56 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "56 km",
+      "168 km",
+      "112 km",
+      "58 km"
+    ],
+    "correctAnswer": "112 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 56 × 2 = 112 km."
+  },
+  {
+    "id": "math-practical-find-time-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 160 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "3 giờ",
+      "40 giờ",
+      "4 giờ",
+      "5 giờ"
+    ],
+    "correctAnswer": "4 giờ",
+    "explanation": "Thời gian = 160 ÷ 40 = 4 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "7000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "0.7 km",
+      "7 km",
+      "70 km",
+      "700 km"
+    ],
+    "correctAnswer": "7 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "7 kg bằng bao nhiêu gam?",
+    "answers": [
+      "700 g",
+      "70 g",
+      "1007 g",
+      "7000 g"
+    ],
+    "correctAnswer": "7000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "7 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "700 ml",
+      "70 ml",
+      "1007 ml",
+      "7000 ml"
+    ],
+    "correctAnswer": "7000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 36 sản phẩm mỗi ngày. Trong 4 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "180",
+      "36",
+      "144",
+      "40"
+    ],
+    "correctAnswer": "144",
+    "explanation": "36 × 4 = 144 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 20 chiếc bánh chia đều cho 4 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "6",
+      "16",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "explanation": "20 ÷ 4 = 5."
+  },
+  {
+    "id": "math-practical-age-future-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 36 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "41",
+      "31",
+      "46",
+      "36"
+    ],
+    "correctAnswer": "41",
+    "explanation": "36 + 5 = 41."
+  },
+  {
+    "id": "math-practical-weeks-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "3 tuần có bao nhiêu ngày?",
+    "answers": [
+      "21 ngày",
+      "15 ngày",
+      "30 ngày",
+      "10 ngày"
+    ],
+    "correctAnswer": "21 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 3 tuần = 21 ngày."
+  },
+  {
+    "id": "math-practical-saving-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 46.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "52.000 đồng",
+      "230.000 đồng",
+      "46.000 đồng",
+      "276.000 đồng"
+    ],
+    "correctAnswer": "276.000 đồng",
+    "explanation": "46.000 × 6 = 276.000 đồng."
+  },
+  {
+    "id": "math-practical-room-26",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 6 m, rộng 5 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "11 m²",
+      "35 m²",
+      "30 m²",
+      "22 m²"
+    ],
+    "correctAnswer": "30 m²",
+    "explanation": "Diện tích = 6 × 5 = 30 m²."
+  },
+  {
+    "id": "math-practical-shopping-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 145.000 đồng. Mua 4 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "580.000 đồng",
+      "149.000 đồng",
+      "725.000 đồng",
+      "435.000 đồng"
+    ],
+    "correctAnswer": "580.000 đồng",
+    "explanation": "145.000 × 4 = 580.000 đồng."
+  },
+  {
+    "id": "math-practical-change-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 580.000 đồng. Khách đưa 630.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "580.000 đồng",
+      "630.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "630.000 − 580.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 235.000 đồng được chia đều cho 5 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "52.000 đồng",
+      "46.000 đồng",
+      "47.000 đồng",
+      "235.000 đồng"
+    ],
+    "correctAnswer": "47.000 đồng",
+    "explanation": "235.000 ÷ 5 = 47.000 đồng."
+  },
+  {
+    "id": "math-practical-time-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "3 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "63 phút",
+      "180 phút",
+      "90 phút",
+      "300 phút"
+    ],
+    "correctAnswer": "180 phút",
+    "explanation": "1 giờ = 60 phút, nên 3 giờ = 180 phút."
+  },
+  {
+    "id": "math-practical-distance-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 57 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "59 km",
+      "57 km",
+      "171 km",
+      "114 km"
+    ],
+    "correctAnswer": "114 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 57 × 2 = 114 km."
+  },
+  {
+    "id": "math-practical-find-time-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 200 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "6 giờ",
+      "4 giờ",
+      "40 giờ",
+      "5 giờ"
+    ],
+    "correctAnswer": "5 giờ",
+    "explanation": "Thời gian = 200 ÷ 40 = 5 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "8000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "8 km",
+      "80 km",
+      "800 km",
+      "0.8 km"
+    ],
+    "correctAnswer": "8 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "8 kg bằng bao nhiêu gam?",
+    "answers": [
+      "80 g",
+      "1008 g",
+      "8000 g",
+      "800 g"
+    ],
+    "correctAnswer": "8000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "8 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "80 ml",
+      "1008 ml",
+      "8000 ml",
+      "800 ml"
+    ],
+    "correctAnswer": "8000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 37 sản phẩm mỗi ngày. Trong 5 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "42",
+      "222",
+      "37",
+      "185"
+    ],
+    "correctAnswer": "185",
+    "explanation": "37 × 5 = 185 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 30 chiếc bánh chia đều cho 5 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "5",
+      "7",
+      "25",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "30 ÷ 5 = 6."
+  },
+  {
+    "id": "math-practical-age-future-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 37 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "37",
+      "42",
+      "32",
+      "47"
+    ],
+    "correctAnswer": "42",
+    "explanation": "37 + 5 = 42."
+  },
+  {
+    "id": "math-practical-weeks-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "4 tuần có bao nhiêu ngày?",
+    "answers": [
+      "11 ngày",
+      "28 ngày",
+      "20 ngày",
+      "40 ngày"
+    ],
+    "correctAnswer": "28 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 4 tuần = 28 ngày."
+  },
+  {
+    "id": "math-practical-saving-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 47.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "235.000 đồng",
+      "47.000 đồng",
+      "282.000 đồng",
+      "53.000 đồng"
+    ],
+    "correctAnswer": "282.000 đồng",
+    "explanation": "47.000 × 6 = 282.000 đồng."
+  },
+  {
+    "id": "math-practical-room-27",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 7 m, rộng 6 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "26 m²",
+      "13 m²",
+      "48 m²",
+      "42 m²"
+    ],
+    "correctAnswer": "42 m²",
+    "explanation": "Diện tích = 7 × 6 = 42 m²."
+  },
+  {
+    "id": "math-practical-shopping-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 150.000 đồng. Mua 5 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "155.000 đồng",
+      "900.000 đồng",
+      "600.000 đồng",
+      "750.000 đồng"
+    ],
+    "correctAnswer": "750.000 đồng",
+    "explanation": "150.000 × 5 = 750.000 đồng."
+  },
+  {
+    "id": "math-practical-change-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 750.000 đồng. Khách đưa 800.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "750.000 đồng",
+      "800.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "800.000 − 750.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 288.000 đồng được chia đều cho 6 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "47.000 đồng",
+      "48.000 đồng",
+      "288.000 đồng",
+      "54.000 đồng"
+    ],
+    "correctAnswer": "48.000 đồng",
+    "explanation": "288.000 ÷ 6 = 48.000 đồng."
+  },
+  {
+    "id": "math-practical-time-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "4 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "400 phút",
+      "64 phút",
+      "240 phút",
+      "120 phút"
+    ],
+    "correctAnswer": "240 phút",
+    "explanation": "1 giờ = 60 phút, nên 4 giờ = 240 phút."
+  },
+  {
+    "id": "math-practical-distance-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 58 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "116 km",
+      "60 km",
+      "58 km",
+      "174 km"
+    ],
+    "correctAnswer": "116 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 58 × 2 = 116 km."
+  },
+  {
+    "id": "math-practical-find-time-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 80 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "2 giờ",
+      "3 giờ",
+      "1 giờ",
+      "40 giờ"
+    ],
+    "correctAnswer": "2 giờ",
+    "explanation": "Thời gian = 80 ÷ 40 = 2 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "9000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "90 km",
+      "900 km",
+      "0.9 km",
+      "9 km"
+    ],
+    "correctAnswer": "9 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "9 kg bằng bao nhiêu gam?",
+    "answers": [
+      "1009 g",
+      "9000 g",
+      "900 g",
+      "90 g"
+    ],
+    "correctAnswer": "9000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "9 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "1009 ml",
+      "9000 ml",
+      "900 ml",
+      "90 ml"
+    ],
+    "correctAnswer": "9000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 38 sản phẩm mỗi ngày. Trong 6 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "228",
+      "44",
+      "266",
+      "38"
+    ],
+    "correctAnswer": "228",
+    "explanation": "38 × 6 = 228 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 18 chiếc bánh chia đều cho 6 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "3",
+      "6",
+      "4",
+      "12"
+    ],
+    "correctAnswer": "3",
+    "explanation": "18 ÷ 6 = 3."
+  },
+  {
+    "id": "math-practical-age-future-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 38 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "48",
+      "38",
+      "43",
+      "33"
+    ],
+    "correctAnswer": "43",
+    "explanation": "38 + 5 = 43."
+  },
+  {
+    "id": "math-practical-weeks-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "5 tuần có bao nhiêu ngày?",
+    "answers": [
+      "50 ngày",
+      "12 ngày",
+      "35 ngày",
+      "25 ngày"
+    ],
+    "correctAnswer": "35 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 5 tuần = 35 ngày."
+  },
+  {
+    "id": "math-practical-saving-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 48.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "48.000 đồng",
+      "288.000 đồng",
+      "54.000 đồng",
+      "240.000 đồng"
+    ],
+    "correctAnswer": "288.000 đồng",
+    "explanation": "48.000 × 6 = 288.000 đồng."
+  },
+  {
+    "id": "math-practical-room-28",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 8 m, rộng 3 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "24 m²",
+      "22 m²",
+      "11 m²",
+      "27 m²"
+    ],
+    "correctAnswer": "24 m²",
+    "explanation": "Diện tích = 8 × 3 = 24 m²."
+  },
+  {
+    "id": "math-practical-shopping-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 155.000 đồng. Mua 6 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "1085.000 đồng",
+      "775.000 đồng",
+      "930.000 đồng",
+      "161.000 đồng"
+    ],
+    "correctAnswer": "930.000 đồng",
+    "explanation": "155.000 × 6 = 930.000 đồng."
+  },
+  {
+    "id": "math-practical-change-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "medium",
+    "question": "Món hàng giá 930.000 đồng. Khách đưa 980.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "980.000 đồng",
+      "25.000 đồng",
+      "50.000 đồng",
+      "930.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "980.000 − 930.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "easy",
+    "question": "Hóa đơn 343.000 đồng được chia đều cho 7 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "49.000 đồng",
+      "343.000 đồng",
+      "56.000 đồng",
+      "48.000 đồng"
+    ],
+    "correctAnswer": "49.000 đồng",
+    "explanation": "343.000 ÷ 7 = 49.000 đồng."
+  },
+  {
+    "id": "math-practical-time-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "medium",
+    "question": "5 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "150 phút",
+      "500 phút",
+      "65 phút",
+      "300 phút"
+    ],
+    "correctAnswer": "300 phút",
+    "explanation": "1 giờ = 60 phút, nên 5 giờ = 300 phút."
+  },
+  {
+    "id": "math-practical-distance-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "easy",
+    "question": "Một xe đi với tốc độ 59 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "177 km",
+      "118 km",
+      "61 km",
+      "59 km"
+    ],
+    "correctAnswer": "118 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 59 × 2 = 118 km."
+  },
+  {
+    "id": "math-practical-find-time-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 120 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "40 giờ",
+      "3 giờ",
+      "4 giờ",
+      "2 giờ"
+    ],
+    "correctAnswer": "3 giờ",
+    "explanation": "Thời gian = 120 ÷ 40 = 3 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "easy",
+    "question": "10000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "1000 km",
+      "1 km",
+      "10 km",
+      "100 km"
+    ],
+    "correctAnswer": "10 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "medium",
+    "question": "10 kg bằng bao nhiêu gam?",
+    "answers": [
+      "10000 g",
+      "1000 g",
+      "100 g",
+      "1010 g"
+    ],
+    "correctAnswer": "10000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "easy",
+    "question": "10 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "10000 ml",
+      "1000 ml",
+      "100 ml",
+      "1010 ml"
+    ],
+    "correctAnswer": "10000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "medium",
+    "question": "Một máy làm được 39 sản phẩm mỗi ngày. Trong 7 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "39",
+      "273",
+      "46",
+      "312"
+    ],
+    "correctAnswer": "273",
+    "explanation": "39 × 7 = 273 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 28 chiếc bánh chia đều cho 7 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "21",
+      "4",
+      "7",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "explanation": "28 ÷ 7 = 4."
+  },
+  {
+    "id": "math-practical-age-future-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "medium",
+    "question": "Hiện nay một người 39 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "34",
+      "49",
+      "39",
+      "44"
+    ],
+    "correctAnswer": "44",
+    "explanation": "39 + 5 = 44."
+  },
+  {
+    "id": "math-practical-weeks-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "easy",
+    "question": "6 tuần có bao nhiêu ngày?",
+    "answers": [
+      "30 ngày",
+      "60 ngày",
+      "13 ngày",
+      "42 ngày"
+    ],
+    "correctAnswer": "42 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 6 tuần = 42 ngày."
+  },
+  {
+    "id": "math-practical-saving-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "medium",
+    "question": "Mỗi tháng Lan tiết kiệm 49.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "294.000 đồng",
+      "55.000 đồng",
+      "245.000 đồng",
+      "49.000 đồng"
+    ],
+    "correctAnswer": "294.000 đồng",
+    "explanation": "49.000 × 6 = 294.000 đồng."
+  },
+  {
+    "id": "math-practical-room-29",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "easy",
+    "question": "Một căn phòng hình chữ nhật dài 9 m, rộng 4 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "40 m²",
+      "36 m²",
+      "26 m²",
+      "13 m²"
+    ],
+    "correctAnswer": "36 m²",
+    "explanation": "Diện tích = 9 × 4 = 36 m²."
+  },
+  {
+    "id": "math-practical-shopping-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-shopping-total",
+    "difficulty": "hard",
+    "question": "Một quyển vở giá 160.000 đồng. Mua 2 quyển hết bao nhiêu tiền?",
+    "answers": [
+      "320.000 đồng",
+      "162.000 đồng",
+      "480.000 đồng",
+      "160.000 đồng"
+    ],
+    "correctAnswer": "320.000 đồng",
+    "explanation": "160.000 × 2 = 320.000 đồng."
+  },
+  {
+    "id": "math-practical-change-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-change",
+    "difficulty": "easy",
+    "question": "Món hàng giá 320.000 đồng. Khách đưa 370.000 đồng. Người bán phải trả lại bao nhiêu?",
+    "answers": [
+      "50.000 đồng",
+      "320.000 đồng",
+      "370.000 đồng",
+      "25.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "370.000 − 320.000 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-split-bill-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-split-bill",
+    "difficulty": "medium",
+    "question": "Hóa đơn 100.000 đồng được chia đều cho 2 người. Mỗi người trả bao nhiêu?",
+    "answers": [
+      "52.000 đồng",
+      "49.000 đồng",
+      "50.000 đồng",
+      "100.000 đồng"
+    ],
+    "correctAnswer": "50.000 đồng",
+    "explanation": "100.000 ÷ 2 = 50.000 đồng."
+  },
+  {
+    "id": "math-practical-time-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-hours-minutes",
+    "difficulty": "easy",
+    "question": "1 giờ bằng bao nhiêu phút?",
+    "answers": [
+      "61 phút",
+      "60 phút",
+      "30 phút",
+      "100 phút"
+    ],
+    "correctAnswer": "60 phút",
+    "explanation": "1 giờ = 60 phút, nên 1 giờ = 60 phút."
+  },
+  {
+    "id": "math-practical-distance-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-distance",
+    "difficulty": "medium",
+    "question": "Một xe đi với tốc độ 60 km/h trong 2 giờ. Nếu tốc độ không đổi, xe đi được bao nhiêu km?",
+    "answers": [
+      "62 km",
+      "60 km",
+      "180 km",
+      "120 km"
+    ],
+    "correctAnswer": "120 km",
+    "explanation": "Quãng đường = tốc độ × thời gian = 60 × 2 = 120 km."
+  },
+  {
+    "id": "math-practical-find-time-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-find-time",
+    "difficulty": "hard",
+    "question": "Một xe đi 160 km với tốc độ trung bình 40 km/h. Thời gian đi là bao lâu?",
+    "answers": [
+      "5 giờ",
+      "3 giờ",
+      "40 giờ",
+      "4 giờ"
+    ],
+    "correctAnswer": "4 giờ",
+    "explanation": "Thời gian = 160 ÷ 40 = 4 giờ."
+  },
+  {
+    "id": "math-practical-meter-km-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-length-conversion",
+    "difficulty": "medium",
+    "question": "1000 mét bằng bao nhiêu kilômét?",
+    "answers": [
+      "1 km",
+      "10 km",
+      "100 km",
+      "0.1 km"
+    ],
+    "correctAnswer": "1 km",
+    "explanation": "1 km = 1.000 m."
+  },
+  {
+    "id": "math-practical-kg-g-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-mass-conversion",
+    "difficulty": "easy",
+    "question": "11 kg bằng bao nhiêu gam?",
+    "answers": [
+      "110 g",
+      "1011 g",
+      "11000 g",
+      "1100 g"
+    ],
+    "correctAnswer": "11000 g",
+    "explanation": "1 kg = 1.000 g."
+  },
+  {
+    "id": "math-practical-liter-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-volume-conversion",
+    "difficulty": "medium",
+    "question": "1 lít bằng bao nhiêu mililít?",
+    "answers": [
+      "10 ml",
+      "1001 ml",
+      "1000 ml",
+      "100 ml"
+    ],
+    "correctAnswer": "1000 ml",
+    "explanation": "1 lít = 1.000 ml."
+  },
+  {
+    "id": "math-practical-production-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-production",
+    "difficulty": "easy",
+    "question": "Một máy làm được 40 sản phẩm mỗi ngày. Trong 2 ngày máy làm được bao nhiêu sản phẩm nếu năng suất không đổi?",
+    "answers": [
+      "42",
+      "120",
+      "40",
+      "80"
+    ],
+    "correctAnswer": "80",
+    "explanation": "40 × 2 = 80 sản phẩm."
+  },
+  {
+    "id": "math-practical-share-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-equal-sharing",
+    "difficulty": "hard",
+    "question": "Có 10 chiếc bánh chia đều cho 2 bạn. Mỗi bạn nhận bao nhiêu chiếc?",
+    "answers": [
+      "2",
+      "6",
+      "8",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "explanation": "10 ÷ 2 = 5."
+  },
+  {
+    "id": "math-practical-age-future-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-future-age",
+    "difficulty": "easy",
+    "question": "Hiện nay một người 40 tuổi. Sau 5 năm người đó bao nhiêu tuổi?",
+    "answers": [
+      "40",
+      "45",
+      "35",
+      "50"
+    ],
+    "correctAnswer": "45",
+    "explanation": "40 + 5 = 45."
+  },
+  {
+    "id": "math-practical-weeks-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-weeks-days",
+    "difficulty": "medium",
+    "question": "7 tuần có bao nhiêu ngày?",
+    "answers": [
+      "14 ngày",
+      "49 ngày",
+      "35 ngày",
+      "70 ngày"
+    ],
+    "correctAnswer": "49 ngày",
+    "explanation": "1 tuần = 7 ngày, nên 7 tuần = 49 ngày."
+  },
+  {
+    "id": "math-practical-saving-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-saving",
+    "difficulty": "easy",
+    "question": "Mỗi tháng Lan tiết kiệm 50.000 đồng. Sau 6 tháng, nếu không rút tiền, Lan tiết kiệm được bao nhiêu?",
+    "answers": [
+      "250.000 đồng",
+      "50.000 đồng",
+      "300.000 đồng",
+      "56.000 đồng"
+    ],
+    "correctAnswer": "300.000 đồng",
+    "explanation": "50.000 × 6 = 300.000 đồng."
+  },
+  {
+    "id": "math-practical-room-30",
+    "category": "math",
+    "topic": "practical",
+    "questionType": "practical-room-area",
+    "difficulty": "medium",
+    "question": "Một căn phòng hình chữ nhật dài 4 m, rộng 5 m. Diện tích sàn là bao nhiêu?",
+    "answers": [
+      "18 m²",
+      "9 m²",
+      "25 m²",
+      "20 m²"
+    ],
+    "correctAnswer": "20 m²",
+    "explanation": "Diện tích = 4 × 5 = 20 m²."
+  }
+]

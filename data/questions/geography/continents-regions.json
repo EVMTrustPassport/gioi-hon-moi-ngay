@@ -1,0 +1,3122 @@
+[
+  {
+    "id": "geo-continent-country-VN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Việt Nam thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Châu Á",
+      "Châu Âu",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Việt Nam thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-VN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Việt Nam thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Trung Âu",
+      "Nam Mỹ",
+      "Tây Âu",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Việt Nam nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-TH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Thái Lan thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Châu Á",
+      "Châu Âu",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Thái Lan thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-TH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Thái Lan thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Tây Phi",
+      "Tây Á",
+      "Bắc Âu",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Thái Lan nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-LA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Lào thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Nam Mỹ",
+      "Châu Nam Cực",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Lào thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-LA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Lào thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Phi",
+      "Nam Á",
+      "Đông Nam Á",
+      "Caribe"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Lào nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-KH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Campuchia thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Nam Mỹ",
+      "Châu Phi",
+      "Châu Âu"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Campuchia thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-KH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Campuchia thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Tây Phi",
+      "Tây Á",
+      "Đông Nam Á",
+      "Tây Âu"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Campuchia nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-MY",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Malaysia thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Đại Dương",
+      "Bắc Mỹ",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Malaysia thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-MY",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Malaysia thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Phi",
+      "Đông Nam Á",
+      "Tây Á",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Malaysia nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-SG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Singapore thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Phi",
+      "Châu Âu",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Singapore thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-SG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Singapore thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Tây Á",
+      "Đông Nam Á",
+      "Nam Mỹ",
+      "Caribe"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Singapore nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-ID",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Indonesia thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Phi",
+      "Châu Á",
+      "Châu Nam Cực"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Indonesia thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-ID",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Indonesia thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Nam Á",
+      "Bắc Âu",
+      "Bắc Phi",
+      "Nam Âu"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Indonesia nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-PH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Philippines thuộc châu lục nào?",
+    "answers": [
+      "Châu Đại Dương",
+      "Châu Á",
+      "Châu Âu",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Philippines thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-PH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Philippines thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Trung Âu",
+      "Nam Á",
+      "Nam Âu",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Philippines nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-BN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Brunei thuộc châu lục nào?",
+    "answers": [
+      "Châu Phi",
+      "Châu Á",
+      "Nam Mỹ",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Brunei thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-BN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Brunei thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Tây Âu",
+      "Nam Mỹ",
+      "Nam Phi",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Brunei nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-TL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Đông Timor thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Châu Á",
+      "Nam Mỹ",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Đông Timor thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-TL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Đông Timor thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Caribe",
+      "Châu Đại Dương",
+      "Đông Á",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Đông Timor nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-country-CN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Trung Quốc thuộc châu lục nào?",
+    "answers": [
+      "Châu Âu",
+      "Bắc Mỹ",
+      "Châu Á",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Trung Quốc thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-CN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Trung Quốc thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Á",
+      "Nam Mỹ",
+      "Tây Âu",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Đông Á",
+    "explanation": "Trung Quốc nằm trong khu vực Đông Á."
+  },
+  {
+    "id": "geo-continent-country-JP",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nhật Bản thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Nam Mỹ",
+      "Bắc Mỹ",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Nhật Bản thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-JP",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nhật Bản thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Âu",
+      "Đông Á",
+      "Bắc Âu",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Đông Á",
+    "explanation": "Nhật Bản nằm trong khu vực Đông Á."
+  },
+  {
+    "id": "geo-continent-country-KR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Hàn Quốc thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Châu Âu",
+      "Châu Á",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Hàn Quốc thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-KR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Hàn Quốc thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Á",
+      "Nam Á",
+      "Tây Á",
+      "Tây Phi"
+    ],
+    "correctAnswer": "Đông Á",
+    "explanation": "Hàn Quốc nằm trong khu vực Đông Á."
+  },
+  {
+    "id": "geo-continent-country-MN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Mông Cổ thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Châu Đại Dương",
+      "Châu Âu",
+      "Châu Nam Cực"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Mông Cổ thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-MN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Mông Cổ thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Nam Á",
+      "Đông Phi",
+      "Đông Á",
+      "Tây Âu"
+    ],
+    "correctAnswer": "Đông Á",
+    "explanation": "Mông Cổ nằm trong khu vực Đông Á."
+  },
+  {
+    "id": "geo-continent-country-IN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Ấn Độ thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Châu Nam Cực",
+      "Bắc Mỹ",
+      "Châu Âu"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Ấn Độ thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-IN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Ấn Độ thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Âu",
+      "Nam Phi",
+      "Nam Á",
+      "Trung Âu"
+    ],
+    "correctAnswer": "Nam Á",
+    "explanation": "Ấn Độ nằm trong khu vực Nam Á."
+  },
+  {
+    "id": "geo-continent-country-PK",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Pakistan thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Nam Mỹ",
+      "Châu Á",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Pakistan thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-PK",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Pakistan thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Á",
+      "Đông Nam Á",
+      "Tây Phi",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Nam Á",
+    "explanation": "Pakistan nằm trong khu vực Nam Á."
+  },
+  {
+    "id": "geo-continent-country-BD",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Bangladesh thuộc châu lục nào?",
+    "answers": [
+      "Châu Phi",
+      "Bắc Mỹ",
+      "Châu Âu",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Bangladesh thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-BD",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Bangladesh thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Nam Á",
+      "Nam Á",
+      "Bắc Phi",
+      "Tây Phi"
+    ],
+    "correctAnswer": "Nam Á",
+    "explanation": "Bangladesh nằm trong khu vực Nam Á."
+  },
+  {
+    "id": "geo-continent-country-NP",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nepal thuộc châu lục nào?",
+    "answers": [
+      "Châu Phi",
+      "Châu Âu",
+      "Châu Nam Cực",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Nepal thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-NP",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nepal thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Âu",
+      "Nam Á",
+      "Tây Á",
+      "Bắc Phi"
+    ],
+    "correctAnswer": "Nam Á",
+    "explanation": "Nepal nằm trong khu vực Nam Á."
+  },
+  {
+    "id": "geo-continent-country-SA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Ả Rập Xê Út thuộc châu lục nào?",
+    "answers": [
+      "Châu Âu",
+      "Châu Á",
+      "Châu Nam Cực",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Ả Rập Xê Út thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-SA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Ả Rập Xê Út thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Phi",
+      "Đông Á",
+      "Bắc Mỹ",
+      "Tây Á"
+    ],
+    "correctAnswer": "Tây Á",
+    "explanation": "Ả Rập Xê Út nằm trong khu vực Tây Á."
+  },
+  {
+    "id": "geo-continent-country-AE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Các Tiểu vương quốc Ả Rập Thống nhất thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Âu",
+      "Châu Đại Dương",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Các Tiểu vương quốc Ả Rập Thống nhất thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-AE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Các Tiểu vương quốc Ả Rập Thống nhất thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Nam Á",
+      "Tây Á",
+      "Bắc Âu",
+      "Đông Á"
+    ],
+    "correctAnswer": "Tây Á",
+    "explanation": "Các Tiểu vương quốc Ả Rập Thống nhất nằm trong khu vực Tây Á."
+  },
+  {
+    "id": "geo-continent-country-TR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Thổ Nhĩ Kỳ thuộc châu lục nào?",
+    "answers": [
+      "Châu Âu",
+      "Châu Nam Cực",
+      "Châu Đại Dương",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Á",
+    "explanation": "Thổ Nhĩ Kỳ thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-country-TR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Thổ Nhĩ Kỳ thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Tây Á",
+      "Đông Phi",
+      "Tây Phi"
+    ],
+    "correctAnswer": "Tây Á",
+    "explanation": "Thổ Nhĩ Kỳ nằm trong khu vực Tây Á."
+  },
+  {
+    "id": "geo-continent-country-FR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Pháp thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Châu Âu",
+      "Nam Mỹ",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Pháp thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-FR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Pháp thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Âu",
+      "Đông Phi",
+      "Bắc Phi",
+      "Tây Âu"
+    ],
+    "correctAnswer": "Tây Âu",
+    "explanation": "Pháp nằm trong khu vực Tây Âu."
+  },
+  {
+    "id": "geo-continent-country-DE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Đức thuộc châu lục nào?",
+    "answers": [
+      "Châu Âu",
+      "Châu Nam Cực",
+      "Nam Mỹ",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Đức thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-DE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Đức thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Nam Phi",
+      "Trung Âu",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Trung Âu",
+    "explanation": "Đức nằm trong khu vực Trung Âu."
+  },
+  {
+    "id": "geo-continent-country-IT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Ý thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Châu Phi",
+      "Châu Âu",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Ý thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-IT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Ý thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Âu",
+      "Nam Phi",
+      "Đông Á",
+      "Tây Phi"
+    ],
+    "correctAnswer": "Nam Âu",
+    "explanation": "Ý nằm trong khu vực Nam Âu."
+  },
+  {
+    "id": "geo-continent-country-ES",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Tây Ban Nha thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Âu",
+      "Bắc Mỹ",
+      "Châu Nam Cực"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Tây Ban Nha thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-ES",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Tây Ban Nha thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Tây Á",
+      "Đông Á",
+      "Tây Phi",
+      "Nam Âu"
+    ],
+    "correctAnswer": "Nam Âu",
+    "explanation": "Tây Ban Nha nằm trong khu vực Nam Âu."
+  },
+  {
+    "id": "geo-continent-country-PT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Bồ Đào Nha thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Châu Âu",
+      "Châu Á",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Bồ Đào Nha thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-PT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Bồ Đào Nha thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Nam Phi",
+      "Đông Nam Á",
+      "Nam Âu"
+    ],
+    "correctAnswer": "Nam Âu",
+    "explanation": "Bồ Đào Nha nằm trong khu vực Nam Âu."
+  },
+  {
+    "id": "geo-continent-country-GB",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Vương quốc Anh thuộc châu lục nào?",
+    "answers": [
+      "Châu Phi",
+      "Bắc Mỹ",
+      "Châu Âu",
+      "Nam Mỹ"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Vương quốc Anh thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-GB",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Vương quốc Anh thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Âu",
+      "Nam Phi",
+      "Nam Á",
+      "Nam Âu"
+    ],
+    "correctAnswer": "Bắc Âu",
+    "explanation": "Vương quốc Anh nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-country-IE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Ireland thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Phi",
+      "Bắc Mỹ",
+      "Châu Âu"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Ireland thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-IE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Ireland thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Á",
+      "Bắc Âu",
+      "Tây Âu",
+      "Nam Âu"
+    ],
+    "correctAnswer": "Bắc Âu",
+    "explanation": "Ireland nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-country-NO",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Na Uy thuộc châu lục nào?",
+    "answers": [
+      "Châu Âu",
+      "Châu Nam Cực",
+      "Châu Đại Dương",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Na Uy thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-NO",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Na Uy thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Á",
+      "Nam Mỹ",
+      "Bắc Âu",
+      "Nam Á"
+    ],
+    "correctAnswer": "Bắc Âu",
+    "explanation": "Na Uy nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-country-SE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Thụy Điển thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Châu Âu",
+      "Châu Đại Dương",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Thụy Điển thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-SE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Thụy Điển thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Châu Đại Dương",
+      "Tây Á",
+      "Bắc Mỹ",
+      "Bắc Âu"
+    ],
+    "correctAnswer": "Bắc Âu",
+    "explanation": "Thụy Điển nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-country-FI",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Phần Lan thuộc châu lục nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Châu Á",
+      "Châu Âu",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Phần Lan thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-FI",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Phần Lan thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Âu",
+      "Châu Đại Dương",
+      "Caribe",
+      "Nam Mỹ"
+    ],
+    "correctAnswer": "Bắc Âu",
+    "explanation": "Phần Lan nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-country-DK",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Đan Mạch thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Nam Mỹ",
+      "Châu Âu",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Đan Mạch thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-DK",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Đan Mạch thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Âu",
+      "Nam Mỹ",
+      "Nam Phi",
+      "Đông Á"
+    ],
+    "correctAnswer": "Bắc Âu",
+    "explanation": "Đan Mạch nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-country-PL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Ba Lan thuộc châu lục nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Châu Âu",
+      "Châu Đại Dương",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Ba Lan thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-PL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Ba Lan thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Tây Phi",
+      "Châu Đại Dương",
+      "Caribe",
+      "Trung Âu"
+    ],
+    "correctAnswer": "Trung Âu",
+    "explanation": "Ba Lan nằm trong khu vực Trung Âu."
+  },
+  {
+    "id": "geo-continent-country-AT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Áo thuộc châu lục nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Châu Á",
+      "Châu Âu",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Áo thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-AT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Áo thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Trung Âu",
+      "Đông Phi",
+      "Tây Á",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Trung Âu",
+    "explanation": "Áo nằm trong khu vực Trung Âu."
+  },
+  {
+    "id": "geo-continent-country-CH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Thụy Sĩ thuộc châu lục nào?",
+    "answers": [
+      "Châu Âu",
+      "Châu Á",
+      "Châu Phi",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Thụy Sĩ thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-CH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Thụy Sĩ thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Caribe",
+      "Đông Á",
+      "Trung Âu",
+      "Tây Á"
+    ],
+    "correctAnswer": "Trung Âu",
+    "explanation": "Thụy Sĩ nằm trong khu vực Trung Âu."
+  },
+  {
+    "id": "geo-continent-country-GR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Hy Lạp thuộc châu lục nào?",
+    "answers": [
+      "Châu Đại Dương",
+      "Nam Mỹ",
+      "Châu Âu",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Âu",
+    "explanation": "Hy Lạp thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-country-GR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Hy Lạp thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Âu",
+      "Bắc Âu",
+      "Bắc Phi",
+      "Caribe"
+    ],
+    "correctAnswer": "Nam Âu",
+    "explanation": "Hy Lạp nằm trong khu vực Nam Âu."
+  },
+  {
+    "id": "geo-continent-country-US",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Hoa Kỳ thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Bắc Mỹ",
+      "Châu Âu",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Hoa Kỳ thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-region-country-US",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Hoa Kỳ thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Tây Phi",
+      "Đông Nam Á",
+      "Bắc Âu",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Hoa Kỳ nằm trong khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-continent-country-CA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Canada thuộc châu lục nào?",
+    "answers": [
+      "Châu Đại Dương",
+      "Bắc Mỹ",
+      "Châu Nam Cực",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Canada thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-region-country-CA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Canada thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Âu",
+      "Nam Phi",
+      "Trung Âu",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Canada nằm trong khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-continent-country-MX",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Mexico thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Nam Mỹ",
+      "Bắc Mỹ",
+      "Châu Âu"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Mexico thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-region-country-MX",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Mexico thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Nam Mỹ",
+      "Đông Á",
+      "Đông Phi"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Mexico nằm trong khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-continent-country-CU",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Cuba thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Bắc Mỹ",
+      "Nam Mỹ",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Cuba thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-region-country-CU",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Cuba thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Châu Đại Dương",
+      "Nam Mỹ",
+      "Bắc Mỹ",
+      "Caribe"
+    ],
+    "correctAnswer": "Caribe",
+    "explanation": "Cuba nằm trong khu vực Caribe."
+  },
+  {
+    "id": "geo-continent-country-BR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Brazil thuộc châu lục nào?",
+    "answers": [
+      "Châu Phi",
+      "Nam Mỹ",
+      "Châu Âu",
+      "Châu Á"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Brazil thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-country-BR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Brazil thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Nam Á",
+      "Đông Nam Á",
+      "Nam Mỹ"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Brazil nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-country-AR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Argentina thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Nam Cực",
+      "Châu Đại Dương",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Argentina thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-country-AR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Argentina thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Âu",
+      "Đông Á",
+      "Nam Mỹ",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Argentina nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-country-CL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Chile thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Nam Cực",
+      "Châu Âu",
+      "Bắc Mỹ"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Chile thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-country-CL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Chile thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Phi",
+      "Đông Nam Á",
+      "Nam Mỹ",
+      "Bắc Phi"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Chile nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-country-PE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Peru thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Âu",
+      "Châu Nam Cực",
+      "Châu Á"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Peru thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-country-PE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Peru thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Phi",
+      "Bắc Mỹ",
+      "Nam Mỹ",
+      "Tây Á"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Peru nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-country-CO",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Colombia thuộc châu lục nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Châu Phi",
+      "Châu Âu",
+      "Nam Mỹ"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Colombia thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-country-CO",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Colombia thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Phi",
+      "Nam Mỹ",
+      "Nam Á",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Nam Mỹ",
+    "explanation": "Colombia nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-country-EG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Ai Cập thuộc châu lục nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Châu Phi",
+      "Châu Đại Dương",
+      "Nam Mỹ"
+    ],
+    "correctAnswer": "Châu Phi",
+    "explanation": "Ai Cập thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-country-EG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Ai Cập thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Nam Á",
+      "Tây Âu",
+      "Nam Mỹ",
+      "Bắc Phi"
+    ],
+    "correctAnswer": "Bắc Phi",
+    "explanation": "Ai Cập nằm trong khu vực Bắc Phi."
+  },
+  {
+    "id": "geo-continent-country-ZA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nam Phi thuộc châu lục nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Châu Đại Dương",
+      "Châu Phi",
+      "Châu Nam Cực"
+    ],
+    "correctAnswer": "Châu Phi",
+    "explanation": "Nam Phi thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-country-ZA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nam Phi thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Phi",
+      "Tây Á",
+      "Bắc Âu",
+      "Nam Mỹ"
+    ],
+    "correctAnswer": "Nam Phi",
+    "explanation": "Nam Phi nằm trong khu vực Nam Phi."
+  },
+  {
+    "id": "geo-continent-country-NG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nigeria thuộc châu lục nào?",
+    "answers": [
+      "Châu Phi",
+      "Nam Mỹ",
+      "Châu Âu",
+      "Châu Nam Cực"
+    ],
+    "correctAnswer": "Châu Phi",
+    "explanation": "Nigeria thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-country-NG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nigeria thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Nam Phi",
+      "Trung Âu",
+      "Tây Phi",
+      "Bắc Phi"
+    ],
+    "correctAnswer": "Tây Phi",
+    "explanation": "Nigeria nằm trong khu vực Tây Phi."
+  },
+  {
+    "id": "geo-continent-country-KE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Kenya thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Châu Phi",
+      "Bắc Mỹ",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Châu Phi",
+    "explanation": "Kenya thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-country-KE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Kenya thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Caribe",
+      "Đông Nam Á",
+      "Đông Phi"
+    ],
+    "correctAnswer": "Đông Phi",
+    "explanation": "Kenya nằm trong khu vực Đông Phi."
+  },
+  {
+    "id": "geo-continent-country-ET",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Ethiopia thuộc châu lục nào?",
+    "answers": [
+      "Châu Nam Cực",
+      "Châu Đại Dương",
+      "Châu Phi",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Phi",
+    "explanation": "Ethiopia thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-country-ET",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Ethiopia thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Phi",
+      "Tây Âu",
+      "Tây Phi",
+      "Caribe"
+    ],
+    "correctAnswer": "Đông Phi",
+    "explanation": "Ethiopia nằm trong khu vực Đông Phi."
+  },
+  {
+    "id": "geo-continent-country-MA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Maroc thuộc châu lục nào?",
+    "answers": [
+      "Nam Mỹ",
+      "Châu Nam Cực",
+      "Châu Đại Dương",
+      "Châu Phi"
+    ],
+    "correctAnswer": "Châu Phi",
+    "explanation": "Maroc thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-country-MA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Maroc thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Đông Nam Á",
+      "Bắc Phi",
+      "Bắc Âu",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Bắc Phi",
+    "explanation": "Maroc nằm trong khu vực Bắc Phi."
+  },
+  {
+    "id": "geo-continent-country-AU",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Úc thuộc châu lục nào?",
+    "answers": [
+      "Châu Á",
+      "Châu Nam Cực",
+      "Châu Âu",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Châu Đại Dương",
+    "explanation": "Úc thuộc Châu Đại Dương."
+  },
+  {
+    "id": "geo-region-country-AU",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Úc thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Trung Âu",
+      "Châu Đại Dương",
+      "Bắc Phi",
+      "Đông Á"
+    ],
+    "correctAnswer": "Châu Đại Dương",
+    "explanation": "Úc nằm trong khu vực Châu Đại Dương."
+  },
+  {
+    "id": "geo-continent-country-NZ",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "New Zealand thuộc châu lục nào?",
+    "answers": [
+      "Châu Phi",
+      "Châu Đại Dương",
+      "Châu Nam Cực",
+      "Châu Á"
+    ],
+    "correctAnswer": "Châu Đại Dương",
+    "explanation": "New Zealand thuộc Châu Đại Dương."
+  },
+  {
+    "id": "geo-region-country-NZ",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "New Zealand thường được xếp vào khu vực địa lý nào?",
+    "answers": [
+      "Tây Phi",
+      "Đông Nam Á",
+      "Đông Á",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Châu Đại Dương",
+    "explanation": "New Zealand nằm trong khu vực Châu Đại Dương."
+  },
+  {
+    "id": "geo-continent-relation-VN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Việt Nam?",
+    "answers": [
+      "Nigeria",
+      "Canada",
+      "Ai Cập",
+      "Philippines"
+    ],
+    "correctAnswer": "Philippines",
+    "explanation": "Việt Nam và Philippines cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-VN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Việt Nam?",
+    "answers": [
+      "Úc",
+      "Lào",
+      "Hàn Quốc",
+      "Áo"
+    ],
+    "correctAnswer": "Lào",
+    "explanation": "Lào và Việt Nam đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-TH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Thái Lan?",
+    "answers": [
+      "Nigeria",
+      "Thụy Sĩ",
+      "Ireland",
+      "Philippines"
+    ],
+    "correctAnswer": "Philippines",
+    "explanation": "Thái Lan và Philippines cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-TH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Thái Lan?",
+    "answers": [
+      "Trung Quốc",
+      "Campuchia",
+      "Maroc",
+      "Canada"
+    ],
+    "correctAnswer": "Campuchia",
+    "explanation": "Campuchia và Thái Lan đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-LA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Lào?",
+    "answers": [
+      "Ba Lan",
+      "Nam Phi",
+      "Ấn Độ",
+      "Ý"
+    ],
+    "correctAnswer": "Ấn Độ",
+    "explanation": "Lào và Ấn Độ cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-LA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Lào?",
+    "answers": [
+      "Singapore",
+      "Ireland",
+      "Nigeria",
+      "Na Uy"
+    ],
+    "correctAnswer": "Singapore",
+    "explanation": "Singapore và Lào đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-KH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Campuchia?",
+    "answers": [
+      "Áo",
+      "Úc",
+      "Indonesia",
+      "Vương quốc Anh"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Campuchia và Indonesia cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-KH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Campuchia?",
+    "answers": [
+      "Thái Lan",
+      "Maroc",
+      "Vương quốc Anh",
+      "Colombia"
+    ],
+    "correctAnswer": "Thái Lan",
+    "explanation": "Thái Lan và Campuchia đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-MY",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Malaysia?",
+    "answers": [
+      "Canada",
+      "Mông Cổ",
+      "Chile",
+      "Phần Lan"
+    ],
+    "correctAnswer": "Mông Cổ",
+    "explanation": "Malaysia và Mông Cổ cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-MY",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Malaysia?",
+    "answers": [
+      "Đức",
+      "Thụy Sĩ",
+      "Chile",
+      "Lào"
+    ],
+    "correctAnswer": "Lào",
+    "explanation": "Lào và Malaysia đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-SG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Singapore?",
+    "answers": [
+      "Na Uy",
+      "Malaysia",
+      "Cuba",
+      "Kenya"
+    ],
+    "correctAnswer": "Malaysia",
+    "explanation": "Singapore và Malaysia cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-SG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Singapore?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Đức",
+      "Nigeria",
+      "Lào"
+    ],
+    "correctAnswer": "Lào",
+    "explanation": "Lào và Singapore đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-ID",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Indonesia?",
+    "answers": [
+      "Hàn Quốc",
+      "Phần Lan",
+      "Áo",
+      "Argentina"
+    ],
+    "correctAnswer": "Hàn Quốc",
+    "explanation": "Indonesia và Hàn Quốc cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-ID",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Indonesia?",
+    "answers": [
+      "New Zealand",
+      "Ethiopia",
+      "Đông Timor",
+      "Các Tiểu vương quốc Ả Rập Thống nhất"
+    ],
+    "correctAnswer": "Đông Timor",
+    "explanation": "Đông Timor và Indonesia đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-PH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Philippines?",
+    "answers": [
+      "Đức",
+      "Hoa Kỳ",
+      "Ai Cập",
+      "Indonesia"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Philippines và Indonesia cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-PH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Philippines?",
+    "answers": [
+      "Nepal",
+      "Brunei",
+      "Bangladesh",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Brunei",
+    "explanation": "Brunei và Philippines đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-BN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Brunei?",
+    "answers": [
+      "Úc",
+      "Bồ Đào Nha",
+      "Áo",
+      "Indonesia"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Brunei và Indonesia cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-BN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Brunei?",
+    "answers": [
+      "Trung Quốc",
+      "Campuchia",
+      "Maroc",
+      "Canada"
+    ],
+    "correctAnswer": "Campuchia",
+    "explanation": "Campuchia và Brunei đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-TL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Đông Timor?",
+    "answers": [
+      "Thụy Điển",
+      "Tây Ban Nha",
+      "Nam Phi",
+      "Indonesia"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Đông Timor và Indonesia cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-TL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Nam Á với Đông Timor?",
+    "answers": [
+      "Nam Phi",
+      "Philippines",
+      "Ireland",
+      "Canada"
+    ],
+    "correctAnswer": "Philippines",
+    "explanation": "Philippines và Đông Timor đều nằm trong khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-CN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Trung Quốc?",
+    "answers": [
+      "Bangladesh",
+      "Ý",
+      "Ba Lan",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Trung Quốc và Bangladesh cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-CN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Á với Trung Quốc?",
+    "answers": [
+      "Pakistan",
+      "Đức",
+      "Nhật Bản",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Nhật Bản và Trung Quốc đều nằm trong khu vực Đông Á."
+  },
+  {
+    "id": "geo-continent-relation-JP",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Nhật Bản?",
+    "answers": [
+      "Argentina",
+      "Việt Nam",
+      "Na Uy",
+      "Canada"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Nhật Bản và Việt Nam cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-JP",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Á với Nhật Bản?",
+    "answers": [
+      "Na Uy",
+      "Việt Nam",
+      "Campuchia",
+      "Hàn Quốc"
+    ],
+    "correctAnswer": "Hàn Quốc",
+    "explanation": "Hàn Quốc và Nhật Bản đều nằm trong khu vực Đông Á."
+  },
+  {
+    "id": "geo-continent-relation-KR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Hàn Quốc?",
+    "answers": [
+      "Nhật Bản",
+      "Đức",
+      "Đan Mạch",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Hàn Quốc và Nhật Bản cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-KR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Á với Hàn Quốc?",
+    "answers": [
+      "Phần Lan",
+      "Maroc",
+      "Trung Quốc",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Trung Quốc",
+    "explanation": "Trung Quốc và Hàn Quốc đều nằm trong khu vực Đông Á."
+  },
+  {
+    "id": "geo-continent-relation-MN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Mông Cổ?",
+    "answers": [
+      "Nam Phi",
+      "Nigeria",
+      "Đông Timor",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Đông Timor",
+    "explanation": "Mông Cổ và Đông Timor cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-MN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Á với Mông Cổ?",
+    "answers": [
+      "Nhật Bản",
+      "Nigeria",
+      "Thái Lan",
+      "Campuchia"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Nhật Bản và Mông Cổ đều nằm trong khu vực Đông Á."
+  },
+  {
+    "id": "geo-continent-relation-IN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Ấn Độ?",
+    "answers": [
+      "Chile",
+      "Nam Phi",
+      "Thái Lan",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Thái Lan",
+    "explanation": "Ấn Độ và Thái Lan cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-IN",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Á với Ấn Độ?",
+    "answers": [
+      "Bangladesh",
+      "Ireland",
+      "Indonesia",
+      "Nigeria"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Bangladesh và Ấn Độ đều nằm trong khu vực Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-PK",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Pakistan?",
+    "answers": [
+      "Philippines",
+      "Bồ Đào Nha",
+      "Áo",
+      "Tây Ban Nha"
+    ],
+    "correctAnswer": "Philippines",
+    "explanation": "Pakistan và Philippines cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-PK",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Á với Pakistan?",
+    "answers": [
+      "Hy Lạp",
+      "Bồ Đào Nha",
+      "Bangladesh",
+      "New Zealand"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Bangladesh và Pakistan đều nằm trong khu vực Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-BD",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Bangladesh?",
+    "answers": [
+      "Đức",
+      "Brunei",
+      "Ai Cập",
+      "Hoa Kỳ"
+    ],
+    "correctAnswer": "Brunei",
+    "explanation": "Bangladesh và Brunei cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-BD",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Á với Bangladesh?",
+    "answers": [
+      "Canada",
+      "Đức",
+      "Thụy Sĩ",
+      "Ấn Độ"
+    ],
+    "correctAnswer": "Ấn Độ",
+    "explanation": "Ấn Độ và Bangladesh đều nằm trong khu vực Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-NP",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Nepal?",
+    "answers": [
+      "Úc",
+      "Malaysia",
+      "Đức",
+      "Mexico"
+    ],
+    "correctAnswer": "Malaysia",
+    "explanation": "Nepal và Malaysia cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-NP",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Á với Nepal?",
+    "answers": [
+      "Tây Ban Nha",
+      "Hoa Kỳ",
+      "Peru",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Bangladesh và Nepal đều nằm trong khu vực Nam Á."
+  },
+  {
+    "id": "geo-continent-relation-SA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Ả Rập Xê Út?",
+    "answers": [
+      "Vương quốc Anh",
+      "Bồ Đào Nha",
+      "Thụy Sĩ",
+      "Indonesia"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Ả Rập Xê Út và Indonesia cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-SA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Tây Á với Ả Rập Xê Út?",
+    "answers": [
+      "Nam Phi",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Ai Cập",
+      "Kenya"
+    ],
+    "correctAnswer": "Các Tiểu vương quốc Ả Rập Thống nhất",
+    "explanation": "Các Tiểu vương quốc Ả Rập Thống nhất và Ả Rập Xê Út đều nằm trong khu vực Tây Á."
+  },
+  {
+    "id": "geo-continent-relation-AE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Các Tiểu vương quốc Ả Rập Thống nhất?",
+    "answers": [
+      "Phần Lan",
+      "Hàn Quốc",
+      "New Zealand",
+      "Kenya"
+    ],
+    "correctAnswer": "Hàn Quốc",
+    "explanation": "Các Tiểu vương quốc Ả Rập Thống nhất và Hàn Quốc cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-AE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Tây Á với Các Tiểu vương quốc Ả Rập Thống nhất?",
+    "answers": [
+      "Maroc",
+      "Mông Cổ",
+      "Hàn Quốc",
+      "Ả Rập Xê Út"
+    ],
+    "correctAnswer": "Ả Rập Xê Út",
+    "explanation": "Ả Rập Xê Út và Các Tiểu vương quốc Ả Rập Thống nhất đều nằm trong khu vực Tây Á."
+  },
+  {
+    "id": "geo-continent-relation-TR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Á với Thổ Nhĩ Kỳ?",
+    "answers": [
+      "Na Uy",
+      "Malaysia",
+      "Maroc",
+      "Vương quốc Anh"
+    ],
+    "correctAnswer": "Malaysia",
+    "explanation": "Thổ Nhĩ Kỳ và Malaysia cùng thuộc Châu Á."
+  },
+  {
+    "id": "geo-region-relation-TR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Tây Á với Thổ Nhĩ Kỳ?",
+    "answers": [
+      "Ai Cập",
+      "Nigeria",
+      "Ấn Độ",
+      "Ả Rập Xê Út"
+    ],
+    "correctAnswer": "Ả Rập Xê Út",
+    "explanation": "Ả Rập Xê Út và Thổ Nhĩ Kỳ đều nằm trong khu vực Tây Á."
+  },
+  {
+    "id": "geo-continent-relation-FR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Pháp?",
+    "answers": [
+      "Nigeria",
+      "Bangladesh",
+      "Cuba",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Thụy Sĩ",
+    "explanation": "Pháp và Thụy Sĩ cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-continent-relation-DE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Đức?",
+    "answers": [
+      "Ấn Độ",
+      "Thổ Nhĩ Kỳ",
+      "Áo",
+      "Nigeria"
+    ],
+    "correctAnswer": "Áo",
+    "explanation": "Đức và Áo cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-DE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Trung Âu với Đức?",
+    "answers": [
+      "Thụy Sĩ",
+      "Bangladesh",
+      "Ả Rập Xê Út",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Thụy Sĩ",
+    "explanation": "Thụy Sĩ và Đức đều nằm trong khu vực Trung Âu."
+  },
+  {
+    "id": "geo-continent-relation-IT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Ý?",
+    "answers": [
+      "Ireland",
+      "Ethiopia",
+      "Chile",
+      "Đông Timor"
+    ],
+    "correctAnswer": "Ireland",
+    "explanation": "Ý và Ireland cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-IT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Âu với Ý?",
+    "answers": [
+      "Ai Cập",
+      "Campuchia",
+      "Tây Ban Nha",
+      "Nigeria"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Tây Ban Nha và Ý đều nằm trong khu vực Nam Âu."
+  },
+  {
+    "id": "geo-continent-relation-ES",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Tây Ban Nha?",
+    "answers": [
+      "Philippines",
+      "Ai Cập",
+      "Brunei",
+      "Pháp"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Tây Ban Nha và Pháp cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-ES",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Âu với Tây Ban Nha?",
+    "answers": [
+      "Phần Lan",
+      "Hy Lạp",
+      "Bangladesh",
+      "Brunei"
+    ],
+    "correctAnswer": "Hy Lạp",
+    "explanation": "Hy Lạp và Tây Ban Nha đều nằm trong khu vực Nam Âu."
+  },
+  {
+    "id": "geo-continent-relation-PT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Bồ Đào Nha?",
+    "answers": [
+      "Brazil",
+      "Thổ Nhĩ Kỳ",
+      "Nigeria",
+      "Pháp"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Bồ Đào Nha và Pháp cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-PT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Âu với Bồ Đào Nha?",
+    "answers": [
+      "Thụy Điển",
+      "Ý",
+      "Vương quốc Anh",
+      "Singapore"
+    ],
+    "correctAnswer": "Ý",
+    "explanation": "Ý và Bồ Đào Nha đều nằm trong khu vực Nam Âu."
+  },
+  {
+    "id": "geo-continent-relation-GB",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Vương quốc Anh?",
+    "answers": [
+      "Đan Mạch",
+      "Brunei",
+      "Philippines",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Đan Mạch",
+    "explanation": "Vương quốc Anh và Đan Mạch cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-GB",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Âu với Vương quốc Anh?",
+    "answers": [
+      "Ai Cập",
+      "Úc",
+      "Thụy Điển",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Thụy Điển",
+    "explanation": "Thụy Điển và Vương quốc Anh đều nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-relation-IE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Ireland?",
+    "answers": [
+      "Hoa Kỳ",
+      "Phần Lan",
+      "Thổ Nhĩ Kỳ",
+      "Maroc"
+    ],
+    "correctAnswer": "Phần Lan",
+    "explanation": "Ireland và Phần Lan cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-IE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Âu với Ireland?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Philippines",
+      "Pakistan",
+      "Phần Lan"
+    ],
+    "correctAnswer": "Phần Lan",
+    "explanation": "Phần Lan và Ireland đều nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-relation-NO",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Na Uy?",
+    "answers": [
+      "Thái Lan",
+      "New Zealand",
+      "Vương quốc Anh",
+      "Brunei"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Na Uy và Vương quốc Anh cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-NO",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Âu với Na Uy?",
+    "answers": [
+      "Đan Mạch",
+      "Lào",
+      "Việt Nam",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Đan Mạch",
+    "explanation": "Đan Mạch và Na Uy đều nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-relation-SE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Thụy Điển?",
+    "answers": [
+      "Maroc",
+      "Chile",
+      "Nepal",
+      "Ba Lan"
+    ],
+    "correctAnswer": "Ba Lan",
+    "explanation": "Thụy Điển và Ba Lan cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-SE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Âu với Thụy Điển?",
+    "answers": [
+      "Campuchia",
+      "Vương quốc Anh",
+      "Bangladesh",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Vương quốc Anh và Thụy Điển đều nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-relation-FI",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Phần Lan?",
+    "answers": [
+      "Đan Mạch",
+      "Peru",
+      "Brazil",
+      "Mexico"
+    ],
+    "correctAnswer": "Đan Mạch",
+    "explanation": "Phần Lan và Đan Mạch cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-FI",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Âu với Phần Lan?",
+    "answers": [
+      "Thụy Sĩ",
+      "Việt Nam",
+      "Na Uy",
+      "Indonesia"
+    ],
+    "correctAnswer": "Na Uy",
+    "explanation": "Na Uy và Phần Lan đều nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-relation-DK",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Đan Mạch?",
+    "answers": [
+      "Tây Ban Nha",
+      "Nepal",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Đan Mạch và Tây Ban Nha cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-DK",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Âu với Đan Mạch?",
+    "answers": [
+      "Thụy Sĩ",
+      "Maroc",
+      "Vương quốc Anh",
+      "Indonesia"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Vương quốc Anh và Đan Mạch đều nằm trong khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-continent-relation-PL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Ba Lan?",
+    "answers": [
+      "Việt Nam",
+      "Canada",
+      "Philippines",
+      "Bồ Đào Nha"
+    ],
+    "correctAnswer": "Bồ Đào Nha",
+    "explanation": "Ba Lan và Bồ Đào Nha cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-PL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Trung Âu với Ba Lan?",
+    "answers": [
+      "Nigeria",
+      "Thụy Sĩ",
+      "Indonesia",
+      "Ireland"
+    ],
+    "correctAnswer": "Thụy Sĩ",
+    "explanation": "Thụy Sĩ và Ba Lan đều nằm trong khu vực Trung Âu."
+  },
+  {
+    "id": "geo-continent-relation-AT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Áo?",
+    "answers": [
+      "Hy Lạp",
+      "Malaysia",
+      "Úc",
+      "Peru"
+    ],
+    "correctAnswer": "Hy Lạp",
+    "explanation": "Áo và Hy Lạp cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-AT",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Trung Âu với Áo?",
+    "answers": [
+      "Indonesia",
+      "Phần Lan",
+      "Thụy Sĩ",
+      "Ireland"
+    ],
+    "correctAnswer": "Thụy Sĩ",
+    "explanation": "Thụy Sĩ và Áo đều nằm trong khu vực Trung Âu."
+  },
+  {
+    "id": "geo-continent-relation-CH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Thụy Sĩ?",
+    "answers": [
+      "Colombia",
+      "Brazil",
+      "Phần Lan",
+      "Các Tiểu vương quốc Ả Rập Thống nhất"
+    ],
+    "correctAnswer": "Phần Lan",
+    "explanation": "Thụy Sĩ và Phần Lan cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-CH",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Trung Âu với Thụy Sĩ?",
+    "answers": [
+      "Ba Lan",
+      "Vương quốc Anh",
+      "Canada",
+      "Colombia"
+    ],
+    "correctAnswer": "Ba Lan",
+    "explanation": "Ba Lan và Thụy Sĩ đều nằm trong khu vực Trung Âu."
+  },
+  {
+    "id": "geo-continent-relation-GR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Âu với Hy Lạp?",
+    "answers": [
+      "Vương quốc Anh",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Bangladesh",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Hy Lạp và Vương quốc Anh cùng thuộc Châu Âu."
+  },
+  {
+    "id": "geo-region-relation-GR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Âu với Hy Lạp?",
+    "answers": [
+      "Nhật Bản",
+      "Đức",
+      "Ý",
+      "New Zealand"
+    ],
+    "correctAnswer": "Ý",
+    "explanation": "Ý và Hy Lạp đều nằm trong khu vực Nam Âu."
+  },
+  {
+    "id": "geo-continent-relation-US",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Bắc Mỹ với Hoa Kỳ?",
+    "answers": [
+      "Nepal",
+      "Ý",
+      "Nigeria",
+      "Canada"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Hoa Kỳ và Canada cùng thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-region-relation-US",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Mỹ với Hoa Kỳ?",
+    "answers": [
+      "Maroc",
+      "Canada",
+      "Ý",
+      "Brazil"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Canada và Hoa Kỳ đều nằm trong khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-CA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Bắc Mỹ với Canada?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Bồ Đào Nha",
+      "Thổ Nhĩ Kỳ",
+      "Hoa Kỳ"
+    ],
+    "correctAnswer": "Hoa Kỳ",
+    "explanation": "Canada và Hoa Kỳ cùng thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-region-relation-CA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Mỹ với Canada?",
+    "answers": [
+      "Philippines",
+      "Hoa Kỳ",
+      "Đức",
+      "Pakistan"
+    ],
+    "correctAnswer": "Hoa Kỳ",
+    "explanation": "Hoa Kỳ và Canada đều nằm trong khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-MX",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Bắc Mỹ với Mexico?",
+    "answers": [
+      "Cuba",
+      "Nigeria",
+      "Indonesia",
+      "Bồ Đào Nha"
+    ],
+    "correctAnswer": "Cuba",
+    "explanation": "Mexico và Cuba cùng thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-region-relation-MX",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Mỹ với Mexico?",
+    "answers": [
+      "Thụy Điển",
+      "Singapore",
+      "Canada",
+      "Ả Rập Xê Út"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Canada và Mexico đều nằm trong khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-CU",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Bắc Mỹ với Cuba?",
+    "answers": [
+      "Ý",
+      "Đông Timor",
+      "Vương quốc Anh",
+      "Canada"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Cuba và Canada cùng thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-BR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Nam Mỹ với Brazil?",
+    "answers": [
+      "Pháp",
+      "Nam Phi",
+      "Mexico",
+      "Peru"
+    ],
+    "correctAnswer": "Peru",
+    "explanation": "Brazil và Peru cùng thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-relation-BR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Mỹ với Brazil?",
+    "answers": [
+      "Đan Mạch",
+      "Argentina",
+      "Nigeria",
+      "Đức"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Argentina và Brazil đều nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-AR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Nam Mỹ với Argentina?",
+    "answers": [
+      "Lào",
+      "Nigeria",
+      "Chile",
+      "Mexico"
+    ],
+    "correctAnswer": "Chile",
+    "explanation": "Argentina và Chile cùng thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-relation-AR",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Mỹ với Argentina?",
+    "answers": [
+      "Chile",
+      "Vương quốc Anh",
+      "Việt Nam",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Chile",
+    "explanation": "Chile và Argentina đều nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-CL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Nam Mỹ với Chile?",
+    "answers": [
+      "Pakistan",
+      "New Zealand",
+      "Argentina",
+      "Lào"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Chile và Argentina cùng thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-relation-CL",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Mỹ với Chile?",
+    "answers": [
+      "Argentina",
+      "Nam Phi",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Kenya"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Argentina và Chile đều nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-PE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Nam Mỹ với Peru?",
+    "answers": [
+      "Ireland",
+      "Thái Lan",
+      "Argentina",
+      "Nepal"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Peru và Argentina cùng thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-relation-PE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Mỹ với Peru?",
+    "answers": [
+      "Argentina",
+      "Bangladesh",
+      "Singapore",
+      "Thụy Điển"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Argentina và Peru đều nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-CO",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Nam Mỹ với Colombia?",
+    "answers": [
+      "Vương quốc Anh",
+      "Brazil",
+      "Na Uy",
+      "Malaysia"
+    ],
+    "correctAnswer": "Brazil",
+    "explanation": "Colombia và Brazil cùng thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-region-relation-CO",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Nam Mỹ với Colombia?",
+    "answers": [
+      "Đan Mạch",
+      "Mông Cổ",
+      "Ba Lan",
+      "Chile"
+    ],
+    "correctAnswer": "Chile",
+    "explanation": "Chile và Colombia đều nằm trong khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-continent-relation-EG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Phi với Ai Cập?",
+    "answers": [
+      "Argentina",
+      "Vương quốc Anh",
+      "Hy Lạp",
+      "Ethiopia"
+    ],
+    "correctAnswer": "Ethiopia",
+    "explanation": "Ai Cập và Ethiopia cùng thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-relation-EG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Phi với Ai Cập?",
+    "answers": [
+      "Úc",
+      "Maroc",
+      "Hàn Quốc",
+      "Áo"
+    ],
+    "correctAnswer": "Maroc",
+    "explanation": "Maroc và Ai Cập đều nằm trong khu vực Bắc Phi."
+  },
+  {
+    "id": "geo-continent-relation-ZA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Phi với Nam Phi?",
+    "answers": [
+      "Maroc",
+      "Nhật Bản",
+      "Tây Ban Nha",
+      "Brunei"
+    ],
+    "correctAnswer": "Maroc",
+    "explanation": "Nam Phi và Maroc cùng thuộc Châu Phi."
+  },
+  {
+    "id": "geo-continent-relation-NG",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Nước nào sau đây cùng thuộc Châu Phi với Nigeria?",
+    "answers": [
+      "Ả Rập Xê Út",
+      "Pakistan",
+      "Nam Phi",
+      "Úc"
+    ],
+    "correctAnswer": "Nam Phi",
+    "explanation": "Nigeria và Nam Phi cùng thuộc Châu Phi."
+  },
+  {
+    "id": "geo-continent-relation-KE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Phi với Kenya?",
+    "answers": [
+      "Bồ Đào Nha",
+      "Colombia",
+      "New Zealand",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Nam Phi",
+    "explanation": "Kenya và Nam Phi cùng thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-relation-KE",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Phi với Kenya?",
+    "answers": [
+      "Phần Lan",
+      "Ethiopia",
+      "Lào",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Ethiopia",
+    "explanation": "Ethiopia và Kenya đều nằm trong khu vực Đông Phi."
+  },
+  {
+    "id": "geo-continent-relation-ET",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Phi với Ethiopia?",
+    "answers": [
+      "Nam Phi",
+      "Hoa Kỳ",
+      "Singapore",
+      "Philippines"
+    ],
+    "correctAnswer": "Nam Phi",
+    "explanation": "Ethiopia và Nam Phi cùng thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-relation-ET",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Quốc gia nào nằm cùng khu vực Đông Phi với Ethiopia?",
+    "answers": [
+      "Ireland",
+      "Indonesia",
+      "Kenya",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Kenya",
+    "explanation": "Kenya và Ethiopia đều nằm trong khu vực Đông Phi."
+  },
+  {
+    "id": "geo-continent-relation-MA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Phi với Maroc?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Kenya",
+      "Vương quốc Anh",
+      "Peru"
+    ],
+    "correctAnswer": "Kenya",
+    "explanation": "Maroc và Kenya cùng thuộc Châu Phi."
+  },
+  {
+    "id": "geo-region-relation-MA",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Bắc Phi với Maroc?",
+    "answers": [
+      "Phần Lan",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Kenya",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Ai Cập",
+    "explanation": "Ai Cập và Maroc đều nằm trong khu vực Bắc Phi."
+  },
+  {
+    "id": "geo-continent-relation-AU",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "medium",
+    "question": "Nước nào sau đây cùng thuộc Châu Đại Dương với Úc?",
+    "answers": [
+      "Trung Quốc",
+      "New Zealand",
+      "Nhật Bản",
+      "Hàn Quốc"
+    ],
+    "correctAnswer": "New Zealand",
+    "explanation": "Úc và New Zealand cùng thuộc Châu Đại Dương."
+  },
+  {
+    "id": "geo-region-relation-AU",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Châu Đại Dương với Úc?",
+    "answers": [
+      "Tây Ban Nha",
+      "Cuba",
+      "Thụy Sĩ",
+      "New Zealand"
+    ],
+    "correctAnswer": "New Zealand",
+    "explanation": "New Zealand và Úc đều nằm trong khu vực Châu Đại Dương."
+  },
+  {
+    "id": "geo-continent-relation-NZ",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "hard",
+    "question": "Nước nào sau đây cùng thuộc Châu Đại Dương với New Zealand?",
+    "answers": [
+      "Lào",
+      "Canada",
+      "Hy Lạp",
+      "Úc"
+    ],
+    "correctAnswer": "Úc",
+    "explanation": "New Zealand và Úc cùng thuộc Châu Đại Dương."
+  },
+  {
+    "id": "geo-region-relation-NZ",
+    "category": "geography",
+    "topic": "continents-regions",
+    "difficulty": "easy",
+    "question": "Quốc gia nào nằm cùng khu vực Châu Đại Dương với New Zealand?",
+    "answers": [
+      "Mông Cổ",
+      "Úc",
+      "Canada",
+      "Trung Quốc"
+    ],
+    "correctAnswer": "Úc",
+    "explanation": "Úc và New Zealand đều nằm trong khu vực Châu Đại Dương."
+  }
+]

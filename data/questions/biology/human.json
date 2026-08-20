@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "biology-b02-001",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan nào có nhiệm vụ bơm máu đi khắp cơ thể người?",
+    "answers": [
+      "Tim",
+      "Thận",
+      "Phổi",
+      "Gan"
+    ],
+    "correctAnswer": "Tim",
+    "explanation": "Đáp án đúng: Tim. Tim là cơ quan trung tâm của hệ tuần hoàn, hoạt động như một máy bơm giúp duy trì dòng máu lưu thông tới các cơ quan và mô trong cơ thể."
+  },
+  {
+    "id": "biology-b02-002",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Tim người bình thường có bao nhiêu ngăn?",
+    "answers": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Đáp án đúng: 4. Tim người có bốn ngăn gồm tâm nhĩ phải, tâm nhĩ trái, tâm thất phải và tâm thất trái."
+  },
+  {
+    "id": "biology-b02-003",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Ngăn nào của tim bơm máu giàu oxy vào vòng tuần hoàn lớn?",
+    "answers": [
+      "Tâm nhĩ trái",
+      "Tâm thất trái",
+      "Tâm nhĩ phải",
+      "Tâm thất phải"
+    ],
+    "correctAnswer": "Tâm thất trái",
+    "explanation": "Đáp án đúng: Tâm thất trái. Tâm thất trái co bóp đẩy máu giàu oxy vào động mạch chủ để phân phối tới các mô và cơ quan của cơ thể."
+  },
+  {
+    "id": "biology-b02-004",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Ngăn nào của tim bơm máu tới phổi?",
+    "answers": [
+      "Tâm thất phải",
+      "Tâm thất trái",
+      "Tâm nhĩ phải",
+      "Tâm nhĩ trái"
+    ],
+    "correctAnswer": "Tâm thất phải",
+    "explanation": "Đáp án đúng: Tâm thất phải. Tâm thất phải đẩy máu qua động mạch phổi tới phổi để thực hiện quá trình trao đổi khí."
+  },
+  {
+    "id": "biology-b02-005",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Loại mạch máu nào nói chung đưa máu từ tim đi?",
+    "answers": [
+      "Ống bạch huyết",
+      "Động mạch",
+      "Mao mạch",
+      "Tĩnh mạch"
+    ],
+    "correctAnswer": "Động mạch",
+    "explanation": "Đáp án đúng: Động mạch. Động mạch là các mạch dẫn máu từ tim tới các mô hoặc cơ quan, không phải lúc nào cũng chứa máu giàu oxy."
+  },
+  {
+    "id": "biology-b02-006",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Loại mạch máu nào nói chung đưa máu trở về tim?",
+    "answers": [
+      "Động mạch",
+      "Khí quản",
+      "Tĩnh mạch",
+      "Mao mạch"
+    ],
+    "correctAnswer": "Tĩnh mạch",
+    "explanation": "Đáp án đúng: Tĩnh mạch. Tĩnh mạch có chức năng đưa máu từ các mô và cơ quan trở về tim."
+  },
+  {
+    "id": "biology-b02-007",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Mạch máu rất nhỏ, nơi diễn ra phần lớn sự trao đổi chất giữa máu và mô là gì?",
+    "answers": [
+      "Động mạch phổi",
+      "Động mạch chủ",
+      "Mao mạch",
+      "Tĩnh mạch chủ"
+    ],
+    "correctAnswer": "Mao mạch",
+    "explanation": "Đáp án đúng: Mao mạch. Thành mao mạch rất mỏng, tạo điều kiện cho oxy, carbon dioxide, chất dinh dưỡng và nhiều chất khác trao đổi giữa máu và các mô."
+  },
+  {
+    "id": "biology-b02-008",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Động mạch lớn nhất trong cơ thể người là gì?",
+    "answers": [
+      "Động mạch cảnh",
+      "Động mạch phổi",
+      "Động mạch chủ",
+      "Động mạch vành"
+    ],
+    "correctAnswer": "Động mạch chủ",
+    "explanation": "Đáp án đúng: Động mạch chủ. Động mạch chủ nhận máu từ tâm thất trái và phân phối máu vào hệ thống động mạch của vòng tuần hoàn lớn."
+  },
+  {
+    "id": "biology-b02-009",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Thành phần nào của máu có vai trò chính trong vận chuyển oxy?",
+    "answers": [
+      "Tế bào xương",
+      "Hồng cầu",
+      "Tiểu cầu",
+      "Bạch cầu"
+    ],
+    "correctAnswer": "Hồng cầu",
+    "explanation": "Đáp án đúng: Hồng cầu. Hồng cầu chứa hemoglobin, một protein có khả năng liên kết và vận chuyển oxy từ phổi tới các mô."
+  },
+  {
+    "id": "biology-b02-010",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Sắc tố protein giúp hồng cầu vận chuyển oxy có tên là gì?",
+    "answers": [
+      "Keratin",
+      "Hemoglobin",
+      "Melanin",
+      "Insulin"
+    ],
+    "correctAnswer": "Hemoglobin",
+    "explanation": "Đáp án đúng: Hemoglobin. Hemoglobin chứa sắt và có khả năng liên kết thuận nghịch với oxy, nhờ đó hồng cầu thực hiện hiệu quả chức năng vận chuyển khí."
+  },
+  {
+    "id": "biology-b02-011",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Thành phần nào của máu đóng vai trò quan trọng trong hệ miễn dịch?",
+    "answers": [
+      "Tiểu cầu",
+      "Bạch cầu",
+      "Hồng cầu",
+      "Men răng"
+    ],
+    "correctAnswer": "Bạch cầu",
+    "explanation": "Đáp án đúng: Bạch cầu. Bạch cầu gồm nhiều loại tế bào khác nhau tham gia nhận diện, tiêu diệt hoặc kiểm soát các tác nhân có khả năng gây bệnh."
+  },
+  {
+    "id": "biology-b02-012",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Tiểu cầu có vai trò đặc biệt quan trọng trong quá trình nào?",
+    "answers": [
+      "Nhìn",
+      "Đông máu",
+      "Trao đổi khí",
+      "Tiêu hóa"
+    ],
+    "correctAnswer": "Đông máu",
+    "explanation": "Đáp án đúng: Đông máu. Tiểu cầu tham gia hình thành nút tiểu cầu và hỗ trợ các phản ứng đông máu nhằm hạn chế mất máu khi mạch máu bị tổn thương."
+  },
+  {
+    "id": "biology-b02-013",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Phần chất lỏng chiếm tỷ lệ lớn trong máu được gọi là gì?",
+    "answers": [
+      "Huyết tương",
+      "Tủy xương",
+      "Bạch huyết cầu",
+      "Hemoglobin"
+    ],
+    "correctAnswer": "Huyết tương",
+    "explanation": "Đáp án đúng: Huyết tương. Huyết tương chủ yếu là nước và chứa nhiều chất hòa tan như protein, ion, chất dinh dưỡng, hormone và các sản phẩm chuyển hóa."
+  },
+  {
+    "id": "biology-b02-014",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Ở người trưởng thành, phần lớn tế bào máu được tạo ra tại đâu?",
+    "answers": [
+      "Tủy xương đỏ",
+      "Dạ dày",
+      "Túi mật",
+      "Tuyến giáp"
+    ],
+    "correctAnswer": "Tủy xương đỏ",
+    "explanation": "Đáp án đúng: Tủy xương đỏ. Tủy xương đỏ chứa các tế bào gốc tạo máu, từ đó hình thành hồng cầu, nhiều loại bạch cầu và tế bào tiền thân tạo tiểu cầu."
+  },
+  {
+    "id": "biology-b02-015",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan chính thực hiện trao đổi khí với môi trường ở người là gì?",
+    "answers": [
+      "Thận",
+      "Gan",
+      "Tim",
+      "Phổi"
+    ],
+    "correctAnswer": "Phổi",
+    "explanation": "Đáp án đúng: Phổi. Phổi là cơ quan chính của hệ hô hấp, nơi oxy từ không khí được đưa vào máu và carbon dioxide được loại khỏi máu."
+  },
+  {
+    "id": "biology-b02-016",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Cấu trúc nhỏ trong phổi, nơi diễn ra trao đổi khí trực tiếp với mao mạch là gì?",
+    "answers": [
+      "Khoang mũi",
+      "Phế nang",
+      "Thanh quản",
+      "Khí quản"
+    ],
+    "correctAnswer": "Phế nang",
+    "explanation": "Đáp án đúng: Phế nang. Các phế nang có thành rất mỏng và được bao quanh bởi mạng lưới mao mạch dày đặc, tạo diện tích lớn cho quá trình trao đổi khí."
+  },
+  {
+    "id": "biology-b02-017",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Khí nào cần thiết cho phần lớn quá trình hô hấp tế bào hiếu khí ở người?",
+    "answers": [
+      "Hydro",
+      "Oxy",
+      "Heli",
+      "Nitơ"
+    ],
+    "correctAnswer": "Oxy",
+    "explanation": "Đáp án đúng: Oxy. Oxy được tế bào sử dụng trong hô hấp hiếu khí để khai thác năng lượng từ các chất dinh dưỡng và tạo ATP."
+  },
+  {
+    "id": "biology-b02-018",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Khí thải quan trọng được cơ thể đưa từ máu tới phổi để thở ra là gì?",
+    "answers": [
+      "Carbon dioxide",
+      "Oxy",
+      "Hydro",
+      "Heli"
+    ],
+    "correctAnswer": "Carbon dioxide",
+    "explanation": "Đáp án đúng: Carbon dioxide. CO₂ được tạo ra trong quá trình chuyển hóa của tế bào, được máu vận chuyển tới phổi và thải ra ngoài qua hô hấp."
+  },
+  {
+    "id": "biology-b02-019",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Cơ nào đóng vai trò đặc biệt quan trọng trong hoạt động hít vào và thở ra?",
+    "answers": [
+      "Cơ hoành",
+      "Cơ tam đầu",
+      "Cơ mông",
+      "Cơ nhị đầu"
+    ],
+    "correctAnswer": "Cơ hoành",
+    "explanation": "Đáp án đúng: Cơ hoành. Cơ hoành thay đổi hình dạng và vị trí, làm thay đổi thể tích lồng ngực và góp phần tạo chênh lệch áp suất giúp không khí đi vào hoặc ra khỏi phổi."
+  },
+  {
+    "id": "biology-b02-020",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Quá trình biến đổi thức ăn thành các chất cơ thể có thể hấp thu và sử dụng được gọi là gì?",
+    "answers": [
+      "Thụ tinh",
+      "Bài tiết",
+      "Tiêu hóa",
+      "Tuần hoàn"
+    ],
+    "correctAnswer": "Tiêu hóa",
+    "explanation": "Đáp án đúng: Tiêu hóa. Quá trình tiêu hóa gồm các biến đổi cơ học và hóa học giúp phân giải thức ăn thành những thành phần có thể được cơ thể hấp thu."
+  },
+  {
+    "id": "biology-b02-021",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Quá trình tiêu hóa thức ăn ở người bắt đầu chủ yếu tại đâu?",
+    "answers": [
+      "Miệng",
+      "Dạ dày",
+      "Ruột già",
+      "Gan"
+    ],
+    "correctAnswer": "Miệng",
+    "explanation": "Đáp án đúng: Miệng. Tại miệng, thức ăn được răng nghiền nhỏ và trộn với nước bọt; enzyme amylase nước bọt cũng bắt đầu tiêu hóa một phần tinh bột."
+  },
+  {
+    "id": "biology-b02-022",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Enzyme amylase trong nước bọt tham gia tiêu hóa chủ yếu chất nào?",
+    "answers": [
+      "Tinh bột",
+      "Protein",
+      "DNA",
+      "Khoáng chất"
+    ],
+    "correctAnswer": "Tinh bột",
+    "explanation": "Đáp án đúng: Tinh bột. Amylase nước bọt bắt đầu quá trình thủy phân tinh bột thành các carbohydrate có kích thước nhỏ hơn."
+  },
+  {
+    "id": "biology-b02-023",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan nào chứa thức ăn sau khi thức ăn đi qua thực quản?",
+    "answers": [
+      "Khí quản",
+      "Dạ dày",
+      "Phổi",
+      "Thận"
+    ],
+    "correctAnswer": "Dạ dày",
+    "explanation": "Đáp án đúng: Dạ dày. Thức ăn từ thực quản đi vào dạ dày, nơi nó được nhào trộn và tiếp tục tiêu hóa trong môi trường có tính acid."
+  },
+  {
+    "id": "biology-b02-024",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Phần lớn quá trình hấp thu các chất dinh dưỡng diễn ra tại cơ quan nào?",
+    "answers": [
+      "Dạ dày",
+      "Thực quản",
+      "Ruột non",
+      "Ruột già"
+    ],
+    "correctAnswer": "Ruột non",
+    "explanation": "Đáp án đúng: Ruột non. Ruột non có diện tích hấp thu rất lớn nhờ các nếp gấp, lông ruột và vi nhung mao, giúp hấp thu hiệu quả các chất dinh dưỡng."
+  },
+  {
+    "id": "biology-b02-025",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Ruột già có vai trò quan trọng nào?",
+    "answers": [
+      "Bơm máu",
+      "Hấp thu nước và điện giải còn lại",
+      "Tạo nước tiểu",
+      "Trao đổi oxy"
+    ],
+    "correctAnswer": "Hấp thu nước và điện giải còn lại",
+    "explanation": "Đáp án đúng: Hấp thu nước và điện giải còn lại. Ruột già tiếp tục hấp thu nước và một số chất điện giải, đồng thời góp phần hình thành và lưu giữ phân."
+  },
+  {
+    "id": "biology-b02-026",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan nội tạng lớn nhất trong cơ thể người là gì?",
+    "answers": [
+      "Gan",
+      "Tim",
+      "Tụy",
+      "Thận"
+    ],
+    "correctAnswer": "Gan",
+    "explanation": "Đáp án đúng: Gan. Gan là cơ quan nội tạng lớn nhất của cơ thể người và thực hiện rất nhiều chức năng quan trọng liên quan đến chuyển hóa, dự trữ và xử lý các chất."
+  },
+  {
+    "id": "biology-b02-027",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Gan sản xuất chất nào hỗ trợ quá trình tiêu hóa chất béo?",
+    "answers": [
+      "Mật",
+      "Insulin",
+      "Nước tiểu",
+      "Nước mắt"
+    ],
+    "correctAnswer": "Mật",
+    "explanation": "Đáp án đúng: Mật. Gan sản xuất dịch mật chứa muối mật giúp nhũ tương hóa chất béo, tạo điều kiện thuận lợi cho quá trình tiêu hóa và hấp thu lipid."
+  },
+  {
+    "id": "biology-b02-028",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Túi mật có chức năng chính nào?",
+    "answers": [
+      "Bơm máu",
+      "Lọc không khí",
+      "Sản xuất hồng cầu ở người trưởng thành",
+      "Dự trữ và cô đặc dịch mật"
+    ],
+    "correctAnswer": "Dự trữ và cô đặc dịch mật",
+    "explanation": "Đáp án đúng: Dự trữ và cô đặc dịch mật. Mật được gan sản xuất, sau đó có thể được lưu trữ và cô đặc trong túi mật trước khi được giải phóng vào ruột non."
+  },
+  {
+    "id": "biology-b02-029",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Cơ quan nào vừa tiết enzyme tiêu hóa vừa sản xuất các hormone như insulin?",
+    "answers": [
+      "Lách",
+      "Tim",
+      "Tụy",
+      "Khí quản"
+    ],
+    "correctAnswer": "Tụy",
+    "explanation": "Đáp án đúng: Tụy. Tụy vừa có chức năng ngoại tiết, sản xuất dịch chứa enzyme tiêu hóa, vừa có chức năng nội tiết với các hormone quan trọng như insulin và glucagon."
+  },
+  {
+    "id": "biology-b02-030",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan nào có vai trò chính trong việc tạo nước tiểu?",
+    "answers": [
+      "Tim",
+      "Dạ dày",
+      "Thận",
+      "Phổi"
+    ],
+    "correctAnswer": "Thận",
+    "explanation": "Đáp án đúng: Thận. Thận lọc máu, điều chỉnh thành phần dịch cơ thể và tạo nước tiểu để loại bỏ nhiều sản phẩm chuyển hóa."
+  },
+  {
+    "id": "biology-b02-031",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Người bình thường thường có bao nhiêu quả thận?",
+    "answers": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Đáp án đúng: 2. Phần lớn con người có hai quả thận nằm ở phía sau khoang bụng, hai bên cột sống."
+  },
+  {
+    "id": "biology-b02-032",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Đơn vị cấu tạo và chức năng cơ bản của thận được gọi là gì?",
+    "answers": [
+      "Nhung mao",
+      "Phế nang",
+      "Nephron",
+      "Neuron"
+    ],
+    "correctAnswer": "Nephron",
+    "explanation": "Đáp án đúng: Nephron. Mỗi quả thận chứa rất nhiều nephron thực hiện các quá trình lọc, tái hấp thu và bài tiết để góp phần hình thành nước tiểu."
+  },
+  {
+    "id": "biology-b02-033",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Nước tiểu từ thận được dẫn xuống bàng quang qua cấu trúc nào?",
+    "answers": [
+      "Thực quản",
+      "Niệu đạo",
+      "Khí quản",
+      "Niệu quản"
+    ],
+    "correctAnswer": "Niệu quản",
+    "explanation": "Đáp án đúng: Niệu quản. Hai niệu quản dẫn nước tiểu từ hai quả thận xuống bàng quang để lưu trữ."
+  },
+  {
+    "id": "biology-b02-034",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan nào lưu trữ nước tiểu trước khi được thải ra ngoài?",
+    "answers": [
+      "Thận",
+      "Gan",
+      "Ruột non",
+      "Bàng quang"
+    ],
+    "correctAnswer": "Bàng quang",
+    "explanation": "Đáp án đúng: Bàng quang. Bàng quang là một cơ quan rỗng có khả năng giãn để chứa nước tiểu trước khi cơ thể bài xuất ra ngoài."
+  },
+  {
+    "id": "biology-b02-035",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan trung tâm quan trọng nhất của hệ thần kinh người là gì?",
+    "answers": [
+      "Gan",
+      "Thận",
+      "Não",
+      "Dạ dày"
+    ],
+    "correctAnswer": "Não",
+    "explanation": "Đáp án đúng: Não. Não tiếp nhận và xử lý lượng lớn thông tin, đồng thời tham gia điều khiển nhiều hoạt động của cơ thể."
+  },
+  {
+    "id": "biology-b02-036",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Tế bào chuyên hóa quan trọng trong việc tiếp nhận và truyền tín hiệu thần kinh được gọi là gì?",
+    "answers": [
+      "Neuron",
+      "Tế bào mỡ",
+      "Hồng cầu",
+      "Tế bào xương"
+    ],
+    "correctAnswer": "Neuron",
+    "explanation": "Đáp án đúng: Neuron. Neuron hay tế bào thần kinh có cấu trúc chuyên hóa để tiếp nhận, xử lý và truyền tín hiệu trong hệ thần kinh."
+  },
+  {
+    "id": "biology-b02-037",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Não và tủy sống tạo thành bộ phận nào của hệ thần kinh?",
+    "answers": [
+      "Hệ nội tiết",
+      "Hệ tiêu hóa",
+      "Hệ tuần hoàn",
+      "Hệ thần kinh trung ương"
+    ],
+    "correctAnswer": "Hệ thần kinh trung ương",
+    "explanation": "Đáp án đúng: Hệ thần kinh trung ương. Não và tủy sống là hai thành phần chính của hệ thần kinh trung ương."
+  },
+  {
+    "id": "biology-b02-038",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Phần nào của não đặc biệt quan trọng đối với khả năng phối hợp vận động và giữ thăng bằng?",
+    "answers": [
+      "Tuyến yên",
+      "Tiểu não",
+      "Tuyến giáp",
+      "Hành tá tràng"
+    ],
+    "correctAnswer": "Tiểu não",
+    "explanation": "Đáp án đúng: Tiểu não. Tiểu não đóng vai trò quan trọng trong phối hợp các động tác, điều chỉnh tư thế và duy trì thăng bằng."
+  },
+  {
+    "id": "biology-b02-039",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Phần lớn hoạt động tư duy, trí nhớ và xử lý thông tin phức tạp liên quan mạnh đến phần nào của não?",
+    "answers": [
+      "Tủy xương",
+      "Tủy thận",
+      "Đại não",
+      "Tuyến giáp"
+    ],
+    "correctAnswer": "Đại não",
+    "explanation": "Đáp án đúng: Đại não. Đặc biệt, vỏ đại não tham gia nhiều chức năng cấp cao như nhận thức, ngôn ngữ, lập kế hoạch, học tập và trí nhớ."
+  },
+  {
+    "id": "biology-b02-040",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Phản xạ giúp cơ thể có đặc điểm quan trọng nào?",
+    "answers": [
+      "Ngừng hoàn toàn hoạt động thần kinh",
+      "Không bao giờ phản ứng với môi trường",
+      "Thay đổi nhóm máu",
+      "Phản ứng nhanh trước một số kích thích"
+    ],
+    "correctAnswer": "Phản ứng nhanh trước một số kích thích",
+    "explanation": "Đáp án đúng: Phản ứng nhanh trước một số kích thích. Phản xạ là đáp ứng của cơ thể thông qua hệ thần kinh và có thể giúp cơ thể phản ứng nhanh trước những thay đổi của môi trường."
+  },
+  {
+    "id": "biology-b02-041",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan cảm giác chủ yếu giúp con người nhìn là gì?",
+    "answers": [
+      "Mũi",
+      "Mắt",
+      "Tai",
+      "Lưỡi"
+    ],
+    "correctAnswer": "Mắt",
+    "explanation": "Đáp án đúng: Mắt. Mắt tiếp nhận ánh sáng và biến đổi thông tin ánh sáng thành tín hiệu thần kinh để não xử lý thành hình ảnh."
+  },
+  {
+    "id": "biology-b02-042",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Cấu trúc nào trong mắt chứa các tế bào cảm thụ ánh sáng?",
+    "answers": [
+      "Mống mắt",
+      "Giác mạc",
+      "Võng mạc",
+      "Thủy dịch"
+    ],
+    "correctAnswer": "Võng mạc",
+    "explanation": "Đáp án đúng: Võng mạc. Võng mạc chứa các tế bào que và tế bào nón có khả năng tiếp nhận ánh sáng và chuyển nó thành tín hiệu thần kinh."
+  },
+  {
+    "id": "biology-b02-043",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan nào đảm nhiệm chức năng nghe?",
+    "answers": [
+      "Tai",
+      "Mắt",
+      "Lưỡi",
+      "Da"
+    ],
+    "correctAnswer": "Tai",
+    "explanation": "Đáp án đúng: Tai. Tai tiếp nhận sóng âm và thông qua các cấu trúc chuyên hóa chuyển dao động âm thanh thành tín hiệu thần kinh."
+  },
+  {
+    "id": "biology-b02-044",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Ngoài chức năng nghe, tai trong còn đóng vai trò quan trọng trong chức năng nào?",
+    "answers": [
+      "Lọc máu",
+      "Tiêu hóa protein",
+      "Tạo hồng cầu",
+      "Giữ thăng bằng"
+    ],
+    "correctAnswer": "Giữ thăng bằng",
+    "explanation": "Đáp án đúng: Giữ thăng bằng. Hệ tiền đình trong tai trong cung cấp thông tin về chuyển động và vị trí của đầu, góp phần duy trì thăng bằng."
+  },
+  {
+    "id": "biology-b02-045",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan cảm giác chủ yếu giúp nhận biết mùi là gì?",
+    "answers": [
+      "Mũi",
+      "Tai",
+      "Mắt",
+      "Tim"
+    ],
+    "correctAnswer": "Mũi",
+    "explanation": "Đáp án đúng: Mũi. Các thụ thể khứu giác trong khoang mũi nhận biết nhiều phân tử hóa học trong không khí và truyền tín hiệu tới não."
+  },
+  {
+    "id": "biology-b02-046",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Một người trưởng thành điển hình có khoảng bao nhiêu xương?",
+    "answers": [
+      "306",
+      "206",
+      "406",
+      "106"
+    ],
+    "correctAnswer": "206",
+    "explanation": "Đáp án đúng: 206. Bộ xương của người trưởng thành điển hình thường được tính gồm 206 xương, mặc dù số lượng có thể có một số biến thể giữa các cá nhân."
+  },
+  {
+    "id": "biology-b02-047",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Xương sọ có chức năng bảo vệ chủ yếu cơ quan nào?",
+    "answers": [
+      "Não",
+      "Thận",
+      "Gan",
+      "Tim"
+    ],
+    "correctAnswer": "Não",
+    "explanation": "Đáp án đúng: Não. Hộp sọ tạo thành cấu trúc cứng bao quanh và bảo vệ não trước nhiều tác động cơ học từ bên ngoài."
+  },
+  {
+    "id": "biology-b02-048",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Lồng ngực giúp bảo vệ chủ yếu những cơ quan nào?",
+    "answers": [
+      "Dạ dày và ruột già בלבד",
+      "Tim và phổi",
+      "Thận và bàng quang",
+      "Não và mắt"
+    ],
+    "correctAnswer": "Tim và phổi",
+    "explanation": "Đáp án đúng: Tim và phổi. Xương sườn, xương ức và các cấu trúc liên quan tạo thành lồng ngực giúp bảo vệ các cơ quan quan trọng, đặc biệt là tim và phổi."
+  },
+  {
+    "id": "biology-b02-049",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Nơi hai hay nhiều xương gặp nhau được gọi là gì?",
+    "answers": [
+      "Gân",
+      "Khớp",
+      "Neuron",
+      "Cơ"
+    ],
+    "correctAnswer": "Khớp",
+    "explanation": "Đáp án đúng: Khớp. Khớp là vị trí tiếp nối giữa các xương và tùy loại khớp có thể cho phép mức độ vận động khác nhau."
+  },
+  {
+    "id": "biology-b02-050",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Dây chằng thường có chức năng nối cấu trúc nào với cấu trúc nào?",
+    "answers": [
+      "Da với tóc",
+      "Xương với xương",
+      "Cơ với xương",
+      "Neuron với hồng cầu"
+    ],
+    "correctAnswer": "Xương với xương",
+    "explanation": "Đáp án đúng: Xương với xương. Dây chằng là mô liên kết bền chắc giúp liên kết các xương tại khớp và góp phần ổn định khớp."
+  },
+  {
+    "id": "biology-b02-051",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Loại mô nào tạo lực giúp nhiều bộ phận cơ thể chuyển động?",
+    "answers": [
+      "Mô biểu bì",
+      "Mô cơ",
+      "Mô thần kinh",
+      "Mô máu"
+    ],
+    "correctAnswer": "Mô cơ",
+    "explanation": "Đáp án đúng: Mô cơ. Các tế bào cơ có khả năng co, tạo lực để thực hiện nhiều dạng vận động của cơ thể và các cơ quan."
+  },
+  {
+    "id": "biology-b02-052",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Gân thường có chức năng nối gì với xương?",
+    "answers": [
+      "Mạch máu",
+      "Hồng cầu",
+      "Dây thần kinh",
+      "Cơ"
+    ],
+    "correctAnswer": "Cơ",
+    "explanation": "Đáp án đúng: Cơ. Gân là mô liên kết chắc giúp truyền lực từ cơ tới xương, nhờ đó sự co cơ có thể làm xương chuyển động."
+  },
+  {
+    "id": "biology-b02-053",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Cơ tim được tìm thấy chủ yếu ở đâu?",
+    "answers": [
+      "Thành tim",
+      "Da",
+      "Gan",
+      "Xương sọ"
+    ],
+    "correctAnswer": "Thành tim",
+    "explanation": "Đáp án đúng: Thành tim. Cơ tim là loại mô cơ chuyên hóa tạo nên phần lớn thành tim và co bóp nhịp nhàng để bơm máu."
+  },
+  {
+    "id": "biology-b02-054",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Loại cơ nào chủ yếu tạo ra các chuyển động có ý thức của tay và chân?",
+    "answers": [
+      "Cơ tim",
+      "Cơ mống mắt בלבד",
+      "Cơ trơn",
+      "Cơ xương"
+    ],
+    "correctAnswer": "Cơ xương",
+    "explanation": "Đáp án đúng: Cơ xương. Cơ xương thường gắn với xương qua gân và chịu sự điều khiển có ý thức trong nhiều hoạt động vận động."
+  },
+  {
+    "id": "biology-b02-055",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan lớn nhất của cơ thể người xét theo diện tích bề mặt là gì?",
+    "answers": [
+      "Da",
+      "Phổi",
+      "Não",
+      "Gan"
+    ],
+    "correctAnswer": "Da",
+    "explanation": "Đáp án đúng: Da. Da bao phủ bề mặt cơ thể và được xem là cơ quan lớn nhất của con người, đảm nhiệm nhiều chức năng bảo vệ và điều hòa."
+  },
+  {
+    "id": "biology-b02-056",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Một chức năng quan trọng của da là gì?",
+    "answers": [
+      "Tiêu hóa toàn bộ thức ăn",
+      "Sản xuất nước tiểu",
+      "Tạo hàng rào bảo vệ cơ thể",
+      "Bơm máu tới phổi"
+    ],
+    "correctAnswer": "Tạo hàng rào bảo vệ cơ thể",
+    "explanation": "Đáp án đúng: Tạo hàng rào bảo vệ cơ thể. Da giúp hạn chế mất nước và bảo vệ các mô bên trong trước nhiều tác động vật lý, hóa học và sinh học."
+  },
+  {
+    "id": "biology-b02-057",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Việc tiết mồ hôi có thể giúp cơ thể thực hiện chức năng nào?",
+    "answers": [
+      "Điều hòa nhiệt độ",
+      "Tạo hồng cầu",
+      "Tạo mật",
+      "Bơm máu"
+    ],
+    "correctAnswer": "Điều hòa nhiệt độ",
+    "explanation": "Đáp án đúng: Điều hòa nhiệt độ. Khi mồ hôi bay hơi khỏi bề mặt da, nhiệt được lấy khỏi cơ thể, góp phần làm mát cơ thể."
+  },
+  {
+    "id": "biology-b02-058",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Sắc tố đóng vai trò quan trọng trong màu da, tóc và mắt của con người là gì?",
+    "answers": [
+      "Cellulose",
+      "Insulin",
+      "Hemoglobin",
+      "Melanin"
+    ],
+    "correctAnswer": "Melanin",
+    "explanation": "Đáp án đúng: Melanin. Melanin là nhóm sắc tố được tạo bởi các tế bào chuyên hóa và đóng vai trò quan trọng trong màu sắc của da, tóc và mắt."
+  },
+  {
+    "id": "biology-b02-059",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Một người trưởng thành có đầy đủ răng, bao gồm cả răng khôn, thường có bao nhiêu chiếc răng?",
+    "answers": [
+      "20",
+      "24",
+      "32",
+      "28"
+    ],
+    "correctAnswer": "32",
+    "explanation": "Đáp án đúng: 32. Bộ răng vĩnh viễn đầy đủ của người trưởng thành thường gồm 32 răng khi tính cả bốn răng khôn."
+  },
+  {
+    "id": "biology-b02-060",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Răng cửa có chức năng chính nào khi ăn?",
+    "answers": [
+      "Lọc máu",
+      "Trao đổi khí",
+      "Bơm máu",
+      "Cắn và cắt thức ăn"
+    ],
+    "correctAnswer": "Cắn và cắt thức ăn",
+    "explanation": "Đáp án đúng: Cắn và cắt thức ăn. Hình dạng tương đối sắc của răng cửa phù hợp với chức năng cắn và cắt thức ăn thành các phần nhỏ hơn."
+  },
+  {
+    "id": "biology-b02-061",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Các chất truyền tin hóa học do tuyến nội tiết tiết vào máu được gọi là gì?",
+    "answers": [
+      "Khoáng chất",
+      "Hormone",
+      "Vitamin",
+      "Kháng nguyên"
+    ],
+    "correctAnswer": "Hormone",
+    "explanation": "Đáp án đúng: Hormone. Hormone là các chất truyền tin hóa học được tiết ra với lượng nhỏ và tác động tới các tế bào hoặc cơ quan đích có thụ thể phù hợp."
+  },
+  {
+    "id": "biology-b02-062",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Hormone insulin được sản xuất chủ yếu bởi cơ quan nào?",
+    "answers": [
+      "Phổi",
+      "Tim",
+      "Tụy",
+      "Lách"
+    ],
+    "correctAnswer": "Tụy",
+    "explanation": "Đáp án đúng: Tụy. Các tế bào beta trong đảo tụy sản xuất insulin, hormone có vai trò quan trọng trong điều hòa nồng độ glucose trong máu."
+  },
+  {
+    "id": "biology-b02-063",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Insulin có tác dụng quan trọng nào đối với đường huyết?",
+    "answers": [
+      "Luôn làm glucose máu tăng mạnh",
+      "Góp phần làm giảm nồng độ glucose trong máu",
+      "Biến toàn bộ glucose thành protein ngay lập tức",
+      "Ngăn tế bào sử dụng glucose"
+    ],
+    "correctAnswer": "Góp phần làm giảm nồng độ glucose trong máu",
+    "explanation": "Đáp án đúng: Góp phần làm giảm nồng độ glucose trong máu. Insulin thúc đẩy nhiều tế bào thu nhận glucose và hỗ trợ quá trình dự trữ glucose dưới các dạng thích hợp."
+  },
+  {
+    "id": "biology-b02-064",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Tuyến giáp nằm chủ yếu ở khu vực nào của cơ thể?",
+    "answers": [
+      "Trong cánh tay",
+      "Trong hộp sọ",
+      "Phía trước vùng cổ",
+      "Trong bàn chân"
+    ],
+    "correctAnswer": "Phía trước vùng cổ",
+    "explanation": "Đáp án đúng: Phía trước vùng cổ. Tuyến giáp nằm ở vùng cổ phía trước khí quản và sản xuất các hormone có vai trò quan trọng trong điều hòa chuyển hóa."
+  },
+  {
+    "id": "biology-b02-065",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Tuyến nội tiết nhỏ nằm ở đáy não và có vai trò điều hòa hoạt động của nhiều tuyến nội tiết khác là gì?",
+    "answers": [
+      "Tuyến lệ",
+      "Tuyến yên",
+      "Tuyến mồ hôi",
+      "Tuyến nước bọt"
+    ],
+    "correctAnswer": "Tuyến yên",
+    "explanation": "Đáp án đúng: Tuyến yên. Tuyến yên sản xuất nhiều hormone điều hòa tăng trưởng, sinh sản và hoạt động của một số tuyến nội tiết khác."
+  },
+  {
+    "id": "biology-b02-066",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Giao tử đực của người được gọi là gì?",
+    "answers": [
+      "Tinh trùng",
+      "Trứng",
+      "Hợp tử",
+      "Phôi"
+    ],
+    "correctAnswer": "Tinh trùng",
+    "explanation": "Đáp án đúng: Tinh trùng. Tinh trùng là tế bào sinh dục đực và mang một bộ nhiễm sắc thể đơn bội."
+  },
+  {
+    "id": "biology-b02-067",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Giao tử cái của người được gọi là gì?",
+    "answers": [
+      "Trứng",
+      "Neuron",
+      "Hồng cầu",
+      "Tinh trùng"
+    ],
+    "correctAnswer": "Trứng",
+    "explanation": "Đáp án đúng: Trứng. Trứng là giao tử cái và mang một bộ nhiễm sắc thể đơn bội."
+  },
+  {
+    "id": "biology-b02-068",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Sự kết hợp giữa tinh trùng và trứng được gọi là gì?",
+    "answers": [
+      "Thụ tinh",
+      "Bài tiết",
+      "Nguyên phân",
+      "Hô hấp"
+    ],
+    "correctAnswer": "Thụ tinh",
+    "explanation": "Đáp án đúng: Thụ tinh. Trong quá trình thụ tinh, vật chất di truyền từ tinh trùng và trứng kết hợp, tạo nên hợp tử."
+  },
+  {
+    "id": "biology-b02-069",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "medium",
+    "question": "Tế bào đầu tiên hình thành sau khi tinh trùng kết hợp với trứng được gọi là gì?",
+    "answers": [
+      "Neuron",
+      "Hồng cầu",
+      "Tiểu cầu",
+      "Hợp tử"
+    ],
+    "correctAnswer": "Hợp tử",
+    "explanation": "Đáp án đúng: Hợp tử. Hợp tử là tế bào lưỡng bội hình thành sau thụ tinh và sau đó trải qua nhiều lần phân chia trong quá trình phát triển phôi."
+  },
+  {
+    "id": "biology-b02-070",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan nào trong hệ sinh sản nữ là nơi thai nhi phát triển trong thai kỳ?",
+    "answers": [
+      "Tụy",
+      "Buồng trứng",
+      "Thận",
+      "Tử cung"
+    ],
+    "correctAnswer": "Tử cung",
+    "explanation": "Đáp án đúng: Tử cung. Sau khi phôi làm tổ thành công, tử cung cung cấp môi trường để phôi và thai tiếp tục phát triển trong thai kỳ."
+  },
+  {
+    "id": "biology-b02-071",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan nào trong hệ sinh sản nữ sản xuất tế bào trứng?",
+    "answers": [
+      "Buồng trứng",
+      "Tuyến giáp",
+      "Bàng quang",
+      "Tử cung"
+    ],
+    "correctAnswer": "Buồng trứng",
+    "explanation": "Đáp án đúng: Buồng trứng. Buồng trứng chứa các nang noãn và có vai trò trong sự phát triển của tế bào trứng, đồng thời sản xuất nhiều hormone sinh dục."
+  },
+  {
+    "id": "biology-b02-072",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "easy",
+    "question": "Cơ quan sinh sản nam nào sản xuất tinh trùng?",
+    "answers": [
+      "Tinh hoàn",
+      "Tuyến giáp",
+      "Tuyến yên",
+      "Thận"
+    ],
+    "correctAnswer": "Tinh hoàn",
+    "explanation": "Đáp án đúng: Tinh hoàn. Tinh hoàn là cơ quan sinh sản nam có chức năng tạo tinh trùng và sản xuất các hormone sinh dục, đặc biệt là testosterone."
+  },
+  {
+    "id": "biology-b02-073",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Thứ tự nào mô tả đúng đường đi cơ bản của không khí khi hít vào?",
+    "answers": [
+      "Khí quản → tim → phế nang → dạ dày",
+      "Mũi/miệng → khí quản → phế quản → phế nang",
+      "Phế nang → mũi → khí quản → phế quản",
+      "Mũi → thực quản → dạ dày → phổi"
+    ],
+    "correctAnswer": "Mũi/miệng → khí quản → phế quản → phế nang",
+    "explanation": "Đáp án đúng: Mũi/miệng → khí quản → phế quản → phế nang. Không khí đi qua hệ thống đường dẫn khí trước khi tới các phế nang, nơi diễn ra trao đổi khí với máu."
+  },
+  {
+    "id": "biology-b02-074",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Thứ tự nào mô tả đúng đường đi của nước tiểu sau khi được tạo thành ở thận?",
+    "answers": [
+      "Thận → thực quản → bàng quang → niệu đạo",
+      "Thận → niệu đạo → niệu quản → bàng quang",
+      "Thận → niệu quản → bàng quang → niệu đạo",
+      "Bàng quang → thận → niệu quản → niệu đạo"
+    ],
+    "correctAnswer": "Thận → niệu quản → bàng quang → niệu đạo",
+    "explanation": "Đáp án đúng: Thận → niệu quản → bàng quang → niệu đạo. Nước tiểu được tạo tại thận, đi qua niệu quản, được chứa tạm thời trong bàng quang rồi thải ra ngoài qua niệu đạo."
+  },
+  {
+    "id": "biology-b02-075",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Thứ tự nào mô tả đúng một phần đường đi của thức ăn qua hệ tiêu hóa?",
+    "answers": [
+      "Miệng → khí quản → dạ dày → ruột già",
+      "Dạ dày → miệng → ruột non → thực quản",
+      "Miệng → phổi → dạ dày → ruột non",
+      "Miệng → thực quản → dạ dày → ruột non → ruột già"
+    ],
+    "correctAnswer": "Miệng → thực quản → dạ dày → ruột non → ruột già",
+    "explanation": "Đáp án đúng: Miệng → thực quản → dạ dày → ruột non → ruột già. Đây là trình tự cơ bản của đường tiêu hóa mà thức ăn đi qua."
+  },
+  {
+    "id": "biology-b02-076",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Hệ cơ quan nào vận chuyển oxy, chất dinh dưỡng, hormone và nhiều chất khác giữa các phần của cơ thể?",
+    "answers": [
+      "Hệ tuần hoàn",
+      "Hệ sinh sản בלבד",
+      "Hệ xương",
+      "Hệ tiêu hóa בלבד"
+    ],
+    "correctAnswer": "Hệ tuần hoàn",
+    "explanation": "Đáp án đúng: Hệ tuần hoàn. Máu lưu thông trong hệ tim mạch tạo nên mạng lưới vận chuyển giúp các hệ cơ quan khác nhau trao đổi vật chất với nhau."
+  },
+  {
+    "id": "biology-b02-077",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Hệ hô hấp và hệ tuần hoàn phối hợp chủ yếu để thực hiện nhiệm vụ nào?",
+    "answers": [
+      "Tiêu hóa toàn bộ thức ăn",
+      "Đưa oxy tới mô và vận chuyển carbon dioxide về phổi",
+      "Tạo xương mới duy nhất",
+      "Sản xuất toàn bộ hormone"
+    ],
+    "correctAnswer": "Đưa oxy tới mô và vận chuyển carbon dioxide về phổi",
+    "explanation": "Đáp án đúng: Đưa oxy tới mô và vận chuyển carbon dioxide về phổi. Hệ hô hấp trao đổi khí với môi trường còn hệ tuần hoàn vận chuyển các khí này giữa phổi và các mô."
+  },
+  {
+    "id": "biology-b02-078",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Khái niệm duy trì môi trường bên trong cơ thể tương đối ổn định được gọi là gì?",
+    "answers": [
+      "Quang hợp",
+      "Tiến hóa",
+      "Thụ tinh",
+      "Cân bằng nội môi"
+    ],
+    "correctAnswer": "Cân bằng nội môi",
+    "explanation": "Đáp án đúng: Cân bằng nội môi. Cơ thể liên tục điều chỉnh nhiều yếu tố như nhiệt độ, glucose máu, nước, ion và pH để duy trì điều kiện thích hợp cho hoạt động của tế bào."
+  },
+  {
+    "id": "biology-b02-079",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Hệ thần kinh và hệ nội tiết có điểm chung quan trọng nào?",
+    "answers": [
+      "Đều tham gia điều hòa và phối hợp hoạt động của cơ thể",
+      "Đều chỉ hoạt động ở phổi",
+      "Đều chỉ tạo tế bào máu",
+      "Đều chỉ có chức năng tiêu hóa"
+    ],
+    "correctAnswer": "Đều tham gia điều hòa và phối hợp hoạt động của cơ thể",
+    "explanation": "Đáp án đúng: Đều tham gia điều hòa và phối hợp hoạt động của cơ thể. Hệ thần kinh chủ yếu sử dụng tín hiệu điện và chất dẫn truyền thần kinh, còn hệ nội tiết sử dụng hormone để điều hòa nhiều hoạt động sinh lý."
+  },
+  {
+    "id": "biology-b02-080",
+    "category": "biology",
+    "topic": "human",
+    "difficulty": "hard",
+    "question": "Nhận định nào mô tả chính xác nhất hoạt động của cơ thể người?",
+    "answers": [
+      "Chỉ hệ thần kinh cần thiết cho sự sống",
+      "Mỗi cơ quan hoạt động hoàn toàn độc lập",
+      "Chỉ tim và não tham gia duy trì cơ thể",
+      "Các hệ cơ quan phối hợp chặt chẽ để duy trì sự sống và cân bằng nội môi"
+    ],
+    "correctAnswer": "Các hệ cơ quan phối hợp chặt chẽ để duy trì sự sống và cân bằng nội môi",
+    "explanation": "Đáp án đúng: Các hệ cơ quan phối hợp chặt chẽ để duy trì sự sống và cân bằng nội môi. Cơ thể người là một hệ thống thống nhất; tuần hoàn, hô hấp, tiêu hóa, bài tiết, thần kinh, nội tiết và các hệ khác liên tục tương tác với nhau."
+  }
+]

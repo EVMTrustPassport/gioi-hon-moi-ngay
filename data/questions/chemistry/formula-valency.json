@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "chem-formula-ionic-Na-1-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "natri hóa trị 1 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "NaCl",
+      "Na₂Cl",
+      "NaCl₂",
+      "Na₂Cl₃"
+    ],
+    "correctAnswer": "NaCl",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là NaCl."
+  },
+  {
+    "id": "chem-formula-ratio-Na-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất NaCl, tỉ lệ số ion natri và clorua là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức NaCl, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Na-1-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "natri hóa trị 1 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Na₂NO₃",
+      "NaNO₃₂",
+      "Na₂NO₃₃",
+      "NaNO₃"
+    ],
+    "correctAnswer": "NaNO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là NaNO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Na-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất NaNO₃, tỉ lệ số ion natri và nitrat là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức NaNO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Na-1-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "natri hóa trị 1 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "NaOH",
+      "Na₂OH",
+      "NaOH₂",
+      "Na₂OH₃"
+    ],
+    "correctAnswer": "NaOH",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là NaOH."
+  },
+  {
+    "id": "chem-formula-ratio-Na-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất NaOH, tỉ lệ số ion natri và hiđroxit là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức NaOH, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Na-1-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "natri hóa trị 1 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Na₂O",
+      "NaO",
+      "NaO₂",
+      "Na₂O₃"
+    ],
+    "correctAnswer": "Na₂O",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Na₂O."
+  },
+  {
+    "id": "chem-formula-ratio-Na-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Na₂O, tỉ lệ số ion natri và oxit là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:3",
+      "2:1"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức Na₂O, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-Na-1-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "natri hóa trị 1 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Na₂SO₄₃",
+      "Na₂SO₄",
+      "NaSO₄",
+      "NaSO₄₂"
+    ],
+    "correctAnswer": "Na₂SO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Na₂SO₄."
+  },
+  {
+    "id": "chem-formula-ratio-Na-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Na₂SO₄, tỉ lệ số ion natri và sunfat là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "2:3",
+      "2:1",
+      "1:1"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức Na₂SO₄, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-Na-1-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "natri hóa trị 1 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "NaCO₃₂",
+      "Na₂CO₃₃",
+      "Na₂CO₃",
+      "NaCO₃"
+    ],
+    "correctAnswer": "Na₂CO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Na₂CO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Na-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Na₂CO₃, tỉ lệ số ion natri và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "2:1",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức Na₂CO₃, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-K-1-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kali hóa trị 1 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "KCl₂",
+      "K₂Cl₃",
+      "KCl",
+      "K₂Cl"
+    ],
+    "correctAnswer": "KCl",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là KCl."
+  },
+  {
+    "id": "chem-formula-ratio-K-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất KCl, tỉ lệ số ion kali và clorua là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức KCl, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-K-1-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kali hóa trị 1 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "K₂NO₃₃",
+      "KNO₃",
+      "K₂NO₃",
+      "KNO₃₂"
+    ],
+    "correctAnswer": "KNO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là KNO₃."
+  },
+  {
+    "id": "chem-formula-ratio-K-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất KNO₃, tỉ lệ số ion kali và nitrat là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức KNO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-K-1-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kali hóa trị 1 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "KOH₂",
+      "K₂OH₃",
+      "KOH",
+      "K₂OH"
+    ],
+    "correctAnswer": "KOH",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là KOH."
+  },
+  {
+    "id": "chem-formula-ratio-K-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất KOH, tỉ lệ số ion kali và hiđroxit là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức KOH, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-K-1-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kali hóa trị 1 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "KO₂",
+      "K₂O₃",
+      "K₂O",
+      "KO"
+    ],
+    "correctAnswer": "K₂O",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là K₂O."
+  },
+  {
+    "id": "chem-formula-ratio-K-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất K₂O, tỉ lệ số ion kali và oxit là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:3",
+      "2:1"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức K₂O, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-K-1-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "kali hóa trị 1 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "KSO₄",
+      "KSO₄₂",
+      "K₂SO₄₃",
+      "K₂SO₄"
+    ],
+    "correctAnswer": "K₂SO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là K₂SO₄."
+  },
+  {
+    "id": "chem-formula-ratio-K-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất K₂SO₄, tỉ lệ số ion kali và sunfat là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "2:3",
+      "2:1",
+      "1:1"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức K₂SO₄, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-K-1-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kali hóa trị 1 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "K₂CO₃",
+      "KCO₃",
+      "KCO₃₂",
+      "K₂CO₃₃"
+    ],
+    "correctAnswer": "K₂CO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là K₂CO₃."
+  },
+  {
+    "id": "chem-formula-ratio-K-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất K₂CO₃, tỉ lệ số ion kali và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "2:1",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức K₂CO₃, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ag-1-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bạc hóa trị 1 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Ag₂Cl₃",
+      "AgCl",
+      "Ag₂Cl",
+      "AgCl₂"
+    ],
+    "correctAnswer": "AgCl",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là AgCl."
+  },
+  {
+    "id": "chem-formula-ratio-Ag-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất AgCl, tỉ lệ số ion bạc và clorua là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức AgCl, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ag-1-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bạc hóa trị 1 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "AgNO₃",
+      "Ag₂NO₃",
+      "AgNO₃₂",
+      "Ag₂NO₃₃"
+    ],
+    "correctAnswer": "AgNO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là AgNO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Ag-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất AgNO₃, tỉ lệ số ion bạc và nitrat là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "2:1",
+      "2:3",
+      "1:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức AgNO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ag-1-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bạc hóa trị 1 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Ag₂OH₃",
+      "AgOH",
+      "Ag₂OH",
+      "AgOH₂"
+    ],
+    "correctAnswer": "AgOH",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là AgOH."
+  },
+  {
+    "id": "chem-formula-ratio-Ag-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất AgOH, tỉ lệ số ion bạc và hiđroxit là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức AgOH, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ag-1-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "bạc hóa trị 1 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "AgO",
+      "AgO₂",
+      "Ag₂O₃",
+      "Ag₂O"
+    ],
+    "correctAnswer": "Ag₂O",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Ag₂O."
+  },
+  {
+    "id": "chem-formula-ratio-Ag-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Ag₂O, tỉ lệ số ion bạc và oxit là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "1:1",
+      "1:2",
+      "2:3"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức Ag₂O, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ag-1-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bạc hóa trị 1 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "AgSO₄₂",
+      "Ag₂SO₄₃",
+      "Ag₂SO₄",
+      "AgSO₄"
+    ],
+    "correctAnswer": "Ag₂SO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Ag₂SO₄."
+  },
+  {
+    "id": "chem-formula-ratio-Ag-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Ag₂SO₄, tỉ lệ số ion bạc và sunfat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "2:1",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức Ag₂SO₄, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ag-1-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bạc hóa trị 1 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Ag₂CO₃₃",
+      "Ag₂CO₃",
+      "AgCO₃",
+      "AgCO₃₂"
+    ],
+    "correctAnswer": "Ag₂CO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Ag₂CO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Ag-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất Ag₂CO₃, tỉ lệ số ion bạc và cacbonat là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "2:3",
+      "2:1",
+      "1:1"
+    ],
+    "correctAnswer": "2:1",
+    "explanation": "Từ công thức Ag₂CO₃, tỉ lệ là 2:1."
+  },
+  {
+    "id": "chem-formula-ionic-Mg-2-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "magie hóa trị 2 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "MgCl₂",
+      "MgCl",
+      "Mg₂Cl",
+      "Mg₂Cl₃"
+    ],
+    "correctAnswer": "MgCl₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là MgCl₂."
+  },
+  {
+    "id": "chem-formula-ratio-Mg-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất MgCl₂, tỉ lệ số ion magie và clorua là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức MgCl₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Mg-2-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "magie hóa trị 2 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "MgNO₃",
+      "Mg₂NO₃",
+      "MgNO₃₂",
+      "Mg(NO₃)₂"
+    ],
+    "correctAnswer": "Mg(NO₃)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Mg(NO₃)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Mg-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Mg(NO₃)₂, tỉ lệ số ion magie và nitrat là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "2:1",
+      "2:3",
+      "1:2"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Mg(NO₃)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Mg-2-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "magie hóa trị 2 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Mg(OH)₂",
+      "MgOH",
+      "Mg₂OH",
+      "MgOH₂"
+    ],
+    "correctAnswer": "Mg(OH)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Mg(OH)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Mg-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Mg(OH)₂, tỉ lệ số ion magie và hiđroxit là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Mg(OH)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Mg-2-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "magie hóa trị 2 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "MgO",
+      "Mg₂O",
+      "MgO₂",
+      "Mg₂O₃"
+    ],
+    "correctAnswer": "MgO",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là MgO."
+  },
+  {
+    "id": "chem-formula-ratio-Mg-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất MgO, tỉ lệ số ion magie và oxit là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức MgO, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Mg-2-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "magie hóa trị 2 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Mg₂SO₄₃",
+      "MgSO₄",
+      "Mg₂SO₄",
+      "MgSO₄₂"
+    ],
+    "correctAnswer": "MgSO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là MgSO₄."
+  },
+  {
+    "id": "chem-formula-ratio-Mg-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất MgSO₄, tỉ lệ số ion magie và sunfat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức MgSO₄, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Mg-2-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "magie hóa trị 2 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "MgCO₃₂",
+      "Mg₂CO₃₃",
+      "MgCO₃",
+      "Mg₂CO₃"
+    ],
+    "correctAnswer": "MgCO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là MgCO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Mg-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất MgCO₃, tỉ lệ số ion magie và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "2:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức MgCO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ca-2-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "canxi hóa trị 2 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "CaCl₂",
+      "CaCl",
+      "Ca₂Cl",
+      "Ca₂Cl₃"
+    ],
+    "correctAnswer": "CaCl₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là CaCl₂."
+  },
+  {
+    "id": "chem-formula-ratio-Ca-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất CaCl₂, tỉ lệ số ion canxi và clorua là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức CaCl₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Ca-2-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "canxi hóa trị 2 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "CaNO₃",
+      "Ca₂NO₃",
+      "CaNO₃₂",
+      "Ca(NO₃)₂"
+    ],
+    "correctAnswer": "Ca(NO₃)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Ca(NO₃)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Ca-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Ca(NO₃)₂, tỉ lệ số ion canxi và nitrat là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "2:1",
+      "2:3",
+      "1:2"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Ca(NO₃)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Ca-2-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "canxi hóa trị 2 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Ca(OH)₂",
+      "CaOH",
+      "Ca₂OH",
+      "CaOH₂"
+    ],
+    "correctAnswer": "Ca(OH)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Ca(OH)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Ca-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Ca(OH)₂, tỉ lệ số ion canxi và hiđroxit là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Ca(OH)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Ca-2-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "canxi hóa trị 2 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "CaO",
+      "Ca₂O",
+      "CaO₂",
+      "Ca₂O₃"
+    ],
+    "correctAnswer": "CaO",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là CaO."
+  },
+  {
+    "id": "chem-formula-ratio-Ca-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất CaO, tỉ lệ số ion canxi và oxit là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức CaO, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ca-2-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "canxi hóa trị 2 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Ca₂SO₄₃",
+      "CaSO₄",
+      "Ca₂SO₄",
+      "CaSO₄₂"
+    ],
+    "correctAnswer": "CaSO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là CaSO₄."
+  },
+  {
+    "id": "chem-formula-ratio-Ca-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất CaSO₄, tỉ lệ số ion canxi và sunfat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức CaSO₄, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ca-2-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "canxi hóa trị 2 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "CaCO₃₂",
+      "Ca₂CO₃₃",
+      "CaCO₃",
+      "Ca₂CO₃"
+    ],
+    "correctAnswer": "CaCO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là CaCO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Ca-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất CaCO₃, tỉ lệ số ion canxi và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "2:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức CaCO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ba-2-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "bari hóa trị 2 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Ba₂Cl₃",
+      "BaCl₂",
+      "BaCl",
+      "Ba₂Cl"
+    ],
+    "correctAnswer": "BaCl₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là BaCl₂."
+  },
+  {
+    "id": "chem-formula-ratio-Ba-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất BaCl₂, tỉ lệ số ion bari và clorua là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:2",
+      "1:1",
+      "2:1"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức BaCl₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Ba-2-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bari hóa trị 2 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Ba(NO₃)₂",
+      "BaNO₃",
+      "Ba₂NO₃",
+      "BaNO₃₂"
+    ],
+    "correctAnswer": "Ba(NO₃)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Ba(NO₃)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Ba-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Ba(NO₃)₂, tỉ lệ số ion bari và nitrat là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Ba(NO₃)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Ba-2-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bari hóa trị 2 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "BaOH₂",
+      "Ba(OH)₂",
+      "BaOH",
+      "Ba₂OH"
+    ],
+    "correctAnswer": "Ba(OH)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Ba(OH)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Ba-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất Ba(OH)₂, tỉ lệ số ion bari và hiđroxit là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:2",
+      "1:1",
+      "2:1"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Ba(OH)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Ba-2-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bari hóa trị 2 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Ba₂O",
+      "BaO₂",
+      "Ba₂O₃",
+      "BaO"
+    ],
+    "correctAnswer": "BaO",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là BaO."
+  },
+  {
+    "id": "chem-formula-ratio-Ba-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất BaO, tỉ lệ số ion bari và oxit là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "2:1",
+      "2:3",
+      "1:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức BaO, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ba-2-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "bari hóa trị 2 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "BaSO₄₂",
+      "Ba₂SO₄₃",
+      "BaSO₄",
+      "Ba₂SO₄"
+    ],
+    "correctAnswer": "BaSO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là BaSO₄."
+  },
+  {
+    "id": "chem-formula-ratio-Ba-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất BaSO₄, tỉ lệ số ion bari và sunfat là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "2:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức BaSO₄, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Ba-2-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "bari hóa trị 2 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Ba₂CO₃₃",
+      "BaCO₃",
+      "Ba₂CO₃",
+      "BaCO₃₂"
+    ],
+    "correctAnswer": "BaCO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là BaCO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Ba-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất BaCO₃, tỉ lệ số ion bari và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức BaCO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Zn-2-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kẽm hóa trị 2 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "ZnCl₂",
+      "ZnCl",
+      "Zn₂Cl",
+      "Zn₂Cl₃"
+    ],
+    "correctAnswer": "ZnCl₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là ZnCl₂."
+  },
+  {
+    "id": "chem-formula-ratio-Zn-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất ZnCl₂, tỉ lệ số ion kẽm và clorua là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức ZnCl₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Zn-2-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kẽm hóa trị 2 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "ZnNO₃",
+      "Zn₂NO₃",
+      "ZnNO₃₂",
+      "Zn(NO₃)₂"
+    ],
+    "correctAnswer": "Zn(NO₃)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Zn(NO₃)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Zn-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất Zn(NO₃)₂, tỉ lệ số ion kẽm và nitrat là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "2:1",
+      "2:3",
+      "1:2"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Zn(NO₃)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Zn-2-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kẽm hóa trị 2 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Zn(OH)₂",
+      "ZnOH",
+      "Zn₂OH",
+      "ZnOH₂"
+    ],
+    "correctAnswer": "Zn(OH)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Zn(OH)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Zn-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Zn(OH)₂, tỉ lệ số ion kẽm và hiđroxit là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Zn(OH)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Zn-2-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kẽm hóa trị 2 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "ZnO",
+      "Zn₂O",
+      "ZnO₂",
+      "Zn₂O₃"
+    ],
+    "correctAnswer": "ZnO",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là ZnO."
+  },
+  {
+    "id": "chem-formula-ratio-Zn-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất ZnO, tỉ lệ số ion kẽm và oxit là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức ZnO, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Zn-2-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "kẽm hóa trị 2 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Zn₂SO₄₃",
+      "ZnSO₄",
+      "Zn₂SO₄",
+      "ZnSO₄₂"
+    ],
+    "correctAnswer": "ZnSO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là ZnSO₄."
+  },
+  {
+    "id": "chem-formula-ratio-Zn-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất ZnSO₄, tỉ lệ số ion kẽm và sunfat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức ZnSO₄, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Zn-2-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "kẽm hóa trị 2 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "ZnCO₃₂",
+      "Zn₂CO₃₃",
+      "ZnCO₃",
+      "Zn₂CO₃"
+    ],
+    "correctAnswer": "ZnCO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là ZnCO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Zn-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất ZnCO₃, tỉ lệ số ion kẽm và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "2:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức ZnCO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Cu-2-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "đồng(II) hóa trị 2 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "CuCl₂",
+      "CuCl",
+      "Cu₂Cl",
+      "Cu₂Cl₃"
+    ],
+    "correctAnswer": "CuCl₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là CuCl₂."
+  },
+  {
+    "id": "chem-formula-ratio-Cu-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất CuCl₂, tỉ lệ số ion đồng(II) và clorua là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức CuCl₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Cu-2-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "đồng(II) hóa trị 2 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "CuNO₃",
+      "Cu₂NO₃",
+      "CuNO₃₂",
+      "Cu(NO₃)₂"
+    ],
+    "correctAnswer": "Cu(NO₃)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Cu(NO₃)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Cu-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Cu(NO₃)₂, tỉ lệ số ion đồng(II) và nitrat là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "2:1",
+      "2:3",
+      "1:2"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Cu(NO₃)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Cu-2-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "đồng(II) hóa trị 2 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Cu(OH)₂",
+      "CuOH",
+      "Cu₂OH",
+      "CuOH₂"
+    ],
+    "correctAnswer": "Cu(OH)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Cu(OH)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Cu-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Cu(OH)₂, tỉ lệ số ion đồng(II) và hiđroxit là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Cu(OH)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Cu-2-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "đồng(II) hóa trị 2 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "CuO",
+      "Cu₂O",
+      "CuO₂",
+      "Cu₂O₃"
+    ],
+    "correctAnswer": "CuO",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là CuO."
+  },
+  {
+    "id": "chem-formula-ratio-Cu-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất CuO, tỉ lệ số ion đồng(II) và oxit là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức CuO, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Cu-2-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "đồng(II) hóa trị 2 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Cu₂SO₄₃",
+      "CuSO₄",
+      "Cu₂SO₄",
+      "CuSO₄₂"
+    ],
+    "correctAnswer": "CuSO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là CuSO₄."
+  },
+  {
+    "id": "chem-formula-ratio-Cu-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất CuSO₄, tỉ lệ số ion đồng(II) và sunfat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức CuSO₄, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Cu-2-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "đồng(II) hóa trị 2 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "CuCO₃₂",
+      "Cu₂CO₃₃",
+      "CuCO₃",
+      "Cu₂CO₃"
+    ],
+    "correctAnswer": "CuCO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là CuCO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Cu-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất CuCO₃, tỉ lệ số ion đồng(II) và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "2:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức CuCO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Fe-2-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "sắt(II) hóa trị 2 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Fe₂Cl₃",
+      "FeCl₂",
+      "FeCl",
+      "Fe₂Cl"
+    ],
+    "correctAnswer": "FeCl₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là FeCl₂."
+  },
+  {
+    "id": "chem-formula-ratio-Fe-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất FeCl₂, tỉ lệ số ion sắt(II) và clorua là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:2",
+      "1:1",
+      "2:1"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức FeCl₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Fe-2-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "sắt(II) hóa trị 2 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Fe(NO₃)₂",
+      "FeNO₃",
+      "Fe₂NO₃",
+      "FeNO₃₂"
+    ],
+    "correctAnswer": "Fe(NO₃)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Fe(NO₃)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Fe-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Fe(NO₃)₂, tỉ lệ số ion sắt(II) và nitrat là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Fe(NO₃)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Fe-2-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "sắt(II) hóa trị 2 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "FeOH₂",
+      "Fe(OH)₂",
+      "FeOH",
+      "Fe₂OH"
+    ],
+    "correctAnswer": "Fe(OH)₂",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Fe(OH)₂."
+  },
+  {
+    "id": "chem-formula-ratio-Fe-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Fe(OH)₂, tỉ lệ số ion sắt(II) và hiđroxit là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:2",
+      "1:1",
+      "2:1"
+    ],
+    "correctAnswer": "1:2",
+    "explanation": "Từ công thức Fe(OH)₂, tỉ lệ là 1:2."
+  },
+  {
+    "id": "chem-formula-ionic-Fe-2-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "sắt(II) hóa trị 2 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Fe₂O",
+      "FeO₂",
+      "Fe₂O₃",
+      "FeO"
+    ],
+    "correctAnswer": "FeO",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là FeO."
+  },
+  {
+    "id": "chem-formula-ratio-Fe-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất FeO, tỉ lệ số ion sắt(II) và oxit là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "2:1",
+      "2:3",
+      "1:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức FeO, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Fe-2-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "sắt(II) hóa trị 2 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "FeSO₄₂",
+      "Fe₂SO₄₃",
+      "FeSO₄",
+      "Fe₂SO₄"
+    ],
+    "correctAnswer": "FeSO₄",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là FeSO₄."
+  },
+  {
+    "id": "chem-formula-ratio-Fe-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất FeSO₄, tỉ lệ số ion sắt(II) và sunfat là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "2:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức FeSO₄, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Fe-2-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "sắt(II) hóa trị 2 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Fe₂CO₃₃",
+      "FeCO₃",
+      "Fe₂CO₃",
+      "FeCO₃₂"
+    ],
+    "correctAnswer": "FeCO₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là FeCO₃."
+  },
+  {
+    "id": "chem-formula-ratio-Fe-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất FeCO₃, tỉ lệ số ion sắt(II) và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:1",
+    "explanation": "Từ công thức FeCO₃, tỉ lệ là 1:1."
+  },
+  {
+    "id": "chem-formula-ionic-Al-3-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "nhôm hóa trị 3 kết hợp với clorua hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Al₂Cl",
+      "AlCl₂",
+      "AlCl₃",
+      "AlCl"
+    ],
+    "correctAnswer": "AlCl₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là AlCl₃."
+  },
+  {
+    "id": "chem-formula-ratio-Al-Cl",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất AlCl₃, tỉ lệ số ion nhôm và clorua là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "1:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "1:3",
+    "explanation": "Từ công thức AlCl₃, tỉ lệ là 1:3."
+  },
+  {
+    "id": "chem-formula-ionic-Al-3-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "nhôm hóa trị 3 kết hợp với nitrat hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "AlNO₃₂",
+      "Al(NO₃)₃",
+      "AlNO₃",
+      "Al₂NO₃"
+    ],
+    "correctAnswer": "Al(NO₃)₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Al(NO₃)₃."
+  },
+  {
+    "id": "chem-formula-ratio-Al-NO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Al(NO₃)₃, tỉ lệ số ion nhôm và nitrat là bao nhiêu?",
+    "answers": [
+      "1:3",
+      "1:1",
+      "1:2",
+      "2:1"
+    ],
+    "correctAnswer": "1:3",
+    "explanation": "Từ công thức Al(NO₃)₃, tỉ lệ là 1:3."
+  },
+  {
+    "id": "chem-formula-ionic-Al-3-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "nhôm hóa trị 3 kết hợp với hiđroxit hóa trị 1. Công thức đúng là gì?",
+    "answers": [
+      "Al₂OH",
+      "AlOH₂",
+      "Al(OH)₃",
+      "AlOH"
+    ],
+    "correctAnswer": "Al(OH)₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Al(OH)₃."
+  },
+  {
+    "id": "chem-formula-ratio-Al-OH",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Al(OH)₃, tỉ lệ số ion nhôm và hiđroxit là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "1:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "1:3",
+    "explanation": "Từ công thức Al(OH)₃, tỉ lệ là 1:3."
+  },
+  {
+    "id": "chem-formula-ionic-Al-3-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "nhôm hóa trị 3 kết hợp với oxit hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Al₂O",
+      "AlO₂",
+      "Al₂O₃",
+      "AlO"
+    ],
+    "correctAnswer": "Al₂O₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Al₂O₃."
+  },
+  {
+    "id": "chem-formula-ratio-Al-O",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "hard",
+    "question": "Trong hợp chất Al₂O₃, tỉ lệ số ion nhôm và oxit là bao nhiêu?",
+    "answers": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:3"
+    ],
+    "correctAnswer": "2:3",
+    "explanation": "Từ công thức Al₂O₃, tỉ lệ là 2:3."
+  },
+  {
+    "id": "chem-formula-ionic-Al-3-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "nhôm hóa trị 3 kết hợp với sunfat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "AlSO₄",
+      "Al₂SO₄",
+      "AlSO₄₂",
+      "Al₂(SO₄)₃"
+    ],
+    "correctAnswer": "Al₂(SO₄)₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Al₂(SO₄)₃."
+  },
+  {
+    "id": "chem-formula-ratio-Al-SO₄",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Al₂(SO₄)₃, tỉ lệ số ion nhôm và sunfat là bao nhiêu?",
+    "answers": [
+      "1:2",
+      "2:1",
+      "2:3",
+      "1:1"
+    ],
+    "correctAnswer": "2:3",
+    "explanation": "Từ công thức Al₂(SO₄)₃, tỉ lệ là 2:3."
+  },
+  {
+    "id": "chem-formula-ionic-Al-3-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "medium",
+    "question": "nhôm hóa trị 3 kết hợp với cacbonat hóa trị 2. Công thức đúng là gì?",
+    "answers": [
+      "Al₂(CO₃)₃",
+      "AlCO₃",
+      "Al₂CO₃",
+      "AlCO₃₂"
+    ],
+    "correctAnswer": "Al₂(CO₃)₃",
+    "explanation": "Chọn chỉ số sao cho tổng điện tích dương bằng tổng điện tích âm. Công thức thu được là Al₂(CO₃)₃."
+  },
+  {
+    "id": "chem-formula-ratio-Al-CO₃",
+    "category": "chemistry",
+    "topic": "formula-valency",
+    "questionType": "formula-valency",
+    "difficulty": "easy",
+    "question": "Trong hợp chất Al₂(CO₃)₃, tỉ lệ số ion nhôm và cacbonat là bao nhiêu?",
+    "answers": [
+      "2:1",
+      "2:3",
+      "1:1",
+      "1:2"
+    ],
+    "correctAnswer": "2:3",
+    "explanation": "Từ công thức Al₂(CO₃)₃, tỉ lệ là 2:3."
+  }
+]

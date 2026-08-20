@@ -8,86 +8,6 @@ import {
   type PlayerProfile,
 } from "@/data/playerProfile";
 
-const topicNames: Record<string, string> = {
-  // Địa lý
-  "vietnam-geography": "Địa lý Việt Nam",
-  "countries-capitals": "Quốc gia - Thủ đô",
-  "continents-regions": "Châu lục - Khu vực",
-  "population-area": "Dân số - Diện tích",
-  "mountains-rivers": "Sông - Núi - Hồ",
-  "oceans-seas-islands": "Biển - Đại dương",
-  "climate-nature": "Khí hậu - Thiên nhiên",
-  "economic-geography": "Địa lý kinh tế",
-  "world-geography": "Địa lý thế giới",
-  "map-directions": "Bản đồ - Phương hướng",
-
-  // Lịch sử
-  vietnam: "Lịch sử Việt Nam",
-  world: "Lịch sử thế giới",
-
-  // Toán học
-  arithmetic: "Số học",
-  fractions: "Phân số",
-  percent: "Phần trăm",
-  algebra: "Đại số",
-  geometry: "Hình học",
-  logic: "Tư duy Logic",
-  practical: "Toán thực tế",
-  powers: "Lũy thừa và căn",
-
-  // Hóa học
-  "atomic-periodic-table":
-    "Nguyên tử - Bảng tuần hoàn",
-  "elements-compounds":
-    "Nguyên tố - Hợp chất",
-  "formula-valency":
-    "Hóa trị - Công thức hóa học",
-  "reactions-equations":
-    "Phản ứng hóa học",
-  "mole-calculations":
-    "Mol - Tính toán",
-  "acids-bases-salts":
-    "Axit - Bazơ - Muối",
-  "metals-nonmetals":
-    "Kim loại - Phi kim",
-  "everyday-chemistry":
-    "Hóa học đời sống",
-
-  // Vật lý
-  mechanics: "Cơ học",
-  motion: "Chuyển động",
-  "work-energy": "Công và năng lượng",
-  electricity: "Điện học",
-  heat: "Nhiệt học",
-  optics: "Quang học",
-  sound: "Âm học",
-  pressure: "Áp suất",
-
-  // Sinh học
-  cell: "Tế bào",
-  human: "Cơ thể người",
-  plants: "Thực vật",
-  animals: "Động vật",
-  genetics: "Di truyền học",
-  ecology: "Sinh thái và tiến hóa",
-
-  // Khoa học
-  vehicles: "Phương tiện",
-  aerospace: "Hàng không và vũ trụ",
-  energy: "Nhiên liệu và năng lượng",
-  space: "Không gian",
-  invention: "Phát minh",
-  inventions: "Phát minh",
-
-  // Tiếng Anh
-  vocabulary: "Từ vựng",
-  grammar: "Ngữ pháp",
-};
-
-function getTopicName(topic: string) {
-  return topicNames[topic] ?? topic;
-}
-
 function formatNumber(value: number) {
   return new Intl.NumberFormat("vi-VN").format(value);
 }
@@ -286,7 +206,7 @@ export default function Home() {
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {categories.map((category) => {
               const categoryStats =
-                profile?.categories[
+                profile?.categories?.[
                   category.id
                 ];
 
@@ -298,16 +218,7 @@ export default function Home() {
                 categoryStats?.totalScore ??
                 0;
 
-              const topicEntries =
-                Object.entries(
-                  categoryStats?.topics ?? {}
-                )
-                  .sort(
-                    (first, second) =>
-                      second[1].gamesPlayed -
-                      first[1].gamesPlayed
-                  )
-                  .slice(0, 3);
+
 
               return (
                 <article
@@ -355,37 +266,7 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
-
-                    {topicEntries.length >
-                      0 && (
-                      <div className="mt-4 space-y-2">
-                        {topicEntries.map(
-                          ([
-                            topicId,
-                            topicStats,
-                          ]) => (
-                            <div
-                              key={topicId}
-                              className="flex items-center justify-between rounded-xl bg-slate-950/70 px-3 py-2 text-xs"
-                            >
-                              <span className="truncate text-slate-400">
-                                {getTopicName(
-                                  topicId
-                                )}
-                              </span>
-
-                              <strong className="ml-2 shrink-0 text-white">
-                                {
-                                  topicStats.gamesPlayed
-                                }{" "}
-                                bài
-                              </strong>
-                            </div>
-                          )
-                        )}
-                      </div>
-                    )}
-
+                    
                     <div className="mt-5 font-bold text-blue-400 transition group-hover:translate-x-1">
                       Khám phá →
                     </div>

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "biology-b01-001",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Đơn vị cấu tạo và chức năng cơ bản của cơ thể sống là gì?",
+    "answers": [
+      "Tế bào",
+      "Cơ quan",
+      "Protein",
+      "Mô"
+    ],
+    "correctAnswer": "Tế bào",
+    "explanation": "Đáp án đúng: Tế bào. Tế bào là đơn vị cấu tạo và chức năng cơ bản của sự sống. Cơ thể sinh vật có thể gồm một tế bào hoặc rất nhiều tế bào."
+  },
+  {
+    "id": "biology-b01-002",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Sinh vật chỉ được cấu tạo từ một tế bào được gọi là gì?",
+    "answers": [
+      "Sinh vật đơn bào",
+      "Động vật có xương sống",
+      "Sinh vật đa bào",
+      "Thực vật bậc cao"
+    ],
+    "correctAnswer": "Sinh vật đơn bào",
+    "explanation": "Đáp án đúng: Sinh vật đơn bào. Toàn bộ cơ thể của sinh vật đơn bào chỉ gồm một tế bào nhưng tế bào đó vẫn thực hiện các hoạt động sống cần thiết."
+  },
+  {
+    "id": "biology-b01-003",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Cơ thể con người thuộc loại cơ thể nào?",
+    "answers": [
+      "Đa bào",
+      "Chỉ gồm một mô",
+      "Không có tế bào",
+      "Đơn bào"
+    ],
+    "correctAnswer": "Đa bào",
+    "explanation": "Đáp án đúng: Đa bào. Cơ thể người được cấu tạo từ hàng nghìn tỷ tế bào với nhiều loại tế bào chuyên hóa đảm nhiệm những chức năng khác nhau."
+  },
+  {
+    "id": "biology-b01-004",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Hai nhóm tế bào cơ bản thường được phân biệt dựa trên cấu trúc nhân là gì?",
+    "answers": [
+      "Tế bào đỏ và tế bào trắng",
+      "Tế bào nhân sơ và tế bào nhân thực",
+      "Tế bào cứng và tế bào mềm",
+      "Tế bào lớn và tế bào nhỏ"
+    ],
+    "correctAnswer": "Tế bào nhân sơ và tế bào nhân thực",
+    "explanation": "Đáp án đúng: Tế bào nhân sơ và tế bào nhân thực. Tế bào nhân sơ không có nhân được bao bởi màng nhân, trong khi tế bào nhân thực có nhân hoàn chỉnh được màng bao quanh."
+  },
+  {
+    "id": "biology-b01-005",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Vi khuẩn thuộc loại tế bào nào?",
+    "answers": [
+      "Tế bào động vật",
+      "Tế bào thực vật",
+      "Tế bào nhân thực",
+      "Tế bào nhân sơ"
+    ],
+    "correctAnswer": "Tế bào nhân sơ",
+    "explanation": "Đáp án đúng: Tế bào nhân sơ. Vi khuẩn là sinh vật nhân sơ, có cấu tạo tế bào tương đối đơn giản và không có nhân được bao bọc bởi màng nhân."
+  },
+  {
+    "id": "biology-b01-006",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Tế bào của động vật và thực vật thuộc nhóm nào?",
+    "answers": [
+      "Tế bào nhân sơ",
+      "Không có màng tế bào",
+      "Không có nhân",
+      "Tế bào nhân thực"
+    ],
+    "correctAnswer": "Tế bào nhân thực",
+    "explanation": "Đáp án đúng: Tế bào nhân thực. Tế bào động vật và thực vật đều có nhân được bao bởi màng cùng nhiều bào quan có cấu trúc chuyên hóa."
+  },
+  {
+    "id": "biology-b01-007",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Bộ phận nào bao quanh tế bào và kiểm soát nhiều chất đi vào hoặc đi ra khỏi tế bào?",
+    "answers": [
+      "Nhân",
+      "Nhiễm sắc thể",
+      "Ribosome",
+      "Màng tế bào"
+    ],
+    "correctAnswer": "Màng tế bào",
+    "explanation": "Đáp án đúng: Màng tế bào. Màng tế bào tạo ranh giới giữa tế bào với môi trường và có tính thấm chọn lọc, giúp điều hòa sự vận chuyển nhiều chất."
+  },
+  {
+    "id": "biology-b01-008",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Thành phần cấu tạo cơ bản của màng tế bào là lớp kép của loại phân tử nào?",
+    "answers": [
+      "Tinh bột",
+      "Phospholipid",
+      "Cellulose",
+      "DNA"
+    ],
+    "correctAnswer": "Phospholipid",
+    "explanation": "Đáp án đúng: Phospholipid. Màng tế bào chủ yếu được tổ chức thành lớp kép phospholipid kết hợp với protein và một số thành phần khác."
+  },
+  {
+    "id": "biology-b01-009",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Phần nằm bên trong màng tế bào nhưng bên ngoài nhân của tế bào nhân thực thường được gọi là gì?",
+    "answers": [
+      "Tế bào chất",
+      "Màng nhân",
+      "Nhiễm sắc thể",
+      "Thành tế bào"
+    ],
+    "correctAnswer": "Tế bào chất",
+    "explanation": "Đáp án đúng: Tế bào chất. Đây là vùng chứa dịch tế bào cùng nhiều cấu trúc và bào quan, nơi diễn ra rất nhiều phản ứng sinh hóa."
+  },
+  {
+    "id": "biology-b01-010",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Trong tế bào nhân thực, phần lớn vật chất di truyền nằm trong cấu trúc nào?",
+    "answers": [
+      "Màng tế bào",
+      "Nhân tế bào",
+      "Không bào",
+      "Bộ máy Golgi"
+    ],
+    "correctAnswer": "Nhân tế bào",
+    "explanation": "Đáp án đúng: Nhân tế bào. Nhân chứa phần lớn DNA của tế bào nhân thực và có vai trò quan trọng trong việc lưu giữ, bảo vệ và sử dụng thông tin di truyền."
+  },
+  {
+    "id": "biology-b01-011",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Vật chất di truyền chủ yếu trong tế bào của con người là gì?",
+    "answers": [
+      "Cholesterol",
+      "DNA",
+      "Cellulose",
+      "Tinh bột"
+    ],
+    "correctAnswer": "DNA",
+    "explanation": "Đáp án đúng: DNA. DNA chứa thông tin di truyền cần thiết cho sự phát triển, hoạt động và sinh sản của tế bào cũng như cơ thể."
+  },
+  {
+    "id": "biology-b01-012",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Bào quan thường được gọi là 'nhà máy năng lượng' của tế bào là gì?",
+    "answers": [
+      "Ty thể",
+      "Ribosome",
+      "Nhân",
+      "Bộ máy Golgi"
+    ],
+    "correctAnswer": "Ty thể",
+    "explanation": "Đáp án đúng: Ty thể. Ty thể là nơi diễn ra phần quan trọng của quá trình hô hấp tế bào, giúp tạo ATP cung cấp năng lượng cho nhiều hoạt động của tế bào."
+  },
+  {
+    "id": "biology-b01-013",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Phân tử nào thường được xem là nguồn năng lượng trực tiếp phổ biến cho hoạt động của tế bào?",
+    "answers": [
+      "Cellulose",
+      "RNA",
+      "DNA",
+      "ATP"
+    ],
+    "correctAnswer": "ATP",
+    "explanation": "Đáp án đúng: ATP. Adenosine triphosphate, viết tắt là ATP, có khả năng cung cấp năng lượng trực tiếp cho nhiều quá trình sinh học trong tế bào."
+  },
+  {
+    "id": "biology-b01-014",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Quá trình tạo ra phần lớn ATP trong tế bào nhân thực sử dụng oxy diễn ra chủ yếu ở đâu?",
+    "answers": [
+      "Bộ máy Golgi",
+      "Ty thể",
+      "Lysosome",
+      "Nhân"
+    ],
+    "correctAnswer": "Ty thể",
+    "explanation": "Đáp án đúng: Ty thể. Ty thể thực hiện các giai đoạn quan trọng của hô hấp tế bào hiếu khí và tạo ra phần lớn ATP cho nhiều tế bào nhân thực."
+  },
+  {
+    "id": "biology-b01-015",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Ribosome có chức năng chính nào?",
+    "answers": [
+      "Lưu trữ toàn bộ DNA",
+      "Quang hợp",
+      "Tạo thành thành tế bào",
+      "Tổng hợp protein"
+    ],
+    "correctAnswer": "Tổng hợp protein",
+    "explanation": "Đáp án đúng: Tổng hợp protein. Ribosome đọc thông tin từ RNA thông tin và liên kết các amino acid để tạo thành chuỗi polypeptide."
+  },
+  {
+    "id": "biology-b01-016",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Nguyên liệu cơ bản được ribosome liên kết để tạo protein là gì?",
+    "answers": [
+      "Nucleotide DNA",
+      "Amino acid",
+      "Acid béo",
+      "Glucose"
+    ],
+    "correctAnswer": "Amino acid",
+    "explanation": "Đáp án đúng: Amino acid. Protein được cấu tạo từ các amino acid liên kết với nhau theo trình tự được quy định bởi thông tin di truyền."
+  },
+  {
+    "id": "biology-b01-017",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Lưới nội chất hạt có nhiều cấu trúc nào bám trên bề mặt?",
+    "answers": [
+      "Nhiễm sắc thể",
+      "Lục lạp",
+      "Lysosome",
+      "Ribosome"
+    ],
+    "correctAnswer": "Ribosome",
+    "explanation": "Đáp án đúng: Ribosome. Sự hiện diện của nhiều ribosome trên bề mặt tạo cho lưới nội chất hạt vẻ ngoài 'có hạt' khi quan sát bằng kính hiển vi điện tử."
+  },
+  {
+    "id": "biology-b01-018",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Bào quan có vai trò biến đổi, phân loại và đóng gói nhiều protein trong tế bào là gì?",
+    "answers": [
+      "Nhân",
+      "Ty thể",
+      "Trung thể",
+      "Bộ máy Golgi"
+    ],
+    "correctAnswer": "Bộ máy Golgi",
+    "explanation": "Đáp án đúng: Bộ máy Golgi. Bộ máy Golgi tiếp nhận nhiều sản phẩm từ lưới nội chất, sau đó biến đổi, phân loại và đóng gói chúng để vận chuyển tới các vị trí thích hợp."
+  },
+  {
+    "id": "biology-b01-019",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Lysosome của tế bào động vật chứa nhiều enzyme có chức năng chính nào?",
+    "answers": [
+      "Tạo ánh sáng",
+      "Tổng hợp DNA cho toàn cơ thể",
+      "Phân giải nhiều loại vật chất",
+      "Lưu trữ thông tin di truyền"
+    ],
+    "correctAnswer": "Phân giải nhiều loại vật chất",
+    "explanation": "Đáp án đúng: Phân giải nhiều loại vật chất. Lysosome chứa các enzyme thủy phân giúp tế bào phân giải nhiều đại phân tử và thành phần tế bào cần được loại bỏ hoặc tái chế."
+  },
+  {
+    "id": "biology-b01-020",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Cấu trúc nào có ở tế bào thực vật nhưng không có ở tế bào động vật điển hình?",
+    "answers": [
+      "Màng tế bào",
+      "Ribosome",
+      "Thành tế bào",
+      "Ty thể"
+    ],
+    "correctAnswer": "Thành tế bào",
+    "explanation": "Đáp án đúng: Thành tế bào. Tế bào thực vật có thành tế bào nằm phía ngoài màng sinh chất, giúp hỗ trợ và bảo vệ tế bào."
+  },
+  {
+    "id": "biology-b01-021",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Thành tế bào thực vật được cấu tạo chủ yếu từ chất nào?",
+    "answers": [
+      "Hemoglobin",
+      "Cellulose",
+      "Keratin",
+      "Glycogen"
+    ],
+    "correctAnswer": "Cellulose",
+    "explanation": "Đáp án đúng: Cellulose. Cellulose là polysaccharide cấu trúc quan trọng tạo nên phần lớn thành tế bào của thực vật."
+  },
+  {
+    "id": "biology-b01-022",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Bào quan thực hiện quang hợp trong tế bào thực vật là gì?",
+    "answers": [
+      "Nhân",
+      "Ribosome",
+      "Lục lạp",
+      "Ty thể"
+    ],
+    "correctAnswer": "Lục lạp",
+    "explanation": "Đáp án đúng: Lục lạp. Lục lạp chứa hệ thống sắc tố quang hợp và là nơi diễn ra quá trình quang hợp ở thực vật."
+  },
+  {
+    "id": "biology-b01-023",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Sắc tố màu xanh quan trọng đối với quá trình quang hợp là gì?",
+    "answers": [
+      "Hemoglobin",
+      "Melanin",
+      "Diệp lục",
+      "Keratin"
+    ],
+    "correctAnswer": "Diệp lục",
+    "explanation": "Đáp án đúng: Diệp lục. Diệp lục hấp thụ năng lượng ánh sáng và đóng vai trò trung tâm trong quá trình quang hợp của thực vật."
+  },
+  {
+    "id": "biology-b01-024",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Không bào trung tâm lớn là đặc điểm nổi bật của loại tế bào nào?",
+    "answers": [
+      "Tế bào thực vật",
+      "Tế bào hồng cầu trưởng thành của người",
+      "Virus",
+      "Vi khuẩn"
+    ],
+    "correctAnswer": "Tế bào thực vật",
+    "explanation": "Đáp án đúng: Tế bào thực vật. Không bào trung tâm có thể chiếm phần lớn thể tích tế bào và góp phần dự trữ chất cũng như duy trì sức trương của tế bào."
+  },
+  {
+    "id": "biology-b01-025",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Sự di chuyển tự phát của các phân tử từ nơi có nồng độ cao tới nơi có nồng độ thấp được gọi là gì?",
+    "answers": [
+      "Nguyên phân",
+      "Phiên mã",
+      "Thụ tinh",
+      "Khuếch tán"
+    ],
+    "correctAnswer": "Khuếch tán",
+    "explanation": "Đáp án đúng: Khuếch tán. Trong khuếch tán thuần, các hạt có xu hướng di chuyển ròng từ vùng có nồng độ cao sang vùng có nồng độ thấp."
+  },
+  {
+    "id": "biology-b01-026",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Sự di chuyển của nước qua màng bán thấm do chênh lệch nồng độ chất tan thường được gọi là gì?",
+    "answers": [
+      "Dịch mã",
+      "Nguyên phân",
+      "Thẩm thấu",
+      "Quang hợp"
+    ],
+    "correctAnswer": "Thẩm thấu",
+    "explanation": "Đáp án đúng: Thẩm thấu. Thẩm thấu là sự di chuyển ròng của nước qua màng có tính thấm chọn lọc do sự khác biệt về thế nước hoặc nồng độ chất tan."
+  },
+  {
+    "id": "biology-b01-027",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "hard",
+    "question": "Vận chuyển chủ động qua màng tế bào khác vận chuyển thụ động ở đặc điểm quan trọng nào?",
+    "answers": [
+      "Không liên quan đến protein màng",
+      "Luôn chỉ vận chuyển nước",
+      "Có thể cần sử dụng năng lượng của tế bào",
+      "Chỉ xảy ra ở tế bào thực vật"
+    ],
+    "correctAnswer": "Có thể cần sử dụng năng lượng của tế bào",
+    "explanation": "Đáp án đúng: Có thể cần sử dụng năng lượng của tế bào. Vận chuyển chủ động có thể đưa chất ngược chiều gradient điện hóa và thường cần năng lượng, trực tiếp hoặc gián tiếp."
+  },
+  {
+    "id": "biology-b01-028",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Tổng hợp các phản ứng hóa học diễn ra trong tế bào và cơ thể được gọi chung là gì?",
+    "answers": [
+      "Sinh sản hữu tính",
+      "Phản xạ",
+      "Tiến hóa",
+      "Trao đổi chất"
+    ],
+    "correctAnswer": "Trao đổi chất",
+    "explanation": "Đáp án đúng: Trao đổi chất. Trao đổi chất hay chuyển hóa bao gồm toàn bộ các phản ứng hóa học giúp cơ thể thu nhận, biến đổi và sử dụng vật chất cũng như năng lượng."
+  },
+  {
+    "id": "biology-b01-029",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Protein có tác dụng xúc tác các phản ứng sinh hóa được gọi là gì?",
+    "answers": [
+      "Enzyme",
+      "Lipid",
+      "Hormone steroid",
+      "Cellulose"
+    ],
+    "correctAnswer": "Enzyme",
+    "explanation": "Đáp án đúng: Enzyme. Phần lớn enzyme là protein có khả năng làm tăng tốc độ phản ứng sinh hóa mà không bị tiêu hao như một chất phản ứng thông thường."
+  },
+  {
+    "id": "biology-b01-030",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Enzyme có vai trò chính nào trong tế bào?",
+    "answers": [
+      "Lưu trữ toàn bộ thông tin di truyền",
+      "Tạo thành nhiễm sắc thể duy nhất",
+      "Làm tăng tốc độ nhiều phản ứng sinh hóa",
+      "Ngăn mọi phản ứng hóa học xảy ra"
+    ],
+    "correctAnswer": "Làm tăng tốc độ nhiều phản ứng sinh hóa",
+    "explanation": "Đáp án đúng: Làm tăng tốc độ nhiều phản ứng sinh hóa. Enzyme làm giảm năng lượng hoạt hóa cần thiết, nhờ đó nhiều phản ứng sinh học có thể diễn ra đủ nhanh để duy trì sự sống."
+  },
+  {
+    "id": "biology-b01-031",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Quá trình tế bào tạo ra tế bào mới được gọi chung là gì?",
+    "answers": [
+      "Hô hấp ngoài",
+      "Tiêu hóa",
+      "Quang hợp",
+      "Phân bào"
+    ],
+    "correctAnswer": "Phân bào",
+    "explanation": "Đáp án đúng: Phân bào. Phân bào giúp sinh vật tăng số lượng tế bào, phát triển, thay thế tế bào và thực hiện các chức năng sinh sản tùy từng loại sinh vật."
+  },
+  {
+    "id": "biology-b01-032",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Nguyên phân ở tế bào cơ thể có vai trò quan trọng nào?",
+    "answers": [
+      "Tạo nước từ không khí",
+      "Tiêu hóa thức ăn trong dạ dày",
+      "Tạo ra ánh sáng",
+      "Tăng trưởng và thay thế nhiều tế bào"
+    ],
+    "correctAnswer": "Tăng trưởng và thay thế nhiều tế bào",
+    "explanation": "Đáp án đúng: Tăng trưởng và thay thế nhiều tế bào. Nguyên phân tạo ra các tế bào con có bộ nhiễm sắc thể về cơ bản giống tế bào mẹ, hỗ trợ sự tăng trưởng và sửa chữa mô."
+  },
+  {
+    "id": "biology-b01-033",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Một tế bào mẹ trải qua một lần nguyên phân thông thường tạo ra bao nhiêu tế bào con?",
+    "answers": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Đáp án đúng: 2. Một lần nguyên phân kết hợp với phân chia tế bào chất thông thường tạo ra hai tế bào con."
+  },
+  {
+    "id": "biology-b01-034",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "hard",
+    "question": "Loại phân bào nào có vai trò quan trọng trong việc tạo giao tử ở người?",
+    "answers": [
+      "Giảm phân",
+      "Nguyên phân",
+      "Phân đôi ở vi khuẩn",
+      "Nảy chồi"
+    ],
+    "correctAnswer": "Giảm phân",
+    "explanation": "Đáp án đúng: Giảm phân. Giảm phân làm giảm số lượng nhiễm sắc thể xuống một nửa để tạo các tế bào sinh dục đơn bội phục vụ sinh sản hữu tính."
+  },
+  {
+    "id": "biology-b01-035",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Tế bào sinh dục đực ở người được gọi là gì?",
+    "answers": [
+      "Bạch cầu",
+      "Hồng cầu",
+      "Neuron",
+      "Tinh trùng"
+    ],
+    "correctAnswer": "Tinh trùng",
+    "explanation": "Đáp án đúng: Tinh trùng. Tinh trùng là giao tử đực của người và mang một nửa số nhiễm sắc thể so với phần lớn tế bào cơ thể."
+  },
+  {
+    "id": "biology-b01-036",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Tế bào sinh dục cái ở người được gọi là gì?",
+    "answers": [
+      "Trứng",
+      "Neuron",
+      "Tiểu cầu",
+      "Tế bào cơ"
+    ],
+    "correctAnswer": "Trứng",
+    "explanation": "Đáp án đúng: Trứng. Trứng là giao tử cái ở người và kết hợp với tinh trùng trong quá trình thụ tinh."
+  },
+  {
+    "id": "biology-b01-037",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Nhiều tế bào có cấu tạo và chức năng tương tự phối hợp với nhau tạo thành gì?",
+    "answers": [
+      "Quần thể",
+      "Mô",
+      "Nguyên tử",
+      "Hệ sinh thái"
+    ],
+    "correctAnswer": "Mô",
+    "explanation": "Đáp án đúng: Mô. Trong cơ thể đa bào, nhiều tế bào có đặc điểm và chức năng liên quan có thể tổ chức thành mô."
+  },
+  {
+    "id": "biology-b01-038",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "easy",
+    "question": "Nhiều loại mô phối hợp thực hiện một chức năng nhất định tạo thành cấp tổ chức nào?",
+    "answers": [
+      "Tế bào",
+      "Phân tử",
+      "Cơ quan",
+      "Quần thể"
+    ],
+    "correctAnswer": "Cơ quan",
+    "explanation": "Đáp án đúng: Cơ quan. Một cơ quan thường được cấu tạo từ nhiều loại mô phối hợp để thực hiện một hoặc nhiều chức năng cụ thể."
+  },
+  {
+    "id": "biology-b01-039",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "medium",
+    "question": "Thứ tự nào đúng từ cấp tổ chức nhỏ đến lớn trong cơ thể người?",
+    "answers": [
+      "Mô → tế bào → cơ thể → cơ quan → hệ cơ quan",
+      "Cơ quan → tế bào → mô → cơ thể → hệ cơ quan",
+      "Cơ thể → cơ quan → mô → tế bào → hệ cơ quan",
+      "Tế bào → mô → cơ quan → hệ cơ quan → cơ thể"
+    ],
+    "correctAnswer": "Tế bào → mô → cơ quan → hệ cơ quan → cơ thể",
+    "explanation": "Đáp án đúng: Tế bào → mô → cơ quan → hệ cơ quan → cơ thể. Đây là các cấp tổ chức cơ bản từ nhỏ đến lớn trong cơ thể đa bào như con người."
+  },
+  {
+    "id": "biology-b01-040",
+    "category": "biology",
+    "topic": "cell",
+    "difficulty": "hard",
+    "question": "Nhận định nào mô tả đúng nhất mối quan hệ giữa cấu trúc và chức năng của tế bào?",
+    "answers": [
+      "Mọi bào quan đều thực hiện chính xác cùng một nhiệm vụ",
+      "Cấu trúc của tế bào và các bào quan có liên hệ chặt chẽ với chức năng chúng thực hiện",
+      "Mọi loại tế bào đều có cấu trúc hoàn toàn giống nhau",
+      "Cấu trúc tế bào không liên quan tới chức năng"
+    ],
+    "correctAnswer": "Cấu trúc của tế bào và các bào quan có liên hệ chặt chẽ với chức năng chúng thực hiện",
+    "explanation": "Đáp án đúng: Cấu trúc của tế bào và các bào quan có liên hệ chặt chẽ với chức năng chúng thực hiện. Sự chuyên hóa về cấu trúc giúp các loại tế bào và bào quan thực hiện hiệu quả những nhiệm vụ sinh học khác nhau."
+  }
+]

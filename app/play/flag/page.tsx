@@ -2,17 +2,17 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { countries, Country } from "@/data/countries";
+import {
+  questionBank,
+  type QuizQuestion,
+} from "@/data/questions";
 
 const TOTAL_QUESTIONS = 10;
 const QUESTION_TIME = 10;
 
 type Difficulty = "easy" | "medium" | "hard";
 
-type Question = {
-  correct: Country;
-  answers: Country[];
-};
+type Question = QuizQuestion;
 
 type PlayerStats = {
   xp: number;
@@ -37,22 +37,21 @@ function shuffle<T>(array: T[]) {
 }
 
 function createQuestion(difficulty: Difficulty): Question {
-  const pool = countries.filter(
-    (country) => country.difficulty === difficulty
+  const pool = questionBank.filter(
+    (question) =>
+      question.category === "geography" &&
+      question.topic === "countries-capitals" &&
+      question.questionType === "country-from-flag" &&
+      question.difficulty === difficulty &&
+      question.image
   );
 
   const correct =
     pool[Math.floor(Math.random() * pool.length)];
 
-  const wrongAnswers = shuffle(
-    pool.filter(
-      (country) => country.name !== correct.name
-    )
-  ).slice(0, 3);
-
   return {
-    correct,
-    answers: shuffle([correct, ...wrongAnswers]),
+    ...correct,
+    answers: shuffle(correct.answers),
   };
 }
 
@@ -179,7 +178,7 @@ export default function FlagGamePage() {
     setSelectedAnswer(answerName);
 
     const isCorrect =
-      answerName === question.correct.name;
+      answerName === question.correctAnswer;
 
     if (isCorrect) {
       const newStreak = streak + 1;
@@ -694,7 +693,15 @@ export default function FlagGamePage() {
 
         <div className="mt-10 text-center">
           <div className="text-8xl sm:text-9xl">
-            {question.correct.flag}
+            {question.image ? (
+            <img
+              src={question.image}
+              alt="Quốc kỳ cần nhận diện"
+              className="mx-auto h-24 w-36 rounded-xl border border-slate-700 object-cover shadow-lg"
+            />
+          ) : (
+            "🏳️"
+          )}
           </div>
 
           <h1 className="mt-8 text-2xl font-black sm:text-3xl">
@@ -704,15 +711,12 @@ export default function FlagGamePage() {
         </div>
 
         <div className="mt-8 grid gap-4 sm:grid-cols-2">
-          {question.answers.map(
-            (answer) => {
-              const isCorrect =
-                answer.name ===
-                question.correct.name;
+          {question.answers.map((answer) => {
+            const isCorrect =
+              answer === question.correctAnswer;
 
-              const isSelected =
-                selectedAnswer ===
-                answer.name;
+            const isSelected =
+              selectedAnswer === answer;
 
               let buttonStyle =
                 "bg-slate-800 hover:bg-slate-700";
@@ -734,18 +738,16 @@ export default function FlagGamePage() {
 
               return (
                 <button
-                  key={answer.code}
+                  key={answer}
                   onClick={() =>
-                    handleAnswer(
-                      answer.name
-                    )
+                    handleAnswer(answer)
                   }
                   disabled={
                     !!selectedAnswer
                   }
                   className={`rounded-2xl p-5 text-lg font-bold transition ${buttonStyle}`}
                 >
-                  {answer.name}
+                  {answer}
                 </button>
               );
             }
@@ -759,13 +761,11 @@ export default function FlagGamePage() {
               <span className="text-yellow-400">
                 ⏰ Hết giờ! Đáp án:{" "}
                 {
-                  question.correct
-                    .name
+                  question.correctAnswer
                 }
               </span>
             ) : selectedAnswer ===
-              question.correct
-                .name ? (
+              question.correctAnswer ? (
               <span className="text-green-400">
                 ✅ Chính xác!
               </span>
@@ -773,8 +773,7 @@ export default function FlagGamePage() {
               <span className="text-red-400">
                 ❌ Sai rồi! Đáp án:{" "}
                 {
-                  question.correct
-                    .name
+                  question.correctAnswer
                 }
               </span>
             )}

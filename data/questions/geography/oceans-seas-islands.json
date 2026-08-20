@@ -1,0 +1,4157 @@
+[
+  {
+    "id": "geo-marine-type-pacific",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Thái Bình Dương thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đại dương",
+      "biển",
+      "đảo",
+      "vịnh"
+    ],
+    "correctAnswer": "đại dương",
+    "explanation": "Thái Bình Dương là đại dương."
+  },
+  {
+    "id": "geo-marine-location-pacific",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Thái Bình Dương nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Bắc Ấn Độ Dương",
+      "Giữa châu Á - châu Mỹ",
+      "Quanh châu Nam Cực",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Giữa châu Á - châu Mỹ",
+    "explanation": "Thái Bình Dương gắn với khu vực Giữa châu Á - châu Mỹ."
+  },
+  {
+    "id": "geo-marine-type-atlantic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Đại Tây Dương thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "đảo",
+      "vịnh",
+      "đại dương"
+    ],
+    "correctAnswer": "đại dương",
+    "explanation": "Đại Tây Dương là đại dương."
+  },
+  {
+    "id": "geo-marine-location-atlantic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Đại Tây Dương nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Giữa châu Mỹ - châu Âu, châu Phi",
+      "Giữa châu Âu - châu Phi",
+      "Bắc Mỹ",
+      "Quanh châu Nam Cực"
+    ],
+    "correctAnswer": "Giữa châu Mỹ - châu Âu, châu Phi",
+    "explanation": "Đại Tây Dương gắn với khu vực Giữa châu Mỹ - châu Âu, châu Phi."
+  },
+  {
+    "id": "geo-marine-type-indian",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Ấn Độ Dương thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đảo",
+      "vịnh",
+      "đại dương",
+      "biển"
+    ],
+    "correctAnswer": "đại dương",
+    "explanation": "Ấn Độ Dương là đại dương."
+  },
+  {
+    "id": "geo-marine-location-indian",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Ấn Độ Dương nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Nam Á",
+      "Giữa châu Phi - châu Á - Australia",
+      "Quanh châu Nam Cực",
+      "Giữa châu Âu - châu Phi"
+    ],
+    "correctAnswer": "Giữa châu Phi - châu Á - Australia",
+    "explanation": "Ấn Độ Dương gắn với khu vực Giữa châu Phi - châu Á - Australia."
+  },
+  {
+    "id": "geo-marine-type-arctic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Bắc Băng Dương thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "đảo",
+      "vịnh",
+      "đại dương"
+    ],
+    "correctAnswer": "đại dương",
+    "explanation": "Bắc Băng Dương là đại dương."
+  },
+  {
+    "id": "geo-marine-location-arctic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Bắc Băng Dương nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Bắc Cực",
+      "Indonesia",
+      "Tây Á",
+      "Bắc Âu"
+    ],
+    "correctAnswer": "Bắc Cực",
+    "explanation": "Bắc Băng Dương gắn với khu vực Bắc Cực."
+  },
+  {
+    "id": "geo-marine-type-southern",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Nam Đại Dương thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "đảo",
+      "vịnh",
+      "đại dương"
+    ],
+    "correctAnswer": "đại dương",
+    "explanation": "Nam Đại Dương là đại dương."
+  },
+  {
+    "id": "geo-marine-location-southern",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Nam Đại Dương nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Quanh châu Nam Cực",
+      "Giữa châu Á - châu Mỹ",
+      "Bắc Âu",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Quanh châu Nam Cực",
+    "explanation": "Nam Đại Dương gắn với khu vực Quanh châu Nam Cực."
+  },
+  {
+    "id": "geo-marine-type-south-china",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Biển Đông thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "đại dương",
+      "đảo",
+      "vịnh"
+    ],
+    "correctAnswer": "biển",
+    "explanation": "Biển Đông là biển."
+  },
+  {
+    "id": "geo-marine-location-south-china",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Biển Đông nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Giữa châu Mỹ - châu Âu, châu Phi",
+      "Đông Nam Á",
+      "Bắc Mỹ",
+      "Bắc Ấn Độ Dương"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Biển Đông gắn với khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-marine-type-mediterranean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Địa Trung Hải thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "đại dương",
+      "đảo",
+      "vịnh"
+    ],
+    "correctAnswer": "biển",
+    "explanation": "Địa Trung Hải là biển."
+  },
+  {
+    "id": "geo-marine-location-mediterranean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Địa Trung Hải nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Giữa châu Âu - châu Phi",
+      "Quanh châu Nam Cực",
+      "Caribe"
+    ],
+    "correctAnswer": "Giữa châu Âu - châu Phi",
+    "explanation": "Địa Trung Hải gắn với khu vực Giữa châu Âu - châu Phi."
+  },
+  {
+    "id": "geo-marine-type-red-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Biển Đỏ thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đảo",
+      "vịnh",
+      "biển",
+      "đại dương"
+    ],
+    "correctAnswer": "biển",
+    "explanation": "Biển Đỏ là biển."
+  },
+  {
+    "id": "geo-marine-location-red-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Biển Đỏ nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Giữa châu Phi - châu Á - Australia",
+      "Đông Nam Á",
+      "Tây Á",
+      "Giữa châu Phi - bán đảo Ả Rập"
+    ],
+    "correctAnswer": "Giữa châu Phi - bán đảo Ả Rập",
+    "explanation": "Biển Đỏ gắn với khu vực Giữa châu Phi - bán đảo Ả Rập."
+  },
+  {
+    "id": "geo-marine-type-black-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Biển Đen thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đảo",
+      "vịnh",
+      "biển",
+      "đại dương"
+    ],
+    "correctAnswer": "biển",
+    "explanation": "Biển Đen là biển."
+  },
+  {
+    "id": "geo-marine-location-black-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Biển Đen nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Bắc Âu",
+      "Việt Nam - Trung Quốc",
+      "Đông Nam Á",
+      "Đông Nam châu Âu"
+    ],
+    "correctAnswer": "Đông Nam châu Âu",
+    "explanation": "Biển Đen gắn với khu vực Đông Nam châu Âu."
+  },
+  {
+    "id": "geo-marine-type-caribbean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Biển Caribe thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "đại dương",
+      "đảo",
+      "vịnh"
+    ],
+    "correctAnswer": "biển",
+    "explanation": "Biển Caribe là biển."
+  },
+  {
+    "id": "geo-marine-location-caribbean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Biển Caribe nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Giữa châu Phi - bán đảo Ả Rập",
+      "Caribe",
+      "Nam Á",
+      "Việt Nam - Trung Quốc"
+    ],
+    "correctAnswer": "Caribe",
+    "explanation": "Biển Caribe gắn với khu vực Caribe."
+  },
+  {
+    "id": "geo-marine-type-baltic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Biển Baltic thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "đại dương",
+      "đảo",
+      "vịnh"
+    ],
+    "correctAnswer": "biển",
+    "explanation": "Biển Baltic là biển."
+  },
+  {
+    "id": "geo-marine-location-baltic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Biển Baltic nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Bắc Ấn Độ Dương",
+      "Châu Đại Dương",
+      "Bắc Mỹ",
+      "Bắc Âu"
+    ],
+    "correctAnswer": "Bắc Âu",
+    "explanation": "Biển Baltic gắn với khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-marine-type-arabian-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Biển Ả Rập thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đại dương",
+      "đảo",
+      "vịnh",
+      "biển"
+    ],
+    "correctAnswer": "biển",
+    "explanation": "Biển Ả Rập là biển."
+  },
+  {
+    "id": "geo-marine-location-arabian-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Biển Ả Rập nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Giữa châu Mỹ - châu Âu, châu Phi",
+      "Đông Nam châu Âu",
+      "Bắc Ấn Độ Dương",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Bắc Ấn Độ Dương",
+    "explanation": "Biển Ả Rập gắn với khu vực Bắc Ấn Độ Dương."
+  },
+  {
+    "id": "geo-marine-type-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Greenland thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đại dương",
+      "biển",
+      "vịnh",
+      "đảo"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-location-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Greenland nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Giữa châu Phi - châu Á - Australia",
+      "Châu Đại Dương",
+      "Bắc Cực",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Bắc Cực",
+    "explanation": "Greenland gắn với khu vực Bắc Cực."
+  },
+  {
+    "id": "geo-marine-type-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Madagascar thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đại dương",
+      "biển",
+      "vịnh",
+      "đảo"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-location-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Madagascar nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Ngoài khơi Đông Phi",
+      "Nhật Bản",
+      "Nam Á",
+      "Giữa châu Phi - châu Á - Australia"
+    ],
+    "correctAnswer": "Ngoài khơi Đông Phi",
+    "explanation": "Madagascar gắn với khu vực Ngoài khơi Đông Phi."
+  },
+  {
+    "id": "geo-marine-type-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Borneo thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "vịnh",
+      "đảo",
+      "đại dương"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-location-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Borneo nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Giữa châu Phi - châu Á - Australia",
+      "Đông Nam Á",
+      "Giữa châu Mỹ - châu Âu, châu Phi",
+      "Tây Á"
+    ],
+    "correctAnswer": "Đông Nam Á",
+    "explanation": "Borneo gắn với khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-marine-type-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "New Guinea thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đại dương",
+      "biển",
+      "vịnh",
+      "đảo"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-location-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "New Guinea nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Châu Đại Dương",
+      "Giữa châu Á - châu Mỹ",
+      "Giữa châu Âu - châu Phi",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Châu Đại Dương",
+    "explanation": "New Guinea gắn với khu vực Châu Đại Dương."
+  },
+  {
+    "id": "geo-marine-type-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Sumatra thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đảo",
+      "đại dương",
+      "biển",
+      "vịnh"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-location-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Sumatra nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Việt Nam - Trung Quốc",
+      "Indonesia",
+      "Đông Nam Á",
+      "Bắc Âu"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Sumatra gắn với khu vực Indonesia."
+  },
+  {
+    "id": "geo-marine-type-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Java thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đại dương",
+      "biển",
+      "vịnh",
+      "đảo"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "Java là đảo."
+  },
+  {
+    "id": "geo-marine-location-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Java nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Indonesia",
+      "Bắc Đại Tây Dương",
+      "Bắc Cực",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Java gắn với khu vực Indonesia."
+  },
+  {
+    "id": "geo-marine-type-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Honshu thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đảo",
+      "đại dương",
+      "biển",
+      "vịnh"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-location-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Honshu nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Quanh châu Nam Cực",
+      "Caribe",
+      "Châu Đại Dương",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Honshu gắn với khu vực Nhật Bản."
+  },
+  {
+    "id": "geo-marine-type-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Iceland thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đại dương",
+      "biển",
+      "vịnh",
+      "đảo"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-location-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Iceland nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Việt Nam - Trung Quốc",
+      "Bắc Mỹ",
+      "Bắc Đại Tây Dương",
+      "Giữa châu Âu - châu Phi"
+    ],
+    "correctAnswer": "Bắc Đại Tây Dương",
+    "explanation": "Iceland gắn với khu vực Bắc Đại Tây Dương."
+  },
+  {
+    "id": "geo-marine-type-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Sri Lanka thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đại dương",
+      "biển",
+      "vịnh",
+      "đảo"
+    ],
+    "correctAnswer": "đảo",
+    "explanation": "Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-location-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Sri Lanka nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Bắc Âu",
+      "Giữa châu Á - châu Mỹ",
+      "Nam Á",
+      "Tây Á"
+    ],
+    "correctAnswer": "Nam Á",
+    "explanation": "Sri Lanka gắn với khu vực Nam Á."
+  },
+  {
+    "id": "geo-marine-type-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Vịnh Mexico thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "đảo",
+      "vịnh",
+      "đại dương",
+      "biển"
+    ],
+    "correctAnswer": "vịnh",
+    "explanation": "Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-location-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Vịnh Mexico nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Bắc Mỹ",
+      "Giữa châu Âu - châu Phi",
+      "Việt Nam - Trung Quốc",
+      "Ngoài khơi Đông Phi"
+    ],
+    "correctAnswer": "Bắc Mỹ",
+    "explanation": "Vịnh Mexico gắn với khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-marine-type-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Vịnh Bengal thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "biển",
+      "đảo",
+      "vịnh",
+      "đại dương"
+    ],
+    "correctAnswer": "vịnh",
+    "explanation": "Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-location-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Vịnh Bengal nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Tây Á",
+      "Nam Á",
+      "Châu Đại Dương",
+      "Đông Nam Á"
+    ],
+    "correctAnswer": "Nam Á",
+    "explanation": "Vịnh Bengal gắn với khu vực Nam Á."
+  },
+  {
+    "id": "geo-marine-type-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Vịnh Ba Tư thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "vịnh",
+      "đại dương",
+      "biển",
+      "đảo"
+    ],
+    "correctAnswer": "vịnh",
+    "explanation": "Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-location-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Vịnh Ba Tư nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Đông Nam châu Âu",
+      "Bắc Mỹ",
+      "Caribe",
+      "Tây Á"
+    ],
+    "correctAnswer": "Tây Á",
+    "explanation": "Vịnh Ba Tư gắn với khu vực Tây Á."
+  },
+  {
+    "id": "geo-marine-type-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Vịnh Bắc Bộ thuộc loại đối tượng địa lý nào?",
+    "answers": [
+      "vịnh",
+      "đại dương",
+      "biển",
+      "đảo"
+    ],
+    "correctAnswer": "vịnh",
+    "explanation": "Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-location-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Vịnh Bắc Bộ nằm hoặc gắn với khu vực nào?",
+    "answers": [
+      "Bắc Âu",
+      "Bắc Ấn Độ Dương",
+      "Bắc Đại Tây Dương",
+      "Việt Nam - Trung Quốc"
+    ],
+    "correctAnswer": "Việt Nam - Trung Quốc",
+    "explanation": "Vịnh Bắc Bộ gắn với khu vực Việt Nam - Trung Quốc."
+  },
+  {
+    "id": "geo-marine-pair-pacific-south-china",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Thái Bình Dương và Biển Đông, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Greenland",
+      "Thái Bình Dương",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Biển Đông là biển."
+  },
+  {
+    "id": "geo-marine-pair-pacific-mediterranean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Thái Bình Dương và Địa Trung Hải, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Madagascar",
+      "Thái Bình Dương",
+      "Địa Trung Hải"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Địa Trung Hải là biển."
+  },
+  {
+    "id": "geo-marine-pair-pacific-red-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Thái Bình Dương và Biển Đỏ, địa danh nào là đại dương?",
+    "answers": [
+      "Thái Bình Dương",
+      "Biển Đỏ",
+      "Nam Đại Dương",
+      "Borneo"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Biển Đỏ là biển."
+  },
+  {
+    "id": "geo-marine-pair-pacific-black-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Thái Bình Dương và Biển Đen, địa danh nào là đại dương?",
+    "answers": [
+      "Thái Bình Dương",
+      "Biển Đen",
+      "Nam Đại Dương",
+      "New Guinea"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Biển Đen là biển."
+  },
+  {
+    "id": "geo-marine-pair-pacific-caribbean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Thái Bình Dương và Biển Caribe, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Sumatra",
+      "Thái Bình Dương",
+      "Biển Caribe"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Biển Caribe là biển."
+  },
+  {
+    "id": "geo-marine-pair-pacific-baltic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Thái Bình Dương và Biển Baltic, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Java",
+      "Thái Bình Dương",
+      "Biển Baltic"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Biển Baltic là biển."
+  },
+  {
+    "id": "geo-marine-pair-pacific-arabian-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Thái Bình Dương và Biển Ả Rập, địa danh nào là đại dương?",
+    "answers": [
+      "Honshu",
+      "Thái Bình Dương",
+      "Biển Ả Rập",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Biển Ả Rập là biển."
+  },
+  {
+    "id": "geo-marine-pair-pacific-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Thái Bình Dương và Greenland, địa danh nào là đại dương?",
+    "answers": [
+      "Iceland",
+      "Thái Bình Dương",
+      "Greenland",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Thái Bình Dương và Madagascar, địa danh nào là đại dương?",
+    "answers": [
+      "Sri Lanka",
+      "Thái Bình Dương",
+      "Madagascar",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Thái Bình Dương và Borneo, địa danh nào là đại dương?",
+    "answers": [
+      "Thái Bình Dương",
+      "Borneo",
+      "Nam Đại Dương",
+      "Vịnh Mexico"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Thái Bình Dương và New Guinea, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Bengal",
+      "Thái Bình Dương",
+      "New Guinea",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Thái Bình Dương và Sumatra, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Vịnh Ba Tư",
+      "Thái Bình Dương",
+      "Sumatra"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Thái Bình Dương và Java, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Thái Bình Dương",
+      "Java",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Thái Bình Dương và Honshu, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Đại Tây Dương",
+      "Thái Bình Dương",
+      "Honshu"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Thái Bình Dương và Iceland, địa danh nào là đại dương?",
+    "answers": [
+      "Đại Tây Dương",
+      "Thái Bình Dương",
+      "Iceland",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Thái Bình Dương và Sri Lanka, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Thái Bình Dương",
+      "Sri Lanka",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-pacific-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Thái Bình Dương và Vịnh Mexico, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Mexico",
+      "Nam Đại Dương",
+      "Bắc Băng Dương",
+      "Thái Bình Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-pacific-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Thái Bình Dương và Vịnh Bengal, địa danh nào là đại dương?",
+    "answers": [
+      "Thái Bình Dương",
+      "Vịnh Bengal",
+      "Nam Đại Dương",
+      "Châu Đại Dương"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-pacific-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Thái Bình Dương và Vịnh Ba Tư, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Biển Đông",
+      "Thái Bình Dương",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-pacific-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Thái Bình Dương và Vịnh Bắc Bộ, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Địa Trung Hải",
+      "Thái Bình Dương",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Thái Bình Dương",
+    "explanation": "Thái Bình Dương là đại dương, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-south-china",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Đại Tây Dương và Biển Đông, địa danh nào là đại dương?",
+    "answers": [
+      "Tây Nam",
+      "Đại Tây Dương",
+      "Biển Đông",
+      "Greenland"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Biển Đông là biển."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-mediterranean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Đại Tây Dương và Địa Trung Hải, địa danh nào là đại dương?",
+    "answers": [
+      "Madagascar",
+      "Đại Tây Dương",
+      "Địa Trung Hải",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Địa Trung Hải là biển."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-red-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Đại Tây Dương và Biển Đỏ, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đỏ",
+      "Biển Đông",
+      "Borneo",
+      "Đại Tây Dương"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Biển Đỏ là biển."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-black-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Đại Tây Dương và Biển Đen, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đen",
+      "Biển Đông",
+      "New Guinea",
+      "Đại Tây Dương"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Biển Đen là biển."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-caribbean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Đại Tây Dương và Biển Caribe, địa danh nào là đại dương?",
+    "answers": [
+      "Sumatra",
+      "Đại Tây Dương",
+      "Biển Caribe",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Biển Caribe là biển."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-baltic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Đại Tây Dương và Biển Baltic, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Baltic",
+      "Biển Đông",
+      "Java",
+      "Đại Tây Dương"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Biển Baltic là biển."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-arabian-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Đại Tây Dương và Biển Ả Rập, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đông",
+      "Honshu",
+      "Đại Tây Dương",
+      "Biển Ả Rập"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Biển Ả Rập là biển."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Đại Tây Dương và Greenland, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đông",
+      "Iceland",
+      "Đại Tây Dương",
+      "Greenland"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Đại Tây Dương và Madagascar, địa danh nào là đại dương?",
+    "answers": [
+      "Đại Tây Dương",
+      "Madagascar",
+      "Biển Đông",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Đại Tây Dương và Borneo, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Mexico",
+      "Đại Tây Dương",
+      "Borneo",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Đại Tây Dương và New Guinea, địa danh nào là đại dương?",
+    "answers": [
+      "Đại Tây Dương",
+      "New Guinea",
+      "Biển Đông",
+      "Vịnh Bengal"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Đại Tây Dương và Sumatra, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Đại Tây Dương",
+      "Sumatra",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Đại Tây Dương và Java, địa danh nào là đại dương?",
+    "answers": [
+      "Đại Tây Dương",
+      "Java",
+      "Biển Đông",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Đại Tây Dương và Honshu, địa danh nào là đại dương?",
+    "answers": [
+      "Honshu",
+      "Biển Đông",
+      "Thái Bình Dương",
+      "Đại Tây Dương"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Đại Tây Dương và Iceland, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đông",
+      "Khí hậu nhiệt đới",
+      "Đại Tây Dương",
+      "Iceland"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Đại Tây Dương và Sri Lanka, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đông",
+      "Ấn Độ Dương",
+      "Đại Tây Dương",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Đại Tây Dương và Vịnh Mexico, địa danh nào là đại dương?",
+    "answers": [
+      "Đại Tây Dương",
+      "Vịnh Mexico",
+      "Biển Đông",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Đại Tây Dương và Vịnh Bengal, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Đại Tây Dương",
+      "Vịnh Bengal",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Đại Tây Dương và Vịnh Ba Tư, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Biển Đông",
+      "Khí hậu ôn đới",
+      "Đại Tây Dương"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-atlantic-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Đại Tây Dương và Vịnh Bắc Bộ, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Biển Đông",
+      "Địa Trung Hải",
+      "Đại Tây Dương"
+    ],
+    "correctAnswer": "Đại Tây Dương",
+    "explanation": "Đại Tây Dương là đại dương, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-indian-south-china",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Ấn Độ Dương và Biển Đông, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Biển Đông",
+      "Địa Trung Hải",
+      "Greenland"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Biển Đông là biển."
+  },
+  {
+    "id": "geo-marine-pair-indian-mediterranean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Ấn Độ Dương và Địa Trung Hải, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Địa Trung Hải",
+      "Madagascar",
+      "Đông Bắc"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Địa Trung Hải là biển."
+  },
+  {
+    "id": "geo-marine-pair-indian-red-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Ấn Độ Dương và Biển Đỏ, địa danh nào là đại dương?",
+    "answers": [
+      "Địa Trung Hải",
+      "Borneo",
+      "Ấn Độ Dương",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Biển Đỏ là biển."
+  },
+  {
+    "id": "geo-marine-pair-indian-black-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Ấn Độ Dương và Biển Đen, địa danh nào là đại dương?",
+    "answers": [
+      "Địa Trung Hải",
+      "New Guinea",
+      "Ấn Độ Dương",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Biển Đen là biển."
+  },
+  {
+    "id": "geo-marine-pair-indian-caribbean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Ấn Độ Dương và Biển Caribe, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Biển Caribe",
+      "Địa Trung Hải",
+      "Sumatra"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Biển Caribe là biển."
+  },
+  {
+    "id": "geo-marine-pair-indian-baltic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Ấn Độ Dương và Biển Baltic, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Biển Baltic",
+      "Địa Trung Hải",
+      "Java"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Biển Baltic là biển."
+  },
+  {
+    "id": "geo-marine-pair-indian-arabian-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Ấn Độ Dương và Biển Ả Rập, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Ả Rập",
+      "Địa Trung Hải",
+      "Honshu",
+      "Ấn Độ Dương"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Biển Ả Rập là biển."
+  },
+  {
+    "id": "geo-marine-pair-indian-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Ấn Độ Dương và Greenland, địa danh nào là đại dương?",
+    "answers": [
+      "Greenland",
+      "Địa Trung Hải",
+      "Iceland",
+      "Ấn Độ Dương"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Ấn Độ Dương và Madagascar, địa danh nào là đại dương?",
+    "answers": [
+      "Madagascar",
+      "Địa Trung Hải",
+      "Sri Lanka",
+      "Ấn Độ Dương"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Ấn Độ Dương và Borneo, địa danh nào là đại dương?",
+    "answers": [
+      "Địa Trung Hải",
+      "Vịnh Mexico",
+      "Ấn Độ Dương",
+      "Borneo"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Ấn Độ Dương và New Guinea, địa danh nào là đại dương?",
+    "answers": [
+      "New Guinea",
+      "Địa Trung Hải",
+      "Vịnh Bengal",
+      "Ấn Độ Dương"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Ấn Độ Dương và Sumatra, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Sumatra",
+      "Địa Trung Hải",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Ấn Độ Dương và Java, địa danh nào là đại dương?",
+    "answers": [
+      "Java",
+      "Địa Trung Hải",
+      "Vịnh Bắc Bộ",
+      "Ấn Độ Dương"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Ấn Độ Dương và Honshu, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Honshu",
+      "Địa Trung Hải",
+      "Thái Bình Dương"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Ấn Độ Dương và Iceland, địa danh nào là đại dương?",
+    "answers": [
+      "Iceland",
+      "Địa Trung Hải",
+      "Đại Tây Dương",
+      "Ấn Độ Dương"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Ấn Độ Dương và Sri Lanka, địa danh nào là đại dương?",
+    "answers": [
+      "Sri Lanka",
+      "Địa Trung Hải",
+      "Khí hậu ôn đới",
+      "Ấn Độ Dương"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-indian-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Ấn Độ Dương và Vịnh Mexico, địa danh nào là đại dương?",
+    "answers": [
+      "Bắc Băng Dương",
+      "Ấn Độ Dương",
+      "Vịnh Mexico",
+      "Địa Trung Hải"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-indian-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Ấn Độ Dương và Vịnh Bengal, địa danh nào là đại dương?",
+    "answers": [
+      "Địa Trung Hải",
+      "Nam Đại Dương",
+      "Ấn Độ Dương",
+      "Vịnh Bengal"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-indian-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Ấn Độ Dương và Vịnh Ba Tư, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Vịnh Ba Tư",
+      "Địa Trung Hải",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-indian-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Ấn Độ Dương và Vịnh Bắc Bộ, địa danh nào là đại dương?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Vịnh Bắc Bộ",
+      "Địa Trung Hải",
+      "Tây Nam"
+    ],
+    "correctAnswer": "Ấn Độ Dương",
+    "explanation": "Ấn Độ Dương là đại dương, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-arctic-south-china",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Bắc Băng Dương và Biển Đông, địa danh nào là đại dương?",
+    "answers": [
+      "Greenland",
+      "Bắc Băng Dương",
+      "Biển Đông",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Biển Đông là biển."
+  },
+  {
+    "id": "geo-marine-pair-arctic-mediterranean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Bắc Băng Dương và Địa Trung Hải, địa danh nào là đại dương?",
+    "answers": [
+      "Madagascar",
+      "Bắc Băng Dương",
+      "Địa Trung Hải",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Địa Trung Hải là biển."
+  },
+  {
+    "id": "geo-marine-pair-arctic-red-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Bắc Băng Dương và Biển Đỏ, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đỏ",
+      "Borneo",
+      "Đại Tây Dương",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Biển Đỏ là biển."
+  },
+  {
+    "id": "geo-marine-pair-arctic-black-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Bắc Băng Dương và Biển Đen, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đen",
+      "Biển Đỏ",
+      "New Guinea",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Biển Đen là biển."
+  },
+  {
+    "id": "geo-marine-pair-arctic-caribbean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Bắc Băng Dương và Biển Caribe, địa danh nào là đại dương?",
+    "answers": [
+      "Sumatra",
+      "Bắc Băng Dương",
+      "Biển Caribe",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Biển Caribe là biển."
+  },
+  {
+    "id": "geo-marine-pair-arctic-baltic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Bắc Băng Dương và Biển Baltic, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Baltic",
+      "Biển Đỏ",
+      "Java",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Biển Baltic là biển."
+  },
+  {
+    "id": "geo-marine-pair-arctic-arabian-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Bắc Băng Dương và Biển Ả Rập, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đỏ",
+      "Honshu",
+      "Bắc Băng Dương",
+      "Biển Ả Rập"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Biển Ả Rập là biển."
+  },
+  {
+    "id": "geo-marine-pair-arctic-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Bắc Băng Dương và Greenland, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đỏ",
+      "Iceland",
+      "Bắc Băng Dương",
+      "Greenland"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Bắc Băng Dương và Madagascar, địa danh nào là đại dương?",
+    "answers": [
+      "Bắc Băng Dương",
+      "Madagascar",
+      "Biển Đỏ",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Bắc Băng Dương và Borneo, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Mexico",
+      "Bắc Băng Dương",
+      "Borneo",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Bắc Băng Dương và New Guinea, địa danh nào là đại dương?",
+    "answers": [
+      "Bắc Băng Dương",
+      "New Guinea",
+      "Biển Đỏ",
+      "Vịnh Bengal"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Bắc Băng Dương và Sumatra, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Bắc Băng Dương",
+      "Sumatra",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Bắc Băng Dương và Java, địa danh nào là đại dương?",
+    "answers": [
+      "Bắc Băng Dương",
+      "Java",
+      "Biển Đỏ",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Bắc Băng Dương và Honshu, địa danh nào là đại dương?",
+    "answers": [
+      "Honshu",
+      "Biển Đỏ",
+      "Thái Bình Dương",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Bắc Băng Dương và Iceland, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đỏ",
+      "Đại Tây Dương",
+      "Bắc Băng Dương",
+      "Iceland"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Bắc Băng Dương và Sri Lanka, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đỏ",
+      "Ấn Độ Dương",
+      "Bắc Băng Dương",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arctic-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Bắc Băng Dương và Vịnh Mexico, địa danh nào là đại dương?",
+    "answers": [
+      "Bắc Băng Dương",
+      "Vịnh Mexico",
+      "Biển Đỏ",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-arctic-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Bắc Băng Dương và Vịnh Bengal, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Bắc Băng Dương",
+      "Vịnh Bengal",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-arctic-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Bắc Băng Dương và Vịnh Ba Tư, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Biển Đỏ",
+      "Biển Đông",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-arctic-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Bắc Băng Dương và Vịnh Bắc Bộ, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Biển Đỏ",
+      "Địa Trung Hải",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Bắc Băng Dương",
+    "explanation": "Bắc Băng Dương là đại dương, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-southern-south-china",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Nam Đại Dương và Biển Đông, địa danh nào là đại dương?",
+    "answers": [
+      "Greenland",
+      "Nam Đại Dương",
+      "Biển Đông",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Biển Đông là biển."
+  },
+  {
+    "id": "geo-marine-pair-southern-mediterranean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Nam Đại Dương và Địa Trung Hải, địa danh nào là đại dương?",
+    "answers": [
+      "Madagascar",
+      "Nam Đại Dương",
+      "Địa Trung Hải",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Địa Trung Hải là biển."
+  },
+  {
+    "id": "geo-marine-pair-southern-red-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Nam Đại Dương và Biển Đỏ, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đỏ",
+      "Biển Đen",
+      "Borneo",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Biển Đỏ là biển."
+  },
+  {
+    "id": "geo-marine-pair-southern-black-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Nam Đại Dương và Biển Đen, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đen",
+      "New Guinea",
+      "Bán cầu Bắc",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Biển Đen là biển."
+  },
+  {
+    "id": "geo-marine-pair-southern-caribbean",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Nam Đại Dương và Biển Caribe, địa danh nào là đại dương?",
+    "answers": [
+      "Sumatra",
+      "Nam Đại Dương",
+      "Biển Caribe",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Biển Caribe là biển."
+  },
+  {
+    "id": "geo-marine-pair-southern-baltic",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Nam Đại Dương và Biển Baltic, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Baltic",
+      "Biển Đen",
+      "Java",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Biển Baltic là biển."
+  },
+  {
+    "id": "geo-marine-pair-southern-arabian-sea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Nam Đại Dương và Biển Ả Rập, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đen",
+      "Honshu",
+      "Nam Đại Dương",
+      "Biển Ả Rập"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Biển Ả Rập là biển."
+  },
+  {
+    "id": "geo-marine-pair-southern-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Nam Đại Dương và Greenland, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đen",
+      "Iceland",
+      "Nam Đại Dương",
+      "Greenland"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Nam Đại Dương và Madagascar, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Madagascar",
+      "Biển Đen",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Nam Đại Dương và Borneo, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Mexico",
+      "Nam Đại Dương",
+      "Borneo",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Nam Đại Dương và New Guinea, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "New Guinea",
+      "Biển Đen",
+      "Vịnh Bengal"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Nam Đại Dương và Sumatra, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Nam Đại Dương",
+      "Sumatra",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Nam Đại Dương và Java, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Java",
+      "Biển Đen",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Nam Đại Dương và Honshu, địa danh nào là đại dương?",
+    "answers": [
+      "Honshu",
+      "Biển Đen",
+      "Thái Bình Dương",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Nam Đại Dương và Iceland, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đen",
+      "Đại Tây Dương",
+      "Nam Đại Dương",
+      "Iceland"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Nam Đại Dương và Sri Lanka, địa danh nào là đại dương?",
+    "answers": [
+      "Biển Đen",
+      "Ấn Độ Dương",
+      "Nam Đại Dương",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-southern-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Nam Đại Dương và Vịnh Mexico, địa danh nào là đại dương?",
+    "answers": [
+      "Nam Đại Dương",
+      "Vịnh Mexico",
+      "Biển Đen",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-southern-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Nam Đại Dương và Vịnh Bengal, địa danh nào là đại dương?",
+    "answers": [
+      "Khí hậu ôn đới",
+      "Nam Đại Dương",
+      "Vịnh Bengal",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-southern-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Nam Đại Dương và Vịnh Ba Tư, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Biển Đen",
+      "Biển Đông",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-southern-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Nam Đại Dương và Vịnh Bắc Bộ, địa danh nào là đại dương?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Biển Đen",
+      "Địa Trung Hải",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Nam Đại Dương",
+    "explanation": "Nam Đại Dương là đại dương, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-south-china-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Đông và Greenland, địa danh nào là biển?",
+    "answers": [
+      "Iceland",
+      "Biển Đông",
+      "Greenland",
+      "Biển Caribe"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đông và Madagascar, địa danh nào là biển?",
+    "answers": [
+      "Sri Lanka",
+      "Biển Đông",
+      "Madagascar",
+      "Biển Caribe"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đông và Borneo, địa danh nào là biển?",
+    "answers": [
+      "Biển Đông",
+      "Borneo",
+      "Biển Caribe",
+      "Vịnh Mexico"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đông và New Guinea, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bengal",
+      "Biển Đông",
+      "New Guinea",
+      "Biển Caribe"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đông và Sumatra, địa danh nào là biển?",
+    "answers": [
+      "Biển Caribe",
+      "Vịnh Ba Tư",
+      "Biển Đông",
+      "Sumatra"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Đông và Java, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Biển Đông",
+      "Java",
+      "Biển Caribe"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đông và Honshu, địa danh nào là biển?",
+    "answers": [
+      "Biển Caribe",
+      "Thái Bình Dương",
+      "Biển Đông",
+      "Honshu"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đông và Iceland, địa danh nào là biển?",
+    "answers": [
+      "Đại Tây Dương",
+      "Biển Đông",
+      "Iceland",
+      "Biển Caribe"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đông và Sri Lanka, địa danh nào là biển?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Biển Đông",
+      "Sri Lanka",
+      "Biển Caribe"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-south-china-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đông và Vịnh Mexico, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Mexico",
+      "Biển Caribe",
+      "Bắc Băng Dương",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-south-china-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Đông và Vịnh Bengal, địa danh nào là biển?",
+    "answers": [
+      "Biển Đông",
+      "Vịnh Bengal",
+      "Biển Caribe",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-south-china-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đông và Vịnh Ba Tư, địa danh nào là biển?",
+    "answers": [
+      "Biển Caribe",
+      "Bán cầu Bắc",
+      "Biển Đông",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-south-china-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đông và Vịnh Bắc Bộ, địa danh nào là biển?",
+    "answers": [
+      "Biển Caribe",
+      "Địa Trung Hải",
+      "Biển Đông",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Biển Đông",
+    "explanation": "Biển Đông là biển, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Địa Trung Hải và Greenland, địa danh nào là biển?",
+    "answers": [
+      "Iceland",
+      "Địa Trung Hải",
+      "Greenland",
+      "Biển Baltic"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Địa Trung Hải và Madagascar, địa danh nào là biển?",
+    "answers": [
+      "Sri Lanka",
+      "Địa Trung Hải",
+      "Madagascar",
+      "Biển Baltic"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Địa Trung Hải và Borneo, địa danh nào là biển?",
+    "answers": [
+      "Địa Trung Hải",
+      "Borneo",
+      "Biển Baltic",
+      "Vịnh Mexico"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Địa Trung Hải và New Guinea, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bengal",
+      "Địa Trung Hải",
+      "New Guinea",
+      "Biển Baltic"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Địa Trung Hải và Sumatra, địa danh nào là biển?",
+    "answers": [
+      "Biển Baltic",
+      "Vịnh Ba Tư",
+      "Địa Trung Hải",
+      "Sumatra"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Địa Trung Hải và Java, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Địa Trung Hải",
+      "Java",
+      "Biển Baltic"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Địa Trung Hải và Honshu, địa danh nào là biển?",
+    "answers": [
+      "Biển Baltic",
+      "Thái Bình Dương",
+      "Địa Trung Hải",
+      "Honshu"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Địa Trung Hải và Iceland, địa danh nào là biển?",
+    "answers": [
+      "Đại Tây Dương",
+      "Địa Trung Hải",
+      "Iceland",
+      "Biển Baltic"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Địa Trung Hải và Sri Lanka, địa danh nào là biển?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Địa Trung Hải",
+      "Sri Lanka",
+      "Biển Baltic"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Địa Trung Hải và Vịnh Mexico, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Mexico",
+      "Biển Baltic",
+      "Bắc Băng Dương",
+      "Địa Trung Hải"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Địa Trung Hải và Vịnh Bengal, địa danh nào là biển?",
+    "answers": [
+      "Địa Trung Hải",
+      "Vịnh Bengal",
+      "Biển Baltic",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Địa Trung Hải và Vịnh Ba Tư, địa danh nào là biển?",
+    "answers": [
+      "Biển Baltic",
+      "Biển Đông",
+      "Địa Trung Hải",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-mediterranean-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Địa Trung Hải và Vịnh Bắc Bộ, địa danh nào là biển?",
+    "answers": [
+      "Biển Baltic",
+      "Đảo",
+      "Địa Trung Hải",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Địa Trung Hải",
+    "explanation": "Địa Trung Hải là biển, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đỏ và Greenland, địa danh nào là biển?",
+    "answers": [
+      "Greenland",
+      "Biển Ả Rập",
+      "Iceland",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đỏ và Madagascar, địa danh nào là biển?",
+    "answers": [
+      "Madagascar",
+      "Biển Ả Rập",
+      "Sri Lanka",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đỏ và Borneo, địa danh nào là biển?",
+    "answers": [
+      "Biển Ả Rập",
+      "Vịnh Mexico",
+      "Biển Đỏ",
+      "Borneo"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đỏ và New Guinea, địa danh nào là biển?",
+    "answers": [
+      "New Guinea",
+      "Biển Ả Rập",
+      "Vịnh Bengal",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Đỏ và Sumatra, địa danh nào là biển?",
+    "answers": [
+      "Biển Đỏ",
+      "Sumatra",
+      "Biển Ả Rập",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đỏ và Java, địa danh nào là biển?",
+    "answers": [
+      "Java",
+      "Biển Ả Rập",
+      "Vịnh Bắc Bộ",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đỏ và Honshu, địa danh nào là biển?",
+    "answers": [
+      "Biển Đỏ",
+      "Honshu",
+      "Biển Ả Rập",
+      "Thái Bình Dương"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đỏ và Iceland, địa danh nào là biển?",
+    "answers": [
+      "Iceland",
+      "Biển Ả Rập",
+      "Đại Tây Dương",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đỏ và Sri Lanka, địa danh nào là biển?",
+    "answers": [
+      "Sri Lanka",
+      "Biển Ả Rập",
+      "Ấn Độ Dương",
+      "Biển Đỏ"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Đỏ và Vịnh Mexico, địa danh nào là biển?",
+    "answers": [
+      "Bắc Băng Dương",
+      "Biển Đỏ",
+      "Vịnh Mexico",
+      "Biển Ả Rập"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đỏ và Vịnh Bengal, địa danh nào là biển?",
+    "answers": [
+      "Biển Ả Rập",
+      "Nam Đại Dương",
+      "Biển Đỏ",
+      "Vịnh Bengal"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đỏ và Vịnh Ba Tư, địa danh nào là biển?",
+    "answers": [
+      "Biển Đỏ",
+      "Vịnh Ba Tư",
+      "Biển Ả Rập",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-red-sea-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đỏ và Vịnh Bắc Bộ, địa danh nào là biển?",
+    "answers": [
+      "Biển Đỏ",
+      "Vịnh Bắc Bộ",
+      "Biển Ả Rập",
+      "Địa Trung Hải"
+    ],
+    "correctAnswer": "Biển Đỏ",
+    "explanation": "Biển Đỏ là biển, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đen và Greenland, địa danh nào là biển?",
+    "answers": [
+      "Greenland",
+      "Iceland",
+      "Tây",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Đen và Madagascar, địa danh nào là biển?",
+    "answers": [
+      "Madagascar",
+      "Greenland",
+      "Sri Lanka",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đen và Borneo, địa danh nào là biển?",
+    "answers": [
+      "Greenland",
+      "Vịnh Mexico",
+      "Biển Đen",
+      "Borneo"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đen và New Guinea, địa danh nào là biển?",
+    "answers": [
+      "New Guinea",
+      "Greenland",
+      "Vịnh Bengal",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đen và Sumatra, địa danh nào là biển?",
+    "answers": [
+      "Biển Đen",
+      "Sumatra",
+      "Greenland",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đen và Java, địa danh nào là biển?",
+    "answers": [
+      "Java",
+      "Greenland",
+      "Vịnh Bắc Bộ",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Đen và Honshu, địa danh nào là biển?",
+    "answers": [
+      "Biển Đen",
+      "Honshu",
+      "Greenland",
+      "Thái Bình Dương"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đen và Iceland, địa danh nào là biển?",
+    "answers": [
+      "Iceland",
+      "Greenland",
+      "Đại Tây Dương",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đen và Sri Lanka, địa danh nào là biển?",
+    "answers": [
+      "Sri Lanka",
+      "Greenland",
+      "Ấn Độ Dương",
+      "Biển Đen"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Đen và Vịnh Mexico, địa danh nào là biển?",
+    "answers": [
+      "Bắc Băng Dương",
+      "Biển Đen",
+      "Vịnh Mexico",
+      "Greenland"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đen và Vịnh Bengal, địa danh nào là biển?",
+    "answers": [
+      "Greenland",
+      "Nam Đại Dương",
+      "Biển Đen",
+      "Vịnh Bengal"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Đen và Vịnh Ba Tư, địa danh nào là biển?",
+    "answers": [
+      "Biển Đen",
+      "Vịnh Ba Tư",
+      "Greenland",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-black-sea-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Đen và Vịnh Bắc Bộ, địa danh nào là biển?",
+    "answers": [
+      "Biển Đen",
+      "Vịnh Bắc Bộ",
+      "Greenland",
+      "Địa Trung Hải"
+    ],
+    "correctAnswer": "Biển Đen",
+    "explanation": "Biển Đen là biển, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Caribe và Greenland, địa danh nào là biển?",
+    "answers": [
+      "Iceland",
+      "Biển Caribe",
+      "Greenland",
+      "Madagascar"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Caribe và Madagascar, địa danh nào là biển?",
+    "answers": [
+      "Đại Tây Dương",
+      "Biển Caribe",
+      "Madagascar",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Caribe và Borneo, địa danh nào là biển?",
+    "answers": [
+      "Biển Caribe",
+      "Borneo",
+      "Madagascar",
+      "Vịnh Mexico"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Caribe và New Guinea, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bengal",
+      "Biển Caribe",
+      "New Guinea",
+      "Madagascar"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Caribe và Sumatra, địa danh nào là biển?",
+    "answers": [
+      "Madagascar",
+      "Vịnh Ba Tư",
+      "Biển Caribe",
+      "Sumatra"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Caribe và Java, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Biển Caribe",
+      "Java",
+      "Madagascar"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Caribe và Honshu, địa danh nào là biển?",
+    "answers": [
+      "Madagascar",
+      "Thái Bình Dương",
+      "Biển Caribe",
+      "Honshu"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Caribe và Iceland, địa danh nào là biển?",
+    "answers": [
+      "Đại Tây Dương",
+      "Biển Caribe",
+      "Iceland",
+      "Madagascar"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Caribe và Sri Lanka, địa danh nào là biển?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Biển Caribe",
+      "Sri Lanka",
+      "Madagascar"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Caribe và Vịnh Mexico, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Mexico",
+      "Madagascar",
+      "Bắc Băng Dương",
+      "Biển Caribe"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Caribe và Vịnh Bengal, địa danh nào là biển?",
+    "answers": [
+      "Biển Caribe",
+      "Vịnh Bengal",
+      "Madagascar",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Caribe và Vịnh Ba Tư, địa danh nào là biển?",
+    "answers": [
+      "Madagascar",
+      "Biển Đông",
+      "Biển Caribe",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-caribbean-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Caribe và Vịnh Bắc Bộ, địa danh nào là biển?",
+    "answers": [
+      "Madagascar",
+      "Địa Trung Hải",
+      "Biển Caribe",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Biển Caribe",
+    "explanation": "Biển Caribe là biển, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-baltic-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Baltic và Greenland, địa danh nào là biển?",
+    "answers": [
+      "Iceland",
+      "Biển Baltic",
+      "Greenland",
+      "Borneo"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Baltic và Madagascar, địa danh nào là biển?",
+    "answers": [
+      "Sri Lanka",
+      "Biển Baltic",
+      "Madagascar",
+      "Borneo"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Baltic và Borneo, địa danh nào là biển?",
+    "answers": [
+      "Biển Baltic",
+      "Borneo",
+      "Vịnh Mexico",
+      "Châu Âu"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Baltic và New Guinea, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bengal",
+      "Biển Baltic",
+      "New Guinea",
+      "Borneo"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Baltic và Sumatra, địa danh nào là biển?",
+    "answers": [
+      "Borneo",
+      "Vịnh Ba Tư",
+      "Biển Baltic",
+      "Sumatra"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Baltic và Java, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Biển Baltic",
+      "Java",
+      "Borneo"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Baltic và Honshu, địa danh nào là biển?",
+    "answers": [
+      "Borneo",
+      "Thái Bình Dương",
+      "Biển Baltic",
+      "Honshu"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Baltic và Iceland, địa danh nào là biển?",
+    "answers": [
+      "Đại Tây Dương",
+      "Biển Baltic",
+      "Iceland",
+      "Borneo"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Baltic và Sri Lanka, địa danh nào là biển?",
+    "answers": [
+      "Ấn Độ Dương",
+      "Biển Baltic",
+      "Sri Lanka",
+      "Borneo"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-baltic-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Baltic và Vịnh Mexico, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Mexico",
+      "Borneo",
+      "Bắc Băng Dương",
+      "Biển Baltic"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-baltic-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Baltic và Vịnh Bengal, địa danh nào là biển?",
+    "answers": [
+      "Biển Baltic",
+      "Vịnh Bengal",
+      "Borneo",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-baltic-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Baltic và Vịnh Ba Tư, địa danh nào là biển?",
+    "answers": [
+      "Borneo",
+      "Biển Đông",
+      "Biển Baltic",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-baltic-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Baltic và Vịnh Bắc Bộ, địa danh nào là biển?",
+    "answers": [
+      "Borneo",
+      "Địa Trung Hải",
+      "Biển Baltic",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Biển Baltic",
+    "explanation": "Biển Baltic là biển, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-greenland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Ả Rập và Greenland, địa danh nào là biển?",
+    "answers": [
+      "New Guinea",
+      "Iceland",
+      "Biển Ả Rập",
+      "Greenland"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Greenland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-madagascar",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Ả Rập và Madagascar, địa danh nào là biển?",
+    "answers": [
+      "Biển Ả Rập",
+      "Madagascar",
+      "New Guinea",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Madagascar là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-borneo",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Ả Rập và Borneo, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Mexico",
+      "Biển Ả Rập",
+      "Borneo",
+      "New Guinea"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Borneo là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-new-guinea",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Ả Rập và New Guinea, địa danh nào là biển?",
+    "answers": [
+      "Biển Ả Rập",
+      "New Guinea",
+      "Vịnh Bengal",
+      "Tây Nam"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn New Guinea là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-sumatra",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Ả Rập và Sumatra, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Biển Ả Rập",
+      "Sumatra",
+      "New Guinea"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Sumatra là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-java",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Ả Rập và Java, địa danh nào là biển?",
+    "answers": [
+      "Biển Ả Rập",
+      "Java",
+      "New Guinea",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Java là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-honshu",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Ả Rập và Honshu, địa danh nào là biển?",
+    "answers": [
+      "Honshu",
+      "New Guinea",
+      "Thái Bình Dương",
+      "Biển Ả Rập"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Honshu là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-iceland",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Ả Rập và Iceland, địa danh nào là biển?",
+    "answers": [
+      "New Guinea",
+      "Đại Tây Dương",
+      "Biển Ả Rập",
+      "Iceland"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Iceland là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-sri-lanka",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Ả Rập và Sri Lanka, địa danh nào là biển?",
+    "answers": [
+      "New Guinea",
+      "Ấn Độ Dương",
+      "Biển Ả Rập",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Sri Lanka là đảo."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Ả Rập và Vịnh Mexico, địa danh nào là biển?",
+    "answers": [
+      "Biển Ả Rập",
+      "Vịnh Mexico",
+      "New Guinea",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Biển Ả Rập và Vịnh Bengal, địa danh nào là biển?",
+    "answers": [
+      "Nam Đại Dương",
+      "Biển Ả Rập",
+      "Vịnh Bengal",
+      "New Guinea"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Biển Ả Rập và Vịnh Ba Tư, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "New Guinea",
+      "Biển Đông",
+      "Biển Ả Rập"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-arabian-sea-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Biển Ả Rập và Vịnh Bắc Bộ, địa danh nào là biển?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "New Guinea",
+      "Địa Trung Hải",
+      "Biển Ả Rập"
+    ],
+    "correctAnswer": "Biển Ả Rập",
+    "explanation": "Biển Ả Rập là biển, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-greenland-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Greenland và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "Greenland",
+      "Vịnh Mexico",
+      "Sumatra",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Greenland",
+    "explanation": "Greenland là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-greenland-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Greenland và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Nam Đại Dương",
+      "Greenland",
+      "Vịnh Bengal",
+      "Sumatra"
+    ],
+    "correctAnswer": "Greenland",
+    "explanation": "Greenland là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-greenland-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Greenland và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Sumatra",
+      "Biển Đông",
+      "Greenland"
+    ],
+    "correctAnswer": "Greenland",
+    "explanation": "Greenland là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-greenland-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Greenland và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Sumatra",
+      "Địa Trung Hải",
+      "Greenland"
+    ],
+    "correctAnswer": "Greenland",
+    "explanation": "Greenland là đảo, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-madagascar-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Madagascar và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "Madagascar",
+      "Vịnh Mexico",
+      "Java",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Madagascar",
+    "explanation": "Madagascar là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-madagascar-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Madagascar và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Nam Đại Dương",
+      "Madagascar",
+      "Vịnh Bengal",
+      "Java"
+    ],
+    "correctAnswer": "Madagascar",
+    "explanation": "Madagascar là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-madagascar-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Madagascar và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Java",
+      "Biển Đông",
+      "Madagascar"
+    ],
+    "correctAnswer": "Madagascar",
+    "explanation": "Madagascar là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-madagascar-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Madagascar và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Java",
+      "Địa Trung Hải",
+      "Madagascar"
+    ],
+    "correctAnswer": "Madagascar",
+    "explanation": "Madagascar là đảo, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-borneo-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Borneo và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "Bắc Băng Dương",
+      "Borneo",
+      "Vịnh Mexico",
+      "Honshu"
+    ],
+    "correctAnswer": "Borneo",
+    "explanation": "Borneo là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-borneo-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Borneo và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Honshu",
+      "Nam Đại Dương",
+      "Borneo",
+      "Vịnh Bengal"
+    ],
+    "correctAnswer": "Borneo",
+    "explanation": "Borneo là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-borneo-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Borneo và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Borneo",
+      "Vịnh Ba Tư",
+      "Honshu",
+      "Biển Đông"
+    ],
+    "correctAnswer": "Borneo",
+    "explanation": "Borneo là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-borneo-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Borneo và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Borneo",
+      "Vịnh Bắc Bộ",
+      "Honshu",
+      "Địa Trung Hải"
+    ],
+    "correctAnswer": "Borneo",
+    "explanation": "Borneo là đảo, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-new-guinea-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh New Guinea và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "New Guinea",
+      "Vịnh Mexico",
+      "Iceland",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "New Guinea",
+    "explanation": "New Guinea là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-new-guinea-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh New Guinea và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Nam Đại Dương",
+      "New Guinea",
+      "Vịnh Bengal",
+      "Iceland"
+    ],
+    "correctAnswer": "New Guinea",
+    "explanation": "New Guinea là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-new-guinea-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh New Guinea và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Iceland",
+      "Biển Đông",
+      "New Guinea"
+    ],
+    "correctAnswer": "New Guinea",
+    "explanation": "New Guinea là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-new-guinea-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh New Guinea và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Iceland",
+      "Địa Trung Hải",
+      "New Guinea"
+    ],
+    "correctAnswer": "New Guinea",
+    "explanation": "New Guinea là đảo, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-sumatra-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Sumatra và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Mexico",
+      "Sri Lanka",
+      "Bắc Băng Dương",
+      "Sumatra"
+    ],
+    "correctAnswer": "Sumatra",
+    "explanation": "Sumatra là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-sumatra-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Sumatra và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Sumatra",
+      "Vịnh Bengal",
+      "Sri Lanka",
+      "Nam Đại Dương"
+    ],
+    "correctAnswer": "Sumatra",
+    "explanation": "Sumatra là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-sumatra-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Sumatra và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Sri Lanka",
+      "Biển Đông",
+      "Sumatra",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Sumatra",
+    "explanation": "Sumatra là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-sumatra-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Sumatra và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Sri Lanka",
+      "Địa Trung Hải",
+      "Sumatra",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Sumatra",
+    "explanation": "Sumatra là đảo, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-java-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Java và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "Java",
+      "Vịnh Mexico",
+      "Bắc Băng Dương",
+      "Nam"
+    ],
+    "correctAnswer": "Java",
+    "explanation": "Java là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-java-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Java và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Nam Đại Dương",
+      "Java",
+      "Vịnh Bengal",
+      "Vịnh Mexico"
+    ],
+    "correctAnswer": "Java",
+    "explanation": "Java là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-java-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Java và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Vịnh Mexico",
+      "Biển Đông",
+      "Java"
+    ],
+    "correctAnswer": "Java",
+    "explanation": "Java là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-java-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Java và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Vịnh Mexico",
+      "Địa Trung Hải",
+      "Java"
+    ],
+    "correctAnswer": "Java",
+    "explanation": "Java là đảo, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-honshu-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Honshu và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Mexico",
+      "Vịnh Bengal",
+      "Bắc Băng Dương",
+      "Honshu"
+    ],
+    "correctAnswer": "Honshu",
+    "explanation": "Honshu là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-honshu-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Honshu và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Honshu",
+      "Vịnh Bengal",
+      "Nam Đại Dương",
+      "Khí hậu hàn đới"
+    ],
+    "correctAnswer": "Honshu",
+    "explanation": "Honshu là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-honshu-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Honshu và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Bengal",
+      "Biển Đông",
+      "Honshu",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Honshu",
+    "explanation": "Honshu là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-honshu-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Honshu và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Bengal",
+      "Địa Trung Hải",
+      "Honshu",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Honshu",
+    "explanation": "Honshu là đảo, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-iceland-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Iceland và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "Iceland",
+      "Vịnh Mexico",
+      "Vịnh Ba Tư",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Iceland",
+    "explanation": "Iceland là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-iceland-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Iceland và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Nam Đại Dương",
+      "Iceland",
+      "Vịnh Bengal",
+      "Vịnh Ba Tư"
+    ],
+    "correctAnswer": "Iceland",
+    "explanation": "Iceland là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-iceland-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Iceland và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Biển Đông",
+      "Sa mạc",
+      "Iceland"
+    ],
+    "correctAnswer": "Iceland",
+    "explanation": "Iceland là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-iceland-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Iceland và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Vịnh Ba Tư",
+      "Địa Trung Hải",
+      "Iceland"
+    ],
+    "correctAnswer": "Iceland",
+    "explanation": "Iceland là đảo, còn Vịnh Bắc Bộ là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-sri-lanka-mexico-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "easy",
+    "question": "Trong hai địa danh Sri Lanka và Vịnh Mexico, địa danh nào là đảo?",
+    "answers": [
+      "Sri Lanka",
+      "Vịnh Mexico",
+      "Vịnh Bắc Bộ",
+      "Bắc Băng Dương"
+    ],
+    "correctAnswer": "Sri Lanka",
+    "explanation": "Sri Lanka là đảo, còn Vịnh Mexico là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-sri-lanka-bengal",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Sri Lanka và Vịnh Bengal, địa danh nào là đảo?",
+    "answers": [
+      "Nam Đại Dương",
+      "Sri Lanka",
+      "Vịnh Bengal",
+      "Vịnh Bắc Bộ"
+    ],
+    "correctAnswer": "Sri Lanka",
+    "explanation": "Sri Lanka là đảo, còn Vịnh Bengal là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-sri-lanka-persian-gulf",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "hard",
+    "question": "Trong hai địa danh Sri Lanka và Vịnh Ba Tư, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Ba Tư",
+      "Vịnh Bắc Bộ",
+      "Biển Đông",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Sri Lanka",
+    "explanation": "Sri Lanka là đảo, còn Vịnh Ba Tư là vịnh."
+  },
+  {
+    "id": "geo-marine-pair-sri-lanka-tonkin",
+    "category": "geography",
+    "topic": "oceans-seas-islands",
+    "difficulty": "medium",
+    "question": "Trong hai địa danh Sri Lanka và Vịnh Bắc Bộ, địa danh nào là đảo?",
+    "answers": [
+      "Vịnh Bắc Bộ",
+      "Địa Trung Hải",
+      "Đồng bằng",
+      "Sri Lanka"
+    ],
+    "correctAnswer": "Sri Lanka",
+    "explanation": "Sri Lanka là đảo, còn Vịnh Bắc Bộ là vịnh."
+  }
+]

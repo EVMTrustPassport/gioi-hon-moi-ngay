@@ -1,0 +1,4924 @@
+[
+  {
+    "id": "geo-capital-of-VN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Việt Nam là thành phố nào?",
+    "answers": [
+      "Paris",
+      "Berlin",
+      "Hà Nội",
+      "Ankara"
+    ],
+    "correctAnswer": "Hà Nội",
+    "explanation": "Hà Nội là thủ đô của Việt Nam."
+  },
+  {
+    "id": "geo-country-from-capital-VN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Hà Nội là thủ đô của quốc gia nào?",
+    "answers": [
+      "Việt Nam",
+      "Campuchia",
+      "Malaysia",
+      "Singapore"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Hà Nội là thủ đô của Việt Nam."
+  },
+  {
+    "id": "geo-country-from-flag-VN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Việt Nam",
+      "Campuchia",
+      "Malaysia",
+      "Singapore"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Nền đỏ tượng trưng cho cách mạng và sự hy sinh trong đấu tranh giành độc lập. Ngôi sao vàng năm cánh thể hiện sự đoàn kết của các tầng lớp nhân dân Việt Nam.",
+    "image": "https://flagcdn.com/w320/vn.png"
+  },
+  {
+    "id": "geo-capital-of-TH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Thái Lan là thành phố nào?",
+    "answers": [
+      "Paris",
+      "Berlin",
+      "Bangkok",
+      "Ankara"
+    ],
+    "correctAnswer": "Bangkok",
+    "explanation": "Bangkok là thủ đô của Thái Lan."
+  },
+  {
+    "id": "geo-country-from-capital-TH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Bangkok là thủ đô của quốc gia nào?",
+    "answers": [
+      "Thái Lan",
+      "Nigeria",
+      "Kenya",
+      "Ethiopia"
+    ],
+    "correctAnswer": "Thái Lan",
+    "explanation": "Bangkok là thủ đô của Thái Lan."
+  },
+  {
+    "id": "geo-country-from-flag-TH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Thái Lan",
+      "Nigeria",
+      "Kenya",
+      "Ethiopia"
+    ],
+    "correctAnswer": "Thái Lan",
+    "explanation": "Ba màu đỏ, trắng và xanh lần lượt gắn với dân tộc, tôn giáo và hoàng gia. Dải xanh ở giữa cũng là màu truyền thống của chế độ quân chủ.",
+    "image": "https://flagcdn.com/w320/th.png"
+  },
+  {
+    "id": "geo-capital-of-LA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Lào là thành phố nào?",
+    "answers": [
+      "Havana",
+      "Brasília",
+      "Buenos Aires",
+      "Viêng Chăn"
+    ],
+    "correctAnswer": "Viêng Chăn",
+    "explanation": "Viêng Chăn là thủ đô của Lào."
+  },
+  {
+    "id": "geo-country-from-capital-LA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Viêng Chăn là thủ đô của quốc gia nào?",
+    "answers": [
+      "Kenya",
+      "Lào",
+      "Nam Phi",
+      "Nigeria"
+    ],
+    "correctAnswer": "Lào",
+    "explanation": "Viêng Chăn là thủ đô của Lào."
+  },
+  {
+    "id": "geo-country-from-flag-LA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Kenya",
+      "Lào",
+      "Nam Phi",
+      "Nigeria"
+    ],
+    "correctAnswer": "Lào",
+    "explanation": "Màu đỏ gắn với sự hy sinh, màu xanh tượng trưng cho tài nguyên và sự thịnh vượng. Hình tròn trắng thường được liên hệ với Mặt Trăng trên sông Mekong.",
+    "image": "https://flagcdn.com/w320/la.png"
+  },
+  {
+    "id": "geo-capital-of-KH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Campuchia là thành phố nào?",
+    "answers": [
+      "Copenhagen",
+      "Warszawa",
+      "Viên",
+      "Phnom Penh"
+    ],
+    "correctAnswer": "Phnom Penh",
+    "explanation": "Phnom Penh là thủ đô của Campuchia."
+  },
+  {
+    "id": "geo-country-from-capital-KH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Phnom Penh là thủ đô của quốc gia nào?",
+    "answers": [
+      "Tây Ban Nha",
+      "Campuchia",
+      "Đức",
+      "Ý"
+    ],
+    "correctAnswer": "Campuchia",
+    "explanation": "Phnom Penh là thủ đô của Campuchia."
+  },
+  {
+    "id": "geo-country-from-flag-KH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Tây Ban Nha",
+      "Campuchia",
+      "Đức",
+      "Ý"
+    ],
+    "correctAnswer": "Campuchia",
+    "explanation": "Hình Angkor Wat tượng trưng cho di sản văn hóa Khmer. Màu xanh gắn với hoàng gia, màu đỏ với dân tộc, còn màu trắng thể hiện tôn giáo.",
+    "image": "https://flagcdn.com/w320/kh.png"
+  },
+  {
+    "id": "geo-capital-of-MY",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Malaysia là thành phố nào?",
+    "answers": [
+      "Kuala Lumpur",
+      "Berlin",
+      "Roma",
+      "Madrid"
+    ],
+    "correctAnswer": "Kuala Lumpur",
+    "explanation": "Kuala Lumpur là thủ đô của Malaysia."
+  },
+  {
+    "id": "geo-country-from-capital-MY",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Kuala Lumpur là thủ đô của quốc gia nào?",
+    "answers": [
+      "Ả Rập Xê Út",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Malaysia",
+      "Nepal"
+    ],
+    "correctAnswer": "Malaysia",
+    "explanation": "Kuala Lumpur là thủ đô của Malaysia."
+  },
+  {
+    "id": "geo-country-from-flag-MY",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Ả Rập Xê Út",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Malaysia",
+      "Nepal"
+    ],
+    "correctAnswer": "Malaysia",
+    "explanation": "Các sọc đỏ trắng đại diện cho các bang và chính quyền liên bang. Trăng lưỡi liềm tượng trưng cho Hồi giáo, còn ngôi sao nhiều cánh thể hiện sự thống nhất.",
+    "image": "https://flagcdn.com/w320/my.png"
+  },
+  {
+    "id": "geo-capital-of-SG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Singapore là thành phố nào?",
+    "answers": [
+      "Singapore",
+      "Bern",
+      "Athens",
+      "Washington, D.C."
+    ],
+    "correctAnswer": "Singapore",
+    "explanation": "Singapore là thủ đô của Singapore."
+  },
+  {
+    "id": "geo-country-from-capital-SG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Singapore là thủ đô của quốc gia nào?",
+    "answers": [
+      "Nam Phi",
+      "Nigeria",
+      "Singapore",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Singapore",
+    "explanation": "Singapore là thủ đô của Singapore."
+  },
+  {
+    "id": "geo-country-from-flag-SG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Nam Phi",
+      "Nigeria",
+      "Singapore",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Singapore",
+    "explanation": "Màu đỏ thể hiện tình hữu nghị và bình đẳng, màu trắng tượng trưng cho sự trong sạch. Trăng lưỡi liềm thể hiện một quốc gia trẻ đang phát triển; năm ngôi sao đại diện cho các lý tưởng quốc gia.",
+    "image": "https://flagcdn.com/w320/sg.png"
+  },
+  {
+    "id": "geo-capital-of-ID",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Indonesia là thành phố nào?",
+    "answers": [
+      "Canberra",
+      "Jakarta",
+      "Addis Ababa",
+      "Rabat"
+    ],
+    "correctAnswer": "Jakarta",
+    "explanation": "Jakarta là thủ đô của Indonesia."
+  },
+  {
+    "id": "geo-country-from-capital-ID",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Jakarta là thủ đô của quốc gia nào?",
+    "answers": [
+      "Ba Lan",
+      "Áo",
+      "Thụy Sĩ",
+      "Indonesia"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Jakarta là thủ đô của Indonesia."
+  },
+  {
+    "id": "geo-country-from-flag-ID",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Ba Lan",
+      "Áo",
+      "Thụy Sĩ",
+      "Indonesia"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Màu đỏ tượng trưng cho lòng dũng cảm, còn màu trắng thể hiện sự trong sạch. Đây là hai màu có ý nghĩa lâu đời trong lịch sử Indonesia.",
+    "image": "https://flagcdn.com/w320/id.png"
+  },
+  {
+    "id": "geo-capital-of-PH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Philippines là thành phố nào?",
+    "answers": [
+      "Kuala Lumpur",
+      "Singapore",
+      "Manila",
+      "Phnom Penh"
+    ],
+    "correctAnswer": "Manila",
+    "explanation": "Manila là thủ đô của Philippines."
+  },
+  {
+    "id": "geo-country-from-capital-PH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Manila là thủ đô của quốc gia nào?",
+    "answers": [
+      "Philippines",
+      "Ireland",
+      "Na Uy",
+      "Thụy Điển"
+    ],
+    "correctAnswer": "Philippines",
+    "explanation": "Manila là thủ đô của Philippines."
+  },
+  {
+    "id": "geo-country-from-flag-PH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Philippines",
+      "Ireland",
+      "Na Uy",
+      "Thụy Điển"
+    ],
+    "correctAnswer": "Philippines",
+    "explanation": "Mặt Trời tượng trưng cho tự do, tám tia sáng đại diện cho các tỉnh đầu tiên nổi dậy. Ba ngôi sao đại diện cho ba vùng đảo lớn Luzon, Visayas và Mindanao.",
+    "image": "https://flagcdn.com/w320/ph.png"
+  },
+  {
+    "id": "geo-capital-of-BN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Brunei là thành phố nào?",
+    "answers": [
+      "Viên",
+      "Bern",
+      "Bandar Seri Begawan",
+      "Warszawa"
+    ],
+    "correctAnswer": "Bandar Seri Begawan",
+    "explanation": "Bandar Seri Begawan là thủ đô của Brunei."
+  },
+  {
+    "id": "geo-country-from-capital-BN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Bandar Seri Begawan là thủ đô của quốc gia nào?",
+    "answers": [
+      "Brunei",
+      "Hy Lạp",
+      "Hoa Kỳ",
+      "Canada"
+    ],
+    "correctAnswer": "Brunei",
+    "explanation": "Bandar Seri Begawan là thủ đô của Brunei."
+  },
+  {
+    "id": "geo-country-from-flag-BN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Brunei",
+      "Hy Lạp",
+      "Hoa Kỳ",
+      "Canada"
+    ],
+    "correctAnswer": "Brunei",
+    "explanation": "Nền vàng tượng trưng cho hoàng gia Brunei. Hai dải chéo trắng và đen gắn với các chức vụ truyền thống, còn quốc huy màu đỏ thể hiện nền quân chủ và các giá trị quốc gia.",
+    "image": "https://flagcdn.com/w320/bn.png"
+  },
+  {
+    "id": "geo-capital-of-TL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Đông Timor là thành phố nào?",
+    "answers": [
+      "Buenos Aires",
+      "Santiago",
+      "Dili",
+      "Brasília"
+    ],
+    "correctAnswer": "Dili",
+    "explanation": "Dili là thủ đô của Đông Timor."
+  },
+  {
+    "id": "geo-country-from-capital-TL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Dili là thủ đô của quốc gia nào?",
+    "answers": [
+      "Đông Timor",
+      "Đan Mạch",
+      "Ba Lan",
+      "Áo"
+    ],
+    "correctAnswer": "Đông Timor",
+    "explanation": "Dili là thủ đô của Đông Timor."
+  },
+  {
+    "id": "geo-country-from-flag-TL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Đông Timor",
+      "Đan Mạch",
+      "Ba Lan",
+      "Áo"
+    ],
+    "correctAnswer": "Đông Timor",
+    "explanation": "Màu đỏ gắn với cuộc đấu tranh giành độc lập, màu vàng thể hiện dấu vết của lịch sử thuộc địa, màu đen tượng trưng cho những khó khăn đã vượt qua. Ngôi sao trắng thể hiện hòa bình và ánh sáng dẫn đường.",
+    "image": "https://flagcdn.com/w320/tl.png"
+  },
+  {
+    "id": "geo-capital-of-CN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Trung Quốc là thành phố nào?",
+    "answers": [
+      "Jakarta",
+      "Bắc Kinh",
+      "Kuala Lumpur",
+      "Singapore"
+    ],
+    "correctAnswer": "Bắc Kinh",
+    "explanation": "Bắc Kinh là thủ đô của Trung Quốc."
+  },
+  {
+    "id": "geo-country-from-capital-CN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Bắc Kinh là thủ đô của quốc gia nào?",
+    "answers": [
+      "Hàn Quốc",
+      "Mông Cổ",
+      "Ấn Độ",
+      "Trung Quốc"
+    ],
+    "correctAnswer": "Trung Quốc",
+    "explanation": "Bắc Kinh là thủ đô của Trung Quốc."
+  },
+  {
+    "id": "geo-country-from-flag-CN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Hàn Quốc",
+      "Mông Cổ",
+      "Ấn Độ",
+      "Trung Quốc"
+    ],
+    "correctAnswer": "Trung Quốc",
+    "explanation": "Nền đỏ gắn với cách mạng. Ngôi sao lớn tượng trưng cho Đảng Cộng sản Trung Quốc, bốn ngôi sao nhỏ thể hiện sự đoàn kết của nhân dân.",
+    "image": "https://flagcdn.com/w320/cn.png"
+  },
+  {
+    "id": "geo-capital-of-JP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Nhật Bản là thành phố nào?",
+    "answers": [
+      "Tokyo",
+      "Berlin",
+      "Roma",
+      "Madrid"
+    ],
+    "correctAnswer": "Tokyo",
+    "explanation": "Tokyo là thủ đô của Nhật Bản."
+  },
+  {
+    "id": "geo-country-from-capital-JP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Tokyo là thủ đô của quốc gia nào?",
+    "answers": [
+      "Đức",
+      "Ý",
+      "Nhật Bản",
+      "Pháp"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Tokyo là thủ đô của Nhật Bản."
+  },
+  {
+    "id": "geo-country-from-flag-JP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Đức",
+      "Ý",
+      "Nhật Bản",
+      "Pháp"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Hình tròn đỏ tượng trưng cho Mặt Trời, gắn với hình ảnh Nhật Bản là đất nước Mặt Trời mọc. Nền trắng thể hiện sự trong sáng và chân thành.",
+    "image": "https://flagcdn.com/w320/jp.png"
+  },
+  {
+    "id": "geo-capital-of-KR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Hàn Quốc là thành phố nào?",
+    "answers": [
+      "Abuja",
+      "Seoul",
+      "Cairo",
+      "Pretoria"
+    ],
+    "correctAnswer": "Seoul",
+    "explanation": "Seoul là thủ đô của Hàn Quốc."
+  },
+  {
+    "id": "geo-country-from-capital-KR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Seoul là thủ đô của quốc gia nào?",
+    "answers": [
+      "Na Uy",
+      "Thụy Điển",
+      "Phần Lan",
+      "Hàn Quốc"
+    ],
+    "correctAnswer": "Hàn Quốc",
+    "explanation": "Seoul là thủ đô của Hàn Quốc."
+  },
+  {
+    "id": "geo-country-from-flag-KR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Na Uy",
+      "Thụy Điển",
+      "Phần Lan",
+      "Hàn Quốc"
+    ],
+    "correctAnswer": "Hàn Quốc",
+    "explanation": "Biểu tượng thái cực ở trung tâm thể hiện sự cân bằng của các lực đối lập. Bốn quẻ màu đen đại diện cho những nguyên lý cơ bản của tự nhiên.",
+    "image": "https://flagcdn.com/w320/kr.png"
+  },
+  {
+    "id": "geo-capital-of-MN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Mông Cổ là thành phố nào?",
+    "answers": [
+      "Havana",
+      "Brasília",
+      "Buenos Aires",
+      "Ulaanbaatar"
+    ],
+    "correctAnswer": "Ulaanbaatar",
+    "explanation": "Ulaanbaatar là thủ đô của Mông Cổ."
+  },
+  {
+    "id": "geo-country-from-capital-MN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Ulaanbaatar là thủ đô của quốc gia nào?",
+    "answers": [
+      "Campuchia",
+      "Mông Cổ",
+      "Thái Lan",
+      "Lào"
+    ],
+    "correctAnswer": "Mông Cổ",
+    "explanation": "Ulaanbaatar là thủ đô của Mông Cổ."
+  },
+  {
+    "id": "geo-country-from-flag-MN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Campuchia",
+      "Mông Cổ",
+      "Thái Lan",
+      "Lào"
+    ],
+    "correctAnswer": "Mông Cổ",
+    "explanation": "Biểu tượng Soyombo chứa các hình Mặt Trời, Mặt Trăng, lửa và những yếu tố triết học, thể hiện độc lập, sự trường tồn và cân bằng.",
+    "image": "https://flagcdn.com/w320/mn.png"
+  },
+  {
+    "id": "geo-capital-of-IN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Ấn Độ là thành phố nào?",
+    "answers": [
+      "Jakarta",
+      "Manila",
+      "Bandar Seri Begawan",
+      "New Delhi"
+    ],
+    "correctAnswer": "New Delhi",
+    "explanation": "New Delhi là thủ đô của Ấn Độ."
+  },
+  {
+    "id": "geo-country-from-capital-IN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "New Delhi là thủ đô của quốc gia nào?",
+    "answers": [
+      "Tây Ban Nha",
+      "Ấn Độ",
+      "Đức",
+      "Ý"
+    ],
+    "correctAnswer": "Ấn Độ",
+    "explanation": "New Delhi là thủ đô của Ấn Độ."
+  },
+  {
+    "id": "geo-country-from-flag-IN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Tây Ban Nha",
+      "Ấn Độ",
+      "Đức",
+      "Ý"
+    ],
+    "correctAnswer": "Ấn Độ",
+    "explanation": "Màu nghệ tây gắn với lòng can đảm, màu trắng với hòa bình, màu xanh với sự sống. Bánh xe Ashoka 24 nan tượng trưng cho luật pháp và sự vận động.",
+    "image": "https://flagcdn.com/w320/in.png"
+  },
+  {
+    "id": "geo-capital-of-PK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Pakistan là thành phố nào?",
+    "answers": [
+      "Viêng Chăn",
+      "Islamabad",
+      "Hà Nội",
+      "Bangkok"
+    ],
+    "correctAnswer": "Islamabad",
+    "explanation": "Islamabad là thủ đô của Pakistan."
+  },
+  {
+    "id": "geo-country-from-capital-PK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Islamabad là thủ đô của quốc gia nào?",
+    "answers": [
+      "Campuchia",
+      "Malaysia",
+      "Singapore",
+      "Pakistan"
+    ],
+    "correctAnswer": "Pakistan",
+    "explanation": "Islamabad là thủ đô của Pakistan."
+  },
+  {
+    "id": "geo-country-from-flag-PK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Campuchia",
+      "Malaysia",
+      "Singapore",
+      "Pakistan"
+    ],
+    "correctAnswer": "Pakistan",
+    "explanation": "Nền xanh và trăng lưỡi liềm thể hiện truyền thống Hồi giáo. Dải trắng đại diện cho các cộng đồng tôn giáo thiểu số; ngôi sao tượng trưng cho ánh sáng và tri thức.",
+    "image": "https://flagcdn.com/w320/pk.png"
+  },
+  {
+    "id": "geo-capital-of-BD",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Bangladesh là thành phố nào?",
+    "answers": [
+      "Dhaka",
+      "Rabat",
+      "Canberra",
+      "Wellington"
+    ],
+    "correctAnswer": "Dhaka",
+    "explanation": "Dhaka là thủ đô của Bangladesh."
+  },
+  {
+    "id": "geo-country-from-capital-BD",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Dhaka là thủ đô của quốc gia nào?",
+    "answers": [
+      "Chile",
+      "Peru",
+      "Bangladesh",
+      "Argentina"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Dhaka là thủ đô của Bangladesh."
+  },
+  {
+    "id": "geo-country-from-flag-BD",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Chile",
+      "Peru",
+      "Bangladesh",
+      "Argentina"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Hình tròn đỏ tượng trưng cho Mặt Trời mọc và sự hy sinh trong cuộc đấu tranh giành độc lập. Nền xanh thể hiện thiên nhiên tươi tốt.",
+    "image": "https://flagcdn.com/w320/bd.png"
+  },
+  {
+    "id": "geo-capital-of-NP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Nepal là thành phố nào?",
+    "answers": [
+      "Kathmandu",
+      "Santiago",
+      "Lima",
+      "Bogotá"
+    ],
+    "correctAnswer": "Kathmandu",
+    "explanation": "Kathmandu là thủ đô của Nepal."
+  },
+  {
+    "id": "geo-country-from-capital-NP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Kathmandu là thủ đô của quốc gia nào?",
+    "answers": [
+      "Nam Phi",
+      "Nigeria",
+      "Nepal",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Nepal",
+    "explanation": "Kathmandu là thủ đô của Nepal."
+  },
+  {
+    "id": "geo-country-from-flag-NP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Nam Phi",
+      "Nigeria",
+      "Nepal",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Nepal",
+    "explanation": "Hai hình tam giác tạo nên quốc kỳ quốc gia duy nhất không phải hình chữ nhật. Mặt Trăng và Mặt Trời thể hiện mong muốn Nepal tồn tại lâu bền.",
+    "image": "https://flagcdn.com/w320/np.png"
+  },
+  {
+    "id": "geo-capital-of-SA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Ả Rập Xê Út là thành phố nào?",
+    "answers": [
+      "Seoul",
+      "Ulaanbaatar",
+      "Riyadh",
+      "Tokyo"
+    ],
+    "correctAnswer": "Riyadh",
+    "explanation": "Riyadh là thủ đô của Ả Rập Xê Út."
+  },
+  {
+    "id": "geo-country-from-capital-SA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Riyadh là thủ đô của quốc gia nào?",
+    "answers": [
+      "Ả Rập Xê Út",
+      "Peru",
+      "Colombia",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Ả Rập Xê Út",
+    "explanation": "Riyadh là thủ đô của Ả Rập Xê Út."
+  },
+  {
+    "id": "geo-country-from-flag-SA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Ả Rập Xê Út",
+      "Peru",
+      "Colombia",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Ả Rập Xê Út",
+    "explanation": "Nền xanh và dòng chữ Shahada thể hiện nền tảng Hồi giáo của quốc gia. Thanh kiếm tượng trưng cho công lý và sức mạnh.",
+    "image": "https://flagcdn.com/w320/sa.png"
+  },
+  {
+    "id": "geo-capital-of-AE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Các Tiểu vương quốc Ả Rập Thống nhất là thành phố nào?",
+    "answers": [
+      "Abu Dhabi",
+      "Ulaanbaatar",
+      "New Delhi",
+      "Islamabad"
+    ],
+    "correctAnswer": "Abu Dhabi",
+    "explanation": "Abu Dhabi là thủ đô của Các Tiểu vương quốc Ả Rập Thống nhất."
+  },
+  {
+    "id": "geo-country-from-capital-AE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Abu Dhabi là thủ đô của quốc gia nào?",
+    "answers": [
+      "Nepal",
+      "Ả Rập Xê Út",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Các Tiểu vương quốc Ả Rập Thống nhất",
+    "explanation": "Abu Dhabi là thủ đô của Các Tiểu vương quốc Ả Rập Thống nhất."
+  },
+  {
+    "id": "geo-country-from-flag-AE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Nepal",
+      "Ả Rập Xê Út",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Các Tiểu vương quốc Ả Rập Thống nhất",
+    "explanation": "Bốn màu đỏ, xanh, trắng và đen là các màu sắc Arab, thường gắn với lòng dũng cảm, hy vọng, hòa bình và sức mạnh.",
+    "image": "https://flagcdn.com/w320/ae.png"
+  },
+  {
+    "id": "geo-capital-of-TR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Thổ Nhĩ Kỳ là thành phố nào?",
+    "answers": [
+      "Ankara",
+      "Ulaanbaatar",
+      "New Delhi",
+      "Islamabad"
+    ],
+    "correctAnswer": "Ankara",
+    "explanation": "Ankara là thủ đô của Thổ Nhĩ Kỳ."
+  },
+  {
+    "id": "geo-country-from-capital-TR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Ankara là thủ đô của quốc gia nào?",
+    "answers": [
+      "Chile",
+      "Peru",
+      "Thổ Nhĩ Kỳ",
+      "Argentina"
+    ],
+    "correctAnswer": "Thổ Nhĩ Kỳ",
+    "explanation": "Ankara là thủ đô của Thổ Nhĩ Kỳ."
+  },
+  {
+    "id": "geo-country-from-flag-TR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Chile",
+      "Peru",
+      "Thổ Nhĩ Kỳ",
+      "Argentina"
+    ],
+    "correctAnswer": "Thổ Nhĩ Kỳ",
+    "explanation": "Nền đỏ cùng trăng lưỡi liềm và ngôi sao trắng là những biểu tượng gắn lâu đời với lịch sử Ottoman và Thổ Nhĩ Kỳ.",
+    "image": "https://flagcdn.com/w320/tr.png"
+  },
+  {
+    "id": "geo-capital-of-FR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Pháp là thành phố nào?",
+    "answers": [
+      "Seoul",
+      "Ulaanbaatar",
+      "Paris",
+      "Tokyo"
+    ],
+    "correctAnswer": "Paris",
+    "explanation": "Paris là thủ đô của Pháp."
+  },
+  {
+    "id": "geo-country-from-capital-FR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Paris là thủ đô của quốc gia nào?",
+    "answers": [
+      "Pháp",
+      "Ấn Độ",
+      "Pakistan",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Paris là thủ đô của Pháp."
+  },
+  {
+    "id": "geo-country-from-flag-FR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Pháp",
+      "Ấn Độ",
+      "Pakistan",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Pháp",
+    "explanation": "Ba màu xanh, trắng và đỏ gắn với lịch sử Cách mạng Pháp và các giá trị tự do, bình đẳng, bác ái.",
+    "image": "https://flagcdn.com/w320/fr.png"
+  },
+  {
+    "id": "geo-capital-of-DE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Đức là thành phố nào?",
+    "answers": [
+      "New Delhi",
+      "Islamabad",
+      "Dhaka",
+      "Berlin"
+    ],
+    "correctAnswer": "Berlin",
+    "explanation": "Berlin là thủ đô của Đức."
+  },
+  {
+    "id": "geo-country-from-capital-DE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Berlin là thủ đô của quốc gia nào?",
+    "answers": [
+      "Brazil",
+      "Đức",
+      "Mexico",
+      "Cuba"
+    ],
+    "correctAnswer": "Đức",
+    "explanation": "Berlin là thủ đô của Đức."
+  },
+  {
+    "id": "geo-country-from-flag-DE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Brazil",
+      "Đức",
+      "Mexico",
+      "Cuba"
+    ],
+    "correctAnswer": "Đức",
+    "explanation": "Ba màu đen, đỏ và vàng gắn với phong trào thống nhất và tự do của nước Đức trong lịch sử.",
+    "image": "https://flagcdn.com/w320/de.png"
+  },
+  {
+    "id": "geo-capital-of-IT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Ý là thành phố nào?",
+    "answers": [
+      "Riyadh",
+      "Roma",
+      "Dhaka",
+      "Kathmandu"
+    ],
+    "correctAnswer": "Roma",
+    "explanation": "Roma là thủ đô của Ý."
+  },
+  {
+    "id": "geo-country-from-capital-IT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Roma là thủ đô của quốc gia nào?",
+    "answers": [
+      "Na Uy",
+      "Thụy Điển",
+      "Phần Lan",
+      "Ý"
+    ],
+    "correctAnswer": "Ý",
+    "explanation": "Roma là thủ đô của Ý."
+  },
+  {
+    "id": "geo-country-from-flag-IT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Na Uy",
+      "Thụy Điển",
+      "Phần Lan",
+      "Ý"
+    ],
+    "correctAnswer": "Ý",
+    "explanation": "Ba dải xanh, trắng và đỏ là những màu sắc gắn với quá trình thống nhất nước Ý và bản sắc quốc gia.",
+    "image": "https://flagcdn.com/w320/it.png"
+  },
+  {
+    "id": "geo-capital-of-ES",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Tây Ban Nha là thành phố nào?",
+    "answers": [
+      "Ankara",
+      "Paris",
+      "Madrid",
+      "Abu Dhabi"
+    ],
+    "correctAnswer": "Madrid",
+    "explanation": "Madrid là thủ đô của Tây Ban Nha."
+  },
+  {
+    "id": "geo-country-from-capital-ES",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Madrid là thủ đô của quốc gia nào?",
+    "answers": [
+      "Tây Ban Nha",
+      "Peru",
+      "Colombia",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Madrid là thủ đô của Tây Ban Nha."
+  },
+  {
+    "id": "geo-country-from-flag-ES",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Tây Ban Nha",
+      "Peru",
+      "Colombia",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Quốc kỳ có các dải đỏ và vàng, cùng quốc huy thể hiện những vương quốc lịch sử hợp thành Tây Ban Nha.",
+    "image": "https://flagcdn.com/w320/es.png"
+  },
+  {
+    "id": "geo-capital-of-PT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Bồ Đào Nha là thành phố nào?",
+    "answers": [
+      "Stockholm",
+      "Helsinki",
+      "Lisbon",
+      "Oslo"
+    ],
+    "correctAnswer": "Lisbon",
+    "explanation": "Lisbon là thủ đô của Bồ Đào Nha."
+  },
+  {
+    "id": "geo-country-from-capital-PT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Lisbon là thủ đô của quốc gia nào?",
+    "answers": [
+      "Bồ Đào Nha",
+      "Đan Mạch",
+      "Ba Lan",
+      "Áo"
+    ],
+    "correctAnswer": "Bồ Đào Nha",
+    "explanation": "Lisbon là thủ đô của Bồ Đào Nha."
+  },
+  {
+    "id": "geo-country-from-flag-PT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Bồ Đào Nha",
+      "Đan Mạch",
+      "Ba Lan",
+      "Áo"
+    ],
+    "correctAnswer": "Bồ Đào Nha",
+    "explanation": "Quốc huy và quả cầu thiên văn gợi nhắc lịch sử hàng hải của Bồ Đào Nha. Các khiên và lâu đài gắn với quá trình hình thành, bảo vệ đất nước.",
+    "image": "https://flagcdn.com/w320/pt.png"
+  },
+  {
+    "id": "geo-capital-of-GB",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Vương quốc Anh là thành phố nào?",
+    "answers": [
+      "Canberra",
+      "London",
+      "Addis Ababa",
+      "Rabat"
+    ],
+    "correctAnswer": "London",
+    "explanation": "London là thủ đô của Vương quốc Anh."
+  },
+  {
+    "id": "geo-country-from-capital-GB",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "London là thủ đô của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Thổ Nhĩ Kỳ",
+      "Pháp",
+      "Vương quốc Anh"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "London là thủ đô của Vương quốc Anh."
+  },
+  {
+    "id": "geo-country-from-flag-GB",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Thổ Nhĩ Kỳ",
+      "Pháp",
+      "Vương quốc Anh"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Quốc kỳ kết hợp các hình thập tự gắn với Anh, Scotland và Ireland, thể hiện sự hợp nhất lịch sử của các quốc gia trong Vương quốc Anh.",
+    "image": "https://flagcdn.com/w320/gb.png"
+  },
+  {
+    "id": "geo-capital-of-IE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Ireland là thành phố nào?",
+    "answers": [
+      "Dublin",
+      "Bangkok",
+      "Viêng Chăn",
+      "Phnom Penh"
+    ],
+    "correctAnswer": "Dublin",
+    "explanation": "Dublin là thủ đô của Ireland."
+  },
+  {
+    "id": "geo-country-from-capital-IE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Dublin là thủ đô của quốc gia nào?",
+    "answers": [
+      "Thụy Sĩ",
+      "Hy Lạp",
+      "Ireland",
+      "Áo"
+    ],
+    "correctAnswer": "Ireland",
+    "explanation": "Dublin là thủ đô của Ireland."
+  },
+  {
+    "id": "geo-country-from-flag-IE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Thụy Sĩ",
+      "Hy Lạp",
+      "Ireland",
+      "Áo"
+    ],
+    "correctAnswer": "Ireland",
+    "explanation": "Màu xanh lá gắn với truyền thống Ireland, màu cam với cộng đồng theo William xứ Orange, còn màu trắng tượng trưng cho hòa bình giữa hai cộng đồng.",
+    "image": "https://flagcdn.com/w320/ie.png"
+  },
+  {
+    "id": "geo-capital-of-NO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Na Uy là thành phố nào?",
+    "answers": [
+      "Lima",
+      "Bogotá",
+      "Cairo",
+      "Oslo"
+    ],
+    "correctAnswer": "Oslo",
+    "explanation": "Oslo là thủ đô của Na Uy."
+  },
+  {
+    "id": "geo-country-from-capital-NO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Oslo là thủ đô của quốc gia nào?",
+    "answers": [
+      "Brazil",
+      "Na Uy",
+      "Mexico",
+      "Cuba"
+    ],
+    "correctAnswer": "Na Uy",
+    "explanation": "Oslo là thủ đô của Na Uy."
+  },
+  {
+    "id": "geo-country-from-flag-NO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Brazil",
+      "Na Uy",
+      "Mexico",
+      "Cuba"
+    ],
+    "correctAnswer": "Na Uy",
+    "explanation": "Chữ thập Bắc Âu thể hiện truyền thống và mối liên hệ với khu vực Scandinavia. Các màu đỏ, trắng, xanh cũng gắn với tự do.",
+    "image": "https://flagcdn.com/w320/no.png"
+  },
+  {
+    "id": "geo-capital-of-SE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Thụy Điển là thành phố nào?",
+    "answers": [
+      "Ankara",
+      "Paris",
+      "Stockholm",
+      "Abu Dhabi"
+    ],
+    "correctAnswer": "Stockholm",
+    "explanation": "Stockholm là thủ đô của Thụy Điển."
+  },
+  {
+    "id": "geo-country-from-capital-SE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Stockholm là thủ đô của quốc gia nào?",
+    "answers": [
+      "Thụy Điển",
+      "Trung Quốc",
+      "Nhật Bản",
+      "Hàn Quốc"
+    ],
+    "correctAnswer": "Thụy Điển",
+    "explanation": "Stockholm là thủ đô của Thụy Điển."
+  },
+  {
+    "id": "geo-country-from-flag-SE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Thụy Điển",
+      "Trung Quốc",
+      "Nhật Bản",
+      "Hàn Quốc"
+    ],
+    "correctAnswer": "Thụy Điển",
+    "explanation": "Chữ thập Bắc Âu thể hiện truyền thống Kitô giáo và mối liên hệ văn hóa giữa các nước Bắc Âu. Màu xanh và vàng là màu truyền thống của Thụy Điển.",
+    "image": "https://flagcdn.com/w320/se.png"
+  },
+  {
+    "id": "geo-capital-of-FI",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Phần Lan là thành phố nào?",
+    "answers": [
+      "Bắc Kinh",
+      "Helsinki",
+      "Bandar Seri Begawan",
+      "Dili"
+    ],
+    "correctAnswer": "Helsinki",
+    "explanation": "Helsinki là thủ đô của Phần Lan."
+  },
+  {
+    "id": "geo-country-from-capital-FI",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Helsinki là thủ đô của quốc gia nào?",
+    "answers": [
+      "Pakistan",
+      "Bangladesh",
+      "Nepal",
+      "Phần Lan"
+    ],
+    "correctAnswer": "Phần Lan",
+    "explanation": "Helsinki là thủ đô của Phần Lan."
+  },
+  {
+    "id": "geo-country-from-flag-FI",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Pakistan",
+      "Bangladesh",
+      "Nepal",
+      "Phần Lan"
+    ],
+    "correctAnswer": "Phần Lan",
+    "explanation": "Chữ thập xanh trên nền trắng thường gợi lên hình ảnh những hồ nước xanh và cảnh quan tuyết trắng của Phần Lan.",
+    "image": "https://flagcdn.com/w320/fi.png"
+  },
+  {
+    "id": "geo-capital-of-DK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Đan Mạch là thành phố nào?",
+    "answers": [
+      "Riyadh",
+      "Copenhagen",
+      "Dhaka",
+      "Kathmandu"
+    ],
+    "correctAnswer": "Copenhagen",
+    "explanation": "Copenhagen là thủ đô của Đan Mạch."
+  },
+  {
+    "id": "geo-country-from-capital-DK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Copenhagen là thủ đô của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Thổ Nhĩ Kỳ",
+      "Pháp",
+      "Đan Mạch"
+    ],
+    "correctAnswer": "Đan Mạch",
+    "explanation": "Copenhagen là thủ đô của Đan Mạch."
+  },
+  {
+    "id": "geo-country-from-flag-DK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Thổ Nhĩ Kỳ",
+      "Pháp",
+      "Đan Mạch"
+    ],
+    "correctAnswer": "Đan Mạch",
+    "explanation": "Chữ thập trắng trên nền đỏ là biểu tượng Kitô giáo. Quốc kỳ Đan Mạch, gọi là Dannebrog, được xem là một trong những quốc kỳ lâu đời nhất vẫn còn sử dụng.",
+    "image": "https://flagcdn.com/w320/dk.png"
+  },
+  {
+    "id": "geo-capital-of-PL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Ba Lan là thành phố nào?",
+    "answers": [
+      "Cairo",
+      "Pretoria",
+      "Warszawa",
+      "Bogotá"
+    ],
+    "correctAnswer": "Warszawa",
+    "explanation": "Warszawa là thủ đô của Ba Lan."
+  },
+  {
+    "id": "geo-country-from-capital-PL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Warszawa là thủ đô của quốc gia nào?",
+    "answers": [
+      "Ba Lan",
+      "Lào",
+      "Campuchia",
+      "Malaysia"
+    ],
+    "correctAnswer": "Ba Lan",
+    "explanation": "Warszawa là thủ đô của Ba Lan."
+  },
+  {
+    "id": "geo-country-from-flag-PL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Ba Lan",
+      "Lào",
+      "Campuchia",
+      "Malaysia"
+    ],
+    "correctAnswer": "Ba Lan",
+    "explanation": "Hai màu trắng và đỏ là màu sắc quốc gia của Ba Lan, bắt nguồn từ quốc huy đại bàng trắng trên nền đỏ.",
+    "image": "https://flagcdn.com/w320/pl.png"
+  },
+  {
+    "id": "geo-capital-of-AT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Áo là thành phố nào?",
+    "answers": [
+      "New Delhi",
+      "Viên",
+      "Seoul",
+      "Ulaanbaatar"
+    ],
+    "correctAnswer": "Viên",
+    "explanation": "Viên là thủ đô của Áo."
+  },
+  {
+    "id": "geo-country-from-capital-AT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Viên là thủ đô của quốc gia nào?",
+    "answers": [
+      "New Zealand",
+      "Việt Nam",
+      "Thái Lan",
+      "Áo"
+    ],
+    "correctAnswer": "Áo",
+    "explanation": "Viên là thủ đô của Áo."
+  },
+  {
+    "id": "geo-country-from-flag-AT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "New Zealand",
+      "Việt Nam",
+      "Thái Lan",
+      "Áo"
+    ],
+    "correctAnswer": "Áo",
+    "explanation": "Ba dải đỏ, trắng, đỏ là những màu sắc lịch sử của Áo. Đây là một trong những mẫu quốc kỳ lâu đời tại châu Âu.",
+    "image": "https://flagcdn.com/w320/at.png"
+  },
+  {
+    "id": "geo-capital-of-CH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Thụy Sĩ là thành phố nào?",
+    "answers": [
+      "Viêng Chăn",
+      "Phnom Penh",
+      "Kuala Lumpur",
+      "Bern"
+    ],
+    "correctAnswer": "Bern",
+    "explanation": "Bern là thủ đô của Thụy Sĩ."
+  },
+  {
+    "id": "geo-country-from-capital-CH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Bern là thủ đô của quốc gia nào?",
+    "answers": [
+      "Ireland",
+      "Thụy Sĩ",
+      "Bồ Đào Nha",
+      "Vương quốc Anh"
+    ],
+    "correctAnswer": "Thụy Sĩ",
+    "explanation": "Bern là thủ đô của Thụy Sĩ."
+  },
+  {
+    "id": "geo-country-from-flag-CH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Ireland",
+      "Thụy Sĩ",
+      "Bồ Đào Nha",
+      "Vương quốc Anh"
+    ],
+    "correctAnswer": "Thụy Sĩ",
+    "explanation": "Thập tự trắng trên nền đỏ là biểu tượng lịch sử của Liên bang Thụy Sĩ. Đây cũng là một trong số ít quốc kỳ có dạng hình vuông.",
+    "image": "https://flagcdn.com/w320/ch.png"
+  },
+  {
+    "id": "geo-capital-of-GR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Hy Lạp là thành phố nào?",
+    "answers": [
+      "Bắc Kinh",
+      "Athens",
+      "Bandar Seri Begawan",
+      "Dili"
+    ],
+    "correctAnswer": "Athens",
+    "explanation": "Athens là thủ đô của Hy Lạp."
+  },
+  {
+    "id": "geo-country-from-capital-GR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Athens là thủ đô của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Thổ Nhĩ Kỳ",
+      "Pháp",
+      "Hy Lạp"
+    ],
+    "correctAnswer": "Hy Lạp",
+    "explanation": "Athens là thủ đô của Hy Lạp."
+  },
+  {
+    "id": "geo-country-from-flag-GR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Thổ Nhĩ Kỳ",
+      "Pháp",
+      "Hy Lạp"
+    ],
+    "correctAnswer": "Hy Lạp",
+    "explanation": "Chữ thập thể hiện truyền thống Chính thống giáo. Chín sọc xanh trắng thường được liên hệ với khẩu hiệu đấu tranh giành độc lập của Hy Lạp.",
+    "image": "https://flagcdn.com/w320/gr.png"
+  },
+  {
+    "id": "geo-capital-of-US",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Hoa Kỳ là thành phố nào?",
+    "answers": [
+      "Bandar Seri Begawan",
+      "Dili",
+      "Washington, D.C.",
+      "Manila"
+    ],
+    "correctAnswer": "Washington, D.C.",
+    "explanation": "Washington, D.C. là thủ đô của Hoa Kỳ."
+  },
+  {
+    "id": "geo-country-from-capital-US",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Washington, D.C. là thủ đô của quốc gia nào?",
+    "answers": [
+      "Hoa Kỳ",
+      "Lào",
+      "Campuchia",
+      "Malaysia"
+    ],
+    "correctAnswer": "Hoa Kỳ",
+    "explanation": "Washington, D.C. là thủ đô của Hoa Kỳ."
+  },
+  {
+    "id": "geo-country-from-flag-US",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Hoa Kỳ",
+      "Lào",
+      "Campuchia",
+      "Malaysia"
+    ],
+    "correctAnswer": "Hoa Kỳ",
+    "explanation": "Năm mươi ngôi sao đại diện cho 50 tiểu bang. Mười ba sọc đỏ trắng đại diện cho 13 thuộc địa ban đầu đã tuyên bố độc lập.",
+    "image": "https://flagcdn.com/w320/us.png"
+  },
+  {
+    "id": "geo-capital-of-CA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Canada là thành phố nào?",
+    "answers": [
+      "Buenos Aires",
+      "Santiago",
+      "Ottawa",
+      "Brasília"
+    ],
+    "correctAnswer": "Ottawa",
+    "explanation": "Ottawa là thủ đô của Canada."
+  },
+  {
+    "id": "geo-country-from-capital-CA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Ottawa là thủ đô của quốc gia nào?",
+    "answers": [
+      "Canada",
+      "Ấn Độ",
+      "Pakistan",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Ottawa là thủ đô của Canada."
+  },
+  {
+    "id": "geo-country-from-flag-CA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Canada",
+      "Ấn Độ",
+      "Pakistan",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Lá phong là biểu tượng quốc gia nổi bật của Canada. Hai màu đỏ và trắng là các màu sắc quốc gia chính thức.",
+    "image": "https://flagcdn.com/w320/ca.png"
+  },
+  {
+    "id": "geo-capital-of-MX",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Mexico là thành phố nào?",
+    "answers": [
+      "Canberra",
+      "Thành phố Mexico",
+      "Addis Ababa",
+      "Rabat"
+    ],
+    "correctAnswer": "Thành phố Mexico",
+    "explanation": "Thành phố Mexico là thủ đô của Mexico."
+  },
+  {
+    "id": "geo-country-from-capital-MX",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Thành phố Mexico là thủ đô của quốc gia nào?",
+    "answers": [
+      "New Zealand",
+      "Việt Nam",
+      "Thái Lan",
+      "Mexico"
+    ],
+    "correctAnswer": "Mexico",
+    "explanation": "Thành phố Mexico là thủ đô của Mexico."
+  },
+  {
+    "id": "geo-country-from-flag-MX",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "New Zealand",
+      "Việt Nam",
+      "Thái Lan",
+      "Mexico"
+    ],
+    "correctAnswer": "Mexico",
+    "explanation": "Quốc huy có hình đại bàng ngậm rắn đứng trên cây xương rồng, bắt nguồn từ truyền thuyết về sự hình thành kinh đô của người Aztec.",
+    "image": "https://flagcdn.com/w320/mx.png"
+  },
+  {
+    "id": "geo-capital-of-CU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Cuba là thành phố nào?",
+    "answers": [
+      "Cairo",
+      "Pretoria",
+      "Havana",
+      "Bogotá"
+    ],
+    "correctAnswer": "Havana",
+    "explanation": "Havana là thủ đô của Cuba."
+  },
+  {
+    "id": "geo-country-from-capital-CU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Havana là thủ đô của quốc gia nào?",
+    "answers": [
+      "Cuba",
+      "Úc",
+      "New Zealand",
+      "Việt Nam"
+    ],
+    "correctAnswer": "Cuba",
+    "explanation": "Havana là thủ đô của Cuba."
+  },
+  {
+    "id": "geo-country-from-flag-CU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Cuba",
+      "Úc",
+      "New Zealand",
+      "Việt Nam"
+    ],
+    "correctAnswer": "Cuba",
+    "explanation": "Ba sọc xanh đại diện cho các khu vực lịch sử, các sọc trắng gắn với lý tưởng độc lập. Tam giác đỏ và ngôi sao trắng thể hiện tự do và sự hy sinh.",
+    "image": "https://flagcdn.com/w320/cu.png"
+  },
+  {
+    "id": "geo-capital-of-BR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Brazil là thành phố nào?",
+    "answers": [
+      "Buenos Aires",
+      "Santiago",
+      "Brasília",
+      "Havana"
+    ],
+    "correctAnswer": "Brasília",
+    "explanation": "Brasília là thủ đô của Brazil."
+  },
+  {
+    "id": "geo-country-from-capital-BR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Brasília là thủ đô của quốc gia nào?",
+    "answers": [
+      "Brazil",
+      "Lào",
+      "Campuchia",
+      "Malaysia"
+    ],
+    "correctAnswer": "Brazil",
+    "explanation": "Brasília là thủ đô của Brazil."
+  },
+  {
+    "id": "geo-country-from-flag-BR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Brazil",
+      "Lào",
+      "Campuchia",
+      "Malaysia"
+    ],
+    "correctAnswer": "Brazil",
+    "explanation": "Nền xanh và hình thoi vàng gắn với lịch sử hoàng gia Brazil. Quả cầu xanh thể hiện bầu trời, các ngôi sao đại diện cho các đơn vị hành chính của đất nước.",
+    "image": "https://flagcdn.com/w320/br.png"
+  },
+  {
+    "id": "geo-capital-of-AR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Argentina là thành phố nào?",
+    "answers": [
+      "Riyadh",
+      "Abu Dhabi",
+      "Ankara",
+      "Buenos Aires"
+    ],
+    "correctAnswer": "Buenos Aires",
+    "explanation": "Buenos Aires là thủ đô của Argentina."
+  },
+  {
+    "id": "geo-country-from-capital-AR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Buenos Aires là thủ đô của quốc gia nào?",
+    "answers": [
+      "Ý",
+      "Argentina",
+      "Pháp",
+      "Đức"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Buenos Aires là thủ đô của Argentina."
+  },
+  {
+    "id": "geo-country-from-flag-AR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Ý",
+      "Argentina",
+      "Pháp",
+      "Đức"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Hai dải xanh da trời và dải trắng gắn với phong trào độc lập Argentina. Hình Mặt Trời tháng Năm tượng trưng cho Cách mạng tháng Năm năm 1810.",
+    "image": "https://flagcdn.com/w320/ar.png"
+  },
+  {
+    "id": "geo-capital-of-CL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Chile là thành phố nào?",
+    "answers": [
+      "Lima",
+      "Bogotá",
+      "Cairo",
+      "Santiago"
+    ],
+    "correctAnswer": "Santiago",
+    "explanation": "Santiago là thủ đô của Chile."
+  },
+  {
+    "id": "geo-country-from-capital-CL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Santiago là thủ đô của quốc gia nào?",
+    "answers": [
+      "Cuba",
+      "Chile",
+      "Canada",
+      "Mexico"
+    ],
+    "correctAnswer": "Chile",
+    "explanation": "Santiago là thủ đô của Chile."
+  },
+  {
+    "id": "geo-country-from-flag-CL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Cuba",
+      "Chile",
+      "Canada",
+      "Mexico"
+    ],
+    "correctAnswer": "Chile",
+    "explanation": "Ngôi sao trắng thể hiện sự dẫn đường và thống nhất. Màu xanh gắn với bầu trời, trắng với dãy Andes, đỏ với sự hy sinh vì độc lập.",
+    "image": "https://flagcdn.com/w320/cl.png"
+  },
+  {
+    "id": "geo-capital-of-PE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Peru là thành phố nào?",
+    "answers": [
+      "Canberra",
+      "Wellington",
+      "Hà Nội",
+      "Lima"
+    ],
+    "correctAnswer": "Lima",
+    "explanation": "Lima là thủ đô của Peru."
+  },
+  {
+    "id": "geo-country-from-capital-PE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Lima là thủ đô của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Peru",
+      "Nepal",
+      "Ả Rập Xê Út"
+    ],
+    "correctAnswer": "Peru",
+    "explanation": "Lima là thủ đô của Peru."
+  },
+  {
+    "id": "geo-country-from-flag-PE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Peru",
+      "Nepal",
+      "Ả Rập Xê Út"
+    ],
+    "correctAnswer": "Peru",
+    "explanation": "Hai màu đỏ và trắng gắn với quá trình giành độc lập và bản sắc quốc gia Peru.",
+    "image": "https://flagcdn.com/w320/pe.png"
+  },
+  {
+    "id": "geo-capital-of-CO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Colombia là thành phố nào?",
+    "answers": [
+      "Bogotá",
+      "Viên",
+      "Bern",
+      "Athens"
+    ],
+    "correctAnswer": "Bogotá",
+    "explanation": "Bogotá là thủ đô của Colombia."
+  },
+  {
+    "id": "geo-country-from-capital-CO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Bogotá là thủ đô của quốc gia nào?",
+    "answers": [
+      "Singapore",
+      "Indonesia",
+      "Colombia",
+      "Malaysia"
+    ],
+    "correctAnswer": "Colombia",
+    "explanation": "Bogotá là thủ đô của Colombia."
+  },
+  {
+    "id": "geo-country-from-flag-CO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Singapore",
+      "Indonesia",
+      "Colombia",
+      "Malaysia"
+    ],
+    "correctAnswer": "Colombia",
+    "explanation": "Màu vàng thường gắn với tài nguyên và ánh sáng, xanh với biển và sông, đỏ với lòng dũng cảm và sự hy sinh trong lịch sử.",
+    "image": "https://flagcdn.com/w320/co.png"
+  },
+  {
+    "id": "geo-capital-of-EG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Ai Cập là thành phố nào?",
+    "answers": [
+      "Washington, D.C.",
+      "Ottawa",
+      "Cairo",
+      "Athens"
+    ],
+    "correctAnswer": "Cairo",
+    "explanation": "Cairo là thủ đô của Ai Cập."
+  },
+  {
+    "id": "geo-country-from-capital-EG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Cairo là thủ đô của quốc gia nào?",
+    "answers": [
+      "Ai Cập",
+      "Vương quốc Anh",
+      "Ireland",
+      "Na Uy"
+    ],
+    "correctAnswer": "Ai Cập",
+    "explanation": "Cairo là thủ đô của Ai Cập."
+  },
+  {
+    "id": "geo-country-from-flag-EG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Ai Cập",
+      "Vương quốc Anh",
+      "Ireland",
+      "Na Uy"
+    ],
+    "correctAnswer": "Ai Cập",
+    "explanation": "Ba dải đỏ, trắng, đen gắn với lịch sử hiện đại của Ai Cập và thế giới Arab. Đại bàng Saladin ở giữa là biểu tượng của sức mạnh và chủ quyền.",
+    "image": "https://flagcdn.com/w320/eg.png"
+  },
+  {
+    "id": "geo-capital-of-ZA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Nam Phi là thành phố nào?",
+    "answers": [
+      "New Delhi",
+      "Pretoria",
+      "Seoul",
+      "Ulaanbaatar"
+    ],
+    "correctAnswer": "Pretoria",
+    "explanation": "Pretoria là thủ đô của Nam Phi."
+  },
+  {
+    "id": "geo-country-from-capital-ZA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Pretoria là thủ đô của quốc gia nào?",
+    "answers": [
+      "Cuba",
+      "Brazil",
+      "Argentina",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Nam Phi",
+    "explanation": "Pretoria là thủ đô của Nam Phi."
+  },
+  {
+    "id": "geo-country-from-flag-ZA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Cuba",
+      "Brazil",
+      "Argentina",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Nam Phi",
+    "explanation": "Hình chữ Y thể hiện sự hội tụ của nhiều cộng đồng để cùng tiến về phía trước. Các màu sắc phản ánh nhiều truyền thống lịch sử của Nam Phi.",
+    "image": "https://flagcdn.com/w320/za.png"
+  },
+  {
+    "id": "geo-capital-of-NG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Nigeria là thành phố nào?",
+    "answers": [
+      "Jakarta",
+      "Manila",
+      "Bandar Seri Begawan",
+      "Abuja"
+    ],
+    "correctAnswer": "Abuja",
+    "explanation": "Abuja là thủ đô của Nigeria."
+  },
+  {
+    "id": "geo-country-from-capital-NG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Abuja là thủ đô của quốc gia nào?",
+    "answers": [
+      "Kenya",
+      "Nigeria",
+      "Ai Cập",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Nigeria",
+    "explanation": "Abuja là thủ đô của Nigeria."
+  },
+  {
+    "id": "geo-country-from-flag-NG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Kenya",
+      "Nigeria",
+      "Ai Cập",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Nigeria",
+    "explanation": "Hai dải xanh tượng trưng cho nông nghiệp và tài nguyên thiên nhiên, còn dải trắng thể hiện hòa bình và đoàn kết.",
+    "image": "https://flagcdn.com/w320/ng.png"
+  },
+  {
+    "id": "geo-capital-of-KE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của Kenya là thành phố nào?",
+    "answers": [
+      "Dhaka",
+      "Kathmandu",
+      "Nairobi",
+      "Islamabad"
+    ],
+    "correctAnswer": "Nairobi",
+    "explanation": "Nairobi là thủ đô của Kenya."
+  },
+  {
+    "id": "geo-country-from-capital-KE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "hard",
+    "question": "Nairobi là thủ đô của quốc gia nào?",
+    "answers": [
+      "Kenya",
+      "Mexico",
+      "Cuba",
+      "Brazil"
+    ],
+    "correctAnswer": "Kenya",
+    "explanation": "Nairobi là thủ đô của Kenya."
+  },
+  {
+    "id": "geo-country-from-flag-KE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Kenya",
+      "Mexico",
+      "Cuba",
+      "Brazil"
+    ],
+    "correctAnswer": "Kenya",
+    "explanation": "Màu đen đại diện cho nhân dân, đỏ gắn với cuộc đấu tranh giành tự do, xanh với thiên nhiên. Khiên và giáo Maasai tượng trưng cho việc bảo vệ đất nước.",
+    "image": "https://flagcdn.com/w320/ke.png"
+  },
+  {
+    "id": "geo-capital-of-ET",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Ethiopia là thành phố nào?",
+    "answers": [
+      "Thành phố Mexico",
+      "Addis Ababa",
+      "Washington, D.C.",
+      "Ottawa"
+    ],
+    "correctAnswer": "Addis Ababa",
+    "explanation": "Addis Ababa là thủ đô của Ethiopia."
+  },
+  {
+    "id": "geo-country-from-capital-ET",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Addis Ababa là thủ đô của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Thổ Nhĩ Kỳ",
+      "Pháp",
+      "Ethiopia"
+    ],
+    "correctAnswer": "Ethiopia",
+    "explanation": "Addis Ababa là thủ đô của Ethiopia."
+  },
+  {
+    "id": "geo-country-from-flag-ET",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "easy",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Thổ Nhĩ Kỳ",
+      "Pháp",
+      "Ethiopia"
+    ],
+    "correctAnswer": "Ethiopia",
+    "explanation": "Ba màu xanh lá, vàng và đỏ có ảnh hưởng lớn đến phong trào Liên Phi. Ngôi sao ở trung tâm thể hiện sự đoàn kết và bình đẳng.",
+    "image": "https://flagcdn.com/w320/et.png"
+  },
+  {
+    "id": "geo-capital-of-MA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "hard",
+    "question": "Thủ đô của Maroc là thành phố nào?",
+    "answers": [
+      "Rabat",
+      "Paris",
+      "Berlin",
+      "Roma"
+    ],
+    "correctAnswer": "Rabat",
+    "explanation": "Rabat là thủ đô của Maroc."
+  },
+  {
+    "id": "geo-country-from-capital-MA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Rabat là thủ đô của quốc gia nào?",
+    "answers": [
+      "Argentina",
+      "Chile",
+      "Maroc",
+      "Brazil"
+    ],
+    "correctAnswer": "Maroc",
+    "explanation": "Rabat là thủ đô của Maroc."
+  },
+  {
+    "id": "geo-country-from-flag-MA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Argentina",
+      "Chile",
+      "Maroc",
+      "Brazil"
+    ],
+    "correctAnswer": "Maroc",
+    "explanation": "Nền đỏ là màu sắc lịch sử của hoàng gia Maroc. Ngôi sao năm cánh màu xanh thường được gọi là Ấn triện Solomon.",
+    "image": "https://flagcdn.com/w320/ma.png"
+  },
+  {
+    "id": "geo-capital-of-AU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "easy",
+    "question": "Thủ đô của Úc là thành phố nào?",
+    "answers": [
+      "Canberra",
+      "Dili",
+      "Bắc Kinh",
+      "Tokyo"
+    ],
+    "correctAnswer": "Canberra",
+    "explanation": "Canberra là thủ đô của Úc."
+  },
+  {
+    "id": "geo-country-from-capital-AU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "medium",
+    "question": "Canberra là thủ đô của quốc gia nào?",
+    "answers": [
+      "Thái Lan",
+      "Lào",
+      "Úc",
+      "Việt Nam"
+    ],
+    "correctAnswer": "Úc",
+    "explanation": "Canberra là thủ đô của Úc."
+  },
+  {
+    "id": "geo-country-from-flag-AU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "hard",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "Thái Lan",
+      "Lào",
+      "Úc",
+      "Việt Nam"
+    ],
+    "correctAnswer": "Úc",
+    "explanation": "Biểu tượng Union Jack thể hiện mối liên hệ lịch sử với Anh. Ngôi sao Liên bang và chòm sao Nam Thập Tự đại diện cho Australia và vị trí ở Nam bán cầu.",
+    "image": "https://flagcdn.com/w320/au.png"
+  },
+  {
+    "id": "geo-capital-of-NZ",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "capital-from-country",
+    "difficulty": "medium",
+    "question": "Thủ đô của New Zealand là thành phố nào?",
+    "answers": [
+      "Dhaka",
+      "Kathmandu",
+      "Wellington",
+      "Islamabad"
+    ],
+    "correctAnswer": "Wellington",
+    "explanation": "Wellington là thủ đô của New Zealand."
+  },
+  {
+    "id": "geo-country-from-capital-NZ",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-capital",
+    "difficulty": "easy",
+    "question": "Wellington là thủ đô của quốc gia nào?",
+    "answers": [
+      "New Zealand",
+      "Trung Quốc",
+      "Nhật Bản",
+      "Hàn Quốc"
+    ],
+    "correctAnswer": "New Zealand",
+    "explanation": "Wellington là thủ đô của New Zealand."
+  },
+  {
+    "id": "geo-country-from-flag-NZ",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "questionType": "country-from-flag",
+    "difficulty": "medium",
+    "question": "Đây là quốc kỳ của quốc gia nào?",
+    "answers": [
+      "New Zealand",
+      "Trung Quốc",
+      "Nhật Bản",
+      "Hàn Quốc"
+    ],
+    "correctAnswer": "New Zealand",
+    "explanation": "Union Jack thể hiện mối liên hệ lịch sử với Anh. Bốn ngôi sao đỏ của chòm Nam Thập Tự thể hiện vị trí của New Zealand ở Nam bán cầu.",
+    "image": "https://flagcdn.com/w320/nz.png"
+  },
+  {
+    "id": "geo-country-same-continent-VN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Việt Nam?",
+    "answers": [
+      "Mexico",
+      "Kenya",
+      "Nhật Bản",
+      "Ethiopia"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Việt Nam và Nhật Bản đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-VN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Việt Nam?",
+    "answers": [
+      "Brunei",
+      "Nam Phi",
+      "Phần Lan",
+      "Pháp"
+    ],
+    "correctAnswer": "Brunei",
+    "explanation": "Việt Nam và Brunei đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-VN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Na Uy - Helsinki",
+      "Nhật Bản - New Delhi",
+      "Việt Nam - Hà Nội",
+      "Ấn Độ - Islamabad"
+    ],
+    "correctAnswer": "Việt Nam - Hà Nội",
+    "explanation": "Hà Nội là thủ đô của Việt Nam."
+  },
+  {
+    "id": "geo-country-same-continent-TH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Thái Lan?",
+    "answers": [
+      "Đan Mạch",
+      "Ireland",
+      "Nhật Bản",
+      "Na Uy"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Thái Lan và Nhật Bản đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-TH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Thái Lan?",
+    "answers": [
+      "Việt Nam",
+      "Mexico",
+      "Argentina",
+      "Hy Lạp"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Thái Lan và Việt Nam đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-TH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Thụy Sĩ - Washington, D.C.",
+      "Mông Cổ - Dhaka",
+      "Thái Lan - Bangkok",
+      "Maroc - Canberra"
+    ],
+    "correctAnswer": "Thái Lan - Bangkok",
+    "explanation": "Bangkok là thủ đô của Thái Lan."
+  },
+  {
+    "id": "geo-country-same-continent-LA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Lào?",
+    "answers": [
+      "Ai Cập",
+      "Phần Lan",
+      "Ba Lan",
+      "Ấn Độ"
+    ],
+    "correctAnswer": "Ấn Độ",
+    "explanation": "Lào và Ấn Độ đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-LA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Lào?",
+    "answers": [
+      "Na Uy",
+      "Brunei",
+      "Maroc",
+      "Đan Mạch"
+    ],
+    "correctAnswer": "Brunei",
+    "explanation": "Lào và Brunei đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-LA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ả Rập Xê Út - Abu Dhabi",
+      "Brunei - Bắc Kinh",
+      "Đông Timor - Seoul",
+      "Lào - Viêng Chăn"
+    ],
+    "correctAnswer": "Lào - Viêng Chăn",
+    "explanation": "Viêng Chăn là thủ đô của Lào."
+  },
+  {
+    "id": "geo-country-same-continent-KH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Campuchia?",
+    "answers": [
+      "Ba Lan",
+      "Đan Mạch",
+      "Bồ Đào Nha",
+      "Ấn Độ"
+    ],
+    "correctAnswer": "Ấn Độ",
+    "explanation": "Campuchia và Ấn Độ đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-KH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Campuchia?",
+    "answers": [
+      "Thổ Nhĩ Kỳ",
+      "Philippines",
+      "Nigeria",
+      "Na Uy"
+    ],
+    "correctAnswer": "Philippines",
+    "explanation": "Campuchia và Philippines đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-KH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Hàn Quốc - Ulaanbaatar",
+      "Tây Ban Nha - London",
+      "Hoa Kỳ - Havana",
+      "Campuchia - Phnom Penh"
+    ],
+    "correctAnswer": "Campuchia - Phnom Penh",
+    "explanation": "Phnom Penh là thủ đô của Campuchia."
+  },
+  {
+    "id": "geo-country-same-continent-MY",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Malaysia?",
+    "answers": [
+      "Việt Nam",
+      "Thụy Điển",
+      "Brazil",
+      "Phần Lan"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Malaysia và Việt Nam đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-MY",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Malaysia?",
+    "answers": [
+      "Mông Cổ",
+      "Hàn Quốc",
+      "Indonesia",
+      "Maroc"
+    ],
+    "correctAnswer": "Indonesia",
+    "explanation": "Malaysia và Indonesia đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-MY",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Malaysia - Kuala Lumpur",
+      "Ai Cập - Pretoria",
+      "Nigeria - Addis Ababa",
+      "Ấn Độ - Kathmandu"
+    ],
+    "correctAnswer": "Malaysia - Kuala Lumpur",
+    "explanation": "Kuala Lumpur là thủ đô của Malaysia."
+  },
+  {
+    "id": "geo-country-same-continent-SG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Singapore?",
+    "answers": [
+      "Mông Cổ",
+      "Thụy Điển",
+      "Ireland",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Mông Cổ",
+    "explanation": "Singapore và Mông Cổ đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-SG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Singapore?",
+    "answers": [
+      "Canada",
+      "Ireland",
+      "Brunei",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Brunei",
+    "explanation": "Singapore và Brunei đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-SG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Singapore - Singapore",
+      "Maroc - Canberra",
+      "Phần Lan - Warszawa",
+      "Mông Cổ - Dhaka"
+    ],
+    "correctAnswer": "Singapore - Singapore",
+    "explanation": "Singapore là thủ đô của Singapore."
+  },
+  {
+    "id": "geo-country-same-continent-ID",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Indonesia?",
+    "answers": [
+      "Đan Mạch",
+      "Thổ Nhĩ Kỳ",
+      "Vương quốc Anh",
+      "Na Uy"
+    ],
+    "correctAnswer": "Thổ Nhĩ Kỳ",
+    "explanation": "Indonesia và Thổ Nhĩ Kỳ đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-ID",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Indonesia?",
+    "answers": [
+      "Mông Cổ",
+      "Brazil",
+      "Thổ Nhĩ Kỳ",
+      "Việt Nam"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Indonesia và Việt Nam đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-ID",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Đan Mạch - Bern",
+      "Indonesia - Jakarta",
+      "Đức - Roma",
+      "Canada - Havana"
+    ],
+    "correctAnswer": "Indonesia - Jakarta",
+    "explanation": "Jakarta là thủ đô của Indonesia."
+  },
+  {
+    "id": "geo-country-same-continent-PH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Philippines?",
+    "answers": [
+      "Ba Lan",
+      "Tây Ban Nha",
+      "Lào",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Lào",
+    "explanation": "Philippines và Lào đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-PH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Philippines?",
+    "answers": [
+      "Việt Nam",
+      "Pháp",
+      "Áo",
+      "Ả Rập Xê Út"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Philippines và Việt Nam đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-PH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Thái Lan - Phnom Penh",
+      "Vương quốc Anh - Stockholm",
+      "Philippines - Manila",
+      "Thụy Sĩ - Athens"
+    ],
+    "correctAnswer": "Philippines - Manila",
+    "explanation": "Manila là thủ đô của Philippines."
+  },
+  {
+    "id": "geo-country-same-continent-BN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Brunei?",
+    "answers": [
+      "Thụy Sĩ",
+      "Vương quốc Anh",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Ba Lan"
+    ],
+    "correctAnswer": "Các Tiểu vương quốc Ả Rập Thống nhất",
+    "explanation": "Brunei và Các Tiểu vương quốc Ả Rập Thống nhất đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-BN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Brunei?",
+    "answers": [
+      "Việt Nam",
+      "Mexico",
+      "Argentina",
+      "Hy Lạp"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Brunei và Việt Nam đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-BN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Thụy Sĩ - Washington, D.C.",
+      "Mông Cổ - Dhaka",
+      "Brunei - Bandar Seri Begawan",
+      "Maroc - Canberra"
+    ],
+    "correctAnswer": "Brunei - Bandar Seri Begawan",
+    "explanation": "Bandar Seri Begawan là thủ đô của Brunei."
+  },
+  {
+    "id": "geo-country-same-continent-TL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Đông Timor?",
+    "answers": [
+      "Phần Lan",
+      "Pháp",
+      "Nhật Bản",
+      "Nam Phi"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Đông Timor và Nhật Bản đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-TL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Đông Timor?",
+    "answers": [
+      "Việt Nam",
+      "Bangladesh",
+      "Ai Cập",
+      "Nepal"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Đông Timor và Việt Nam đều thuộc khu vực Đông Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-TL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Pháp - Roma",
+      "Việt Nam - Phnom Penh",
+      "Đông Timor - Dili",
+      "Kenya - Addis Ababa"
+    ],
+    "correctAnswer": "Đông Timor - Dili",
+    "explanation": "Dili là thủ đô của Đông Timor."
+  },
+  {
+    "id": "geo-country-same-continent-CN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Trung Quốc?",
+    "answers": [
+      "Brazil",
+      "Thổ Nhĩ Kỳ",
+      "Ireland",
+      "Na Uy"
+    ],
+    "correctAnswer": "Thổ Nhĩ Kỳ",
+    "explanation": "Trung Quốc và Thổ Nhĩ Kỳ đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-CN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Trung Quốc?",
+    "answers": [
+      "Canada",
+      "Ireland",
+      "Indonesia",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Trung Quốc và Nhật Bản đều thuộc khu vực Đông Á."
+  },
+  {
+    "id": "geo-country-capital-pair-CN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "New Zealand - Viêng Chăn",
+      "Trung Quốc - Bắc Kinh",
+      "Bangladesh - Kathmandu",
+      "Thổ Nhĩ Kỳ - Berlin"
+    ],
+    "correctAnswer": "Trung Quốc - Bắc Kinh",
+    "explanation": "Bắc Kinh là thủ đô của Trung Quốc."
+  },
+  {
+    "id": "geo-country-same-continent-JP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Nhật Bản?",
+    "answers": [
+      "Việt Nam",
+      "Đan Mạch",
+      "Hy Lạp",
+      "Argentina"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Nhật Bản và Việt Nam đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-JP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Nhật Bản?",
+    "answers": [
+      "Singapore",
+      "Indonesia",
+      "Trung Quốc",
+      "Thụy Điển"
+    ],
+    "correctAnswer": "Trung Quốc",
+    "explanation": "Nhật Bản và Trung Quốc đều thuộc khu vực Đông Á."
+  },
+  {
+    "id": "geo-country-capital-pair-JP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Nhật Bản - Tokyo",
+      "Lào - Phnom Penh",
+      "Peru - Cairo",
+      "Phần Lan - Viên"
+    ],
+    "correctAnswer": "Nhật Bản - Tokyo",
+    "explanation": "Tokyo là thủ đô của Nhật Bản."
+  },
+  {
+    "id": "geo-country-same-continent-KR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Hàn Quốc?",
+    "answers": [
+      "Phần Lan",
+      "Bangladesh",
+      "Thụy Điển",
+      "Ba Lan"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Hàn Quốc và Bangladesh đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-KR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Hàn Quốc?",
+    "answers": [
+      "Đan Mạch",
+      "Chile",
+      "Colombia",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "Nhật Bản",
+    "explanation": "Hàn Quốc và Nhật Bản đều thuộc khu vực Đông Á."
+  },
+  {
+    "id": "geo-country-capital-pair-KR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ai Cập - Nairobi",
+      "Hàn Quốc - Seoul",
+      "Thụy Điển - Helsinki",
+      "Singapore - Manila"
+    ],
+    "correctAnswer": "Hàn Quốc - Seoul",
+    "explanation": "Seoul là thủ đô của Hàn Quốc."
+  },
+  {
+    "id": "geo-country-same-continent-MN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Mông Cổ?",
+    "answers": [
+      "Nigeria",
+      "Na Uy",
+      "Kenya",
+      "Thái Lan"
+    ],
+    "correctAnswer": "Thái Lan",
+    "explanation": "Mông Cổ và Thái Lan đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-MN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Mông Cổ?",
+    "answers": [
+      "Pakistan",
+      "Hàn Quốc",
+      "Ai Cập",
+      "Phần Lan"
+    ],
+    "correctAnswer": "Hàn Quốc",
+    "explanation": "Mông Cổ và Hàn Quốc đều thuộc khu vực Đông Á."
+  },
+  {
+    "id": "geo-country-capital-pair-MN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Peru - Bogotá",
+      "Đức - Madrid",
+      "Đan Mạch - Bern",
+      "Mông Cổ - Ulaanbaatar"
+    ],
+    "correctAnswer": "Mông Cổ - Ulaanbaatar",
+    "explanation": "Ulaanbaatar là thủ đô của Mông Cổ."
+  },
+  {
+    "id": "geo-country-same-continent-IN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Ấn Độ?",
+    "answers": [
+      "Ai Cập",
+      "Phần Lan",
+      "Ba Lan",
+      "Singapore"
+    ],
+    "correctAnswer": "Singapore",
+    "explanation": "Ấn Độ và Singapore đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-IN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Ấn Độ?",
+    "answers": [
+      "Thụy Điển",
+      "Pakistan",
+      "Ai Cập",
+      "Singapore"
+    ],
+    "correctAnswer": "Pakistan",
+    "explanation": "Ấn Độ và Pakistan đều thuộc khu vực Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-IN",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Vương quốc Anh - Dublin",
+      "Thái Lan - Phnom Penh",
+      "Malaysia - Manila",
+      "Ấn Độ - New Delhi"
+    ],
+    "correctAnswer": "Ấn Độ - New Delhi",
+    "explanation": "New Delhi là thủ đô của Ấn Độ."
+  },
+  {
+    "id": "geo-country-same-continent-PK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Pakistan?",
+    "answers": [
+      "Na Uy",
+      "Bangladesh",
+      "Nam Phi",
+      "Nigeria"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Pakistan và Bangladesh đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-PK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Pakistan?",
+    "answers": [
+      "Vương quốc Anh",
+      "Na Uy",
+      "Đan Mạch",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Bangladesh",
+    "explanation": "Pakistan và Bangladesh đều thuộc khu vực Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-PK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Brunei - Tokyo",
+      "Pakistan - Islamabad",
+      "Bangladesh - Kathmandu",
+      "Lào - Kuala Lumpur"
+    ],
+    "correctAnswer": "Pakistan - Islamabad",
+    "explanation": "Islamabad là thủ đô của Pakistan."
+  },
+  {
+    "id": "geo-country-same-continent-BD",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Bangladesh?",
+    "answers": [
+      "Hàn Quốc",
+      "Peru",
+      "Maroc",
+      "Vương quốc Anh"
+    ],
+    "correctAnswer": "Hàn Quốc",
+    "explanation": "Bangladesh và Hàn Quốc đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-BD",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Bangladesh?",
+    "answers": [
+      "Mông Cổ",
+      "Hàn Quốc",
+      "Pakistan",
+      "Maroc"
+    ],
+    "correctAnswer": "Pakistan",
+    "explanation": "Bangladesh và Pakistan đều thuộc khu vực Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-BD",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Bangladesh - Dhaka",
+      "Ả Rập Xê Út - Abu Dhabi",
+      "Thụy Điển - Copenhagen",
+      "Singapore - Bandar Seri Begawan"
+    ],
+    "correctAnswer": "Bangladesh - Dhaka",
+    "explanation": "Dhaka là thủ đô của Bangladesh."
+  },
+  {
+    "id": "geo-country-same-continent-NP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Nepal?",
+    "answers": [
+      "Malaysia",
+      "Áo",
+      "Úc",
+      "Argentina"
+    ],
+    "correctAnswer": "Malaysia",
+    "explanation": "Nepal và Malaysia đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-NP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Nepal?",
+    "answers": [
+      "Mông Cổ",
+      "Hàn Quốc",
+      "Ấn Độ",
+      "Maroc"
+    ],
+    "correctAnswer": "Ấn Độ",
+    "explanation": "Nepal và Ấn Độ đều thuộc khu vực Nam Á."
+  },
+  {
+    "id": "geo-country-capital-pair-NP",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Nepal - Kathmandu",
+      "Việt Nam - Bangkok",
+      "Ai Cập - Abuja",
+      "Nigeria - Rabat"
+    ],
+    "correctAnswer": "Nepal - Kathmandu",
+    "explanation": "Kathmandu là thủ đô của Nepal."
+  },
+  {
+    "id": "geo-country-same-continent-SA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Ả Rập Xê Út?",
+    "answers": [
+      "Nam Phi",
+      "Vương quốc Anh",
+      "Lào",
+      "Na Uy"
+    ],
+    "correctAnswer": "Lào",
+    "explanation": "Ả Rập Xê Út và Lào đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-SA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Ả Rập Xê Út?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Nam Phi",
+      "Peru",
+      "Pakistan"
+    ],
+    "correctAnswer": "Các Tiểu vương quốc Ả Rập Thống nhất",
+    "explanation": "Ả Rập Xê Út và Các Tiểu vương quốc Ả Rập Thống nhất đều thuộc khu vực Tây Á."
+  },
+  {
+    "id": "geo-country-capital-pair-SA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ireland - Stockholm",
+      "Singapore - Bandar Seri Begawan",
+      "Ả Rập Xê Út - Riyadh",
+      "Indonesia - Manila"
+    ],
+    "correctAnswer": "Ả Rập Xê Út - Riyadh",
+    "explanation": "Riyadh là thủ đô của Ả Rập Xê Út."
+  },
+  {
+    "id": "geo-country-same-continent-AE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Các Tiểu vương quốc Ả Rập Thống nhất?",
+    "answers": [
+      "Việt Nam",
+      "Ireland",
+      "Vương quốc Anh",
+      "Ý"
+    ],
+    "correctAnswer": "Việt Nam",
+    "explanation": "Các Tiểu vương quốc Ả Rập Thống nhất và Việt Nam đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-AE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Các Tiểu vương quốc Ả Rập Thống nhất?",
+    "answers": [
+      "Pakistan",
+      "Ba Lan",
+      "Ả Rập Xê Út",
+      "Philippines"
+    ],
+    "correctAnswer": "Ả Rập Xê Út",
+    "explanation": "Các Tiểu vương quốc Ả Rập Thống nhất và Ả Rập Xê Út đều thuộc khu vực Tây Á."
+  },
+  {
+    "id": "geo-country-capital-pair-AE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất - Abu Dhabi",
+      "Mông Cổ - New Delhi",
+      "Hàn Quốc - New Delhi",
+      "Phần Lan - Viên"
+    ],
+    "correctAnswer": "Các Tiểu vương quốc Ả Rập Thống nhất - Abu Dhabi",
+    "explanation": "Abu Dhabi là thủ đô của Các Tiểu vương quốc Ả Rập Thống nhất."
+  },
+  {
+    "id": "geo-country-same-continent-TR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Thổ Nhĩ Kỳ?",
+    "answers": [
+      "Malaysia",
+      "Canada",
+      "Đức",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Malaysia",
+    "explanation": "Thổ Nhĩ Kỳ và Malaysia đều thuộc Châu Á."
+  },
+  {
+    "id": "geo-country-same-region-TR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Thổ Nhĩ Kỳ?",
+    "answers": [
+      "Nam Phi",
+      "Peru",
+      "Ả Rập Xê Út",
+      "Kenya"
+    ],
+    "correctAnswer": "Ả Rập Xê Út",
+    "explanation": "Thổ Nhĩ Kỳ và Ả Rập Xê Út đều thuộc khu vực Tây Á."
+  },
+  {
+    "id": "geo-country-capital-pair-TR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Thổ Nhĩ Kỳ - Ankara",
+      "Peru - Bogotá",
+      "Áo - Athens",
+      "Ethiopia - Wellington"
+    ],
+    "correctAnswer": "Thổ Nhĩ Kỳ - Ankara",
+    "explanation": "Ankara là thủ đô của Thổ Nhĩ Kỳ."
+  },
+  {
+    "id": "geo-country-same-continent-FR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Pháp?",
+    "answers": [
+      "Ả Rập Xê Út",
+      "Lào",
+      "Tây Ban Nha",
+      "Singapore"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Pháp và Tây Ban Nha đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-FR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Peru - Cairo",
+      "Đan Mạch - Bern",
+      "Pháp - Paris",
+      "Các Tiểu vương quốc Ả Rập Thống nhất - Ankara"
+    ],
+    "correctAnswer": "Pháp - Paris",
+    "explanation": "Paris là thủ đô của Pháp."
+  },
+  {
+    "id": "geo-country-same-continent-DE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Đức?",
+    "answers": [
+      "Nigeria",
+      "Thái Lan",
+      "Campuchia",
+      "Ý"
+    ],
+    "correctAnswer": "Ý",
+    "explanation": "Đức và Ý đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-DE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Đức?",
+    "answers": [
+      "Pakistan",
+      "Ba Lan",
+      "Ai Cập",
+      "Phần Lan"
+    ],
+    "correctAnswer": "Ba Lan",
+    "explanation": "Đức và Ba Lan đều thuộc khu vực Trung Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-DE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Singapore - Jakarta",
+      "Nigeria - Addis Ababa",
+      "Thụy Điển - Warszawa",
+      "Đức - Berlin"
+    ],
+    "correctAnswer": "Đức - Berlin",
+    "explanation": "Berlin là thủ đô của Đức."
+  },
+  {
+    "id": "geo-country-same-continent-IT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Ý?",
+    "answers": [
+      "Nam Phi",
+      "Hy Lạp",
+      "Singapore",
+      "Nigeria"
+    ],
+    "correctAnswer": "Hy Lạp",
+    "explanation": "Ý và Hy Lạp đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-IT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Ý?",
+    "answers": [
+      "Bangladesh",
+      "Ireland",
+      "Indonesia",
+      "Hy Lạp"
+    ],
+    "correctAnswer": "Hy Lạp",
+    "explanation": "Ý và Hy Lạp đều thuộc khu vực Nam Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-IT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Nigeria - Rabat",
+      "Ý - Roma",
+      "Vương quốc Anh - Dublin",
+      "Cuba - Buenos Aires"
+    ],
+    "correctAnswer": "Ý - Roma",
+    "explanation": "Roma là thủ đô của Ý."
+  },
+  {
+    "id": "geo-country-same-continent-ES",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Tây Ban Nha?",
+    "answers": [
+      "Kenya",
+      "Nam Phi",
+      "Na Uy",
+      "Ai Cập"
+    ],
+    "correctAnswer": "Na Uy",
+    "explanation": "Tây Ban Nha và Na Uy đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-ES",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Tây Ban Nha?",
+    "answers": [
+      "Ý",
+      "Mexico",
+      "Nam Phi",
+      "Malaysia"
+    ],
+    "correctAnswer": "Ý",
+    "explanation": "Tây Ban Nha và Ý đều thuộc khu vực Nam Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-ES",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Thụy Sĩ - Washington, D.C.",
+      "Trung Quốc - Ulaanbaatar",
+      "Tây Ban Nha - Madrid",
+      "Phần Lan - Copenhagen"
+    ],
+    "correctAnswer": "Tây Ban Nha - Madrid",
+    "explanation": "Madrid là thủ đô của Tây Ban Nha."
+  },
+  {
+    "id": "geo-country-same-continent-PT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Bồ Đào Nha?",
+    "answers": [
+      "Nam Phi",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Vương quốc Anh",
+      "Kenya"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Bồ Đào Nha và Vương quốc Anh đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-PT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Bồ Đào Nha?",
+    "answers": [
+      "Tây Ban Nha",
+      "Đức",
+      "Pakistan",
+      "Philippines"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Bồ Đào Nha và Tây Ban Nha đều thuộc khu vực Nam Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-PT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Campuchia - Singapore",
+      "Thái Lan - Kuala Lumpur",
+      "Bồ Đào Nha - Lisbon",
+      "Kenya - Addis Ababa"
+    ],
+    "correctAnswer": "Bồ Đào Nha - Lisbon",
+    "explanation": "Lisbon là thủ đô của Bồ Đào Nha."
+  },
+  {
+    "id": "geo-country-same-continent-GB",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Vương quốc Anh?",
+    "answers": [
+      "Thái Lan",
+      "Đức",
+      "Lào",
+      "Kenya"
+    ],
+    "correctAnswer": "Đức",
+    "explanation": "Vương quốc Anh và Đức đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-GB",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Vương quốc Anh?",
+    "answers": [
+      "Bangladesh",
+      "Lào",
+      "Brunei",
+      "Đan Mạch"
+    ],
+    "correctAnswer": "Đan Mạch",
+    "explanation": "Vương quốc Anh và Đan Mạch đều thuộc khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-GB",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Argentina - Bogotá",
+      "Vương quốc Anh - London",
+      "Na Uy - Stockholm",
+      "Đan Mạch - Viên"
+    ],
+    "correctAnswer": "Vương quốc Anh - London",
+    "explanation": "London là thủ đô của Vương quốc Anh."
+  },
+  {
+    "id": "geo-country-same-continent-IE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Ireland?",
+    "answers": [
+      "Ý",
+      "Ai Cập",
+      "Nigeria",
+      "Ấn Độ"
+    ],
+    "correctAnswer": "Ý",
+    "explanation": "Ireland và Ý đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-IE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Ireland?",
+    "answers": [
+      "Chile",
+      "Trung Quốc",
+      "Vương quốc Anh",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Ireland và Vương quốc Anh đều thuộc khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-IE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ireland - Dublin",
+      "Ả Rập Xê Út - Abu Dhabi",
+      "Thụy Điển - Copenhagen",
+      "Singapore - Bandar Seri Begawan"
+    ],
+    "correctAnswer": "Ireland - Dublin",
+    "explanation": "Dublin là thủ đô của Ireland."
+  },
+  {
+    "id": "geo-country-same-continent-NO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Na Uy?",
+    "answers": [
+      "Lào",
+      "Việt Nam",
+      "Nhật Bản",
+      "Tây Ban Nha"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Na Uy và Tây Ban Nha đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-NO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Na Uy?",
+    "answers": [
+      "Hy Lạp",
+      "Thụy Điển",
+      "Brunei",
+      "Pháp"
+    ],
+    "correctAnswer": "Thụy Điển",
+    "explanation": "Na Uy và Thụy Điển đều thuộc khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-NO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Lào - Phnom Penh",
+      "Vương quốc Anh - Oslo",
+      "Việt Nam - Phnom Penh",
+      "Na Uy - Oslo"
+    ],
+    "correctAnswer": "Na Uy - Oslo",
+    "explanation": "Oslo là thủ đô của Na Uy."
+  },
+  {
+    "id": "geo-country-same-continent-SE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Thụy Điển?",
+    "answers": [
+      "Ả Rập Xê Út",
+      "Singapore",
+      "Ba Lan",
+      "Indonesia"
+    ],
+    "correctAnswer": "Ba Lan",
+    "explanation": "Thụy Điển và Ba Lan đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-SE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Thụy Điển?",
+    "answers": [
+      "Vương quốc Anh",
+      "Lào",
+      "Nam Phi",
+      "Brunei"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Thụy Điển và Vương quốc Anh đều thuộc khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-SE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Bangladesh - Riyadh",
+      "Kenya - Canberra",
+      "Thụy Điển - Stockholm",
+      "Úc - Wellington"
+    ],
+    "correctAnswer": "Thụy Điển - Stockholm",
+    "explanation": "Stockholm là thủ đô của Thụy Điển."
+  },
+  {
+    "id": "geo-country-same-continent-FI",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Phần Lan?",
+    "answers": [
+      "Kenya",
+      "Tây Ban Nha",
+      "Nam Phi",
+      "Peru"
+    ],
+    "correctAnswer": "Tây Ban Nha",
+    "explanation": "Phần Lan và Tây Ban Nha đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-FI",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Phần Lan?",
+    "answers": [
+      "Bangladesh",
+      "Indonesia",
+      "Việt Nam",
+      "Ireland"
+    ],
+    "correctAnswer": "Ireland",
+    "explanation": "Phần Lan và Ireland đều thuộc khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-FI",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Indonesia - Dili",
+      "Phần Lan - Helsinki",
+      "Bangladesh - Kathmandu",
+      "Ireland - Stockholm"
+    ],
+    "correctAnswer": "Phần Lan - Helsinki",
+    "explanation": "Helsinki là thủ đô của Phần Lan."
+  },
+  {
+    "id": "geo-country-same-continent-DK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Đan Mạch?",
+    "answers": [
+      "Philippines",
+      "Đức",
+      "Ả Rập Xê Út",
+      "Singapore"
+    ],
+    "correctAnswer": "Đức",
+    "explanation": "Đan Mạch và Đức đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-DK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Đan Mạch?",
+    "answers": [
+      "Maroc",
+      "Chile",
+      "Colombia",
+      "Ireland"
+    ],
+    "correctAnswer": "Ireland",
+    "explanation": "Đan Mạch và Ireland đều thuộc khu vực Bắc Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-DK",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ba Lan - Athens",
+      "Đan Mạch - Copenhagen",
+      "Peru - Bogotá",
+      "Các Tiểu vương quốc Ả Rập Thống nhất - Paris"
+    ],
+    "correctAnswer": "Đan Mạch - Copenhagen",
+    "explanation": "Copenhagen là thủ đô của Đan Mạch."
+  },
+  {
+    "id": "geo-country-same-continent-PL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Ba Lan?",
+    "answers": [
+      "Philippines",
+      "Trung Quốc",
+      "Bồ Đào Nha",
+      "Pakistan"
+    ],
+    "correctAnswer": "Bồ Đào Nha",
+    "explanation": "Ba Lan và Bồ Đào Nha đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-PL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Ba Lan?",
+    "answers": [
+      "Thụy Sĩ",
+      "Maroc",
+      "Canada",
+      "Trung Quốc"
+    ],
+    "correctAnswer": "Thụy Sĩ",
+    "explanation": "Ba Lan và Thụy Sĩ đều thuộc khu vực Trung Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-PL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ai Cập - Abuja",
+      "Campuchia - Jakarta",
+      "Ba Lan - Warszawa",
+      "Bangladesh - Kathmandu"
+    ],
+    "correctAnswer": "Ba Lan - Warszawa",
+    "explanation": "Warszawa là thủ đô của Ba Lan."
+  },
+  {
+    "id": "geo-country-same-continent-AT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Áo?",
+    "answers": [
+      "New Zealand",
+      "Na Uy",
+      "Nepal",
+      "Các Tiểu vương quốc Ả Rập Thống nhất"
+    ],
+    "correctAnswer": "Na Uy",
+    "explanation": "Áo và Na Uy đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-AT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Áo?",
+    "answers": [
+      "Vương quốc Anh",
+      "Maroc",
+      "Đan Mạch",
+      "Thụy Sĩ"
+    ],
+    "correctAnswer": "Thụy Sĩ",
+    "explanation": "Áo và Thụy Sĩ đều thuộc khu vực Trung Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-AT",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ba Lan - Athens",
+      "Áo - Viên",
+      "Peru - Bogotá",
+      "Các Tiểu vương quốc Ả Rập Thống nhất - Paris"
+    ],
+    "correctAnswer": "Áo - Viên",
+    "explanation": "Viên là thủ đô của Áo."
+  },
+  {
+    "id": "geo-country-same-continent-CH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Thụy Sĩ?",
+    "answers": [
+      "Indonesia",
+      "Nigeria",
+      "Việt Nam",
+      "Vương quốc Anh"
+    ],
+    "correctAnswer": "Vương quốc Anh",
+    "explanation": "Thụy Sĩ và Vương quốc Anh đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-CH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Thụy Sĩ?",
+    "answers": [
+      "Kenya",
+      "Ba Lan",
+      "Nam Phi",
+      "Các Tiểu vương quốc Ả Rập Thống nhất"
+    ],
+    "correctAnswer": "Ba Lan",
+    "explanation": "Thụy Sĩ và Ba Lan đều thuộc khu vực Trung Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-CH",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Pháp - Berlin",
+      "Hy Lạp - Ottawa",
+      "Bangladesh - Abu Dhabi",
+      "Thụy Sĩ - Bern"
+    ],
+    "correctAnswer": "Thụy Sĩ - Bern",
+    "explanation": "Bern là thủ đô của Thụy Sĩ."
+  },
+  {
+    "id": "geo-country-same-continent-GR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Hy Lạp?",
+    "answers": [
+      "Campuchia",
+      "Na Uy",
+      "Việt Nam",
+      "Brunei"
+    ],
+    "correctAnswer": "Na Uy",
+    "explanation": "Hy Lạp và Na Uy đều thuộc Châu Âu."
+  },
+  {
+    "id": "geo-country-same-region-GR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Hy Lạp?",
+    "answers": [
+      "Thụy Sĩ",
+      "Phần Lan",
+      "Maroc",
+      "Bồ Đào Nha"
+    ],
+    "correctAnswer": "Bồ Đào Nha",
+    "explanation": "Hy Lạp và Bồ Đào Nha đều thuộc khu vực Nam Âu."
+  },
+  {
+    "id": "geo-country-capital-pair-GR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Kenya - Canberra",
+      "Hy Lạp - Athens",
+      "Nam Phi - Abuja",
+      "Peru - Cairo"
+    ],
+    "correctAnswer": "Hy Lạp - Athens",
+    "explanation": "Athens là thủ đô của Hy Lạp."
+  },
+  {
+    "id": "geo-country-same-continent-US",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Hoa Kỳ?",
+    "answers": [
+      "Brunei",
+      "Phần Lan",
+      "Cuba",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Cuba",
+    "explanation": "Hoa Kỳ và Cuba đều thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-country-same-region-US",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Hoa Kỳ?",
+    "answers": [
+      "Canada",
+      "Nam Phi",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Peru"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Hoa Kỳ và Canada đều thuộc khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-US",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ireland - Stockholm",
+      "Ả Rập Xê Út - Paris",
+      "Hoa Kỳ - Washington, D.C.",
+      "Indonesia - Manila"
+    ],
+    "correctAnswer": "Hoa Kỳ - Washington, D.C.",
+    "explanation": "Washington, D.C. là thủ đô của Hoa Kỳ."
+  },
+  {
+    "id": "geo-country-same-continent-CA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Canada?",
+    "answers": [
+      "Ireland",
+      "Nigeria",
+      "Mexico",
+      "Indonesia"
+    ],
+    "correctAnswer": "Mexico",
+    "explanation": "Canada và Mexico đều thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-country-same-region-CA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Canada?",
+    "answers": [
+      "Hoa Kỳ",
+      "Ấn Độ",
+      "Na Uy",
+      "Việt Nam"
+    ],
+    "correctAnswer": "Hoa Kỳ",
+    "explanation": "Canada và Hoa Kỳ đều thuộc khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-CA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Đức - Madrid",
+      "Đan Mạch - Bern",
+      "Canada - Ottawa",
+      "Nigeria - Nairobi"
+    ],
+    "correctAnswer": "Canada - Ottawa",
+    "explanation": "Ottawa là thủ đô của Canada."
+  },
+  {
+    "id": "geo-country-same-continent-MX",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Mexico?",
+    "answers": [
+      "Brunei",
+      "Canada",
+      "Bangladesh",
+      "Lào"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Mexico và Canada đều thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-country-same-region-MX",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Mexico?",
+    "answers": [
+      "Mông Cổ",
+      "Brazil",
+      "Thổ Nhĩ Kỳ",
+      "Canada"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Mexico và Canada đều thuộc khu vực Bắc Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-MX",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Thổ Nhĩ Kỳ - Roma",
+      "Mexico - Thành phố Mexico",
+      "Mông Cổ - New Delhi",
+      "Brazil - Santiago"
+    ],
+    "correctAnswer": "Mexico - Thành phố Mexico",
+    "explanation": "Thành phố Mexico là thủ đô của Mexico."
+  },
+  {
+    "id": "geo-country-same-continent-CU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Cuba?",
+    "answers": [
+      "Ireland",
+      "Ả Rập Xê Út",
+      "Canada",
+      "Indonesia"
+    ],
+    "correctAnswer": "Canada",
+    "explanation": "Cuba và Canada đều thuộc Bắc Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-CU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Hy Lạp - Ottawa",
+      "Áo - Washington, D.C.",
+      "Cuba - Havana",
+      "Argentina - Santiago"
+    ],
+    "correctAnswer": "Cuba - Havana",
+    "explanation": "Havana là thủ đô của Cuba."
+  },
+  {
+    "id": "geo-country-same-continent-BR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Brazil?",
+    "answers": [
+      "Hàn Quốc",
+      "Pháp",
+      "Peru",
+      "Cuba"
+    ],
+    "correctAnswer": "Peru",
+    "explanation": "Brazil và Peru đều thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-country-same-region-BR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Brazil?",
+    "answers": [
+      "Peru",
+      "Maroc",
+      "Thụy Sĩ",
+      "Mông Cổ"
+    ],
+    "correctAnswer": "Peru",
+    "explanation": "Brazil và Peru đều thuộc khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-BR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Canada - Havana",
+      "Trung Quốc - Ulaanbaatar",
+      "Brazil - Brasília",
+      "Maroc - Canberra"
+    ],
+    "correctAnswer": "Brazil - Brasília",
+    "explanation": "Brasília là thủ đô của Brazil."
+  },
+  {
+    "id": "geo-country-same-continent-AR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Argentina?",
+    "answers": [
+      "Lào",
+      "Vương quốc Anh",
+      "Việt Nam",
+      "Chile"
+    ],
+    "correctAnswer": "Chile",
+    "explanation": "Argentina và Chile đều thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-country-same-region-AR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Argentina?",
+    "answers": [
+      "Brunei",
+      "Colombia",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Phần Lan"
+    ],
+    "correctAnswer": "Colombia",
+    "explanation": "Argentina và Colombia đều thuộc khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-AR",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Thổ Nhĩ Kỳ - Paris",
+      "Brazil - Santiago",
+      "Ethiopia - Wellington",
+      "Argentina - Buenos Aires"
+    ],
+    "correctAnswer": "Argentina - Buenos Aires",
+    "explanation": "Buenos Aires là thủ đô của Argentina."
+  },
+  {
+    "id": "geo-country-same-continent-CL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Chile?",
+    "answers": [
+      "Nam Phi",
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Kenya",
+      "Argentina"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Chile và Argentina đều thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-country-same-region-CL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Chile?",
+    "answers": [
+      "Philippines",
+      "Colombia",
+      "Đức",
+      "Pakistan"
+    ],
+    "correctAnswer": "Colombia",
+    "explanation": "Chile và Colombia đều thuộc khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-CL",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Nam Phi - Abuja",
+      "Các Tiểu vương quốc Ả Rập Thống nhất - Paris",
+      "Kenya - Canberra",
+      "Chile - Santiago"
+    ],
+    "correctAnswer": "Chile - Santiago",
+    "explanation": "Santiago là thủ đô của Chile."
+  },
+  {
+    "id": "geo-country-same-continent-PE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Peru?",
+    "answers": [
+      "Canada",
+      "Nepal",
+      "Mông Cổ",
+      "Argentina"
+    ],
+    "correctAnswer": "Argentina",
+    "explanation": "Peru và Argentina đều thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-country-same-region-PE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Peru?",
+    "answers": [
+      "Ba Lan",
+      "Colombia",
+      "Thụy Sĩ",
+      "Trung Quốc"
+    ],
+    "correctAnswer": "Colombia",
+    "explanation": "Peru và Colombia đều thuộc khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-PE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Pháp - Berlin",
+      "Úc - Hà Nội",
+      "Áo - Washington, D.C.",
+      "Peru - Lima"
+    ],
+    "correctAnswer": "Peru - Lima",
+    "explanation": "Lima là thủ đô của Peru."
+  },
+  {
+    "id": "geo-country-same-continent-CO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Colombia?",
+    "answers": [
+      "Brazil",
+      "Kenya",
+      "Ai Cập",
+      "Thái Lan"
+    ],
+    "correctAnswer": "Brazil",
+    "explanation": "Colombia và Brazil đều thuộc Nam Mỹ."
+  },
+  {
+    "id": "geo-country-same-region-CO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Colombia?",
+    "answers": [
+      "Ba Lan",
+      "Campuchia",
+      "Brazil",
+      "Đông Timor"
+    ],
+    "correctAnswer": "Brazil",
+    "explanation": "Colombia và Brazil đều thuộc khu vực Nam Mỹ."
+  },
+  {
+    "id": "geo-country-capital-pair-CO",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Colombia - Bogotá",
+      "Kenya - Addis Ababa",
+      "Ai Cập - Abuja",
+      "Thái Lan - Kuala Lumpur"
+    ],
+    "correctAnswer": "Colombia - Bogotá",
+    "explanation": "Bogotá là thủ đô của Colombia."
+  },
+  {
+    "id": "geo-country-same-continent-EG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Ai Cập?",
+    "answers": [
+      "Campuchia",
+      "Thái Lan",
+      "Nam Phi",
+      "Bangladesh"
+    ],
+    "correctAnswer": "Nam Phi",
+    "explanation": "Ai Cập và Nam Phi đều thuộc Châu Phi."
+  },
+  {
+    "id": "geo-country-same-region-EG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Ai Cập?",
+    "answers": [
+      "Maroc",
+      "Kenya",
+      "Campuchia",
+      "Thái Lan"
+    ],
+    "correctAnswer": "Maroc",
+    "explanation": "Ai Cập và Maroc đều thuộc khu vực Bắc Phi."
+  },
+  {
+    "id": "geo-country-capital-pair-EG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Lào - Kuala Lumpur",
+      "Brunei - Tokyo",
+      "Ai Cập - Cairo",
+      "Ả Rập Xê Út - Abu Dhabi"
+    ],
+    "correctAnswer": "Ai Cập - Cairo",
+    "explanation": "Cairo là thủ đô của Ai Cập."
+  },
+  {
+    "id": "geo-country-same-continent-ZA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Nam Phi?",
+    "answers": [
+      "Ấn Độ",
+      "Kenya",
+      "Brunei",
+      "Na Uy"
+    ],
+    "correctAnswer": "Kenya",
+    "explanation": "Nam Phi và Kenya đều thuộc Châu Phi."
+  },
+  {
+    "id": "geo-country-capital-pair-ZA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Nepal - Ankara",
+      "Nam Phi - Pretoria",
+      "Đức - Roma",
+      "Đan Mạch - Viên"
+    ],
+    "correctAnswer": "Nam Phi - Pretoria",
+    "explanation": "Pretoria là thủ đô của Nam Phi."
+  },
+  {
+    "id": "geo-country-same-continent-NG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Nigeria?",
+    "answers": [
+      "Đức",
+      "Đan Mạch",
+      "Việt Nam",
+      "Maroc"
+    ],
+    "correctAnswer": "Maroc",
+    "explanation": "Nigeria và Maroc đều thuộc Châu Phi."
+  },
+  {
+    "id": "geo-country-capital-pair-NG",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Ba Lan - Viên",
+      "Thổ Nhĩ Kỳ - Berlin",
+      "Brazil - Lima",
+      "Nigeria - Abuja"
+    ],
+    "correctAnswer": "Nigeria - Abuja",
+    "explanation": "Abuja là thủ đô của Nigeria."
+  },
+  {
+    "id": "geo-country-same-continent-KE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Kenya?",
+    "answers": [
+      "Phần Lan",
+      "Brunei",
+      "Nam Phi",
+      "Lào"
+    ],
+    "correctAnswer": "Nam Phi",
+    "explanation": "Kenya và Nam Phi đều thuộc Châu Phi."
+  },
+  {
+    "id": "geo-country-same-region-KE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Kenya?",
+    "answers": [
+      "Ethiopia",
+      "Ấn Độ",
+      "Việt Nam",
+      "Hoa Kỳ"
+    ],
+    "correctAnswer": "Ethiopia",
+    "explanation": "Kenya và Ethiopia đều thuộc khu vực Đông Phi."
+  },
+  {
+    "id": "geo-country-capital-pair-KE",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Malaysia - Jakarta",
+      "Nhật Bản - New Delhi",
+      "Kenya - Nairobi",
+      "Mexico - Havana"
+    ],
+    "correctAnswer": "Kenya - Nairobi",
+    "explanation": "Nairobi là thủ đô của Kenya."
+  },
+  {
+    "id": "geo-country-same-continent-ET",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Ethiopia?",
+    "answers": [
+      "Canada",
+      "Maroc",
+      "Đức",
+      "Ireland"
+    ],
+    "correctAnswer": "Maroc",
+    "explanation": "Ethiopia và Maroc đều thuộc Châu Phi."
+  },
+  {
+    "id": "geo-country-same-region-ET",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Ethiopia?",
+    "answers": [
+      "Đan Mạch",
+      "Thụy Điển",
+      "Đức",
+      "Kenya"
+    ],
+    "correctAnswer": "Kenya",
+    "explanation": "Ethiopia và Kenya đều thuộc khu vực Đông Phi."
+  },
+  {
+    "id": "geo-country-capital-pair-ET",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Philippines - Bắc Kinh",
+      "Ethiopia - Addis Ababa",
+      "Peru - Bogotá",
+      "Kenya - Rabat"
+    ],
+    "correctAnswer": "Ethiopia - Addis Ababa",
+    "explanation": "Addis Ababa là thủ đô của Ethiopia."
+  },
+  {
+    "id": "geo-country-same-continent-MA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Maroc?",
+    "answers": [
+      "Ai Cập",
+      "Thụy Sĩ",
+      "Chile",
+      "Trung Quốc"
+    ],
+    "correctAnswer": "Ai Cập",
+    "explanation": "Maroc và Ai Cập đều thuộc Châu Phi."
+  },
+  {
+    "id": "geo-country-same-region-MA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Maroc?",
+    "answers": [
+      "Ấn Độ",
+      "Na Uy",
+      "Ai Cập",
+      "Nigeria"
+    ],
+    "correctAnswer": "Ai Cập",
+    "explanation": "Maroc và Ai Cập đều thuộc khu vực Bắc Phi."
+  },
+  {
+    "id": "geo-country-capital-pair-MA",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Maroc - Rabat",
+      "Thụy Sĩ - Athens",
+      "Ethiopia - Canberra",
+      "Chile - Cairo"
+    ],
+    "correctAnswer": "Maroc - Rabat",
+    "explanation": "Rabat là thủ đô của Maroc."
+  },
+  {
+    "id": "geo-country-same-continent-AU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với Úc?",
+    "answers": [
+      "New Zealand",
+      "Thụy Sĩ",
+      "Chile",
+      "Trung Quốc"
+    ],
+    "correctAnswer": "New Zealand",
+    "explanation": "Úc và New Zealand đều thuộc Châu Đại Dương."
+  },
+  {
+    "id": "geo-country-same-region-AU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với Úc?",
+    "answers": [
+      "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "Pháp",
+      "New Zealand",
+      "Nhật Bản"
+    ],
+    "correctAnswer": "New Zealand",
+    "explanation": "Úc và New Zealand đều thuộc khu vực Châu Đại Dương."
+  },
+  {
+    "id": "geo-country-capital-pair-AU",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Úc - Canberra",
+      "Đan Mạch - Warszawa",
+      "Đức - Madrid",
+      "Nigeria - Rabat"
+    ],
+    "correctAnswer": "Úc - Canberra",
+    "explanation": "Canberra là thủ đô của Úc."
+  },
+  {
+    "id": "geo-country-same-continent-NZ",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây nằm cùng châu lục với New Zealand?",
+    "answers": [
+      "Na Uy",
+      "Việt Nam",
+      "Úc",
+      "Ấn Độ"
+    ],
+    "correctAnswer": "Úc",
+    "explanation": "New Zealand và Úc đều thuộc Châu Đại Dương."
+  },
+  {
+    "id": "geo-country-same-region-NZ",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "easy",
+    "question": "Quốc gia nào sau đây cùng khu vực địa lý với New Zealand?",
+    "answers": [
+      "Úc",
+      "Indonesia",
+      "Ireland",
+      "Nigeria"
+    ],
+    "correctAnswer": "Úc",
+    "explanation": "New Zealand và Úc đều thuộc khu vực Châu Đại Dương."
+  },
+  {
+    "id": "geo-country-capital-pair-NZ",
+    "category": "geography",
+    "topic": "countries-capitals",
+    "difficulty": "medium",
+    "question": "Cặp quốc gia - thủ đô nào sau đây là đúng?",
+    "answers": [
+      "Thụy Sĩ - Washington, D.C.",
+      "Mông Cổ - Dhaka",
+      "New Zealand - Wellington",
+      "Maroc - Canberra"
+    ],
+    "correctAnswer": "New Zealand - Wellington",
+    "explanation": "Wellington là thủ đô của New Zealand."
+  }
+]

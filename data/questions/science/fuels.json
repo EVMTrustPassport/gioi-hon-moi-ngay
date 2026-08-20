@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "science-b03-001",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nhiên liệu là chất hoặc vật liệu được sử dụng chủ yếu để làm gì?",
+    "answers": [
+      "Làm giảm khối lượng vật thể",
+      "Tạo chân không",
+      "Cung cấp năng lượng",
+      "Tạo trọng lực"
+    ],
+    "correctAnswer": "Cung cấp năng lượng",
+    "explanation": "Đáp án đúng: Cung cấp năng lượng. Năng lượng trong nhiên liệu có thể được chuyển thành nhiệt, cơ năng hoặc điện năng."
+  },
+  {
+    "id": "science-b03-002",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Than đá, dầu mỏ và khí tự nhiên được gọi chung là gì?",
+    "answers": [
+      "Khoáng vật phóng xạ",
+      "Nhiên liệu hạt nhân",
+      "Kim loại quý",
+      "Nhiên liệu hóa thạch"
+    ],
+    "correctAnswer": "Nhiên liệu hóa thạch",
+    "explanation": "Đáp án đúng: Nhiên liệu hóa thạch. Chúng hình thành từ vật chất hữu cơ cổ đại qua thời gian địa chất rất dài."
+  },
+  {
+    "id": "science-b03-003",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nguồn năng lượng nào sau đây là tái tạo?",
+    "answers": [
+      "Ánh sáng Mặt Trời",
+      "Khí tự nhiên",
+      "Dầu mỏ",
+      "Than đá"
+    ],
+    "correctAnswer": "Ánh sáng Mặt Trời",
+    "explanation": "Đáp án đúng: Ánh sáng Mặt Trời. Năng lượng Mặt Trời được bổ sung liên tục trên quy mô thời gian của con người."
+  },
+  {
+    "id": "science-b03-004",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nguồn nào sau đây không phải năng lượng tái tạo?",
+    "answers": [
+      "Gió",
+      "Mặt Trời",
+      "Than đá",
+      "Thủy năng"
+    ],
+    "correctAnswer": "Than đá",
+    "explanation": "Đáp án đúng: Than đá. Than cần hàng triệu năm để hình thành."
+  },
+  {
+    "id": "science-b03-005",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Đốt nhiên liệu hóa thạch giải phóng chủ yếu dạng năng lượng nào đầu tiên?",
+    "answers": [
+      "Nhiệt năng",
+      "Năng lượng âm thanh",
+      "Năng lượng hấp dẫn",
+      "Năng lượng từ trường"
+    ],
+    "correctAnswer": "Nhiệt năng",
+    "explanation": "Đáp án đúng: Nhiệt năng. Năng lượng hóa học của nhiên liệu được giải phóng qua quá trình cháy."
+  },
+  {
+    "id": "science-b03-006",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Khí nào thường được tạo ra với lượng lớn khi đốt hoàn toàn nhiên liệu chứa carbon?",
+    "answers": [
+      "Argon",
+      "Helium",
+      "Neon",
+      "Carbon dioxide"
+    ],
+    "correctAnswer": "Carbon dioxide",
+    "explanation": "Đáp án đúng: Carbon dioxide. Carbon trong nhiên liệu kết hợp với oxy khi cháy hoàn toàn."
+  },
+  {
+    "id": "science-b03-007",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Đơn vị SI của năng lượng là gì?",
+    "answers": [
+      "Joule",
+      "Watt",
+      "Volt",
+      "Ampere"
+    ],
+    "correctAnswer": "Joule",
+    "explanation": "Đáp án đúng: Joule. Ký hiệu của joule là J."
+  },
+  {
+    "id": "science-b03-008",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Watt là đơn vị đo đại lượng nào?",
+    "answers": [
+      "Công suất",
+      "Điện tích",
+      "Khối lượng",
+      "Năng lượng"
+    ],
+    "correctAnswer": "Công suất",
+    "explanation": "Đáp án đúng: Công suất. Một watt tương đương một joule năng lượng mỗi giây."
+  },
+  {
+    "id": "science-b03-009",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "1 kilowatt bằng bao nhiêu watt?",
+    "answers": [
+      "10.000 W",
+      "100 W",
+      "10 W",
+      "1.000 W"
+    ],
+    "correctAnswer": "1.000 W",
+    "explanation": "Đáp án đúng: 1.000 W."
+  },
+  {
+    "id": "science-b03-010",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "kWh thường được sử dụng để đo gì?",
+    "answers": [
+      "Dòng điện",
+      "Năng lượng",
+      "Công suất tức thời",
+      "Điện áp"
+    ],
+    "correctAnswer": "Năng lượng",
+    "explanation": "Đáp án đúng: Năng lượng. Một kilowatt-giờ là năng lượng sử dụng khi công suất 1 kW hoạt động trong 1 giờ."
+  },
+  {
+    "id": "science-b03-011",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Than đá được hình thành chủ yếu từ vật chất nào?",
+    "answers": [
+      "Tàn tích thực vật cổ đại",
+      "Nước biển",
+      "Kim loại nóng chảy",
+      "Cát sa mạc"
+    ],
+    "correctAnswer": "Tàn tích thực vật cổ đại",
+    "explanation": "Đáp án đúng: Tàn tích thực vật cổ đại. Chúng bị chôn vùi và biến đổi qua hàng triệu năm."
+  },
+  {
+    "id": "science-b03-012",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Quá trình hình thành than đá thường kéo dài trong khoảng thời gian nào?",
+    "answers": [
+      "Hàng triệu năm",
+      "Vài ngày",
+      "Một tháng",
+      "Vài giờ"
+    ],
+    "correctAnswer": "Hàng triệu năm",
+    "explanation": "Đáp án đúng: Hàng triệu năm. Vì vậy than được xếp vào nguồn năng lượng không tái tạo."
+  },
+  {
+    "id": "science-b03-013",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Than đá từng là nguồn năng lượng đặc biệt quan trọng trong cuộc cách mạng nào?",
+    "answers": [
+      "Cách mạng nông nghiệp thời đồ đá mới",
+      "Cách mạng kỹ thuật số",
+      "Cách mạng Đồ đá",
+      "Cách mạng Công nghiệp"
+    ],
+    "correctAnswer": "Cách mạng Công nghiệp",
+    "explanation": "Đáp án đúng: Cách mạng Công nghiệp. Than cung cấp năng lượng cho động cơ hơi nước và nhiều ngành công nghiệp."
+  },
+  {
+    "id": "science-b03-014",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong nhà máy nhiệt điện than, than được đốt chủ yếu để làm gì?",
+    "answers": [
+      "Đun nóng nước tạo hơi",
+      "Tạo gió",
+      "Tạo ánh sáng trực tiếp cho thành phố",
+      "Làm lạnh turbine"
+    ],
+    "correctAnswer": "Đun nóng nước tạo hơi",
+    "explanation": "Đáp án đúng: Đun nóng nước tạo hơi. Hơi nước áp suất cao sau đó có thể làm quay turbine."
+  },
+  {
+    "id": "science-b03-015",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong nhà máy nhiệt điện truyền thống, turbine thường làm quay thiết bị nào để tạo điện?",
+    "answers": [
+      "Pin",
+      "Máy nén khí ô tô",
+      "Máy phát điện",
+      "Tấm pin Mặt Trời"
+    ],
+    "correctAnswer": "Máy phát điện",
+    "explanation": "Đáp án đúng: Máy phát điện. Chuyển động quay của turbine được chuyển thành điện năng."
+  },
+  {
+    "id": "science-b03-016",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Loại than nào thường có hàm lượng carbon cao và giá trị nhiệt cao?",
+    "answers": [
+      "Than bùn",
+      "Rơm",
+      "Gỗ",
+      "Anthracite"
+    ],
+    "correctAnswer": "Anthracite",
+    "explanation": "Đáp án đúng: Anthracite, còn gọi là than antraxit."
+  },
+  {
+    "id": "science-b03-017",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Than nâu còn thường được gọi là gì?",
+    "answers": [
+      "Anthracite",
+      "Graphene",
+      "Methane",
+      "Lignite"
+    ],
+    "correctAnswer": "Lignite",
+    "explanation": "Đáp án đúng: Lignite. Đây là loại than có cấp than tương đối thấp."
+  },
+  {
+    "id": "science-b03-018",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Than đá thuộc nhóm tài nguyên nào?",
+    "answers": [
+      "Không tái tạo",
+      "Tái tạo nhanh",
+      "Vô hạn",
+      "Tạo lại trong vài ngày"
+    ],
+    "correctAnswer": "Không tái tạo",
+    "explanation": "Đáp án đúng: Không tái tạo."
+  },
+  {
+    "id": "science-b03-019",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một vấn đề môi trường lớn khi đốt than là gì?",
+    "answers": [
+      "Phát thải CO2 và các chất ô nhiễm không khí",
+      "Làm Trái Đất ngừng quay",
+      "Làm mất hoàn toàn trọng lực",
+      "Tạo chân không"
+    ],
+    "correctAnswer": "Phát thải CO2 và các chất ô nhiễm không khí",
+    "explanation": "Đáp án đúng: Phát thải CO2 và các chất ô nhiễm không khí."
+  },
+  {
+    "id": "science-b03-020",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trước khi điện trở nên phổ biến, than đá được sử dụng rộng rãi để cung cấp năng lượng cho loại phương tiện nào?",
+    "answers": [
+      "Máy bay phản lực",
+      "Vệ tinh",
+      "Xe điện hiện đại",
+      "Đầu máy hơi nước"
+    ],
+    "correctAnswer": "Đầu máy hơi nước",
+    "explanation": "Đáp án đúng: Đầu máy hơi nước. Than được đốt để tạo hơi nước vận hành động cơ."
+  },
+  {
+    "id": "science-b03-021",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Dầu mỏ thô thường được khai thác từ đâu?",
+    "answers": [
+      "Sông",
+      "Mây",
+      "Các mỏ dầu dưới lòng đất hoặc đáy biển",
+      "Băng trên núi"
+    ],
+    "correctAnswer": "Các mỏ dầu dưới lòng đất hoặc đáy biển",
+    "explanation": "Đáp án đúng: Các mỏ dầu dưới lòng đất hoặc đáy biển."
+  },
+  {
+    "id": "science-b03-022",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Dầu thô chủ yếu là hỗn hợp của nhóm hợp chất nào?",
+    "answers": [
+      "Muối",
+      "Hydrocarbon",
+      "Vitamin",
+      "Protein"
+    ],
+    "correctAnswer": "Hydrocarbon",
+    "explanation": "Đáp án đúng: Hydrocarbon. Đây là các hợp chất chủ yếu chứa carbon và hydro."
+  },
+  {
+    "id": "science-b03-023",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nơi xử lý dầu thô thành nhiều sản phẩm khác nhau gọi là gì?",
+    "answers": [
+      "Nhà máy thủy điện",
+      "Nhà máy lọc dầu",
+      "Lò phản ứng hạt nhân",
+      "Trang trại gió"
+    ],
+    "correctAnswer": "Nhà máy lọc dầu",
+    "explanation": "Đáp án đúng: Nhà máy lọc dầu."
+  },
+  {
+    "id": "science-b03-024",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Phương pháp quan trọng để tách dầu thô thành các phân đoạn dựa trên nhiệt độ sôi là gì?",
+    "answers": [
+      "Điện phân",
+      "Đông lạnh hoàn toàn",
+      "Quang hợp",
+      "Chưng cất phân đoạn"
+    ],
+    "correctAnswer": "Chưng cất phân đoạn",
+    "explanation": "Đáp án đúng: Chưng cất phân đoạn. Các thành phần có khoảng nhiệt độ sôi khác nhau được tách ra."
+  },
+  {
+    "id": "science-b03-025",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Sản phẩm nào có thể được tạo ra từ dầu mỏ?",
+    "answers": [
+      "Oxy nguyên chất tự nhiên",
+      "Uranium",
+      "Nước",
+      "Xăng"
+    ],
+    "correctAnswer": "Xăng",
+    "explanation": "Đáp án đúng: Xăng. Dầu mỏ còn là nguồn tạo diesel, nhiên liệu phản lực, nhựa và nhiều hóa chất."
+  },
+  {
+    "id": "science-b03-026",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Diesel có thể được sản xuất từ nguồn nào?",
+    "answers": [
+      "Nước tinh khiết",
+      "Ánh sáng Mặt Trời trực tiếp",
+      "Dầu mỏ",
+      "Gió"
+    ],
+    "correctAnswer": "Dầu mỏ",
+    "explanation": "Đáp án đúng: Dầu mỏ. Diesel dầu mỏ là một sản phẩm quan trọng của quá trình lọc dầu."
+  },
+  {
+    "id": "science-b03-027",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nhiên liệu phản lực Jet A/Jet A-1 thuộc nhóm nhiên liệu gần với loại nào?",
+    "answers": [
+      "Hydro rắn",
+      "Kerosene",
+      "Gỗ",
+      "Than đá"
+    ],
+    "correctAnswer": "Kerosene",
+    "explanation": "Đáp án đúng: Kerosene. Nhiên liệu phản lực thương mại thường dựa trên kerosene."
+  },
+  {
+    "id": "science-b03-028",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Bitumen từ dầu mỏ thường được sử dụng nhiều trong lĩnh vực nào?",
+    "answers": [
+      "Tạo nước uống",
+      "Sản xuất oxy",
+      "Làm đường",
+      "Chế tạo pin Mặt Trời trực tiếp"
+    ],
+    "correctAnswer": "Làm đường",
+    "explanation": "Đáp án đúng: Làm đường. Bitumen là thành phần quan trọng trong vật liệu asphalt."
+  },
+  {
+    "id": "science-b03-029",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Cracking trong công nghiệp dầu mỏ nhằm mục đích gì?",
+    "answers": [
+      "Biến dầu thành kim loại",
+      "Đóng băng dầu",
+      "Phá vỡ hydrocarbon lớn thành các phân tử nhỏ hơn",
+      "Loại bỏ toàn bộ carbon"
+    ],
+    "correctAnswer": "Phá vỡ hydrocarbon lớn thành các phân tử nhỏ hơn",
+    "explanation": "Đáp án đúng: Phá vỡ các phân tử hydrocarbon lớn để tạo các sản phẩm hữu ích hơn."
+  },
+  {
+    "id": "science-b03-030",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Dầu mỏ được xếp vào nguồn năng lượng không tái tạo vì sao?",
+    "answers": [
+      "Hình thành rất chậm qua thời gian địa chất",
+      "Không chứa năng lượng",
+      "Chỉ tồn tại trên biển",
+      "Không thể cháy"
+    ],
+    "correctAnswer": "Hình thành rất chậm qua thời gian địa chất",
+    "explanation": "Đáp án đúng: Hình thành rất chậm qua thời gian địa chất."
+  },
+  {
+    "id": "science-b03-031",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Xăng được sử dụng phổ biến nhất cho loại động cơ nào?",
+    "answers": [
+      "Động cơ đánh lửa bằng bugi",
+      "Động cơ điện thuần túy",
+      "Lò phản ứng hạt nhân",
+      "Turbine thủy điện"
+    ],
+    "correctAnswer": "Động cơ đánh lửa bằng bugi",
+    "explanation": "Đáp án đúng: Động cơ đánh lửa bằng bugi. Đây là nguyên lý phổ biến của động cơ xăng."
+  },
+  {
+    "id": "science-b03-032",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Trong động cơ xăng, bộ phận nào tạo tia lửa để đốt hỗn hợp nhiên liệu-không khí?",
+    "answers": [
+      "Piston",
+      "Bộ tản nhiệt",
+      "Trục khuỷu",
+      "Bugi"
+    ],
+    "correctAnswer": "Bugi",
+    "explanation": "Đáp án đúng: Bugi."
+  },
+  {
+    "id": "science-b03-033",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Chỉ số octane của xăng chủ yếu thể hiện khả năng nào?",
+    "answers": [
+      "Độ nhớt của dầu động cơ",
+      "Khả năng dẫn điện",
+      "Khối lượng của xăng",
+      "Chống kích nổ"
+    ],
+    "correctAnswer": "Chống kích nổ",
+    "explanation": "Đáp án đúng: Chống kích nổ. Octane cao hơn thể hiện khả năng chống tự kích nổ tốt hơn trong điều kiện thử nghiệm."
+  },
+  {
+    "id": "science-b03-034",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "RON 95 trên xăng liên quan đến đại lượng nào?",
+    "answers": [
+      "Nhiệt độ đông đặc",
+      "Chỉ số octane nghiên cứu",
+      "Khối lượng riêng của nước",
+      "Điện áp"
+    ],
+    "correctAnswer": "Chỉ số octane nghiên cứu",
+    "explanation": "Đáp án đúng: Chỉ số octane nghiên cứu, Research Octane Number."
+  },
+  {
+    "id": "science-b03-035",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Xăng E10 thường có ý nghĩa gì?",
+    "answers": [
+      "Xăng có 10 octane",
+      "Xăng dành cho 10 xi-lanh",
+      "Xăng chứa 10% nước",
+      "Xăng pha khoảng 10% ethanol"
+    ],
+    "correctAnswer": "Xăng pha khoảng 10% ethanol",
+    "explanation": "Đáp án đúng: Xăng pha khoảng 10% ethanol theo thể tích."
+  },
+  {
+    "id": "science-b03-036",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Ethanol có thể được sản xuất từ nguyên liệu sinh học nào?",
+    "answers": [
+      "Đồng",
+      "Sắt",
+      "Cát",
+      "Mía hoặc ngô"
+    ],
+    "correctAnswer": "Mía hoặc ngô",
+    "explanation": "Đáp án đúng: Mía hoặc ngô. Ethanol nhiên liệu có thể được sản xuất bằng lên men nguyên liệu giàu đường hoặc tinh bột."
+  },
+  {
+    "id": "science-b03-037",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong động cơ bốn kỳ, kỳ nào hỗn hợp cháy đẩy piston tạo công hữu ích?",
+    "answers": [
+      "Kỳ xả",
+      "Kỳ nén",
+      "Kỳ nổ/sinh công",
+      "Kỳ hút"
+    ],
+    "correctAnswer": "Kỳ nổ/sinh công",
+    "explanation": "Đáp án đúng: Kỳ nổ/sinh công. Khí cháy giãn nở đẩy piston xuống."
+  },
+  {
+    "id": "science-b03-038",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Bốn kỳ cơ bản của động cơ xăng bốn kỳ là gì?",
+    "answers": [
+      "Đốt, đông, chảy, bay hơi",
+      "Nâng, hạ, trái, phải",
+      "Nạp điện, xả điện, quay, dừng",
+      "Hút, nén, sinh công, xả"
+    ],
+    "correctAnswer": "Hút, nén, sinh công, xả",
+    "explanation": "Đáp án đúng: Hút, nén, sinh công và xả."
+  },
+  {
+    "id": "science-b03-039",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Bộ phận nào chuyển chuyển động tịnh tiến của piston thành chuyển động quay?",
+    "answers": [
+      "Trục khuỷu",
+      "Bugi",
+      "Bộ lọc khí",
+      "Bình nhiên liệu"
+    ],
+    "correctAnswer": "Trục khuỷu",
+    "explanation": "Đáp án đúng: Trục khuỷu, thông qua thanh truyền."
+  },
+  {
+    "id": "science-b03-040",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Bộ xúc tác khí thải trên ô tô xăng có mục tiêu chính nào?",
+    "answers": [
+      "Làm xăng không cháy",
+      "Giảm một số chất ô nhiễm trong khí thải",
+      "Tạo điện cho cả thành phố",
+      "Tăng kích thước động cơ"
+    ],
+    "correctAnswer": "Giảm một số chất ô nhiễm trong khí thải",
+    "explanation": "Đáp án đúng: Giảm một số chất ô nhiễm trong khí thải như CO, hydrocarbon chưa cháy và NOx."
+  },
+  {
+    "id": "science-b03-041",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Động cơ diesel thông thường có cần bugi đánh lửa như động cơ xăng không?",
+    "answers": [
+      "Không",
+      "Chỉ khi chạy nhanh",
+      "Chỉ khi xe có 4 bánh",
+      "Có, luôn luôn"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Động cơ diesel sử dụng nhiệt sinh ra do nén không khí để làm nhiên liệu tự cháy."
+  },
+  {
+    "id": "science-b03-042",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Động cơ diesel làm nhiên liệu cháy chủ yếu nhờ yếu tố nào?",
+    "answers": [
+      "Tia lửa bugi chính",
+      "Pin lithium",
+      "Nhiệt độ cao do nén không khí",
+      "Ánh sáng Mặt Trời"
+    ],
+    "correctAnswer": "Nhiệt độ cao do nén không khí",
+    "explanation": "Đáp án đúng: Nhiệt độ cao do nén không khí."
+  },
+  {
+    "id": "science-b03-043",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Ai là người gắn liền với sự phát triển động cơ diesel?",
+    "answers": [
+      "Rudolf Diesel",
+      "James Watt",
+      "Nikola Tesla",
+      "Alexander Fleming"
+    ],
+    "correctAnswer": "Rudolf Diesel",
+    "explanation": "Đáp án đúng: Rudolf Diesel. Động cơ mang tên ông."
+  },
+  {
+    "id": "science-b03-044",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Rudolf Diesel nhận bằng sáng chế quan trọng cho ý tưởng động cơ của mình vào thập niên nào?",
+    "answers": [
+      "Thập niên 1990",
+      "Thập niên 1890",
+      "Thập niên 1690",
+      "Thập niên 1790"
+    ],
+    "correctAnswer": "Thập niên 1890",
+    "explanation": "Đáp án đúng: Thập niên 1890. Công nghệ diesel phát triển vào cuối thế kỷ XIX."
+  },
+  {
+    "id": "science-b03-045",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "So với nhiều động cơ xăng tương đương, động cơ diesel thường có đặc điểm nào?",
+    "answers": [
+      "Không tạo khí thải",
+      "Hiệu suất nhiệt cao hơn",
+      "Luôn nhẹ hơn rất nhiều",
+      "Không cần làm mát"
+    ],
+    "correctAnswer": "Hiệu suất nhiệt cao hơn",
+    "explanation": "Đáp án đúng: Hiệu suất nhiệt thường cao hơn, một lý do diesel được dùng nhiều trong vận tải nặng."
+  },
+  {
+    "id": "science-b03-046",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Động cơ diesel được sử dụng phổ biến trên phương tiện nào?",
+    "answers": [
+      "Xe đạp thường",
+      "Xe tải hạng nặng",
+      "Vệ tinh",
+      "Tàu lượn không động cơ"
+    ],
+    "correctAnswer": "Xe tải hạng nặng",
+    "explanation": "Đáp án đúng: Xe tải hạng nặng. Diesel cũng phổ biến trên tàu thủy và nhiều máy công nghiệp."
+  },
+  {
+    "id": "science-b03-047",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Chỉ số cetane của nhiên liệu diesel liên quan chủ yếu đến điều gì?",
+    "answers": [
+      "Khả năng dẫn điện",
+      "Màu nhiên liệu",
+      "Khả năng tự bắt cháy",
+      "Khối lượng động cơ"
+    ],
+    "correctAnswer": "Khả năng tự bắt cháy",
+    "explanation": "Đáp án đúng: Khả năng tự bắt cháy. Cetane cao thường tương ứng với thời gian trễ đánh lửa ngắn hơn."
+  },
+  {
+    "id": "science-b03-048",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Turbocharger trên động cơ đốt trong có tác dụng chính nào?",
+    "answers": [
+      "Tạo xăng",
+      "Nén thêm không khí đưa vào động cơ",
+      "Làm bánh xe lớn hơn",
+      "Thay thế piston"
+    ],
+    "correctAnswer": "Nén thêm không khí đưa vào động cơ",
+    "explanation": "Đáp án đúng: Nén thêm không khí vào động cơ, cho phép đốt nhiều nhiên liệu hơn khi cần."
+  },
+  {
+    "id": "science-b03-049",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Turbocharger thường tận dụng năng lượng từ đâu?",
+    "answers": [
+      "Bánh xe",
+      "Đèn pha",
+      "Ắc quy duy nhất",
+      "Khí thải"
+    ],
+    "correctAnswer": "Khí thải",
+    "explanation": "Đáp án đúng: Khí thải làm quay turbine nối với máy nén."
+  },
+  {
+    "id": "science-b03-050",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Biodiesel có thể được sản xuất từ nguồn nào?",
+    "answers": [
+      "Đá granite",
+      "Dầu thực vật hoặc chất béo",
+      "Cát",
+      "Nước tinh khiết"
+    ],
+    "correctAnswer": "Dầu thực vật hoặc chất béo",
+    "explanation": "Đáp án đúng: Dầu thực vật hoặc chất béo có thể được chuyển hóa thành biodiesel."
+  },
+  {
+    "id": "science-b03-051",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Thành phần chính của khí tự nhiên là gì?",
+    "answers": [
+      "Nitơ",
+      "Oxy",
+      "Methane",
+      "Helium"
+    ],
+    "correctAnswer": "Methane",
+    "explanation": "Đáp án đúng: Methane, công thức hóa học CH4."
+  },
+  {
+    "id": "science-b03-052",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Công thức hóa học của methane là gì?",
+    "answers": [
+      "CH4",
+      "H2O",
+      "CO2",
+      "O2"
+    ],
+    "correctAnswer": "CH4",
+    "explanation": "Đáp án đúng: CH4."
+  },
+  {
+    "id": "science-b03-053",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "CNG là viết tắt của loại nhiên liệu nào?",
+    "answers": [
+      "Than nghiền",
+      "Khí tự nhiên đông đá",
+      "Khí tự nhiên nén",
+      "Carbon nguyên chất"
+    ],
+    "correctAnswer": "Khí tự nhiên nén",
+    "explanation": "Đáp án đúng: Compressed Natural Gas, tức khí tự nhiên nén."
+  },
+  {
+    "id": "science-b03-054",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "LNG là gì?",
+    "answers": [
+      "Khí tự nhiên hóa lỏng",
+      "Hydro nén",
+      "Xăng không chì",
+      "Than lỏng"
+    ],
+    "correctAnswer": "Khí tự nhiên hóa lỏng",
+    "explanation": "Đáp án đúng: Liquefied Natural Gas, tức khí tự nhiên hóa lỏng."
+  },
+  {
+    "id": "science-b03-055",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Tại sao khí tự nhiên được hóa lỏng thành LNG để vận chuyển đường dài bằng tàu?",
+    "answers": [
+      "Loại bỏ toàn bộ carbon",
+      "Tăng trọng lực",
+      "Biến thành kim loại",
+      "Giảm mạnh thể tích"
+    ],
+    "correctAnswer": "Giảm mạnh thể tích",
+    "explanation": "Đáp án đúng: Giảm mạnh thể tích, giúp việc lưu trữ và vận chuyển lượng lớn khí thuận tiện hơn."
+  },
+  {
+    "id": "science-b03-056",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "LNG chủ yếu được tạo bằng cách làm gì với khí tự nhiên?",
+    "answers": [
+      "Làm lạnh đến nhiệt độ rất thấp",
+      "Trộn với than",
+      "Đun đến hàng nghìn độ",
+      "Chiếu tia X"
+    ],
+    "correctAnswer": "Làm lạnh đến nhiệt độ rất thấp",
+    "explanation": "Đáp án đúng: Làm lạnh khí tự nhiên đến khoảng -162°C ở áp suất gần khí quyển để hóa lỏng."
+  },
+  {
+    "id": "science-b03-057",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Khí tự nhiên có thể được sử dụng để làm gì?",
+    "answers": [
+      "Dừng chuyển động Trái Đất",
+      "Tạo trọng lực",
+      "Phát điện",
+      "Tạo Mặt Trời"
+    ],
+    "correctAnswer": "Phát điện",
+    "explanation": "Đáp án đúng: Phát điện. Khí tự nhiên còn được dùng để sưởi, nấu ăn và trong công nghiệp."
+  },
+  {
+    "id": "science-b03-058",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nhà máy điện chu trình hỗn hợp khí thường kết hợp những thiết bị nào?",
+    "answers": [
+      "Động cơ diesel và tên lửa",
+      "Pin và xe đạp",
+      "Cánh buồm và turbine gió",
+      "Turbine khí và turbine hơi"
+    ],
+    "correctAnswer": "Turbine khí và turbine hơi",
+    "explanation": "Đáp án đúng: Turbine khí và turbine hơi. Nhiệt khí thải từ turbine khí được tận dụng để tạo hơi chạy turbine thứ hai."
+  },
+  {
+    "id": "science-b03-059",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "So với than, đốt khí tự nhiên thường phát thải CO2 trên mỗi đơn vị năng lượng như thế nào?",
+    "answers": [
+      "Bằng 0",
+      "Không chứa carbon nên luôn bằng 0",
+      "Cao hơn rất nhiều trong mọi trường hợp",
+      "Thấp hơn"
+    ],
+    "correctAnswer": "Thấp hơn",
+    "explanation": "Đáp án đúng: Thấp hơn khi xét phát thải trực tiếp từ quá trình đốt trên mỗi đơn vị năng lượng, dù khí tự nhiên vẫn là nhiên liệu hóa thạch."
+  },
+  {
+    "id": "science-b03-060",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Rò rỉ methane đáng chú ý về môi trường vì methane là gì?",
+    "answers": [
+      "Một loại nước",
+      "Một khí nhà kính mạnh",
+      "Một kim loại",
+      "Một chất không tương tác với khí hậu"
+    ],
+    "correctAnswer": "Một khí nhà kính mạnh",
+    "explanation": "Đáp án đúng: Một khí nhà kính mạnh."
+  },
+  {
+    "id": "science-b03-061",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Điện có phải là nguồn năng lượng sơ cấp giống than đá trong mọi trường hợp không?",
+    "answers": [
+      "Chỉ vào ban đêm",
+      "Không",
+      "Chỉ khi dùng pin",
+      "Có"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Điện thường là dạng năng lượng thứ cấp được tạo ra từ các nguồn như than, khí, hạt nhân, nước, gió hoặc Mặt Trời."
+  },
+  {
+    "id": "science-b03-062",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Thiết bị nào chuyển cơ năng thành điện năng?",
+    "answers": [
+      "Máy phát điện",
+      "Bóng đèn",
+      "Động cơ điện",
+      "Điện trở"
+    ],
+    "correctAnswer": "Máy phát điện",
+    "explanation": "Đáp án đúng: Máy phát điện."
+  },
+  {
+    "id": "science-b03-063",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Động cơ điện chuyển điện năng chủ yếu thành dạng năng lượng nào?",
+    "answers": [
+      "Năng lượng hạt nhân",
+      "Năng lượng hấp dẫn",
+      "Năng lượng hóa học",
+      "Cơ năng"
+    ],
+    "correctAnswer": "Cơ năng",
+    "explanation": "Đáp án đúng: Cơ năng."
+  },
+  {
+    "id": "science-b03-064",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Máy phát điện hoạt động dựa nhiều vào hiện tượng vật lý nào?",
+    "answers": [
+      "Quang hợp",
+      "Cảm ứng điện từ",
+      "Bay hơi nước",
+      "Phóng xạ alpha bắt buộc"
+    ],
+    "correctAnswer": "Cảm ứng điện từ",
+    "explanation": "Đáp án đúng: Cảm ứng điện từ. Sự biến thiên từ thông có thể tạo ra suất điện động."
+  },
+  {
+    "id": "science-b03-065",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nhà khoa học nào nổi tiếng với khám phá về cảm ứng điện từ?",
+    "answers": [
+      "Michael Faraday",
+      "Louis Pasteur",
+      "Charles Darwin",
+      "Galileo Galilei"
+    ],
+    "correctAnswer": "Michael Faraday",
+    "explanation": "Đáp án đúng: Michael Faraday. Các thí nghiệm của ông vào năm 1831 có vai trò nền tảng đối với máy phát điện."
+  },
+  {
+    "id": "science-b03-066",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Máy biến áp được sử dụng chủ yếu với loại dòng điện nào?",
+    "answers": [
+      "Dòng điện tĩnh",
+      "Không cần điện",
+      "Dòng điện xoay chiều",
+      "Chỉ dòng từ pin AA"
+    ],
+    "correctAnswer": "Dòng điện xoay chiều",
+    "explanation": "Đáp án đúng: Dòng điện xoay chiều. Máy biến áp có thể tăng hoặc giảm điện áp AC."
+  },
+  {
+    "id": "science-b03-067",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Tại sao điện năng thường được truyền tải ở điện áp cao?",
+    "answers": [
+      "Giúp giảm tổn hao trên đường dây đối với cùng công suất truyền",
+      "Loại bỏ hoàn toàn điện trở",
+      "Tạo thêm năng lượng miễn phí",
+      "Làm electron nặng hơn"
+    ],
+    "correctAnswer": "Giúp giảm tổn hao trên đường dây đối với cùng công suất truyền",
+    "explanation": "Đáp án đúng: Điện áp cao cho phép giảm dòng điện đối với cùng công suất, từ đó giảm tổn thất I²R."
+  },
+  {
+    "id": "science-b03-068",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Mạng lưới truyền và phân phối điện rộng lớn thường được gọi là gì?",
+    "answers": [
+      "Quỹ đạo",
+      "Đường ống dầu",
+      "Lưới điện",
+      "Đường băng"
+    ],
+    "correctAnswer": "Lưới điện",
+    "explanation": "Đáp án đúng: Lưới điện."
+  },
+  {
+    "id": "science-b03-069",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Điện xoay chiều được viết tắt phổ biến là gì?",
+    "answers": [
+      "DC",
+      "AC",
+      "ICE",
+      "EV"
+    ],
+    "correctAnswer": "AC",
+    "explanation": "Đáp án đúng: AC, Alternating Current."
+  },
+  {
+    "id": "science-b03-070",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Điện một chiều được viết tắt phổ biến là gì?",
+    "answers": [
+      "AC",
+      "RPM",
+      "HVAC",
+      "DC"
+    ],
+    "correctAnswer": "DC",
+    "explanation": "Đáp án đúng: DC, Direct Current."
+  },
+  {
+    "id": "science-b03-071",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Pin lưu trữ năng lượng chủ yếu dưới dạng nào?",
+    "answers": [
+      "Hóa năng",
+      "Ánh sáng",
+      "Trọng lực",
+      "Âm thanh"
+    ],
+    "correctAnswer": "Hóa năng",
+    "explanation": "Đáp án đúng: Hóa năng. Khi pin phóng điện, phản ứng điện hóa tạo ra điện năng."
+  },
+  {
+    "id": "science-b03-072",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Loại pin nào được sử dụng rất phổ biến trong điện thoại thông minh và xe điện?",
+    "answers": [
+      "Pin than đá",
+      "Lithium-ion",
+      "Pin cát",
+      "Pin hơi nước"
+    ],
+    "correctAnswer": "Lithium-ion",
+    "explanation": "Đáp án đúng: Lithium-ion."
+  },
+  {
+    "id": "science-b03-073",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong pin lithium-ion, ion lithium di chuyển giữa hai điện cực thông qua môi trường nào?",
+    "answers": [
+      "Dầu động cơ",
+      "Chất điện phân",
+      "Không khí bên ngoài bắt buộc",
+      "Chân không hoàn toàn"
+    ],
+    "correctAnswer": "Chất điện phân",
+    "explanation": "Đáp án đúng: Chất điện phân cho phép ion di chuyển giữa các điện cực."
+  },
+  {
+    "id": "science-b03-074",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Pin có thể sạc lại được gọi chung là gì?",
+    "answers": [
+      "Nhiên liệu hóa thạch",
+      "Pin sơ cấp",
+      "Turbine",
+      "Pin thứ cấp"
+    ],
+    "correctAnswer": "Pin thứ cấp",
+    "explanation": "Đáp án đúng: Pin thứ cấp. Phản ứng điện hóa có thể được đảo ngược ở mức độ thiết kế cho phép."
+  },
+  {
+    "id": "science-b03-075",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Ắc quy chì-axit được sử dụng phổ biến trong ô tô truyền thống để làm gì?",
+    "answers": [
+      "Làm nhiên liệu chính cho động cơ",
+      "Tạo khí oxy",
+      "Khởi động động cơ và cấp điện cho hệ thống",
+      "Thay xăng"
+    ],
+    "correctAnswer": "Khởi động động cơ và cấp điện cho hệ thống",
+    "explanation": "Đáp án đúng: Khởi động động cơ và hỗ trợ hệ thống điện."
+  },
+  {
+    "id": "science-b03-076",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Dung lượng pin thường được biểu thị bằng đơn vị nào trong nhiều thiết bị?",
+    "answers": [
+      "Pascal",
+      "km/h",
+      "Ah hoặc mAh",
+      "Newton"
+    ],
+    "correctAnswer": "Ah hoặc mAh",
+    "explanation": "Đáp án đúng: Ampere-giờ hoặc milliampere-giờ thường được dùng để biểu thị dung lượng điện tích."
+  },
+  {
+    "id": "science-b03-077",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Năng lượng của bộ pin xe điện thường được biểu thị bằng đơn vị nào?",
+    "answers": [
+      "km",
+      "kg/m",
+      "rpm",
+      "kWh"
+    ],
+    "correctAnswer": "kWh",
+    "explanation": "Đáp án đúng: kWh. Ví dụ một bộ pin có thể có dung lượng năng lượng hàng chục kWh."
+  },
+  {
+    "id": "science-b03-078",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "BMS trong bộ pin hiện đại có nghĩa là gì?",
+    "answers": [
+      "Hệ thống quản lý pin",
+      "Hệ thống lọc dầu",
+      "Máy phát hơi",
+      "Hệ thống phanh cơ khí"
+    ],
+    "correctAnswer": "Hệ thống quản lý pin",
+    "explanation": "Đáp án đúng: Battery Management System. BMS giám sát các thông số quan trọng của bộ pin."
+  },
+  {
+    "id": "science-b03-079",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một nhiệm vụ quan trọng của BMS là gì?",
+    "answers": [
+      "Tạo xăng",
+      "Làm bánh xe quay trực tiếp",
+      "Sản xuất lithium",
+      "Theo dõi điện áp, nhiệt độ và trạng thái pin"
+    ],
+    "correctAnswer": "Theo dõi điện áp, nhiệt độ và trạng thái pin",
+    "explanation": "Đáp án đúng: BMS giúp kiểm soát hoạt động của các cell và bảo vệ bộ pin."
+  },
+  {
+    "id": "science-b03-080",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Phanh tái sinh trên xe điện giúp làm gì?",
+    "answers": [
+      "Thu hồi một phần động năng thành điện năng",
+      "Tăng trọng lực xe",
+      "Loại bỏ pin",
+      "Tạo xăng"
+    ],
+    "correctAnswer": "Thu hồi một phần động năng thành điện năng",
+    "explanation": "Đáp án đúng: Motor có thể hoạt động như máy phát khi giảm tốc và đưa một phần năng lượng trở lại pin."
+  },
+  {
+    "id": "science-b03-081",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nhà máy thủy điện sử dụng năng lượng chủ yếu của gì?",
+    "answers": [
+      "Uranium",
+      "Than",
+      "Xăng",
+      "Nước"
+    ],
+    "correctAnswer": "Nước",
+    "explanation": "Đáp án đúng: Nước. Thế năng và động năng của nước được chuyển thành cơ năng rồi điện năng."
+  },
+  {
+    "id": "science-b03-082",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nước trong nhà máy thủy điện thường làm quay thiết bị nào?",
+    "answers": [
+      "Tấm pin Mặt Trời",
+      "Turbine",
+      "Bugi",
+      "Pin"
+    ],
+    "correctAnswer": "Turbine",
+    "explanation": "Đáp án đúng: Turbine."
+  },
+  {
+    "id": "science-b03-083",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Turbine thủy điện nối với thiết bị nào để sản xuất điện?",
+    "answers": [
+      "Máy nén điều hòa",
+      "Máy phát điện",
+      "Bộ xúc tác",
+      "Bình xăng"
+    ],
+    "correctAnswer": "Máy phát điện",
+    "explanation": "Đáp án đúng: Máy phát điện."
+  },
+  {
+    "id": "science-b03-084",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Đập thủy điện có thể lưu trữ năng lượng chủ yếu dưới dạng nào?",
+    "answers": [
+      "Năng lượng âm thanh",
+      "Năng lượng hạt nhân",
+      "Thế năng hấp dẫn của nước",
+      "Hóa năng của xăng"
+    ],
+    "correctAnswer": "Thế năng hấp dẫn của nước",
+    "explanation": "Đáp án đúng: Thế năng hấp dẫn của nước ở độ cao."
+  },
+  {
+    "id": "science-b03-085",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Thủy điện tích năng lưu trữ năng lượng bằng cách nào?",
+    "answers": [
+      "Biến nước thành dầu",
+      "Đốt nước",
+      "Nén than",
+      "Bơm nước lên hồ cao khi có điện dư"
+    ],
+    "correctAnswer": "Bơm nước lên hồ cao khi có điện dư",
+    "explanation": "Đáp án đúng: Điện dư được dùng bơm nước lên cao, sau đó nước được xả xuống qua turbine khi cần phát điện."
+  },
+  {
+    "id": "science-b03-086",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Tấm pin quang điện chuyển đổi trực tiếp dạng năng lượng nào thành điện?",
+    "answers": [
+      "Âm thanh",
+      "Hóa năng của than",
+      "Ánh sáng",
+      "Trọng lực"
+    ],
+    "correctAnswer": "Ánh sáng",
+    "explanation": "Đáp án đúng: Ánh sáng."
+  },
+  {
+    "id": "science-b03-087",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Vật liệu bán dẫn phổ biến trong pin Mặt Trời hiện nay là gì?",
+    "answers": [
+      "Gỗ",
+      "Than",
+      "Đồng nguyên chất duy nhất",
+      "Silicon"
+    ],
+    "correctAnswer": "Silicon",
+    "explanation": "Đáp án đúng: Silicon. Nhiều cell quang điện thương mại sử dụng silicon tinh thể."
+  },
+  {
+    "id": "science-b03-088",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Pin Mặt Trời tạo điện dựa trên hiệu ứng nào?",
+    "answers": [
+      "Hiệu ứng quang điện/quang điện áp",
+      "Hiệu ứng Doppler",
+      "Hiệu ứng Coriolis",
+      "Hiệu ứng nhà kính"
+    ],
+    "correctAnswer": "Hiệu ứng quang điện/quang điện áp",
+    "explanation": "Đáp án đúng: Hiệu ứng quang điện áp trong vật liệu bán dẫn tạo ra dòng điện khi hấp thụ photon."
+  },
+  {
+    "id": "science-b03-089",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Điện do nhiều hệ pin Mặt Trời tạo ra ban đầu thường là loại nào?",
+    "answers": [
+      "DC",
+      "AC",
+      "Chỉ điện tĩnh",
+      "Không phải điện"
+    ],
+    "correctAnswer": "DC",
+    "explanation": "Đáp án đúng: DC, tức dòng điện một chiều."
+  },
+  {
+    "id": "science-b03-090",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Thiết bị inverter trong hệ thống điện Mặt Trời thường có nhiệm vụ gì?",
+    "answers": [
+      "Chuyển DC thành AC",
+      "Chuyển AC thành ánh sáng duy nhất",
+      "Chuyển than thành dầu",
+      "Chuyển nước thành hydro"
+    ],
+    "correctAnswer": "Chuyển DC thành AC",
+    "explanation": "Đáp án đúng: Chuyển điện DC từ các tấm pin thành AC phù hợp với nhiều thiết bị và lưới điện."
+  },
+  {
+    "id": "science-b03-091",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Turbine gió chuyển động năng của gì thành điện năng?",
+    "answers": [
+      "Dầu",
+      "Than",
+      "Không khí chuyển động",
+      "Nước"
+    ],
+    "correctAnswer": "Không khí chuyển động",
+    "explanation": "Đáp án đúng: Không khí chuyển động, tức gió."
+  },
+  {
+    "id": "science-b03-092",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Cánh turbine gió làm quay bộ phận nào để cuối cùng tạo điện?",
+    "answers": [
+      "Rotor",
+      "Pin lithium",
+      "Bugi",
+      "Piston ô tô"
+    ],
+    "correctAnswer": "Rotor",
+    "explanation": "Đáp án đúng: Rotor. Chuyển động quay sau đó được truyền tới hệ thống phát điện."
+  },
+  {
+    "id": "science-b03-093",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Turbine gió ngoài khơi được đặt ở đâu?",
+    "answers": [
+      "Trên biển",
+      "Trên Mặt Trăng",
+      "Dưới lòng đất",
+      "Trong mỏ than"
+    ],
+    "correctAnswer": "Trên biển",
+    "explanation": "Đáp án đúng: Trên biển. Nhiều khu vực ngoài khơi có nguồn gió mạnh và ổn định."
+  },
+  {
+    "id": "science-b03-094",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Điện gió có cần đốt nhiên liệu trong quá trình turbine phát điện không?",
+    "answers": [
+      "Có, luôn phải đốt xăng",
+      "Có, luôn phải đốt than",
+      "Chỉ đốt diesel",
+      "Không"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Turbine khai thác động năng của gió."
+  },
+  {
+    "id": "science-b03-095",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nhà máy điện hạt nhân hiện nay chủ yếu tạo năng lượng từ quá trình nào?",
+    "answers": [
+      "Đốt xăng",
+      "Quang hợp",
+      "Phân hạch hạt nhân",
+      "Đốt methane trong lò phản ứng"
+    ],
+    "correctAnswer": "Phân hạch hạt nhân",
+    "explanation": "Đáp án đúng: Phân hạch hạt nhân."
+  },
+  {
+    "id": "science-b03-096",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nhiên liệu phổ biến trong nhiều lò phản ứng hạt nhân là nguyên tố nào?",
+    "answers": [
+      "Uranium",
+      "Silicon",
+      "Nhôm",
+      "Sắt"
+    ],
+    "correctAnswer": "Uranium",
+    "explanation": "Đáp án đúng: Uranium. Uranium-235 là đồng vị phân hạch quan trọng trong nhiều lò phản ứng."
+  },
+  {
+    "id": "science-b03-097",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong phân hạch hạt nhân, điều gì xảy ra với một hạt nhân nặng?",
+    "answers": [
+      "Biến thành ánh sáng mà không có sản phẩm khác",
+      "Mất toàn bộ khối lượng",
+      "Biến thành nước",
+      "Tách thành các hạt nhân nhỏ hơn và giải phóng năng lượng"
+    ],
+    "correctAnswer": "Tách thành các hạt nhân nhỏ hơn và giải phóng năng lượng",
+    "explanation": "Đáp án đúng: Hạt nhân nặng phân chia thành các hạt nhân nhẹ hơn, đồng thời giải phóng năng lượng và neutron."
+  },
+  {
+    "id": "science-b03-098",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nhiệt từ lò phản ứng hạt nhân cuối cùng thường được dùng để làm gì trong nhà máy điện?",
+    "answers": [
+      "Làm pin lithium",
+      "Tạo xăng",
+      "Tạo hơi để quay turbine",
+      "Tạo gió tự nhiên"
+    ],
+    "correctAnswer": "Tạo hơi để quay turbine",
+    "explanation": "Đáp án đúng: Tạo hơi hoặc truyền nhiệt tới hệ thống tạo hơi để quay turbine phát điện."
+  },
+  {
+    "id": "science-b03-099",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Pin nhiên liệu hydro tạo điện bằng cách kết hợp hydro với chất nào?",
+    "answers": [
+      "Oxy",
+      "Silicon",
+      "Uranium",
+      "Than"
+    ],
+    "correctAnswer": "Oxy",
+    "explanation": "Đáp án đúng: Oxy. Phản ứng điện hóa tạo ra điện, với nước là sản phẩm chính tại điểm sử dụng của pin nhiên liệu hydro."
+  },
+  {
+    "id": "science-b03-100",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Điện phân nước có thể được sử dụng để sản xuất khí nào?",
+    "answers": [
+      "Carbon dioxide duy nhất",
+      "Propane",
+      "Hydro",
+      "Methane trực tiếp"
+    ],
+    "correctAnswer": "Hydro",
+    "explanation": "Đáp án đúng: Hydro. Điện năng được sử dụng để tách nước thành hydro và oxy."
+  },
+  {
+    "id": "science-b03-101",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nguồn năng lượng nào được con người sử dụng từ rất sớm để sưởi ấm và nấu ăn?",
+    "answers": [
+      "Uranium",
+      "Khí hydro",
+      "Củi",
+      "Pin lithium-ion"
+    ],
+    "correctAnswer": "Củi",
+    "explanation": "Đáp án đúng: Củi. Việc kiểm soát lửa và sử dụng sinh khối là một trong những bước phát triển năng lượng sớm nhất của con người."
+  },
+  {
+    "id": "science-b03-102",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Trước thời đại động cơ, con người thường tận dụng sức gió bằng thiết bị nào?",
+    "answers": [
+      "Pin điện",
+      "Cối xay gió",
+      "Lò phản ứng",
+      "Động cơ diesel"
+    ],
+    "correctAnswer": "Cối xay gió",
+    "explanation": "Đáp án đúng: Cối xay gió. Sức gió từng được sử dụng để nghiền ngũ cốc và bơm nước."
+  },
+  {
+    "id": "science-b03-103",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Bánh xe nước cổ đại tận dụng năng lượng của gì?",
+    "answers": [
+      "Dòng nước",
+      "Điện",
+      "Dầu mỏ",
+      "Than"
+    ],
+    "correctAnswer": "Dòng nước",
+    "explanation": "Đáp án đúng: Dòng nước. Đây là tiền thân về nguyên lý của turbine thủy điện hiện đại."
+  },
+  {
+    "id": "science-b03-104",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nguồn nhiên liệu nào đóng vai trò đặc biệt quan trọng trong Cách mạng Công nghiệp?",
+    "answers": [
+      "Than đá",
+      "Năng lượng Mặt Trời",
+      "Pin lithium-ion",
+      "Hydro"
+    ],
+    "correctAnswer": "Than đá",
+    "explanation": "Đáp án đúng: Than đá. Than cung cấp nhiệt cho động cơ hơi nước và nhiều ngành công nghiệp."
+  },
+  {
+    "id": "science-b03-105",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Động cơ hơi nước cải tiến của James Watt phát triển mạnh vào thế kỷ nào?",
+    "answers": [
+      "Thế kỷ XX",
+      "Thế kỷ XVIII",
+      "Thế kỷ XXI",
+      "Thế kỷ XV"
+    ],
+    "correctAnswer": "Thế kỷ XVIII",
+    "explanation": "Đáp án đúng: Thế kỷ XVIII. Các cải tiến của James Watt từ thập niên 1760 giúp động cơ hơi nước hiệu quả hơn."
+  },
+  {
+    "id": "science-b03-106",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "James Watt nổi tiếng vì cải tiến công nghệ nào?",
+    "answers": [
+      "Pin lithium-ion",
+      "Động cơ hơi nước",
+      "Lò phản ứng hạt nhân",
+      "Turbine gió"
+    ],
+    "correctAnswer": "Động cơ hơi nước",
+    "explanation": "Đáp án đúng: Động cơ hơi nước. Watt không phải người đầu tiên chế tạo động cơ hơi nước nhưng có những cải tiến rất quan trọng."
+  },
+  {
+    "id": "science-b03-107",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Động cơ hơi nước chuyển năng lượng nhiệt thành dạng năng lượng nào để vận hành máy móc?",
+    "answers": [
+      "Cơ năng",
+      "Quang năng",
+      "Năng lượng hạt nhân",
+      "Năng lượng hóa học"
+    ],
+    "correctAnswer": "Cơ năng",
+    "explanation": "Đáp án đúng: Cơ năng. Hơi nước tạo áp suất để thực hiện công cơ học."
+  },
+  {
+    "id": "science-b03-108",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Tên đơn vị công suất watt được đặt theo tên của ai?",
+    "answers": [
+      "Alessandro Volta",
+      "Michael Faraday",
+      "Georg Ohm",
+      "James Watt"
+    ],
+    "correctAnswer": "James Watt",
+    "explanation": "Đáp án đúng: James Watt."
+  },
+  {
+    "id": "science-b03-109",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Việc sử dụng than quy mô lớn đã giúp thúc đẩy ngành vận tải nào trong thế kỷ XIX?",
+    "answers": [
+      "Máy bay phản lực",
+      "Đường sắt hơi nước",
+      "Xe điện pin lithium",
+      "Tên lửa"
+    ],
+    "correctAnswer": "Đường sắt hơi nước",
+    "explanation": "Đáp án đúng: Đường sắt hơi nước. Đầu máy sử dụng than để đun nước tạo hơi."
+  },
+  {
+    "id": "science-b03-110",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Tàu thủy chạy bằng hơi nước ban đầu thường đốt nhiên liệu nào?",
+    "answers": [
+      "Pin lithium-ion",
+      "Hydro lỏng",
+      "Uranium",
+      "Than hoặc củi"
+    ],
+    "correctAnswer": "Than hoặc củi",
+    "explanation": "Đáp án đúng: Than hoặc củi. Nhiệt được dùng để tạo hơi nước vận hành động cơ."
+  },
+  {
+    "id": "science-b03-111",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Giếng dầu nổi tiếng của Edwin Drake tại Pennsylvania được khoan thành công vào năm nào?",
+    "answers": [
+      "1759",
+      "1859",
+      "1659",
+      "1959"
+    ],
+    "correctAnswer": "1859",
+    "explanation": "Đáp án đúng: 1859. Giếng Drake thường được xem là một cột mốc lớn của ngành dầu mỏ hiện đại tại Hoa Kỳ."
+  },
+  {
+    "id": "science-b03-112",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Edwin Drake gắn liền với sự kiện nào trong lịch sử năng lượng?",
+    "answers": [
+      "Xây lò phản ứng đầu tiên",
+      "Phát minh turbine gió",
+      "Khoan một giếng dầu thương mại nổi tiếng",
+      "Phát minh pin lithium"
+    ],
+    "correctAnswer": "Khoan một giếng dầu thương mại nổi tiếng",
+    "explanation": "Đáp án đúng: Khoan một giếng dầu thương mại nổi tiếng tại Pennsylvania năm 1859."
+  },
+  {
+    "id": "science-b03-113",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong thế kỷ XIX, một sản phẩm dầu mỏ quan trọng được sử dụng rộng rãi cho đèn chiếu sáng là gì?",
+    "answers": [
+      "Methane lỏng",
+      "Dầu hỏa",
+      "Hydro",
+      "Diesel sinh học"
+    ],
+    "correctAnswer": "Dầu hỏa",
+    "explanation": "Đáp án đúng: Dầu hỏa, hay kerosene."
+  },
+  {
+    "id": "science-b03-114",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Sự phát triển mạnh của ô tô đầu thế kỷ XX làm nhu cầu đối với nhiên liệu nào tăng nhanh?",
+    "answers": [
+      "Xăng",
+      "Than bùn",
+      "Hydro lỏng",
+      "Củi"
+    ],
+    "correctAnswer": "Xăng",
+    "explanation": "Đáp án đúng: Xăng. Sự phổ biến của động cơ đốt trong làm xăng trở thành sản phẩm dầu mỏ đặc biệt quan trọng."
+  },
+  {
+    "id": "science-b03-115",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Dầu mỏ không chỉ được dùng làm nhiên liệu mà còn là nguyên liệu quan trọng để sản xuất gì?",
+    "answers": [
+      "Nhựa",
+      "Đá granite",
+      "Uranium",
+      "Oxy trong khí quyển"
+    ],
+    "correctAnswer": "Nhựa",
+    "explanation": "Đáp án đúng: Nhựa. Ngành hóa dầu tạo ra rất nhiều vật liệu và hóa chất."
+  },
+  {
+    "id": "science-b03-116",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Petrochemical có nghĩa gần nhất với lĩnh vực nào?",
+    "answers": [
+      "Năng lượng gió",
+      "Hóa dầu",
+      "Thủy điện",
+      "Điện hạt nhân"
+    ],
+    "correctAnswer": "Hóa dầu",
+    "explanation": "Đáp án đúng: Hóa dầu. Đây là ngành sản xuất hóa chất từ dầu mỏ và khí tự nhiên."
+  },
+  {
+    "id": "science-b03-117",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Dầu thô nhẹ và dầu thô nặng khác nhau đáng kể ở đặc tính nào?",
+    "answers": [
+      "Số electron của carbon",
+      "Khối lượng riêng và thành phần hydrocarbon",
+      "Tốc độ ánh sáng",
+      "Lực hấp dẫn"
+    ],
+    "correctAnswer": "Khối lượng riêng và thành phần hydrocarbon",
+    "explanation": "Đáp án đúng: Khối lượng riêng và thành phần hydrocarbon."
+  },
+  {
+    "id": "science-b03-118",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Đường ống dẫn dầu được xây dựng chủ yếu nhằm mục đích gì?",
+    "answers": [
+      "Sản xuất dầu",
+      "Tạo dầu từ nước",
+      "Lọc dầu trực tiếp",
+      "Vận chuyển dầu với khối lượng lớn"
+    ],
+    "correctAnswer": "Vận chuyển dầu với khối lượng lớn",
+    "explanation": "Đáp án đúng: Vận chuyển dầu hoặc sản phẩm dầu giữa các khu vực."
+  },
+  {
+    "id": "science-b03-119",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Tàu chuyên vận chuyển lượng lớn dầu thô được gọi là gì?",
+    "answers": [
+      "Tàu chở dầu",
+      "Tàu sân bay",
+      "Tàu phá băng",
+      "Tàu nghiên cứu"
+    ],
+    "correctAnswer": "Tàu chở dầu",
+    "explanation": "Đáp án đúng: Tàu chở dầu."
+  },
+  {
+    "id": "science-b03-120",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một sự cố tràn dầu lớn trên biển có thể gây tác động trực tiếp đến đâu?",
+    "answers": [
+      "Quỹ đạo Trái Đất",
+      "Lõi Mặt Trời",
+      "Từ trường Sao Mộc",
+      "Hệ sinh thái biển và ven bờ"
+    ],
+    "correctAnswer": "Hệ sinh thái biển và ven bờ",
+    "explanation": "Đáp án đúng: Hệ sinh thái biển và ven bờ."
+  },
+  {
+    "id": "science-b03-121",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Ai chế tạo pin volta, một trong những nguồn điện liên tục đầu tiên?",
+    "answers": [
+      "Henry Ford",
+      "Rudolf Diesel",
+      "Alessandro Volta",
+      "James Watt"
+    ],
+    "correctAnswer": "Alessandro Volta",
+    "explanation": "Đáp án đúng: Alessandro Volta."
+  },
+  {
+    "id": "science-b03-122",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Pin volta được Alessandro Volta công bố khoảng năm nào?",
+    "answers": [
+      "1900",
+      "1800",
+      "2000",
+      "1700"
+    ],
+    "correctAnswer": "1800",
+    "explanation": "Đáp án đúng: 1800. Volta mô tả pin điện của mình vào đầu thế kỷ XIX."
+  },
+  {
+    "id": "science-b03-123",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Đơn vị volt được đặt theo tên nhà khoa học nào?",
+    "answers": [
+      "Isaac Newton",
+      "Heinrich Hertz",
+      "Alessandro Volta",
+      "James Joule"
+    ],
+    "correctAnswer": "Alessandro Volta",
+    "explanation": "Đáp án đúng: Alessandro Volta."
+  },
+  {
+    "id": "science-b03-124",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Michael Faraday phát hiện cảm ứng điện từ vào năm nào?",
+    "answers": [
+      "1831",
+      "1881",
+      "1931",
+      "1731"
+    ],
+    "correctAnswer": "1831",
+    "explanation": "Đáp án đúng: 1831. Khám phá này là nền tảng quan trọng của máy phát điện và máy biến áp."
+  },
+  {
+    "id": "science-b03-125",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Khám phá của Faraday đặc biệt quan trọng đối với sự phát triển của thiết bị nào?",
+    "answers": [
+      "Máy phát điện",
+      "Tên lửa hóa học",
+      "Động cơ diesel",
+      "Lò luyện thép"
+    ],
+    "correctAnswer": "Máy phát điện",
+    "explanation": "Đáp án đúng: Máy phát điện."
+  },
+  {
+    "id": "science-b03-126",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Thomas Edison mở nhà máy điện Pearl Street tại New York vào năm nào?",
+    "answers": [
+      "1982",
+      "1782",
+      "1852",
+      "1882"
+    ],
+    "correctAnswer": "1882",
+    "explanation": "Đáp án đúng: 1882. Pearl Street Station là một cột mốc quan trọng trong lịch sử cung cấp điện thương mại."
+  },
+  {
+    "id": "science-b03-127",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Hệ thống điện ban đầu của Thomas Edison sử dụng chủ yếu loại dòng điện nào?",
+    "answers": [
+      "Điện tĩnh",
+      "Dòng điện xoay chiều ba pha hiện đại",
+      "Dòng điện một chiều",
+      "Không dùng điện"
+    ],
+    "correctAnswer": "Dòng điện một chiều",
+    "explanation": "Đáp án đúng: Dòng điện một chiều, DC."
+  },
+  {
+    "id": "science-b03-128",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nikola Tesla nổi tiếng với những đóng góp quan trọng cho hệ thống điện nào?",
+    "answers": [
+      "Động cơ diesel",
+      "Lò hơi than",
+      "Pin chì-axit",
+      "Điện xoay chiều"
+    ],
+    "correctAnswer": "Điện xoay chiều",
+    "explanation": "Đáp án đúng: Điện xoay chiều. Tesla có nhiều đóng góp quan trọng cho động cơ cảm ứng và hệ thống AC đa pha."
+  },
+  {
+    "id": "science-b03-129",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Doanh nhân và kỹ sư nào đóng vai trò lớn trong việc thương mại hóa hệ thống điện xoay chiều tại Hoa Kỳ?",
+    "answers": [
+      "Henry Ford",
+      "Rudolf Diesel",
+      "Karl Benz",
+      "George Westinghouse"
+    ],
+    "correctAnswer": "George Westinghouse",
+    "explanation": "Đáp án đúng: George Westinghouse. Công ty của ông phát triển và triển khai hệ thống AC trên quy mô lớn."
+  },
+  {
+    "id": "science-b03-130",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một lợi thế lớn của hệ thống AC trong truyền tải điện là gì?",
+    "answers": [
+      "AC không có tổn hao",
+      "Điện áp có thể được thay đổi thuận tiện bằng máy biến áp",
+      "AC không cần dây dẫn",
+      "AC tạo năng lượng miễn phí"
+    ],
+    "correctAnswer": "Điện áp có thể được thay đổi thuận tiện bằng máy biến áp",
+    "explanation": "Đáp án đúng: Điện áp AC có thể được tăng lên để truyền tải và giảm xuống khi phân phối."
+  },
+  {
+    "id": "science-b03-131",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Ắc quy chì-axit được phát minh vào năm 1859 bởi ai?",
+    "answers": [
+      "Nikola Tesla",
+      "Thomas Edison",
+      "Alessandro Volta",
+      "Gaston Planté"
+    ],
+    "correctAnswer": "Gaston Planté",
+    "explanation": "Đáp án đúng: Gaston Planté. Đây là một trong những loại pin sạc lâu đời nhất."
+  },
+  {
+    "id": "science-b03-132",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Ắc quy chì-axit có ưu điểm nổi bật nào khiến nó vẫn được dùng trên nhiều ô tô?",
+    "answers": [
+      "Không chứa vật liệu nặng",
+      "Có mật độ năng lượng cao nhất",
+      "Có thể cung cấp dòng khởi động lớn",
+      "Nhẹ nhất trong mọi loại pin"
+    ],
+    "correctAnswer": "Có thể cung cấp dòng khởi động lớn",
+    "explanation": "Đáp án đúng: Có thể cung cấp dòng điện lớn trong thời gian ngắn để khởi động động cơ."
+  },
+  {
+    "id": "science-b03-133",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Pin nickel-cadmium thường được viết tắt là gì?",
+    "answers": [
+      "Li-ion",
+      "Ni-Cd",
+      "Pb-H",
+      "LFP"
+    ],
+    "correctAnswer": "Ni-Cd",
+    "explanation": "Đáp án đúng: Ni-Cd."
+  },
+  {
+    "id": "science-b03-134",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Pin nickel-metal hydride thường được viết tắt là gì?",
+    "answers": [
+      "CNG",
+      "LNG",
+      "RON",
+      "NiMH"
+    ],
+    "correctAnswer": "NiMH",
+    "explanation": "Đáp án đúng: NiMH."
+  },
+  {
+    "id": "science-b03-135",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Pin lithium-ion thương mại đầu tiên được Sony đưa ra thị trường vào khoảng năm nào?",
+    "answers": [
+      "1951",
+      "2011",
+      "1971",
+      "1991"
+    ],
+    "correctAnswer": "1991",
+    "explanation": "Đáp án đúng: 1991. Việc thương mại hóa lithium-ion tạo bước tiến lớn cho thiết bị điện tử di động."
+  },
+  {
+    "id": "science-b03-136",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Ba nhà khoa học nhận Nobel Hóa học năm 2019 vì phát triển pin lithium-ion là John B. Goodenough, M. Stanley Whittingham và ai?",
+    "answers": [
+      "James Watt",
+      "Akira Yoshino",
+      "Rudolf Diesel",
+      "Albert Einstein"
+    ],
+    "correctAnswer": "Akira Yoshino",
+    "explanation": "Đáp án đúng: Akira Yoshino."
+  },
+  {
+    "id": "science-b03-137",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "LFP trong công nghệ pin là viết tắt liên quan đến vật liệu cathode nào?",
+    "answers": [
+      "Lead fuel phosphate",
+      "Lithium iron phosphate",
+      "Liquid fuel power",
+      "Lithium fuel petroleum"
+    ],
+    "correctAnswer": "Lithium iron phosphate",
+    "explanation": "Đáp án đúng: Lithium iron phosphate, thường viết công thức là LiFePO4."
+  },
+  {
+    "id": "science-b03-138",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một ưu điểm thường được nhắc tới của pin LFP là gì?",
+    "answers": [
+      "Độ bền chu kỳ và ổn định nhiệt tốt",
+      "Không có cathode",
+      "Không cần BMS",
+      "Không cần lithium"
+    ],
+    "correctAnswer": "Độ bền chu kỳ và ổn định nhiệt tốt",
+    "explanation": "Đáp án đúng: LFP được đánh giá cao về tuổi thọ chu kỳ và độ ổn định nhiệt."
+  },
+  {
+    "id": "science-b03-139",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Mật độ năng lượng của pin cho biết điều gì?",
+    "answers": [
+      "Lượng năng lượng lưu trữ so với khối lượng hoặc thể tích",
+      "Số bánh xe",
+      "Tốc độ tối đa của xe",
+      "Điện áp lưới điện quốc gia"
+    ],
+    "correctAnswer": "Lượng năng lượng lưu trữ so với khối lượng hoặc thể tích",
+    "explanation": "Đáp án đúng: Mật độ năng lượng cho biết khả năng lưu trữ năng lượng trên một đơn vị khối lượng hoặc thể tích."
+  },
+  {
+    "id": "science-b03-140",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Solid-state battery khác pin lithium-ion thông thường chủ yếu ở điểm nào?",
+    "answers": [
+      "Không có điện cực",
+      "Không chứa ion",
+      "Không thể sạc",
+      "Sử dụng chất điện phân rắn"
+    ],
+    "correctAnswer": "Sử dụng chất điện phân rắn",
+    "explanation": "Đáp án đúng: Pin thể rắn sử dụng chất điện phân rắn thay cho chất điện phân lỏng hoặc gel trong nhiều thiết kế truyền thống."
+  },
+  {
+    "id": "science-b03-141",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Hiệu ứng quang điện được quan sát từ thế kỷ XIX và được Albert Einstein giải thích bằng khái niệm nào?",
+    "answers": [
+      "Sóng âm",
+      "Phản ứng phân hạch",
+      "Lượng tử ánh sáng",
+      "Trọng lực lượng tử hoàn chỉnh"
+    ],
+    "correctAnswer": "Lượng tử ánh sáng",
+    "explanation": "Đáp án đúng: Lượng tử ánh sáng. Einstein sử dụng ý tưởng lượng tử năng lượng ánh sáng để giải thích hiệu ứng quang điện."
+  },
+  {
+    "id": "science-b03-142",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Pin Mặt Trời silicon thực dụng đầu tiên tại Bell Labs được trình diễn vào năm nào?",
+    "answers": [
+      "1854",
+      "1954",
+      "1994",
+      "1974"
+    ],
+    "correctAnswer": "1954",
+    "explanation": "Đáp án đúng: 1954. Bell Labs trình diễn một cell quang điện silicon có hiệu suất đủ đáng kể cho nhiều ứng dụng thực tế."
+  },
+  {
+    "id": "science-b03-143",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Một trong những ứng dụng sớm quan trọng của pin Mặt Trời là cung cấp điện cho gì?",
+    "answers": [
+      "Xe ngựa",
+      "Tàu buồm",
+      "Đầu máy hơi nước",
+      "Vệ tinh"
+    ],
+    "correctAnswer": "Vệ tinh",
+    "explanation": "Đáp án đúng: Vệ tinh. Pin Mặt Trời rất phù hợp để cung cấp điện lâu dài trong không gian gần Trái Đất."
+  },
+  {
+    "id": "science-b03-144",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Vanguard 1 năm 1958 nổi tiếng trong lịch sử năng lượng Mặt Trời vì điều gì?",
+    "answers": [
+      "Là ô tô điện đầu tiên",
+      "Là turbine gió đầu tiên",
+      "Là một vệ tinh sớm sử dụng pin Mặt Trời",
+      "Là nhà máy điện hạt nhân"
+    ],
+    "correctAnswer": "Là một vệ tinh sớm sử dụng pin Mặt Trời",
+    "explanation": "Đáp án đúng: Vanguard 1 sử dụng các cell Mặt Trời để cấp điện cho một phần hệ thống."
+  },
+  {
+    "id": "science-b03-145",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Công suất điện của tấm pin Mặt Trời thường giảm khi yếu tố nào giảm mạnh?",
+    "answers": [
+      "Tốc độ âm thanh",
+      "Khối lượng Trái Đất",
+      "Lượng muối biển",
+      "Cường độ ánh sáng"
+    ],
+    "correctAnswer": "Cường độ ánh sáng",
+    "explanation": "Đáp án đúng: Cường độ ánh sáng. Ít bức xạ Mặt Trời tới tấm pin thường đồng nghĩa với công suất đầu ra thấp hơn."
+  },
+  {
+    "id": "science-b03-146",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Solar farm là gì?",
+    "answers": [
+      "Trang trại trồng than",
+      "Khu vực có nhiều hệ thống pin Mặt Trời phát điện",
+      "Nhà máy diesel",
+      "Mỏ dầu"
+    ],
+    "correctAnswer": "Khu vực có nhiều hệ thống pin Mặt Trời phát điện",
+    "explanation": "Đáp án đúng: Một cơ sở điện Mặt Trời quy mô lớn."
+  },
+  {
+    "id": "science-b03-147",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Hệ thống theo dõi Mặt Trời trên solar farm có thể làm gì?",
+    "answers": [
+      "Tạo uranium",
+      "Điều chỉnh hướng tấm pin theo vị trí Mặt Trời",
+      "Tạo thêm Mặt Trời",
+      "Làm pin hoạt động ban đêm không cần lưu trữ"
+    ],
+    "correctAnswer": "Điều chỉnh hướng tấm pin theo vị trí Mặt Trời",
+    "explanation": "Đáp án đúng: Điều chỉnh góc tấm pin để tăng lượng bức xạ thu được."
+  },
+  {
+    "id": "science-b03-148",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Điện Mặt Trời tập trung CSP khác điện quang điện PV ở điểm nào?",
+    "answers": [
+      "PV không sử dụng ánh sáng",
+      "PV phải đốt than",
+      "CSP chỉ dùng pin AA",
+      "CSP tập trung nhiệt Mặt Trời để tạo nhiệt rồi phát điện"
+    ],
+    "correctAnswer": "CSP tập trung nhiệt Mặt Trời để tạo nhiệt rồi phát điện",
+    "explanation": "Đáp án đúng: CSP sử dụng gương hoặc hệ quang học để tập trung bức xạ Mặt Trời tạo nhiệt."
+  },
+  {
+    "id": "science-b03-149",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Máy phát điện gió tự động đầu tiên thường được gắn với James Blyth vào thập niên nào?",
+    "answers": [
+      "Thập niên 1780",
+      "Thập niên 1680",
+      "Thập niên 1880",
+      "Thập niên 1980"
+    ],
+    "correctAnswer": "Thập niên 1880",
+    "explanation": "Đáp án đúng: Thập niên 1880. James Blyth xây dựng turbine gió phát điện tại Scotland."
+  },
+  {
+    "id": "science-b03-150",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Turbine gió hiện đại thường có bao nhiêu cánh rotor?",
+    "answers": [
+      "20",
+      "3",
+      "1 bắt buộc",
+      "50"
+    ],
+    "correctAnswer": "3",
+    "explanation": "Đáp án đúng: 3. Đây là cấu hình phổ biến của turbine gió trục ngang hiện đại."
+  },
+  {
+    "id": "science-b03-151",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Tại sao cánh turbine gió hiện đại có hình dạng giống cánh máy bay?",
+    "answers": [
+      "Để tạo trọng lực",
+      "Để chứa xăng",
+      "Để tạo lực khí động học làm rotor quay",
+      "Để phát sáng"
+    ],
+    "correctAnswer": "Để tạo lực khí động học làm rotor quay",
+    "explanation": "Đáp án đúng: Hình dạng airfoil tạo lực khí động học khi gió đi qua."
+  },
+  {
+    "id": "science-b03-152",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Pitch control trên turbine gió dùng để làm gì?",
+    "answers": [
+      "Thay đổi chiều cao tháp",
+      "Điều chỉnh góc cánh",
+      "Tạo gió",
+      "Sản xuất dầu"
+    ],
+    "correctAnswer": "Điều chỉnh góc cánh",
+    "explanation": "Đáp án đúng: Điều chỉnh góc cánh để kiểm soát công suất và tải lên turbine."
+  },
+  {
+    "id": "science-b03-153",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Yaw system của turbine gió trục ngang có nhiệm vụ gì?",
+    "answers": [
+      "Sạc pin điện thoại",
+      "Bơm dầu",
+      "Xoay nacelle để rotor hướng phù hợp với gió",
+      "Tăng chiều dài cánh"
+    ],
+    "correctAnswer": "Xoay nacelle để rotor hướng phù hợp với gió",
+    "explanation": "Đáp án đúng: Hệ thống yaw xoay phần nacelle để turbine hướng theo gió."
+  },
+  {
+    "id": "science-b03-154",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nacelle của turbine gió nằm ở đâu?",
+    "answers": [
+      "Dưới biển bắt buộc",
+      "Trong cánh duy nhất",
+      "Trên đỉnh tháp, phía sau rotor",
+      "Dưới lòng đất"
+    ],
+    "correctAnswer": "Trên đỉnh tháp, phía sau rotor",
+    "explanation": "Đáp án đúng: Nacelle chứa nhiều thiết bị quan trọng như trục, hộp số ở một số thiết kế và máy phát."
+  },
+  {
+    "id": "science-b03-155",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một turbine gió có thể tiếp tục tăng công suất vô hạn khi tốc độ gió tăng không?",
+    "answers": [
+      "Chỉ turbine ba cánh",
+      "Có",
+      "Chỉ ngoài biển",
+      "Không"
+    ],
+    "correctAnswer": "Không",
+    "explanation": "Đáp án đúng: Không. Turbine có công suất định mức và giới hạn vận hành an toàn."
+  },
+  {
+    "id": "science-b03-156",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Khi gió quá mạnh, turbine gió có thể làm gì để bảo vệ thiết bị?",
+    "answers": [
+      "Tháo cánh tự động",
+      "Đốt nhiên liệu",
+      "Dừng hoạt động",
+      "Quay nhanh vô hạn"
+    ],
+    "correctAnswer": "Dừng hoạt động",
+    "explanation": "Đáp án đúng: Turbine có tốc độ gió ngắt để dừng máy khi điều kiện vượt giới hạn an toàn."
+  },
+  {
+    "id": "science-b03-157",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một trong những nhà máy thủy điện thương mại đầu tiên bắt đầu hoạt động tại Wisconsin, Hoa Kỳ vào năm nào?",
+    "answers": [
+      "1882",
+      "1982",
+      "1902",
+      "1782"
+    ],
+    "correctAnswer": "1882",
+    "explanation": "Đáp án đúng: 1882. Vulcan Street Plant tại Appleton là một cột mốc sớm của thủy điện thương mại."
+  },
+  {
+    "id": "science-b03-158",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Công suất thủy điện phụ thuộc đáng kể vào lưu lượng nước và yếu tố nào?",
+    "answers": [
+      "Số lượng cá",
+      "Độ mặn duy nhất",
+      "Màu nước",
+      "Độ chênh cao"
+    ],
+    "correctAnswer": "Độ chênh cao",
+    "explanation": "Đáp án đúng: Độ chênh cao hay hydraulic head."
+  },
+  {
+    "id": "science-b03-159",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Turbine Pelton phù hợp nhất với điều kiện nào?",
+    "answers": [
+      "Cột nước cao và lưu lượng tương đối thấp",
+      "Không có chênh cao",
+      "Chỉ nước biển tĩnh",
+      "Không có nước"
+    ],
+    "correctAnswer": "Cột nước cao và lưu lượng tương đối thấp",
+    "explanation": "Đáp án đúng: Pelton là turbine xung lực phù hợp với cột nước cao."
+  },
+  {
+    "id": "science-b03-160",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Turbine Kaplan thường phù hợp với điều kiện nào?",
+    "answers": [
+      "Cột nước cực cao và lưu lượng rất thấp bắt buộc",
+      "Chỉ dùng hơi nước",
+      "Cột nước thấp và lưu lượng lớn",
+      "Không có nước"
+    ],
+    "correctAnswer": "Cột nước thấp và lưu lượng lớn",
+    "explanation": "Đáp án đúng: Kaplan thường được sử dụng với lưu lượng lớn và độ chênh cao tương đối thấp."
+  },
+  {
+    "id": "science-b03-161",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Hiện tượng phân hạch hạt nhân được phát hiện vào cuối năm nào?",
+    "answers": [
+      "1988",
+      "1938",
+      "1958",
+      "1838"
+    ],
+    "correctAnswer": "1938",
+    "explanation": "Đáp án đúng: 1938. Otto Hahn và Fritz Strassmann thực hiện các thí nghiệm quan trọng, sau đó Lise Meitner và Otto Frisch giải thích hiện tượng phân hạch."
+  },
+  {
+    "id": "science-b03-162",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Lò phản ứng hạt nhân nhân tạo đầu tiên đạt phản ứng dây chuyền tự duy trì vào năm nào?",
+    "answers": [
+      "1962",
+      "1922",
+      "1942",
+      "1982"
+    ],
+    "correctAnswer": "1942",
+    "explanation": "Đáp án đúng: 1942. Chicago Pile-1 đạt phản ứng dây chuyền tự duy trì."
+  },
+  {
+    "id": "science-b03-163",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nhà khoa học nào lãnh đạo nhóm xây dựng Chicago Pile-1?",
+    "answers": [
+      "James Watt",
+      "Michael Faraday",
+      "Enrico Fermi",
+      "Rudolf Diesel"
+    ],
+    "correctAnswer": "Enrico Fermi",
+    "explanation": "Đáp án đúng: Enrico Fermi."
+  },
+  {
+    "id": "science-b03-164",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Chicago Pile-1 đạt phản ứng dây chuyền tự duy trì vào ngày 2 tháng 12 năm nào?",
+    "answers": [
+      "1942",
+      "1932",
+      "1952",
+      "1962"
+    ],
+    "correctAnswer": "1942",
+    "explanation": "Đáp án đúng: 1942."
+  },
+  {
+    "id": "science-b03-165",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Nhà máy điện hạt nhân Obninsk bắt đầu cung cấp điện vào lưới điện năm nào?",
+    "answers": [
+      "1944",
+      "1964",
+      "1974",
+      "1954"
+    ],
+    "correctAnswer": "1954",
+    "explanation": "Đáp án đúng: 1954. Obninsk tại Liên Xô là một cột mốc quan trọng của điện hạt nhân."
+  },
+  {
+    "id": "science-b03-166",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Thanh điều khiển trong lò phản ứng phân hạch có nhiệm vụ chính nào?",
+    "answers": [
+      "Tạo điện trực tiếp",
+      "Làm turbine quay",
+      "Hấp thụ neutron để kiểm soát phản ứng dây chuyền",
+      "Tạo uranium"
+    ],
+    "correctAnswer": "Hấp thụ neutron để kiểm soát phản ứng dây chuyền",
+    "explanation": "Đáp án đúng: Thanh điều khiển hấp thụ neutron và giúp điều chỉnh tốc độ phản ứng."
+  },
+  {
+    "id": "science-b03-167",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Moderator trong một số lò phản ứng hạt nhân có nhiệm vụ gì?",
+    "answers": [
+      "Tạo điện áp",
+      "Làm uranium biến mất",
+      "Làm chậm neutron",
+      "Tăng tốc turbine"
+    ],
+    "correctAnswer": "Làm chậm neutron",
+    "explanation": "Đáp án đúng: Chất làm chậm giảm tốc neutron để tăng khả năng gây phân hạch trong một số loại lò phản ứng."
+  },
+  {
+    "id": "science-b03-168",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong nhiều lò phản ứng nước nhẹ, chất nào vừa làm mát vừa có thể đóng vai trò chất làm chậm neutron?",
+    "answers": [
+      "Dầu diesel",
+      "Methane",
+      "Nước",
+      "Xăng"
+    ],
+    "correctAnswer": "Nước",
+    "explanation": "Đáp án đúng: Nước."
+  },
+  {
+    "id": "science-b03-169",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "PWR là viết tắt của loại lò phản ứng nào?",
+    "answers": [
+      "Lò phản ứng nước áp lực",
+      "Lò phản ứng dầu",
+      "Lò phản ứng pin",
+      "Lò phản ứng gió"
+    ],
+    "correctAnswer": "Lò phản ứng nước áp lực",
+    "explanation": "Đáp án đúng: Pressurized Water Reactor."
+  },
+  {
+    "id": "science-b03-170",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "BWR là viết tắt của loại lò phản ứng nào?",
+    "answers": [
+      "Lò phản ứng pin",
+      "Lò phản ứng diesel",
+      "Lò phản ứng nước sôi",
+      "Lò phản ứng gió"
+    ],
+    "correctAnswer": "Lò phản ứng nước sôi",
+    "explanation": "Đáp án đúng: Boiling Water Reactor."
+  },
+  {
+    "id": "science-b03-171",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Hydro là nguyên tố có ký hiệu hóa học nào?",
+    "answers": [
+      "H",
+      "Hy",
+      "Hd",
+      "He"
+    ],
+    "correctAnswer": "H",
+    "explanation": "Đáp án đúng: H."
+  },
+  {
+    "id": "science-b03-172",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Hydro là nguyên tố đứng thứ mấy trong bảng tuần hoàn?",
+    "answers": [
+      "Thứ sáu",
+      "Thứ nhất",
+      "Thứ hai",
+      "Thứ tám"
+    ],
+    "correctAnswer": "Thứ nhất",
+    "explanation": "Đáp án đúng: Thứ nhất. Hydro có số nguyên tử 1."
+  },
+  {
+    "id": "science-b03-173",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Hydro xanh thường chỉ hydro được sản xuất bằng phương pháp nào?",
+    "answers": [
+      "Đốt củi",
+      "Điện phân sử dụng điện từ nguồn tái tạo",
+      "Đốt than trực tiếp",
+      "Lọc dầu duy nhất"
+    ],
+    "correctAnswer": "Điện phân sử dụng điện từ nguồn tái tạo",
+    "explanation": "Đáp án đúng: Hydro xanh thường chỉ hydro tạo bằng điện phân với điện từ nguồn tái tạo."
+  },
+  {
+    "id": "science-b03-174",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Hydro xám hiện nay thường được sản xuất chủ yếu từ gì?",
+    "answers": [
+      "Ánh sáng Mặt Trời trực tiếp",
+      "Khí tự nhiên",
+      "Gió",
+      "Thủy điện duy nhất"
+    ],
+    "correctAnswer": "Khí tự nhiên",
+    "explanation": "Đáp án đúng: Khí tự nhiên, thường thông qua quá trình steam methane reforming."
+  },
+  {
+    "id": "science-b03-175",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Steam methane reforming thường sử dụng nguyên liệu chính nào?",
+    "answers": [
+      "Methane",
+      "Uranium",
+      "Lithium",
+      "Silicon"
+    ],
+    "correctAnswer": "Methane",
+    "explanation": "Đáp án đúng: Methane."
+  },
+  {
+    "id": "science-b03-176",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong pin nhiên liệu hydro, quá trình tạo điện là quá trình gì?",
+    "answers": [
+      "Điện hóa",
+      "Đốt cháy bắt buộc bằng ngọn lửa",
+      "Nhiệt hạch",
+      "Phân hạch"
+    ],
+    "correctAnswer": "Điện hóa",
+    "explanation": "Đáp án đúng: Điện hóa. Pin nhiên liệu chuyển hóa năng lượng hóa học thành điện mà không cần quá trình cháy thông thường."
+  },
+  {
+    "id": "science-b03-177",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Sản phẩm chính tại ống xả của xe pin nhiên liệu hydro là gì?",
+    "answers": [
+      "Uranium",
+      "Nước",
+      "Tro",
+      "Than"
+    ],
+    "correctAnswer": "Nước",
+    "explanation": "Đáp án đúng: Nước. Tuy nhiên tác động môi trường tổng thể còn phụ thuộc cách hydro được sản xuất."
+  },
+  {
+    "id": "science-b03-178",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một khó khăn lớn khi lưu trữ hydro là gì?",
+    "answers": [
+      "Hydro không thể nén",
+      "Mật độ năng lượng theo thể tích thấp ở điều kiện thường",
+      "Hydro quá nặng",
+      "Hydro là kim loại rắn"
+    ],
+    "correctAnswer": "Mật độ năng lượng theo thể tích thấp ở điều kiện thường",
+    "explanation": "Đáp án đúng: Hydro thường cần nén ở áp suất cao hoặc hóa lỏng để lưu trữ lượng lớn trong thể tích nhỏ."
+  },
+  {
+    "id": "science-b03-179",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Hydro lỏng cần được giữ ở nhiệt độ xấp xỉ nào?",
+    "answers": [
+      "0°C",
+      "Khoảng -253°C",
+      "100°C",
+      "500°C"
+    ],
+    "correctAnswer": "Khoảng -253°C",
+    "explanation": "Đáp án đúng: Khoảng -253°C ở áp suất gần khí quyển."
+  },
+  {
+    "id": "science-b03-180",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Hydro lỏng từng được sử dụng làm nhiên liệu trong lĩnh vực nào?",
+    "answers": [
+      "Tên lửa",
+      "Xe đạp",
+      "Cối xay gió",
+      "Thủy điện"
+    ],
+    "correctAnswer": "Tên lửa",
+    "explanation": "Đáp án đúng: Tên lửa. Hydro lỏng kết hợp với oxy lỏng được sử dụng trong một số động cơ tên lửa."
+  },
+  {
+    "id": "science-b03-181",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Biomass có nghĩa là gì?",
+    "answers": [
+      "Sinh khối",
+      "Dầu mỏ",
+      "Uranium",
+      "Khí tự nhiên"
+    ],
+    "correctAnswer": "Sinh khối",
+    "explanation": "Đáp án đúng: Sinh khối. Đây là vật liệu hữu cơ có nguồn gốc từ sinh vật."
+  },
+  {
+    "id": "science-b03-182",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Nguồn nào sau đây là sinh khối?",
+    "answers": [
+      "Khí helium",
+      "Uranium",
+      "Đá granite",
+      "Gỗ"
+    ],
+    "correctAnswer": "Gỗ",
+    "explanation": "Đáp án đúng: Gỗ."
+  },
+  {
+    "id": "science-b03-183",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Biogas thường được tạo ra khi chất hữu cơ phân hủy trong điều kiện nào?",
+    "answers": [
+      "Trong chân không tuyệt đối",
+      "Có lượng oxy rất lớn bắt buộc",
+      "Ở nhiệt độ Mặt Trời",
+      "Thiếu oxy"
+    ],
+    "correctAnswer": "Thiếu oxy",
+    "explanation": "Đáp án đúng: Thiếu oxy. Quá trình này được gọi là phân hủy kỵ khí."
+  },
+  {
+    "id": "science-b03-184",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Thành phần năng lượng quan trọng của biogas là khí nào?",
+    "answers": [
+      "Neon",
+      "Oxy",
+      "Nitơ",
+      "Methane"
+    ],
+    "correctAnswer": "Methane",
+    "explanation": "Đáp án đúng: Methane."
+  },
+  {
+    "id": "science-b03-185",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Ethanol nhiên liệu có thể được tạo ra nhờ quá trình nào?",
+    "answers": [
+      "Phân hạch",
+      "Điện từ",
+      "Nhiệt hạch",
+      "Lên men"
+    ],
+    "correctAnswer": "Lên men",
+    "explanation": "Đáp án đúng: Lên men đường bởi vi sinh vật."
+  },
+  {
+    "id": "science-b03-186",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Quốc gia nào nổi tiếng với việc sử dụng ethanol từ mía làm nhiên liệu ô tô trên quy mô lớn?",
+    "answers": [
+      "Nepal",
+      "Iceland",
+      "Mông Cổ",
+      "Brazil"
+    ],
+    "correctAnswer": "Brazil",
+    "explanation": "Đáp án đúng: Brazil. Quốc gia này phát triển ngành ethanol mía quy mô lớn."
+  },
+  {
+    "id": "science-b03-187",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Xe flex-fuel được thiết kế để có thể sử dụng gì?",
+    "answers": [
+      "Chỉ than đá",
+      "Các hỗn hợp xăng và ethanol với tỷ lệ khác nhau",
+      "Chỉ điện từ lưới",
+      "Chỉ uranium"
+    ],
+    "correctAnswer": "Các hỗn hợp xăng và ethanol với tỷ lệ khác nhau",
+    "explanation": "Đáp án đúng: Xe flex-fuel có thể vận hành với nhiều tỷ lệ xăng-ethanol trong giới hạn thiết kế."
+  },
+  {
+    "id": "science-b03-188",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Biodiesel thường được sử dụng trong loại động cơ nào?",
+    "answers": [
+      "Turbine thủy điện",
+      "Motor điện",
+      "Động cơ diesel phù hợp",
+      "Động cơ phản lực bắt buộc"
+    ],
+    "correctAnswer": "Động cơ diesel phù hợp",
+    "explanation": "Đáp án đúng: Biodiesel có thể được dùng riêng hoặc pha với diesel dầu mỏ tùy động cơ và tiêu chuẩn nhiên liệu."
+  },
+  {
+    "id": "science-b03-189",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "easy",
+    "question": "Hiệu suất 100% có nghĩa là gì về mặt lý tưởng?",
+    "answers": [
+      "Không có năng lượng đầu vào",
+      "Máy hoạt động vô hạn",
+      "Tạo thêm năng lượng",
+      "Toàn bộ năng lượng đầu vào hữu ích được chuyển thành năng lượng đầu ra mong muốn"
+    ],
+    "correctAnswer": "Toàn bộ năng lượng đầu vào hữu ích được chuyển thành năng lượng đầu ra mong muốn",
+    "explanation": "Đáp án đúng: Hiệu suất 100% nghĩa là không có phần năng lượng đầu vào bị chuyển sang dạng không mong muốn."
+  },
+  {
+    "id": "science-b03-190",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Tại sao máy móc thực tế thường không đạt hiệu suất 100%?",
+    "answers": [
+      "Năng lượng tự biến mất hoàn toàn",
+      "Một phần năng lượng bị chuyển thành nhiệt và các dạng không mong muốn",
+      "Không có định luật vật lý",
+      "Trọng lực lấy hết năng lượng"
+    ],
+    "correctAnswer": "Một phần năng lượng bị chuyển thành nhiệt và các dạng không mong muốn",
+    "explanation": "Đáp án đúng: Ma sát, điện trở và nhiều quá trình khác làm một phần năng lượng chuyển sang dạng không hữu ích cho mục tiêu chính."
+  },
+  {
+    "id": "science-b03-191",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Động cơ điện thường có hiệu suất chuyển đổi năng lượng cao hơn loại động cơ nào?",
+    "answers": [
+      "Không thể so sánh bất kỳ trường hợp nào",
+      "Động cơ đốt trong",
+      "Một động cơ điện giống hệt",
+      "Máy phát lý tưởng"
+    ],
+    "correctAnswer": "Động cơ đốt trong",
+    "explanation": "Đáp án đúng: Động cơ đốt trong. Motor điện thường chuyển phần lớn điện năng thành cơ năng hiệu quả hơn."
+  },
+  {
+    "id": "science-b03-192",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Trong động cơ đốt trong, phần đáng kể năng lượng nhiên liệu bị thất thoát dưới dạng nào?",
+    "answers": [
+      "Nhiệt",
+      "Từ trường Trái Đất",
+      "Trọng lực",
+      "Khối lượng"
+    ],
+    "correctAnswer": "Nhiệt",
+    "explanation": "Đáp án đúng: Nhiệt. Nhiệt thoát qua khí xả, hệ thống làm mát và các cơ chế khác."
+  },
+  {
+    "id": "science-b03-193",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Combined heat and power có mục tiêu gì?",
+    "answers": [
+      "Chỉ tạo ánh sáng",
+      "Tạo nhiên liệu từ không khí",
+      "Chỉ tạo nhiệt rồi bỏ điện",
+      "Tận dụng cả điện và nhiệt hữu ích"
+    ],
+    "correctAnswer": "Tận dụng cả điện và nhiệt hữu ích",
+    "explanation": "Đáp án đúng: CHP hay đồng phát tận dụng nhiệt vốn có thể bị thải bỏ trong quá trình phát điện."
+  },
+  {
+    "id": "science-b03-194",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Heat pump có thể cung cấp nhiều nhiệt hơn lượng điện nó tiêu thụ xét theo năng lượng nhiệt chuyển tới không gian cần sưởi vì sao?",
+    "answers": [
+      "Nó tạo năng lượng từ hư không",
+      "Nó đốt uranium",
+      "Nó phá vỡ định luật bảo toàn năng lượng",
+      "Nó chuyển nhiệt từ môi trường thay vì chỉ biến điện trực tiếp thành nhiệt"
+    ],
+    "correctAnswer": "Nó chuyển nhiệt từ môi trường thay vì chỉ biến điện trực tiếp thành nhiệt",
+    "explanation": "Đáp án đúng: Heat pump sử dụng điện để vận chuyển nhiệt từ nơi này sang nơi khác."
+  },
+  {
+    "id": "science-b03-195",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Ngoài pin, công nghệ nào có thể lưu trữ lượng lớn điện năng cho lưới điện?",
+    "answers": [
+      "Động cơ xăng đứng yên",
+      "Bugi",
+      "Ống xả",
+      "Thủy điện tích năng"
+    ],
+    "correctAnswer": "Thủy điện tích năng",
+    "explanation": "Đáp án đúng: Thủy điện tích năng là một trong những phương pháp lưu trữ năng lượng quy mô lớn."
+  },
+  {
+    "id": "science-b03-196",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Flywheel lưu trữ năng lượng dưới dạng nào?",
+    "answers": [
+      "Năng lượng hạt nhân",
+      "Động năng quay",
+      "Năng lượng ánh sáng",
+      "Hóa năng"
+    ],
+    "correctAnswer": "Động năng quay",
+    "explanation": "Đáp án đúng: Động năng của một rotor quay với tốc độ cao."
+  },
+  {
+    "id": "science-b03-197",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Compressed-air energy storage lưu trữ năng lượng bằng cách nào?",
+    "answers": [
+      "Đốt không khí",
+      "Tạo chân không tuyệt đối",
+      "Nén không khí",
+      "Đông đặc oxy"
+    ],
+    "correctAnswer": "Nén không khí",
+    "explanation": "Đáp án đúng: Điện được dùng để nén không khí, sau đó năng lượng được thu hồi khi cần."
+  },
+  {
+    "id": "science-b03-198",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Một lý do lưới điện cần hệ thống lưu trữ khi sử dụng nhiều điện gió và Mặt Trời là gì?",
+    "answers": [
+      "Điện không thể truyền qua dây",
+      "Sản lượng của chúng thay đổi theo điều kiện tự nhiên",
+      "Chúng luôn phát đúng bằng nhu cầu",
+      "Chúng không tạo điện"
+    ],
+    "correctAnswer": "Sản lượng của chúng thay đổi theo điều kiện tự nhiên",
+    "explanation": "Đáp án đúng: Gió và ánh sáng Mặt Trời biến đổi theo thời gian nên lưu trữ có thể hỗ trợ cân bằng cung-cầu."
+  },
+  {
+    "id": "science-b03-199",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Vehicle-to-grid, thường viết tắt V2G, là ý tưởng cho phép gì?",
+    "answers": [
+      "Xe biến thành nhà máy dầu",
+      "Xe tự tạo lithium",
+      "Xe chạy không cần năng lượng",
+      "Xe điện có thể trao đổi điện năng với lưới điện"
+    ],
+    "correctAnswer": "Xe điện có thể trao đổi điện năng với lưới điện",
+    "explanation": "Đáp án đúng: V2G cho phép xe điện phù hợp nhận điện và có khả năng cấp điện trở lại lưới trong những hệ thống hỗ trợ."
+  },
+  {
+    "id": "science-b03-200",
+    "category": "science",
+    "topic": "fuels",
+    "difficulty": "medium",
+    "question": "Xu hướng quan trọng của hệ thống năng lượng hiện đại là kết hợp nhiều nguồn điện với công nghệ nào để tăng khả năng cân bằng cung và cầu?",
+    "answers": [
+      "Loại bỏ toàn bộ đường dây điện",
+      "Chỉ đốt củi",
+      "Lưu trữ năng lượng và lưới điện thông minh",
+      "Chỉ động cơ hơi nước"
+    ],
+    "correctAnswer": "Lưu trữ năng lượng và lưới điện thông minh",
+    "explanation": "Đáp án đúng: Lưu trữ năng lượng và lưới điện thông minh giúp phối hợp nhiều nguồn điện, phụ tải và thời điểm sử dụng."
+  }
+]

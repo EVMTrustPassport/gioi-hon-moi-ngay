@@ -1,0 +1,4578 @@
+[
+  {
+    "id": "chem-theory-acid-ph",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acid-base-concept",
+    "difficulty": "easy",
+    "question": "Ở điều kiện thông thường trong chương trình phổ thông, dung dịch axit có pH như thế nào?",
+    "answers": [
+      "Luôn bằng 14",
+      "Nhỏ hơn 7",
+      "Luôn bằng 7",
+      "Lớn hơn 7"
+    ],
+    "correctAnswer": "Nhỏ hơn 7",
+    "explanation": "Trong thang pH phổ thông, pH < 7 biểu thị môi trường axit."
+  },
+  {
+    "id": "chem-theory-base-ph",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acid-base-concept",
+    "difficulty": "easy",
+    "question": "Dung dịch bazơ ở điều kiện thông thường thường có pH như thế nào?",
+    "answers": [
+      "Luôn bằng 7",
+      "Lớn hơn 7",
+      "Nhỏ hơn 7",
+      "Luôn bằng 0"
+    ],
+    "correctAnswer": "Lớn hơn 7",
+    "explanation": "Trong thang pH phổ thông, pH > 7 biểu thị môi trường bazơ."
+  },
+  {
+    "id": "chem-theory-acid-litmus",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "indicator",
+    "difficulty": "easy",
+    "question": "Dung dịch axit làm quỳ tím chuyển thành màu gì?",
+    "answers": [
+      "Không màu trong mọi trường hợp",
+      "Đỏ",
+      "Xanh",
+      "Đen"
+    ],
+    "correctAnswer": "Đỏ",
+    "explanation": "Quỳ tím chuyển đỏ trong môi trường axit."
+  },
+  {
+    "id": "chem-theory-base-litmus",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "indicator",
+    "difficulty": "easy",
+    "question": "Dung dịch bazơ làm quỳ tím chuyển thành màu gì?",
+    "answers": [
+      "Đen",
+      "Xanh",
+      "Đỏ",
+      "Vàng"
+    ],
+    "correctAnswer": "Xanh",
+    "explanation": "Quỳ tím chuyển xanh trong môi trường bazơ."
+  },
+  {
+    "id": "chem-theory-neutralization-products",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "neutralization-concept",
+    "difficulty": "easy",
+    "question": "Phản ứng giữa axit và bazơ thích hợp thường tạo ra những sản phẩm nào?",
+    "answers": [
+      "Chỉ axit mới",
+      "Muối và nước",
+      "Chỉ khí hiđro",
+      "Kim loại và oxi"
+    ],
+    "correctAnswer": "Muối và nước",
+    "explanation": "Phản ứng trung hòa điển hình: axit + bazơ → muối + nước."
+  },
+  {
+    "id": "chem-acidbase-ph-class-0",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch có pH = 0. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "trung tính",
+      "không xác định",
+      "axit",
+      "bazơ"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 0 nên môi trường là axit."
+  },
+  {
+    "id": "chem-acidbase-ph-class-1",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch có pH = 1. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "bazơ",
+      "trung tính",
+      "không xác định",
+      "axit"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 1 nên môi trường là axit."
+  },
+  {
+    "id": "chem-acidbase-ph-class-2",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch có pH = 2. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "axit",
+      "bazơ",
+      "trung tính",
+      "không xác định"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 2 nên môi trường là axit."
+  },
+  {
+    "id": "chem-acidbase-ph-class-3",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch có pH = 3. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "không xác định",
+      "axit",
+      "bazơ",
+      "trung tính"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 3 nên môi trường là axit."
+  },
+  {
+    "id": "chem-acidbase-ph-class-4",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch có pH = 4. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "trung tính",
+      "không xác định",
+      "axit",
+      "bazơ"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 4 nên môi trường là axit."
+  },
+  {
+    "id": "chem-acidbase-ph-class-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch có pH = 5. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "bazơ",
+      "trung tính",
+      "không xác định",
+      "axit"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 5 nên môi trường là axit."
+  },
+  {
+    "id": "chem-acidbase-ph-class-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch có pH = 6. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "axit",
+      "bazơ",
+      "trung tính",
+      "không xác định"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 6 nên môi trường là axit."
+  },
+  {
+    "id": "chem-acidbase-ph-class-7",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch có pH = 7. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "không xác định",
+      "trung tính",
+      "axit",
+      "bazơ"
+    ],
+    "correctAnswer": "trung tính",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 7 nên môi trường là trung tính."
+  },
+  {
+    "id": "chem-acidbase-ph-class-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch có pH = 8. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "trung tính",
+      "không xác định",
+      "bazơ",
+      "axit"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 8 nên môi trường là bazơ."
+  },
+  {
+    "id": "chem-acidbase-ph-class-9",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch có pH = 9. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "axit",
+      "trung tính",
+      "không xác định",
+      "bazơ"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 9 nên môi trường là bazơ."
+  },
+  {
+    "id": "chem-acidbase-ph-class-10",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch có pH = 10. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "không xác định",
+      "bazơ",
+      "axit",
+      "trung tính"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 10 nên môi trường là bazơ."
+  },
+  {
+    "id": "chem-acidbase-ph-class-11",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch có pH = 11. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "bazơ",
+      "axit",
+      "trung tính",
+      "không xác định"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 11 nên môi trường là bazơ."
+  },
+  {
+    "id": "chem-acidbase-ph-class-12",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch có pH = 12. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "axit",
+      "trung tính",
+      "không xác định",
+      "bazơ"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 12 nên môi trường là bazơ."
+  },
+  {
+    "id": "chem-acidbase-ph-class-13",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch có pH = 13. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "trung tính",
+      "không xác định",
+      "bazơ",
+      "axit"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 13 nên môi trường là bazơ."
+  },
+  {
+    "id": "chem-acidbase-ph-class-14",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch có pH = 14. Dung dịch thuộc môi trường nào?",
+    "answers": [
+      "không xác định",
+      "bazơ",
+      "axit",
+      "trung tính"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "Dung dịch có pH < 7 là axit, pH = 7 là trung tính và pH > 7 là bazơ. Vì pH = 14 nên môi trường là bazơ."
+  },
+  {
+    "id": "chem-acidbase-acidity-0-1",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 0, dung dịch B có pH = 1. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 0 < 1, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-0-2",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 0, dung dịch B có pH = 2. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 0 < 2, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-0-3",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 0, dung dịch B có pH = 3. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 0 < 3, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-0-4",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 0, dung dịch B có pH = 4. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 0 < 4, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-0-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 0, dung dịch B có pH = 5. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 0 < 5, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-0-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 0, dung dịch B có pH = 6. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 0 < 6, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-1-2",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 1, dung dịch B có pH = 2. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 1 < 2, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-1-3",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 1, dung dịch B có pH = 3. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 1 < 3, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-1-4",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 1, dung dịch B có pH = 4. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 1 < 4, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-1-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 1, dung dịch B có pH = 5. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 1 < 5, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-1-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 1, dung dịch B có pH = 6. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 1 < 6, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-2-3",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 2, dung dịch B có pH = 3. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 2 < 3, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-2-4",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 2, dung dịch B có pH = 4. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 2 < 4, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-2-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 2, dung dịch B có pH = 5. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 2 < 5, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-2-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 2, dung dịch B có pH = 6. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 2 < 6, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-3-4",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 3, dung dịch B có pH = 4. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 3 < 4, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-3-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 3, dung dịch B có pH = 5. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 3 < 5, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-3-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 3, dung dịch B có pH = 6. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 3 < 6, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-4-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 4, dung dịch B có pH = 5. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 4 < 5, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-4-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 4, dung dịch B có pH = 6. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 4 < 6, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-acidity-5-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 5, dung dịch B có pH = 6. Dung dịch nào có tính axit mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng axit, pH càng nhỏ thì tính axit càng mạnh. Vì 5 < 6, dung dịch A có tính axit mạnh hơn."
+  },
+  {
+    "id": "chem-acidbase-basicity-9-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 9, dung dịch B có pH = 8. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 9 > 8, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-10-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 10, dung dịch B có pH = 8. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 10 > 8, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-10-9",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 10, dung dịch B có pH = 9. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 10 > 9, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-11-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 11, dung dịch B có pH = 8. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 11 > 8, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-11-9",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 11, dung dịch B có pH = 9. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 11 > 9, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-11-10",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 11, dung dịch B có pH = 10. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 11 > 10, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-12-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 12, dung dịch B có pH = 8. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 12 > 8, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-12-9",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 12, dung dịch B có pH = 9. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 12 > 9, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-12-10",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 12, dung dịch B có pH = 10. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 12 > 10, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-12-11",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 12, dung dịch B có pH = 11. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 12 > 11, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-13-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 13, dung dịch B có pH = 8. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 13 > 8, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-13-9",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 13, dung dịch B có pH = 9. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 13 > 9, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-13-10",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 13, dung dịch B có pH = 10. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 13 > 10, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-13-11",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 13, dung dịch B có pH = 11. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 13 > 11, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-13-12",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 13, dung dịch B có pH = 12. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 13 > 12, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-14-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 14, dung dịch B có pH = 8. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 14 > 8, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-14-9",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 14, dung dịch B có pH = 9. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 14 > 9, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-14-10",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch A có pH = 14, dung dịch B có pH = 10. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 14 > 10, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-14-11",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 14, dung dịch B có pH = 11. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B",
+      "Hai dung dịch như nhau"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 14 > 11, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-14-12",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch A có pH = 14, dung dịch B có pH = 12. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A",
+      "Dung dịch B"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 14 > 12, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acidbase-basicity-14-13",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch A có pH = 14, dung dịch B có pH = 13. Dung dịch nào có tính bazơ mạnh hơn?",
+    "answers": [
+      "Dung dịch B",
+      "Hai dung dịch như nhau",
+      "Không thể so sánh bằng pH",
+      "Dung dịch A"
+    ],
+    "correctAnswer": "Dung dịch A",
+    "explanation": "Trong vùng bazơ, pH lớn hơn biểu thị môi trường bazơ mạnh hơn. Vì 14 > 13, chọn dung dịch A."
+  },
+  {
+    "id": "chem-acid-identify-HCl",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "HCl thuộc loại hợp chất nào?",
+    "answers": [
+      "oxit",
+      "axit",
+      "bazơ",
+      "muối"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "HCl được xếp vào nhóm axit."
+  },
+  {
+    "id": "chem-acid-ion-HCl",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Khi xét tính axit của dung dịch HCl, ion đặc trưng liên quan đến tính axit là ion nào?",
+    "answers": [
+      "Cl⁻",
+      "H⁺",
+      "OH⁻",
+      "Na⁺"
+    ],
+    "correctAnswer": "H⁺",
+    "explanation": "Theo mô hình axit–bazơ phổ thông, axit trong nước tạo ion H⁺ (thực tế tồn tại dưới dạng ion hiđrat hóa)."
+  },
+  {
+    "id": "chem-acid-identify-H₂SO₄",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "H₂SO₄ thuộc loại hợp chất nào?",
+    "answers": [
+      "axit",
+      "bazơ",
+      "muối",
+      "oxit"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "H₂SO₄ được xếp vào nhóm axit."
+  },
+  {
+    "id": "chem-acid-ion-H₂SO₄",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Khi xét tính axit của dung dịch H₂SO₄, ion đặc trưng liên quan đến tính axit là ion nào?",
+    "answers": [
+      "H⁺",
+      "OH⁻",
+      "Na⁺",
+      "Cl⁻"
+    ],
+    "correctAnswer": "H⁺",
+    "explanation": "Theo mô hình axit–bazơ phổ thông, axit trong nước tạo ion H⁺ (thực tế tồn tại dưới dạng ion hiđrat hóa)."
+  },
+  {
+    "id": "chem-acid-identify-HNO₃",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "HNO₃ thuộc loại hợp chất nào?",
+    "answers": [
+      "axit",
+      "bazơ",
+      "muối",
+      "oxit"
+    ],
+    "correctAnswer": "axit",
+    "explanation": "HNO₃ được xếp vào nhóm axit."
+  },
+  {
+    "id": "chem-acid-ion-HNO₃",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Khi xét tính axit của dung dịch HNO₃, ion đặc trưng liên quan đến tính axit là ion nào?",
+    "answers": [
+      "H⁺",
+      "OH⁻",
+      "Na⁺",
+      "Cl⁻"
+    ],
+    "correctAnswer": "H⁺",
+    "explanation": "Theo mô hình axit–bazơ phổ thông, axit trong nước tạo ion H⁺ (thực tế tồn tại dưới dạng ion hiđrat hóa)."
+  },
+  {
+    "id": "chem-base-identify-NaOH",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "NaOH thuộc loại hợp chất nào?",
+    "answers": [
+      "muối",
+      "oxit",
+      "bazơ",
+      "axit"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "NaOH là một bazơ."
+  },
+  {
+    "id": "chem-base-ion-NaOH",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Ion đặc trưng liên quan đến tính bazơ của dung dịch NaOH là ion nào?",
+    "answers": [
+      "Cl⁻",
+      "Na⁺",
+      "OH⁻",
+      "H⁺"
+    ],
+    "correctAnswer": "OH⁻",
+    "explanation": "Bazơ tan trong nước tạo ion OH⁻, làm dung dịch có tính bazơ."
+  },
+  {
+    "id": "chem-base-identify-KOH",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "KOH thuộc loại hợp chất nào?",
+    "answers": [
+      "muối",
+      "oxit",
+      "bazơ",
+      "axit"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "KOH là một bazơ."
+  },
+  {
+    "id": "chem-base-ion-KOH",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Ion đặc trưng liên quan đến tính bazơ của dung dịch KOH là ion nào?",
+    "answers": [
+      "Cl⁻",
+      "Na⁺",
+      "OH⁻",
+      "H⁺"
+    ],
+    "correctAnswer": "OH⁻",
+    "explanation": "Bazơ tan trong nước tạo ion OH⁻, làm dung dịch có tính bazơ."
+  },
+  {
+    "id": "chem-base-identify-Ca(OH)₂",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Ca(OH)₂ thuộc loại hợp chất nào?",
+    "answers": [
+      "bazơ",
+      "axit",
+      "muối",
+      "oxit"
+    ],
+    "correctAnswer": "bazơ",
+    "explanation": "Ca(OH)₂ là một bazơ."
+  },
+  {
+    "id": "chem-base-ion-Ca(OH)₂",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Ion đặc trưng liên quan đến tính bazơ của dung dịch Ca(OH)₂ là ion nào?",
+    "answers": [
+      "OH⁻",
+      "H⁺",
+      "Cl⁻",
+      "Na⁺"
+    ],
+    "correctAnswer": "OH⁻",
+    "explanation": "Bazơ tan trong nước tạo ion OH⁻, làm dung dịch có tính bazơ."
+  },
+  {
+    "id": "chem-salt-identify-NaCl",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "NaCl được xếp vào loại hợp chất nào?",
+    "answers": [
+      "đơn chất",
+      "muối",
+      "axit",
+      "bazơ"
+    ],
+    "correctAnswer": "muối",
+    "explanation": "NaCl là một muối."
+  },
+  {
+    "id": "chem-salt-identify-KCl",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "KCl được xếp vào loại hợp chất nào?",
+    "answers": [
+      "axit",
+      "bazơ",
+      "đơn chất",
+      "muối"
+    ],
+    "correctAnswer": "muối",
+    "explanation": "KCl là một muối."
+  },
+  {
+    "id": "chem-salt-identify-CaCO₃",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "CaCO₃ được xếp vào loại hợp chất nào?",
+    "answers": [
+      "muối",
+      "axit",
+      "bazơ",
+      "đơn chất"
+    ],
+    "correctAnswer": "muối",
+    "explanation": "CaCO₃ là một muối."
+  },
+  {
+    "id": "chem-salt-identify-Na₂CO₃",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Na₂CO₃ được xếp vào loại hợp chất nào?",
+    "answers": [
+      "axit",
+      "bazơ",
+      "đơn chất",
+      "muối"
+    ],
+    "correctAnswer": "muối",
+    "explanation": "Na₂CO₃ là một muối."
+  },
+  {
+    "id": "chem-salt-identify-CuSO₄",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "CuSO₄ được xếp vào loại hợp chất nào?",
+    "answers": [
+      "axit",
+      "bazơ",
+      "đơn chất",
+      "muối"
+    ],
+    "correctAnswer": "muối",
+    "explanation": "CuSO₄ là một muối."
+  },
+  {
+    "id": "chem-salt-identify-AgNO₃",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "AgNO₃ được xếp vào loại hợp chất nào?",
+    "answers": [
+      "đơn chất",
+      "muối",
+      "axit",
+      "bazơ"
+    ],
+    "correctAnswer": "muối",
+    "explanation": "AgNO₃ là một muối."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-1",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 1 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "Không có đáp án nào ở trên",
+      "1 mmol",
+      "2 mmol",
+      "3 mmol"
+    ],
+    "correctAnswer": "1 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 1 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-2",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 2 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "4 mmol",
+      "Không có đáp án nào ở trên",
+      "2 mmol",
+      "3 mmol"
+    ],
+    "correctAnswer": "2 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 2 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-3",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 3 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "4 mmol",
+      "5 mmol",
+      "6 mmol",
+      "3 mmol"
+    ],
+    "correctAnswer": "3 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 3 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-4",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 4 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "4 mmol",
+      "5 mmol",
+      "6 mmol",
+      "8 mmol"
+    ],
+    "correctAnswer": "4 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 4 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 5 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "10 mmol",
+      "5 mmol",
+      "6 mmol",
+      "7 mmol"
+    ],
+    "correctAnswer": "5 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 5 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 6 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "8 mmol",
+      "12 mmol",
+      "6 mmol",
+      "7 mmol"
+    ],
+    "correctAnswer": "6 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 6 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-7",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 7 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "8 mmol",
+      "9 mmol",
+      "14 mmol",
+      "7 mmol"
+    ],
+    "correctAnswer": "7 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 7 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 8 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "8 mmol",
+      "9 mmol",
+      "10 mmol",
+      "16 mmol"
+    ],
+    "correctAnswer": "8 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 8 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-9",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 9 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "18 mmol",
+      "9 mmol",
+      "10 mmol",
+      "11 mmol"
+    ],
+    "correctAnswer": "9 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 9 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-10",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 10 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "11 mmol",
+      "12 mmol",
+      "20 mmol",
+      "10 mmol"
+    ],
+    "correctAnswer": "10 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 10 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-11",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 11 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "13 mmol",
+      "22 mmol",
+      "11 mmol",
+      "12 mmol"
+    ],
+    "correctAnswer": "11 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 11 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-12",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 12 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "24 mmol",
+      "12 mmol",
+      "13 mmol",
+      "14 mmol"
+    ],
+    "correctAnswer": "12 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 12 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-13",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 13 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "13 mmol",
+      "14 mmol",
+      "15 mmol",
+      "26 mmol"
+    ],
+    "correctAnswer": "13 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 13 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-14",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 14 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "15 mmol",
+      "16 mmol",
+      "28 mmol",
+      "14 mmol"
+    ],
+    "correctAnswer": "14 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 14 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-15",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 15 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "17 mmol",
+      "30 mmol",
+      "15 mmol",
+      "16 mmol"
+    ],
+    "correctAnswer": "15 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 15 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-16",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 16 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "32 mmol",
+      "16 mmol",
+      "17 mmol",
+      "18 mmol"
+    ],
+    "correctAnswer": "16 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 16 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-17",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 17 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "17 mmol",
+      "18 mmol",
+      "19 mmol",
+      "34 mmol"
+    ],
+    "correctAnswer": "17 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 17 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-18",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 18 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "19 mmol",
+      "20 mmol",
+      "36 mmol",
+      "18 mmol"
+    ],
+    "correctAnswer": "18 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 18 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-19",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 19 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "21 mmol",
+      "38 mmol",
+      "19 mmol",
+      "20 mmol"
+    ],
+    "correctAnswer": "19 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 19 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-20",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 20 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "22 mmol",
+      "40 mmol",
+      "20 mmol",
+      "21 mmol"
+    ],
+    "correctAnswer": "20 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 20 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-21",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 21 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "22 mmol",
+      "23 mmol",
+      "42 mmol",
+      "21 mmol"
+    ],
+    "correctAnswer": "21 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 21 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-22",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 22 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "22 mmol",
+      "23 mmol",
+      "24 mmol",
+      "44 mmol"
+    ],
+    "correctAnswer": "22 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 22 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-23",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 23 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "46 mmol",
+      "23 mmol",
+      "24 mmol",
+      "25 mmol"
+    ],
+    "correctAnswer": "23 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 23 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-24",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 24 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "26 mmol",
+      "48 mmol",
+      "24 mmol",
+      "25 mmol"
+    ],
+    "correctAnswer": "24 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 24 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-25",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 25 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "26 mmol",
+      "27 mmol",
+      "50 mmol",
+      "25 mmol"
+    ],
+    "correctAnswer": "25 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 25 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-26",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 26 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "26 mmol",
+      "27 mmol",
+      "28 mmol",
+      "52 mmol"
+    ],
+    "correctAnswer": "26 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 26 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-27",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 27 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "54 mmol",
+      "27 mmol",
+      "28 mmol",
+      "29 mmol"
+    ],
+    "correctAnswer": "27 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 27 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-28",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 28 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "30 mmol",
+      "56 mmol",
+      "28 mmol",
+      "29 mmol"
+    ],
+    "correctAnswer": "28 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 28 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-29",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 29 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "30 mmol",
+      "31 mmol",
+      "58 mmol",
+      "29 mmol"
+    ],
+    "correctAnswer": "29 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 29 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-30",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 30 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "60 mmol",
+      "30 mmol",
+      "31 mmol",
+      "32 mmol"
+    ],
+    "correctAnswer": "30 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 30 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-31",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 31 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "31 mmol",
+      "32 mmol",
+      "33 mmol",
+      "62 mmol"
+    ],
+    "correctAnswer": "31 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 31 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-32",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 32 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "33 mmol",
+      "34 mmol",
+      "64 mmol",
+      "32 mmol"
+    ],
+    "correctAnswer": "32 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 32 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-33",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 33 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "35 mmol",
+      "66 mmol",
+      "33 mmol",
+      "34 mmol"
+    ],
+    "correctAnswer": "33 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 33 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-34",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 34 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "68 mmol",
+      "34 mmol",
+      "35 mmol",
+      "36 mmol"
+    ],
+    "correctAnswer": "34 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 34 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-35",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 35 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "35 mmol",
+      "36 mmol",
+      "37 mmol",
+      "70 mmol"
+    ],
+    "correctAnswer": "35 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 35 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-36",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 36 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "37 mmol",
+      "38 mmol",
+      "72 mmol",
+      "36 mmol"
+    ],
+    "correctAnswer": "36 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 36 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-37",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 37 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "39 mmol",
+      "74 mmol",
+      "37 mmol",
+      "38 mmol"
+    ],
+    "correctAnswer": "37 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 37 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-38",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 38 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "76 mmol",
+      "38 mmol",
+      "39 mmol",
+      "40 mmol"
+    ],
+    "correctAnswer": "38 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 38 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-39",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 39 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "39 mmol",
+      "40 mmol",
+      "41 mmol",
+      "78 mmol"
+    ],
+    "correctAnswer": "39 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 39 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-40",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 40 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "40 mmol",
+      "41 mmol",
+      "42 mmol",
+      "80 mmol"
+    ],
+    "correctAnswer": "40 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 40 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-41",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 41 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "82 mmol",
+      "41 mmol",
+      "42 mmol",
+      "43 mmol"
+    ],
+    "correctAnswer": "41 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 41 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-42",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 42 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "44 mmol",
+      "84 mmol",
+      "42 mmol",
+      "43 mmol"
+    ],
+    "correctAnswer": "42 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 42 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-43",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 43 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "44 mmol",
+      "45 mmol",
+      "86 mmol",
+      "43 mmol"
+    ],
+    "correctAnswer": "43 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 43 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-44",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 44 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "44 mmol",
+      "45 mmol",
+      "46 mmol",
+      "88 mmol"
+    ],
+    "correctAnswer": "44 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 44 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-45",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 45 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "90 mmol",
+      "45 mmol",
+      "46 mmol",
+      "47 mmol"
+    ],
+    "correctAnswer": "45 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 45 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-46",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 46 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "48 mmol",
+      "92 mmol",
+      "46 mmol",
+      "47 mmol"
+    ],
+    "correctAnswer": "46 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 46 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-47",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 47 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "48 mmol",
+      "49 mmol",
+      "94 mmol",
+      "47 mmol"
+    ],
+    "correctAnswer": "47 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 47 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-48",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 48 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "48 mmol",
+      "49 mmol",
+      "50 mmol",
+      "96 mmol"
+    ],
+    "correctAnswer": "48 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 48 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-49",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 49 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "98 mmol",
+      "49 mmol",
+      "50 mmol",
+      "51 mmol"
+    ],
+    "correctAnswer": "49 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 49 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-50",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 50 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "51 mmol",
+      "52 mmol",
+      "100 mmol",
+      "50 mmol"
+    ],
+    "correctAnswer": "50 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 50 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-51",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 51 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "53 mmol",
+      "102 mmol",
+      "51 mmol",
+      "52 mmol"
+    ],
+    "correctAnswer": "51 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 51 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-52",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 52 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "104 mmol",
+      "52 mmol",
+      "53 mmol",
+      "54 mmol"
+    ],
+    "correctAnswer": "52 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 52 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-53",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 53 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "53 mmol",
+      "54 mmol",
+      "55 mmol",
+      "106 mmol"
+    ],
+    "correctAnswer": "53 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 53 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-54",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 54 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "55 mmol",
+      "56 mmol",
+      "108 mmol",
+      "54 mmol"
+    ],
+    "correctAnswer": "54 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 54 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-55",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 55 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "57 mmol",
+      "110 mmol",
+      "55 mmol",
+      "56 mmol"
+    ],
+    "correctAnswer": "55 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 55 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-56",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 56 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "112 mmol",
+      "56 mmol",
+      "57 mmol",
+      "58 mmol"
+    ],
+    "correctAnswer": "56 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 56 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-57",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 57 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "57 mmol",
+      "58 mmol",
+      "59 mmol",
+      "114 mmol"
+    ],
+    "correctAnswer": "57 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 57 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-58",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 58 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "59 mmol",
+      "60 mmol",
+      "116 mmol",
+      "58 mmol"
+    ],
+    "correctAnswer": "58 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 58 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-59",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 59 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "61 mmol",
+      "118 mmol",
+      "59 mmol",
+      "60 mmol"
+    ],
+    "correctAnswer": "59 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 59 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-60",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 60 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "62 mmol",
+      "120 mmol",
+      "60 mmol",
+      "61 mmol"
+    ],
+    "correctAnswer": "60 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 60 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-61",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 61 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "62 mmol",
+      "63 mmol",
+      "122 mmol",
+      "61 mmol"
+    ],
+    "correctAnswer": "61 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 61 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-62",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 62 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "62 mmol",
+      "63 mmol",
+      "64 mmol",
+      "124 mmol"
+    ],
+    "correctAnswer": "62 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 62 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-63",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 63 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "126 mmol",
+      "63 mmol",
+      "64 mmol",
+      "65 mmol"
+    ],
+    "correctAnswer": "63 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 63 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-64",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 64 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "66 mmol",
+      "128 mmol",
+      "64 mmol",
+      "65 mmol"
+    ],
+    "correctAnswer": "64 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 64 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-65",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 65 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "66 mmol",
+      "67 mmol",
+      "130 mmol",
+      "65 mmol"
+    ],
+    "correctAnswer": "65 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 65 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-66",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 66 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "66 mmol",
+      "67 mmol",
+      "68 mmol",
+      "132 mmol"
+    ],
+    "correctAnswer": "66 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 66 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-67",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 67 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "134 mmol",
+      "67 mmol",
+      "68 mmol",
+      "69 mmol"
+    ],
+    "correctAnswer": "67 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 67 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-68",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 68 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "70 mmol",
+      "136 mmol",
+      "68 mmol",
+      "69 mmol"
+    ],
+    "correctAnswer": "68 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 68 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-69",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 69 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "70 mmol",
+      "71 mmol",
+      "138 mmol",
+      "69 mmol"
+    ],
+    "correctAnswer": "69 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 69 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-70",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 70 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "140 mmol",
+      "70 mmol",
+      "71 mmol",
+      "72 mmol"
+    ],
+    "correctAnswer": "70 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 70 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-71",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 71 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "71 mmol",
+      "72 mmol",
+      "73 mmol",
+      "142 mmol"
+    ],
+    "correctAnswer": "71 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 71 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-72",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 72 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "73 mmol",
+      "74 mmol",
+      "144 mmol",
+      "72 mmol"
+    ],
+    "correctAnswer": "72 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 72 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-73",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 73 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "75 mmol",
+      "146 mmol",
+      "73 mmol",
+      "74 mmol"
+    ],
+    "correctAnswer": "73 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 73 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-74",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 74 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "148 mmol",
+      "74 mmol",
+      "75 mmol",
+      "76 mmol"
+    ],
+    "correctAnswer": "74 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 74 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-75",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 75 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "75 mmol",
+      "76 mmol",
+      "77 mmol",
+      "150 mmol"
+    ],
+    "correctAnswer": "75 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 75 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-76",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 76 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "77 mmol",
+      "78 mmol",
+      "152 mmol",
+      "76 mmol"
+    ],
+    "correctAnswer": "76 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 76 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-77",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 77 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "79 mmol",
+      "154 mmol",
+      "77 mmol",
+      "78 mmol"
+    ],
+    "correctAnswer": "77 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 77 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-78",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 78 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "156 mmol",
+      "78 mmol",
+      "79 mmol",
+      "80 mmol"
+    ],
+    "correctAnswer": "78 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 78 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-79",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 79 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "79 mmol",
+      "80 mmol",
+      "81 mmol",
+      "158 mmol"
+    ],
+    "correctAnswer": "79 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 79 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-80",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 80 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "80 mmol",
+      "81 mmol",
+      "82 mmol",
+      "160 mmol"
+    ],
+    "correctAnswer": "80 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 80 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-81",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 81 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "162 mmol",
+      "81 mmol",
+      "82 mmol",
+      "83 mmol"
+    ],
+    "correctAnswer": "81 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 81 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-82",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 82 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "84 mmol",
+      "164 mmol",
+      "82 mmol",
+      "83 mmol"
+    ],
+    "correctAnswer": "82 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 82 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-83",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 83 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "84 mmol",
+      "85 mmol",
+      "166 mmol",
+      "83 mmol"
+    ],
+    "correctAnswer": "83 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 83 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-84",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 84 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "84 mmol",
+      "85 mmol",
+      "86 mmol",
+      "168 mmol"
+    ],
+    "correctAnswer": "84 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 84 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-85",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 85 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "170 mmol",
+      "85 mmol",
+      "86 mmol",
+      "87 mmol"
+    ],
+    "correctAnswer": "85 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 85 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-86",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 86 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "88 mmol",
+      "172 mmol",
+      "86 mmol",
+      "87 mmol"
+    ],
+    "correctAnswer": "86 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 86 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-87",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 87 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "88 mmol",
+      "89 mmol",
+      "174 mmol",
+      "87 mmol"
+    ],
+    "correctAnswer": "87 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 87 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-88",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 88 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "88 mmol",
+      "89 mmol",
+      "90 mmol",
+      "176 mmol"
+    ],
+    "correctAnswer": "88 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 88 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-89",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 89 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "178 mmol",
+      "89 mmol",
+      "90 mmol",
+      "91 mmol"
+    ],
+    "correctAnswer": "89 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 89 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-90",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 90 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "91 mmol",
+      "92 mmol",
+      "180 mmol",
+      "90 mmol"
+    ],
+    "correctAnswer": "90 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 90 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-91",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 91 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "93 mmol",
+      "182 mmol",
+      "91 mmol",
+      "92 mmol"
+    ],
+    "correctAnswer": "91 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 91 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-92",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 92 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "184 mmol",
+      "92 mmol",
+      "93 mmol",
+      "94 mmol"
+    ],
+    "correctAnswer": "92 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 92 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-93",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 93 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "93 mmol",
+      "94 mmol",
+      "95 mmol",
+      "186 mmol"
+    ],
+    "correctAnswer": "93 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 93 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-94",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 94 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "95 mmol",
+      "96 mmol",
+      "188 mmol",
+      "94 mmol"
+    ],
+    "correctAnswer": "94 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 94 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-95",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 95 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "97 mmol",
+      "190 mmol",
+      "95 mmol",
+      "96 mmol"
+    ],
+    "correctAnswer": "95 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 95 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-96",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 96 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "192 mmol",
+      "96 mmol",
+      "97 mmol",
+      "98 mmol"
+    ],
+    "correctAnswer": "96 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 96 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-97",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 97 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "97 mmol",
+      "98 mmol",
+      "99 mmol",
+      "194 mmol"
+    ],
+    "correctAnswer": "97 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 97 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-98",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 98 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "99 mmol",
+      "100 mmol",
+      "196 mmol",
+      "98 mmol"
+    ],
+    "correctAnswer": "98 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 98 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-99",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 99 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "101 mmol",
+      "198 mmol",
+      "99 mmol",
+      "100 mmol"
+    ],
+    "correctAnswer": "99 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 99 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-hcl-naoh-100",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 100 mmol HCl phản ứng vừa đủ với NaOH. Cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "200 mmol",
+      "100 mmol",
+      "101 mmol",
+      "102 mmol"
+    ],
+    "correctAnswer": "100 mmol",
+    "explanation": "HCl + NaOH → NaCl + H₂O. Tỉ lệ mol HCl : NaOH = 1 : 1, nên cần 100 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-1",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 1 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "3 mmol",
+      "4 mmol",
+      "2 mmol",
+      "1 mmol"
+    ],
+    "correctAnswer": "2 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 1 mmol H₂SO₄ cần 1 × 2 = 2 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-2",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 2 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "Không có đáp án nào ở trên",
+      "4 mmol",
+      "2 mmol",
+      "6 mmol"
+    ],
+    "correctAnswer": "4 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 2 mmol H₂SO₄ cần 2 × 2 = 4 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-3",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 3 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "6 mmol",
+      "3 mmol",
+      "9 mmol",
+      "8 mmol"
+    ],
+    "correctAnswer": "6 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 3 mmol H₂SO₄ cần 3 × 2 = 6 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-4",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 4 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "4 mmol",
+      "12 mmol",
+      "10 mmol",
+      "8 mmol"
+    ],
+    "correctAnswer": "8 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 4 mmol H₂SO₄ cần 4 × 2 = 8 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 5 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "15 mmol",
+      "12 mmol",
+      "10 mmol",
+      "5 mmol"
+    ],
+    "correctAnswer": "10 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 5 mmol H₂SO₄ cần 5 × 2 = 10 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 6 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "14 mmol",
+      "12 mmol",
+      "6 mmol",
+      "18 mmol"
+    ],
+    "correctAnswer": "12 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 6 mmol H₂SO₄ cần 6 × 2 = 12 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-7",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 7 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "14 mmol",
+      "7 mmol",
+      "21 mmol",
+      "16 mmol"
+    ],
+    "correctAnswer": "14 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 7 mmol H₂SO₄ cần 7 × 2 = 14 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-8",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 8 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "8 mmol",
+      "24 mmol",
+      "18 mmol",
+      "16 mmol"
+    ],
+    "correctAnswer": "16 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 8 mmol H₂SO₄ cần 8 × 2 = 16 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-9",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 9 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "27 mmol",
+      "20 mmol",
+      "18 mmol",
+      "9 mmol"
+    ],
+    "correctAnswer": "18 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 9 mmol H₂SO₄ cần 9 × 2 = 18 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-10",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 10 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "30 mmol",
+      "22 mmol",
+      "20 mmol",
+      "10 mmol"
+    ],
+    "correctAnswer": "20 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 10 mmol H₂SO₄ cần 10 × 2 = 20 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-11",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 11 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "11 mmol",
+      "33 mmol",
+      "24 mmol",
+      "22 mmol"
+    ],
+    "correctAnswer": "22 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 11 mmol H₂SO₄ cần 11 × 2 = 22 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-12",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 12 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "24 mmol",
+      "12 mmol",
+      "36 mmol",
+      "26 mmol"
+    ],
+    "correctAnswer": "24 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 12 mmol H₂SO₄ cần 12 × 2 = 24 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-13",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 13 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "28 mmol",
+      "26 mmol",
+      "13 mmol",
+      "39 mmol"
+    ],
+    "correctAnswer": "26 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 13 mmol H₂SO₄ cần 13 × 2 = 26 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-14",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 14 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "42 mmol",
+      "30 mmol",
+      "28 mmol",
+      "14 mmol"
+    ],
+    "correctAnswer": "28 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 14 mmol H₂SO₄ cần 14 × 2 = 28 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-15",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 15 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "15 mmol",
+      "45 mmol",
+      "32 mmol",
+      "30 mmol"
+    ],
+    "correctAnswer": "30 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 15 mmol H₂SO₄ cần 15 × 2 = 30 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-16",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 16 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "32 mmol",
+      "16 mmol",
+      "48 mmol",
+      "34 mmol"
+    ],
+    "correctAnswer": "32 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 16 mmol H₂SO₄ cần 16 × 2 = 32 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-17",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 17 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "36 mmol",
+      "34 mmol",
+      "17 mmol",
+      "51 mmol"
+    ],
+    "correctAnswer": "34 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 17 mmol H₂SO₄ cần 17 × 2 = 34 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-18",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 18 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "54 mmol",
+      "38 mmol",
+      "36 mmol",
+      "18 mmol"
+    ],
+    "correctAnswer": "36 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 18 mmol H₂SO₄ cần 18 × 2 = 36 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-19",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 19 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "19 mmol",
+      "57 mmol",
+      "40 mmol",
+      "38 mmol"
+    ],
+    "correctAnswer": "38 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 19 mmol H₂SO₄ cần 19 × 2 = 38 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-20",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 20 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "20 mmol",
+      "60 mmol",
+      "42 mmol",
+      "40 mmol"
+    ],
+    "correctAnswer": "40 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 20 mmol H₂SO₄ cần 20 × 2 = 40 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-21",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 21 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "63 mmol",
+      "44 mmol",
+      "42 mmol",
+      "21 mmol"
+    ],
+    "correctAnswer": "42 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 21 mmol H₂SO₄ cần 21 × 2 = 42 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-22",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 22 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "46 mmol",
+      "44 mmol",
+      "22 mmol",
+      "66 mmol"
+    ],
+    "correctAnswer": "44 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 22 mmol H₂SO₄ cần 22 × 2 = 44 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-23",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 23 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "46 mmol",
+      "23 mmol",
+      "69 mmol",
+      "48 mmol"
+    ],
+    "correctAnswer": "46 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 23 mmol H₂SO₄ cần 23 × 2 = 46 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-24",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 24 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "24 mmol",
+      "72 mmol",
+      "50 mmol",
+      "48 mmol"
+    ],
+    "correctAnswer": "48 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 24 mmol H₂SO₄ cần 24 × 2 = 48 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-25",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 25 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "75 mmol",
+      "52 mmol",
+      "50 mmol",
+      "25 mmol"
+    ],
+    "correctAnswer": "50 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 25 mmol H₂SO₄ cần 25 × 2 = 50 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-26",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 26 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "54 mmol",
+      "52 mmol",
+      "26 mmol",
+      "78 mmol"
+    ],
+    "correctAnswer": "52 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 26 mmol H₂SO₄ cần 26 × 2 = 52 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-27",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 27 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "54 mmol",
+      "27 mmol",
+      "81 mmol",
+      "56 mmol"
+    ],
+    "correctAnswer": "54 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 27 mmol H₂SO₄ cần 27 × 2 = 54 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-28",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 28 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "28 mmol",
+      "84 mmol",
+      "58 mmol",
+      "56 mmol"
+    ],
+    "correctAnswer": "56 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 28 mmol H₂SO₄ cần 28 × 2 = 56 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-29",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 29 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "87 mmol",
+      "60 mmol",
+      "58 mmol",
+      "29 mmol"
+    ],
+    "correctAnswer": "58 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 29 mmol H₂SO₄ cần 29 × 2 = 58 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-30",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 30 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "60 mmol",
+      "30 mmol",
+      "90 mmol",
+      "62 mmol"
+    ],
+    "correctAnswer": "60 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 30 mmol H₂SO₄ cần 30 × 2 = 60 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-31",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 31 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "64 mmol",
+      "62 mmol",
+      "31 mmol",
+      "93 mmol"
+    ],
+    "correctAnswer": "62 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 31 mmol H₂SO₄ cần 31 × 2 = 62 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-32",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 32 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "96 mmol",
+      "66 mmol",
+      "64 mmol",
+      "32 mmol"
+    ],
+    "correctAnswer": "64 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 32 mmol H₂SO₄ cần 32 × 2 = 64 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-33",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 33 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "33 mmol",
+      "99 mmol",
+      "68 mmol",
+      "66 mmol"
+    ],
+    "correctAnswer": "66 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 33 mmol H₂SO₄ cần 33 × 2 = 66 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-34",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 34 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "68 mmol",
+      "34 mmol",
+      "102 mmol",
+      "70 mmol"
+    ],
+    "correctAnswer": "68 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 34 mmol H₂SO₄ cần 34 × 2 = 68 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-35",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 35 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "72 mmol",
+      "70 mmol",
+      "35 mmol",
+      "105 mmol"
+    ],
+    "correctAnswer": "70 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 35 mmol H₂SO₄ cần 35 × 2 = 70 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-36",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 36 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "108 mmol",
+      "74 mmol",
+      "72 mmol",
+      "36 mmol"
+    ],
+    "correctAnswer": "72 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 36 mmol H₂SO₄ cần 36 × 2 = 72 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-37",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 37 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "37 mmol",
+      "111 mmol",
+      "76 mmol",
+      "74 mmol"
+    ],
+    "correctAnswer": "74 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 37 mmol H₂SO₄ cần 37 × 2 = 74 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-38",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 38 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "76 mmol",
+      "38 mmol",
+      "114 mmol",
+      "78 mmol"
+    ],
+    "correctAnswer": "76 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 38 mmol H₂SO₄ cần 38 × 2 = 76 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-39",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 39 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "80 mmol",
+      "78 mmol",
+      "39 mmol",
+      "117 mmol"
+    ],
+    "correctAnswer": "78 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 39 mmol H₂SO₄ cần 39 × 2 = 78 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-40",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 40 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "82 mmol",
+      "80 mmol",
+      "40 mmol",
+      "120 mmol"
+    ],
+    "correctAnswer": "80 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 40 mmol H₂SO₄ cần 40 × 2 = 80 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-41",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 41 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "82 mmol",
+      "41 mmol",
+      "123 mmol",
+      "84 mmol"
+    ],
+    "correctAnswer": "82 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 41 mmol H₂SO₄ cần 41 × 2 = 82 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-42",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 42 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "42 mmol",
+      "126 mmol",
+      "86 mmol",
+      "84 mmol"
+    ],
+    "correctAnswer": "84 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 42 mmol H₂SO₄ cần 42 × 2 = 84 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-43",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 43 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "129 mmol",
+      "88 mmol",
+      "86 mmol",
+      "43 mmol"
+    ],
+    "correctAnswer": "86 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 43 mmol H₂SO₄ cần 43 × 2 = 86 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-44",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 44 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "90 mmol",
+      "88 mmol",
+      "44 mmol",
+      "132 mmol"
+    ],
+    "correctAnswer": "88 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 44 mmol H₂SO₄ cần 44 × 2 = 88 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-45",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 45 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "90 mmol",
+      "45 mmol",
+      "135 mmol",
+      "92 mmol"
+    ],
+    "correctAnswer": "90 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 45 mmol H₂SO₄ cần 45 × 2 = 90 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-46",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 46 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "46 mmol",
+      "138 mmol",
+      "94 mmol",
+      "92 mmol"
+    ],
+    "correctAnswer": "92 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 46 mmol H₂SO₄ cần 46 × 2 = 92 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-47",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 47 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "141 mmol",
+      "96 mmol",
+      "94 mmol",
+      "47 mmol"
+    ],
+    "correctAnswer": "94 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 47 mmol H₂SO₄ cần 47 × 2 = 94 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-48",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 48 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "98 mmol",
+      "96 mmol",
+      "48 mmol",
+      "144 mmol"
+    ],
+    "correctAnswer": "96 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 48 mmol H₂SO₄ cần 48 × 2 = 96 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-49",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 49 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "98 mmol",
+      "49 mmol",
+      "147 mmol",
+      "100 mmol"
+    ],
+    "correctAnswer": "98 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 49 mmol H₂SO₄ cần 49 × 2 = 98 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-50",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 50 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "150 mmol",
+      "102 mmol",
+      "100 mmol",
+      "50 mmol"
+    ],
+    "correctAnswer": "100 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 50 mmol H₂SO₄ cần 50 × 2 = 100 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-51",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 51 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "51 mmol",
+      "153 mmol",
+      "104 mmol",
+      "102 mmol"
+    ],
+    "correctAnswer": "102 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 51 mmol H₂SO₄ cần 51 × 2 = 102 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-52",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 52 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "104 mmol",
+      "52 mmol",
+      "156 mmol",
+      "106 mmol"
+    ],
+    "correctAnswer": "104 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 52 mmol H₂SO₄ cần 52 × 2 = 104 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-53",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 53 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "108 mmol",
+      "106 mmol",
+      "53 mmol",
+      "159 mmol"
+    ],
+    "correctAnswer": "106 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 53 mmol H₂SO₄ cần 53 × 2 = 106 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-54",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 54 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "162 mmol",
+      "110 mmol",
+      "108 mmol",
+      "54 mmol"
+    ],
+    "correctAnswer": "108 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 54 mmol H₂SO₄ cần 54 × 2 = 108 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-55",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 55 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "55 mmol",
+      "165 mmol",
+      "112 mmol",
+      "110 mmol"
+    ],
+    "correctAnswer": "110 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 55 mmol H₂SO₄ cần 55 × 2 = 110 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-56",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 56 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "112 mmol",
+      "56 mmol",
+      "168 mmol",
+      "114 mmol"
+    ],
+    "correctAnswer": "112 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 56 mmol H₂SO₄ cần 56 × 2 = 112 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-57",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 57 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "116 mmol",
+      "114 mmol",
+      "57 mmol",
+      "171 mmol"
+    ],
+    "correctAnswer": "114 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 57 mmol H₂SO₄ cần 57 × 2 = 114 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-58",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 58 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "174 mmol",
+      "118 mmol",
+      "116 mmol",
+      "58 mmol"
+    ],
+    "correctAnswer": "116 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 58 mmol H₂SO₄ cần 58 × 2 = 116 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-59",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 59 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "59 mmol",
+      "177 mmol",
+      "120 mmol",
+      "118 mmol"
+    ],
+    "correctAnswer": "118 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 59 mmol H₂SO₄ cần 59 × 2 = 118 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-60",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 60 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "60 mmol",
+      "180 mmol",
+      "122 mmol",
+      "120 mmol"
+    ],
+    "correctAnswer": "120 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 60 mmol H₂SO₄ cần 60 × 2 = 120 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-61",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 61 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "183 mmol",
+      "124 mmol",
+      "122 mmol",
+      "61 mmol"
+    ],
+    "correctAnswer": "122 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 61 mmol H₂SO₄ cần 61 × 2 = 122 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-62",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 62 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "126 mmol",
+      "124 mmol",
+      "62 mmol",
+      "186 mmol"
+    ],
+    "correctAnswer": "124 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 62 mmol H₂SO₄ cần 62 × 2 = 124 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-63",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 63 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "126 mmol",
+      "63 mmol",
+      "189 mmol",
+      "128 mmol"
+    ],
+    "correctAnswer": "126 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 63 mmol H₂SO₄ cần 63 × 2 = 126 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-64",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 64 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "64 mmol",
+      "192 mmol",
+      "130 mmol",
+      "128 mmol"
+    ],
+    "correctAnswer": "128 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 64 mmol H₂SO₄ cần 64 × 2 = 128 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-65",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 65 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "195 mmol",
+      "132 mmol",
+      "130 mmol",
+      "65 mmol"
+    ],
+    "correctAnswer": "130 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 65 mmol H₂SO₄ cần 65 × 2 = 130 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-66",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 66 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "134 mmol",
+      "132 mmol",
+      "66 mmol",
+      "198 mmol"
+    ],
+    "correctAnswer": "132 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 66 mmol H₂SO₄ cần 66 × 2 = 132 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-67",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 67 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "134 mmol",
+      "67 mmol",
+      "201 mmol",
+      "136 mmol"
+    ],
+    "correctAnswer": "134 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 67 mmol H₂SO₄ cần 67 × 2 = 134 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-68",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 68 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "68 mmol",
+      "204 mmol",
+      "138 mmol",
+      "136 mmol"
+    ],
+    "correctAnswer": "136 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 68 mmol H₂SO₄ cần 68 × 2 = 136 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-69",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 69 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "207 mmol",
+      "140 mmol",
+      "138 mmol",
+      "69 mmol"
+    ],
+    "correctAnswer": "138 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 69 mmol H₂SO₄ cần 69 × 2 = 138 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-70",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 70 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "140 mmol",
+      "70 mmol",
+      "210 mmol",
+      "142 mmol"
+    ],
+    "correctAnswer": "140 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 70 mmol H₂SO₄ cần 70 × 2 = 140 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-71",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 71 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "144 mmol",
+      "142 mmol",
+      "71 mmol",
+      "213 mmol"
+    ],
+    "correctAnswer": "142 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 71 mmol H₂SO₄ cần 71 × 2 = 142 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-72",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 72 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "216 mmol",
+      "146 mmol",
+      "144 mmol",
+      "72 mmol"
+    ],
+    "correctAnswer": "144 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 72 mmol H₂SO₄ cần 72 × 2 = 144 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-73",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 73 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "73 mmol",
+      "219 mmol",
+      "148 mmol",
+      "146 mmol"
+    ],
+    "correctAnswer": "146 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 73 mmol H₂SO₄ cần 73 × 2 = 146 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-74",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 74 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "148 mmol",
+      "74 mmol",
+      "222 mmol",
+      "150 mmol"
+    ],
+    "correctAnswer": "148 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 74 mmol H₂SO₄ cần 74 × 2 = 148 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-75",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 75 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "152 mmol",
+      "150 mmol",
+      "75 mmol",
+      "225 mmol"
+    ],
+    "correctAnswer": "150 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 75 mmol H₂SO₄ cần 75 × 2 = 150 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-76",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 76 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "228 mmol",
+      "154 mmol",
+      "152 mmol",
+      "76 mmol"
+    ],
+    "correctAnswer": "152 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 76 mmol H₂SO₄ cần 76 × 2 = 152 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-77",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 77 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "77 mmol",
+      "231 mmol",
+      "156 mmol",
+      "154 mmol"
+    ],
+    "correctAnswer": "154 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 77 mmol H₂SO₄ cần 77 × 2 = 154 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-78",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 78 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "156 mmol",
+      "78 mmol",
+      "234 mmol",
+      "158 mmol"
+    ],
+    "correctAnswer": "156 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 78 mmol H₂SO₄ cần 78 × 2 = 156 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-79",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 79 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "160 mmol",
+      "158 mmol",
+      "79 mmol",
+      "237 mmol"
+    ],
+    "correctAnswer": "158 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 79 mmol H₂SO₄ cần 79 × 2 = 158 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-80",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 80 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "162 mmol",
+      "160 mmol",
+      "80 mmol",
+      "240 mmol"
+    ],
+    "correctAnswer": "160 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 80 mmol H₂SO₄ cần 80 × 2 = 160 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-81",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 81 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "162 mmol",
+      "81 mmol",
+      "243 mmol",
+      "164 mmol"
+    ],
+    "correctAnswer": "162 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 81 mmol H₂SO₄ cần 81 × 2 = 162 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-82",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 82 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "82 mmol",
+      "246 mmol",
+      "166 mmol",
+      "164 mmol"
+    ],
+    "correctAnswer": "164 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 82 mmol H₂SO₄ cần 82 × 2 = 164 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-83",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 83 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "249 mmol",
+      "168 mmol",
+      "166 mmol",
+      "83 mmol"
+    ],
+    "correctAnswer": "166 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 83 mmol H₂SO₄ cần 83 × 2 = 166 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-84",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 84 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "170 mmol",
+      "168 mmol",
+      "84 mmol",
+      "252 mmol"
+    ],
+    "correctAnswer": "168 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 84 mmol H₂SO₄ cần 84 × 2 = 168 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-85",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 85 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "170 mmol",
+      "85 mmol",
+      "255 mmol",
+      "172 mmol"
+    ],
+    "correctAnswer": "170 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 85 mmol H₂SO₄ cần 85 × 2 = 170 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-86",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 86 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "86 mmol",
+      "258 mmol",
+      "174 mmol",
+      "172 mmol"
+    ],
+    "correctAnswer": "172 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 86 mmol H₂SO₄ cần 86 × 2 = 172 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-87",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 87 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "261 mmol",
+      "176 mmol",
+      "174 mmol",
+      "87 mmol"
+    ],
+    "correctAnswer": "174 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 87 mmol H₂SO₄ cần 87 × 2 = 174 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-88",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 88 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "178 mmol",
+      "176 mmol",
+      "88 mmol",
+      "264 mmol"
+    ],
+    "correctAnswer": "176 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 88 mmol H₂SO₄ cần 88 × 2 = 176 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-89",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 89 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "178 mmol",
+      "89 mmol",
+      "267 mmol",
+      "180 mmol"
+    ],
+    "correctAnswer": "178 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 89 mmol H₂SO₄ cần 89 × 2 = 178 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-90",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 90 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "270 mmol",
+      "182 mmol",
+      "180 mmol",
+      "90 mmol"
+    ],
+    "correctAnswer": "180 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 90 mmol H₂SO₄ cần 90 × 2 = 180 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-91",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 91 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "91 mmol",
+      "273 mmol",
+      "184 mmol",
+      "182 mmol"
+    ],
+    "correctAnswer": "182 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 91 mmol H₂SO₄ cần 91 × 2 = 182 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-92",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 92 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "184 mmol",
+      "92 mmol",
+      "276 mmol",
+      "186 mmol"
+    ],
+    "correctAnswer": "184 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 92 mmol H₂SO₄ cần 92 × 2 = 184 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-93",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 93 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "188 mmol",
+      "186 mmol",
+      "93 mmol",
+      "279 mmol"
+    ],
+    "correctAnswer": "186 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 93 mmol H₂SO₄ cần 93 × 2 = 186 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-94",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 94 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "282 mmol",
+      "190 mmol",
+      "188 mmol",
+      "94 mmol"
+    ],
+    "correctAnswer": "188 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 94 mmol H₂SO₄ cần 94 × 2 = 188 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-95",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 95 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "95 mmol",
+      "285 mmol",
+      "192 mmol",
+      "190 mmol"
+    ],
+    "correctAnswer": "190 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 95 mmol H₂SO₄ cần 95 × 2 = 190 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-96",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Cho 96 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "192 mmol",
+      "96 mmol",
+      "288 mmol",
+      "194 mmol"
+    ],
+    "correctAnswer": "192 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 96 mmol H₂SO₄ cần 96 × 2 = 192 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-97",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 97 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "196 mmol",
+      "194 mmol",
+      "97 mmol",
+      "291 mmol"
+    ],
+    "correctAnswer": "194 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 97 mmol H₂SO₄ cần 97 × 2 = 194 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-98",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 98 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "294 mmol",
+      "198 mmol",
+      "196 mmol",
+      "98 mmol"
+    ],
+    "correctAnswer": "196 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 98 mmol H₂SO₄ cần 98 × 2 = 196 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-99",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Cho 99 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "99 mmol",
+      "297 mmol",
+      "200 mmol",
+      "198 mmol"
+    ],
+    "correctAnswer": "198 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 99 mmol H₂SO₄ cần 99 × 2 = 198 mmol NaOH."
+  },
+  {
+    "id": "chem-neutral-h2so4-naoh-100",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Cho 100 mmol H₂SO₄ phản ứng hoàn toàn với NaOH. Theo phương trình H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, cần bao nhiêu mmol NaOH?",
+    "answers": [
+      "300 mmol",
+      "202 mmol",
+      "200 mmol",
+      "100 mmol"
+    ],
+    "correctAnswer": "200 mmol",
+    "explanation": "1 mol H₂SO₄ cần 2 mol NaOH. 100 mmol H₂SO₄ cần 100 × 2 = 200 mmol NaOH."
+  },
+  {
+    "id": "chem-ph-h-1",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch có [H⁺] = 10⁻1 mol/L. pH của dung dịch bằng bao nhiêu?",
+    "answers": [
+      "1",
+      "2",
+      "0",
+      "13"
+    ],
+    "correctAnswer": "1",
+    "explanation": "pH = −log[H⁺] = −log(10⁻1) = 1."
+  },
+  {
+    "id": "chem-ph-h-2",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch có [H⁺] = 10⁻2 mol/L. pH của dung dịch bằng bao nhiêu?",
+    "answers": [
+      "3",
+      "1",
+      "12",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "explanation": "pH = −log[H⁺] = −log(10⁻2) = 2."
+  },
+  {
+    "id": "chem-ph-h-3",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch có [H⁺] = 10⁻3 mol/L. pH của dung dịch bằng bao nhiêu?",
+    "answers": [
+      "2",
+      "11",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "pH = −log[H⁺] = −log(10⁻3) = 3."
+  },
+  {
+    "id": "chem-ph-h-4",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "medium",
+    "question": "Dung dịch có [H⁺] = 10⁻4 mol/L. pH của dung dịch bằng bao nhiêu?",
+    "answers": [
+      "10",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "pH = −log[H⁺] = −log(10⁻4) = 4."
+  },
+  {
+    "id": "chem-ph-h-5",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "easy",
+    "question": "Dung dịch có [H⁺] = 10⁻5 mol/L. pH của dung dịch bằng bao nhiêu?",
+    "answers": [
+      "5",
+      "6",
+      "4",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "explanation": "pH = −log[H⁺] = −log(10⁻5) = 5."
+  },
+  {
+    "id": "chem-ph-h-6",
+    "category": "chemistry",
+    "topic": "acids-bases-salts",
+    "questionType": "acids-bases-salts",
+    "difficulty": "hard",
+    "question": "Dung dịch có [H⁺] = 10⁻6 mol/L. pH của dung dịch bằng bao nhiêu?",
+    "answers": [
+      "7",
+      "5",
+      "8",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "explanation": "pH = −log[H⁺] = −log(10⁻6) = 6."
+  }
+]

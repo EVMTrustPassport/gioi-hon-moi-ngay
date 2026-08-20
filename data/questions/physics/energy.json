@@ -1,0 +1,5762 @@
+[
+  {
+    "id": "physics-theory-work-unit",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "unit",
+    "question": "Đơn vị SI của công và năng lượng là gì?",
+    "answers": [
+      "Ampere",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "correctAnswer": "Joule",
+    "explanation": "Công và năng lượng được đo bằng joule, ký hiệu J."
+  },
+  {
+    "id": "physics-history-joule",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "scientist",
+    "question": "Đơn vị joule được đặt theo tên nhà vật lý nào?",
+    "answers": [
+      "Charles-Augustin de Coulomb",
+      "James Prescott Joule",
+      "James Watt",
+      "Georg Ohm"
+    ],
+    "correctAnswer": "James Prescott Joule",
+    "explanation": "Đơn vị năng lượng joule được đặt theo tên James Prescott Joule."
+  },
+  {
+    "id": "physics-theory-power-unit",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "unit",
+    "question": "Đơn vị SI của công suất là gì?",
+    "answers": [
+      "Joule",
+      "Newton",
+      "Tesla",
+      "Watt"
+    ],
+    "correctAnswer": "Watt",
+    "explanation": "Công suất được đo bằng watt, ký hiệu W."
+  },
+  {
+    "id": "physics-history-watt",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "scientist",
+    "question": "Đơn vị watt được đặt theo tên ai?",
+    "answers": [
+      "Michael Faraday",
+      "Blaise Pascal",
+      "James Watt",
+      "Isaac Newton"
+    ],
+    "correctAnswer": "James Watt",
+    "explanation": "Đơn vị công suất watt được đặt theo tên kỹ sư James Watt."
+  },
+  {
+    "id": "physics-theory-energy-conservation",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "law-statement",
+    "question": "Định luật bảo toàn năng lượng phát biểu ý chính nào?",
+    "answers": [
+      "Mọi vật đứng yên đều không có năng lượng",
+      "Năng lượng không tự sinh ra hoặc tự mất đi mà có thể chuyển hóa hoặc truyền từ hệ này sang hệ khác",
+      "Năng lượng luôn tăng theo thời gian",
+      "Năng lượng chỉ tồn tại dưới dạng động năng"
+    ],
+    "correctAnswer": "Năng lượng không tự sinh ra hoặc tự mất đi mà có thể chuyển hóa hoặc truyền từ hệ này sang hệ khác",
+    "explanation": "Trong một hệ cô lập, tổng năng lượng được bảo toàn."
+  },
+  {
+    "id": "physics-theory-kinetic-energy",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "concept",
+    "question": "Động năng là năng lượng gắn với yếu tố nào của vật?",
+    "answers": [
+      "Màu sắc",
+      "Tên gọi",
+      "Thành phần hóa học duy nhất",
+      "Chuyển động"
+    ],
+    "correctAnswer": "Chuyển động",
+    "explanation": "Một vật có động năng do trạng thái chuyển động của nó."
+  },
+  {
+    "id": "physics-theory-gravitational-potential",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "concept",
+    "question": "Thế năng trọng trường gần mặt đất của vật phụ thuộc vào yếu tố nào?",
+    "answers": [
+      "Chỉ diện tích bề mặt",
+      "Khối lượng, gia tốc trọng trường và độ cao mốc",
+      "Chỉ màu sắc của vật",
+      "Chỉ nhiệt độ không khí"
+    ],
+    "correctAnswer": "Khối lượng, gia tốc trọng trường và độ cao mốc",
+    "explanation": "Gần mặt đất, thế năng trọng trường thường được biểu diễn bằng mgh với mốc thế năng đã chọn."
+  },
+  {
+    "id": "physics-theory-roller-coaster",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "real-life-phenomenon",
+    "question": "Khi tàu lượn lao từ vị trí cao xuống thấp và bỏ qua ma sát, sự chuyển hóa năng lượng chủ yếu là gì?",
+    "answers": [
+      "Điện năng chuyển thành năng lượng hạt nhân",
+      "Thế năng chuyển thành động năng",
+      "Động năng chuyển hoàn toàn thành khối lượng",
+      "Năng lượng biến mất"
+    ],
+    "correctAnswer": "Thế năng chuyển thành động năng",
+    "explanation": "Khi độ cao giảm, thế năng trọng trường giảm và động năng tăng."
+  },
+  {
+    "id": "physics-unit-energy",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "unit-identification",
+    "question": "Đơn vị SI nào dùng cho năng lượng?",
+    "answers": [
+      "Ohm",
+      "Ampere",
+      "Joule",
+      "Watt"
+    ],
+    "correctAnswer": "Joule",
+    "explanation": "Đơn vị SI của năng lượng là joule."
+  },
+  {
+    "id": "physics-unit-power",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "unit-identification",
+    "question": "Đại lượng nào được đo bằng watt?",
+    "answers": [
+      "Điện trở",
+      "Công suất",
+      "Lực",
+      "Áp suất"
+    ],
+    "correctAnswer": "Công suất",
+    "explanation": "Watt là đơn vị SI của công suất."
+  },
+  {
+    "id": "physics-work-10-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "30 J",
+      "10 J",
+      "12 J",
+      "20 J"
+    ],
+    "correctAnswer": "20 J",
+    "explanation": "A = Fs = 10 × 2 = 20 J."
+  },
+  {
+    "id": "physics-work-10-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "14 J",
+      "40 J",
+      "50 J",
+      "30 J"
+    ],
+    "correctAnswer": "40 J",
+    "explanation": "A = Fs = 10 × 4 = 40 J."
+  },
+  {
+    "id": "physics-work-10-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "70 J",
+      "50 J",
+      "16 J",
+      "60 J"
+    ],
+    "correctAnswer": "60 J",
+    "explanation": "A = Fs = 10 × 6 = 60 J."
+  },
+  {
+    "id": "physics-work-10-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "18 J",
+      "80 J",
+      "90 J",
+      "70 J"
+    ],
+    "correctAnswer": "80 J",
+    "explanation": "A = Fs = 10 × 8 = 80 J."
+  },
+  {
+    "id": "physics-work-10-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "100 J",
+      "110 J",
+      "90 J",
+      "20 J"
+    ],
+    "correctAnswer": "100 J",
+    "explanation": "A = Fs = 10 × 10 = 100 J."
+  },
+  {
+    "id": "physics-work-10-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "110 J",
+      "22 J",
+      "120 J",
+      "130 J"
+    ],
+    "correctAnswer": "120 J",
+    "explanation": "A = Fs = 10 × 12 = 120 J."
+  },
+  {
+    "id": "physics-work-10-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "140 J",
+      "150 J",
+      "130 J",
+      "24 J"
+    ],
+    "correctAnswer": "140 J",
+    "explanation": "A = Fs = 10 × 14 = 140 J."
+  },
+  {
+    "id": "physics-work-10-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "150 J",
+      "26 J",
+      "160 J",
+      "170 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "A = Fs = 10 × 16 = 160 J."
+  },
+  {
+    "id": "physics-work-10-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "180 J",
+      "190 J",
+      "170 J",
+      "28 J"
+    ],
+    "correctAnswer": "180 J",
+    "explanation": "A = Fs = 10 × 18 = 180 J."
+  },
+  {
+    "id": "physics-work-10-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 10 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "30 J",
+      "200 J",
+      "210 J",
+      "190 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "A = Fs = 10 × 20 = 200 J."
+  },
+  {
+    "id": "physics-work-20-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "20 J",
+      "22 J",
+      "40 J",
+      "60 J"
+    ],
+    "correctAnswer": "40 J",
+    "explanation": "A = Fs = 20 × 2 = 40 J."
+  },
+  {
+    "id": "physics-work-20-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "80 J",
+      "100 J",
+      "60 J",
+      "24 J"
+    ],
+    "correctAnswer": "80 J",
+    "explanation": "A = Fs = 20 × 4 = 80 J."
+  },
+  {
+    "id": "physics-work-20-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "100 J",
+      "26 J",
+      "120 J",
+      "140 J"
+    ],
+    "correctAnswer": "120 J",
+    "explanation": "A = Fs = 20 × 6 = 120 J."
+  },
+  {
+    "id": "physics-work-20-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "160 J",
+      "180 J",
+      "140 J",
+      "28 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "A = Fs = 20 × 8 = 160 J."
+  },
+  {
+    "id": "physics-work-20-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "220 J",
+      "180 J",
+      "30 J",
+      "200 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "A = Fs = 20 × 10 = 200 J."
+  },
+  {
+    "id": "physics-work-20-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "32 J",
+      "240 J",
+      "260 J",
+      "220 J"
+    ],
+    "correctAnswer": "240 J",
+    "explanation": "A = Fs = 20 × 12 = 240 J."
+  },
+  {
+    "id": "physics-work-20-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "300 J",
+      "260 J",
+      "34 J",
+      "280 J"
+    ],
+    "correctAnswer": "280 J",
+    "explanation": "A = Fs = 20 × 14 = 280 J."
+  },
+  {
+    "id": "physics-work-20-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "36 J",
+      "320 J",
+      "340 J",
+      "300 J"
+    ],
+    "correctAnswer": "320 J",
+    "explanation": "A = Fs = 20 × 16 = 320 J."
+  },
+  {
+    "id": "physics-work-20-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "380 J",
+      "340 J",
+      "38 J",
+      "360 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "A = Fs = 20 × 18 = 360 J."
+  },
+  {
+    "id": "physics-work-20-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 20 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "380 J",
+      "40 J",
+      "400 J",
+      "420 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "A = Fs = 20 × 20 = 400 J."
+  },
+  {
+    "id": "physics-work-30-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "32 J",
+      "60 J",
+      "90 J",
+      "30 J"
+    ],
+    "correctAnswer": "60 J",
+    "explanation": "A = Fs = 30 × 2 = 60 J."
+  },
+  {
+    "id": "physics-work-30-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "150 J",
+      "90 J",
+      "34 J",
+      "120 J"
+    ],
+    "correctAnswer": "120 J",
+    "explanation": "A = Fs = 30 × 4 = 120 J."
+  },
+  {
+    "id": "physics-work-30-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "36 J",
+      "180 J",
+      "210 J",
+      "150 J"
+    ],
+    "correctAnswer": "180 J",
+    "explanation": "A = Fs = 30 × 6 = 180 J."
+  },
+  {
+    "id": "physics-work-30-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "270 J",
+      "210 J",
+      "38 J",
+      "240 J"
+    ],
+    "correctAnswer": "240 J",
+    "explanation": "A = Fs = 30 × 8 = 240 J."
+  },
+  {
+    "id": "physics-work-30-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "270 J",
+      "40 J",
+      "300 J",
+      "330 J"
+    ],
+    "correctAnswer": "300 J",
+    "explanation": "A = Fs = 30 × 10 = 300 J."
+  },
+  {
+    "id": "physics-work-30-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "360 J",
+      "390 J",
+      "330 J",
+      "42 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "A = Fs = 30 × 12 = 360 J."
+  },
+  {
+    "id": "physics-work-30-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "390 J",
+      "44 J",
+      "420 J",
+      "450 J"
+    ],
+    "correctAnswer": "420 J",
+    "explanation": "A = Fs = 30 × 14 = 420 J."
+  },
+  {
+    "id": "physics-work-30-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "480 J",
+      "510 J",
+      "450 J",
+      "46 J"
+    ],
+    "correctAnswer": "480 J",
+    "explanation": "A = Fs = 30 × 16 = 480 J."
+  },
+  {
+    "id": "physics-work-30-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "510 J",
+      "48 J",
+      "540 J",
+      "570 J"
+    ],
+    "correctAnswer": "540 J",
+    "explanation": "A = Fs = 30 × 18 = 540 J."
+  },
+  {
+    "id": "physics-work-30-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 30 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "630 J",
+      "570 J",
+      "50 J",
+      "600 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "A = Fs = 30 × 20 = 600 J."
+  },
+  {
+    "id": "physics-work-40-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "80 J",
+      "120 J",
+      "40 J",
+      "42 J"
+    ],
+    "correctAnswer": "80 J",
+    "explanation": "A = Fs = 40 × 2 = 80 J."
+  },
+  {
+    "id": "physics-work-40-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "120 J",
+      "44 J",
+      "160 J",
+      "200 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "A = Fs = 40 × 4 = 160 J."
+  },
+  {
+    "id": "physics-work-40-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "240 J",
+      "280 J",
+      "200 J",
+      "46 J"
+    ],
+    "correctAnswer": "240 J",
+    "explanation": "A = Fs = 40 × 6 = 240 J."
+  },
+  {
+    "id": "physics-work-40-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "280 J",
+      "48 J",
+      "320 J",
+      "360 J"
+    ],
+    "correctAnswer": "320 J",
+    "explanation": "A = Fs = 40 × 8 = 320 J."
+  },
+  {
+    "id": "physics-work-40-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "50 J",
+      "400 J",
+      "440 J",
+      "360 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "A = Fs = 40 × 10 = 400 J."
+  },
+  {
+    "id": "physics-work-40-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "520 J",
+      "440 J",
+      "52 J",
+      "480 J"
+    ],
+    "correctAnswer": "480 J",
+    "explanation": "A = Fs = 40 × 12 = 480 J."
+  },
+  {
+    "id": "physics-work-40-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "54 J",
+      "560 J",
+      "600 J",
+      "520 J"
+    ],
+    "correctAnswer": "560 J",
+    "explanation": "A = Fs = 40 × 14 = 560 J."
+  },
+  {
+    "id": "physics-work-40-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "680 J",
+      "600 J",
+      "56 J",
+      "640 J"
+    ],
+    "correctAnswer": "640 J",
+    "explanation": "A = Fs = 40 × 16 = 640 J."
+  },
+  {
+    "id": "physics-work-40-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "58 J",
+      "720 J",
+      "760 J",
+      "680 J"
+    ],
+    "correctAnswer": "720 J",
+    "explanation": "A = Fs = 40 × 18 = 720 J."
+  },
+  {
+    "id": "physics-work-40-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 40 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "800 J",
+      "840 J",
+      "760 J",
+      "60 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "A = Fs = 40 × 20 = 800 J."
+  },
+  {
+    "id": "physics-work-50-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "150 J",
+      "50 J",
+      "52 J",
+      "100 J"
+    ],
+    "correctAnswer": "100 J",
+    "explanation": "A = Fs = 50 × 2 = 100 J."
+  },
+  {
+    "id": "physics-work-50-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "54 J",
+      "200 J",
+      "250 J",
+      "150 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "A = Fs = 50 × 4 = 200 J."
+  },
+  {
+    "id": "physics-work-50-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "350 J",
+      "250 J",
+      "56 J",
+      "300 J"
+    ],
+    "correctAnswer": "300 J",
+    "explanation": "A = Fs = 50 × 6 = 300 J."
+  },
+  {
+    "id": "physics-work-50-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "58 J",
+      "400 J",
+      "450 J",
+      "350 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "A = Fs = 50 × 8 = 400 J."
+  },
+  {
+    "id": "physics-work-50-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "500 J",
+      "550 J",
+      "450 J",
+      "60 J"
+    ],
+    "correctAnswer": "500 J",
+    "explanation": "A = Fs = 50 × 10 = 500 J."
+  },
+  {
+    "id": "physics-work-50-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "550 J",
+      "62 J",
+      "600 J",
+      "650 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "A = Fs = 50 × 12 = 600 J."
+  },
+  {
+    "id": "physics-work-50-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "700 J",
+      "750 J",
+      "650 J",
+      "64 J"
+    ],
+    "correctAnswer": "700 J",
+    "explanation": "A = Fs = 50 × 14 = 700 J."
+  },
+  {
+    "id": "physics-work-50-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "750 J",
+      "66 J",
+      "800 J",
+      "850 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "A = Fs = 50 × 16 = 800 J."
+  },
+  {
+    "id": "physics-work-50-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "900 J",
+      "950 J",
+      "850 J",
+      "68 J"
+    ],
+    "correctAnswer": "900 J",
+    "explanation": "A = Fs = 50 × 18 = 900 J."
+  },
+  {
+    "id": "physics-work-50-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 50 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "70 J",
+      "1000 J",
+      "1050 J",
+      "950 J"
+    ],
+    "correctAnswer": "1000 J",
+    "explanation": "A = Fs = 50 × 20 = 1000 J."
+  },
+  {
+    "id": "physics-work-60-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "60 J",
+      "62 J",
+      "120 J",
+      "180 J"
+    ],
+    "correctAnswer": "120 J",
+    "explanation": "A = Fs = 60 × 2 = 120 J."
+  },
+  {
+    "id": "physics-work-60-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "240 J",
+      "300 J",
+      "180 J",
+      "64 J"
+    ],
+    "correctAnswer": "240 J",
+    "explanation": "A = Fs = 60 × 4 = 240 J."
+  },
+  {
+    "id": "physics-work-60-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "300 J",
+      "66 J",
+      "360 J",
+      "420 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "A = Fs = 60 × 6 = 360 J."
+  },
+  {
+    "id": "physics-work-60-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "480 J",
+      "540 J",
+      "420 J",
+      "68 J"
+    ],
+    "correctAnswer": "480 J",
+    "explanation": "A = Fs = 60 × 8 = 480 J."
+  },
+  {
+    "id": "physics-work-60-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "660 J",
+      "540 J",
+      "70 J",
+      "600 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "A = Fs = 60 × 10 = 600 J."
+  },
+  {
+    "id": "physics-work-60-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "72 J",
+      "720 J",
+      "780 J",
+      "660 J"
+    ],
+    "correctAnswer": "720 J",
+    "explanation": "A = Fs = 60 × 12 = 720 J."
+  },
+  {
+    "id": "physics-work-60-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "900 J",
+      "780 J",
+      "74 J",
+      "840 J"
+    ],
+    "correctAnswer": "840 J",
+    "explanation": "A = Fs = 60 × 14 = 840 J."
+  },
+  {
+    "id": "physics-work-60-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "76 J",
+      "960 J",
+      "1020 J",
+      "900 J"
+    ],
+    "correctAnswer": "960 J",
+    "explanation": "A = Fs = 60 × 16 = 960 J."
+  },
+  {
+    "id": "physics-work-60-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1140 J",
+      "1020 J",
+      "78 J",
+      "1080 J"
+    ],
+    "correctAnswer": "1080 J",
+    "explanation": "A = Fs = 60 × 18 = 1080 J."
+  },
+  {
+    "id": "physics-work-60-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 60 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1140 J",
+      "80 J",
+      "1200 J",
+      "1260 J"
+    ],
+    "correctAnswer": "1200 J",
+    "explanation": "A = Fs = 60 × 20 = 1200 J."
+  },
+  {
+    "id": "physics-work-70-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "72 J",
+      "140 J",
+      "210 J",
+      "70 J"
+    ],
+    "correctAnswer": "140 J",
+    "explanation": "A = Fs = 70 × 2 = 140 J."
+  },
+  {
+    "id": "physics-work-70-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "350 J",
+      "210 J",
+      "74 J",
+      "280 J"
+    ],
+    "correctAnswer": "280 J",
+    "explanation": "A = Fs = 70 × 4 = 280 J."
+  },
+  {
+    "id": "physics-work-70-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "76 J",
+      "420 J",
+      "490 J",
+      "350 J"
+    ],
+    "correctAnswer": "420 J",
+    "explanation": "A = Fs = 70 × 6 = 420 J."
+  },
+  {
+    "id": "physics-work-70-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "630 J",
+      "490 J",
+      "78 J",
+      "560 J"
+    ],
+    "correctAnswer": "560 J",
+    "explanation": "A = Fs = 70 × 8 = 560 J."
+  },
+  {
+    "id": "physics-work-70-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "630 J",
+      "80 J",
+      "700 J",
+      "770 J"
+    ],
+    "correctAnswer": "700 J",
+    "explanation": "A = Fs = 70 × 10 = 700 J."
+  },
+  {
+    "id": "physics-work-70-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "840 J",
+      "910 J",
+      "770 J",
+      "82 J"
+    ],
+    "correctAnswer": "840 J",
+    "explanation": "A = Fs = 70 × 12 = 840 J."
+  },
+  {
+    "id": "physics-work-70-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "910 J",
+      "84 J",
+      "980 J",
+      "1050 J"
+    ],
+    "correctAnswer": "980 J",
+    "explanation": "A = Fs = 70 × 14 = 980 J."
+  },
+  {
+    "id": "physics-work-70-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1120 J",
+      "1190 J",
+      "1050 J",
+      "86 J"
+    ],
+    "correctAnswer": "1120 J",
+    "explanation": "A = Fs = 70 × 16 = 1120 J."
+  },
+  {
+    "id": "physics-work-70-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1190 J",
+      "88 J",
+      "1260 J",
+      "1330 J"
+    ],
+    "correctAnswer": "1260 J",
+    "explanation": "A = Fs = 70 × 18 = 1260 J."
+  },
+  {
+    "id": "physics-work-70-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 70 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1470 J",
+      "1330 J",
+      "90 J",
+      "1400 J"
+    ],
+    "correctAnswer": "1400 J",
+    "explanation": "A = Fs = 70 × 20 = 1400 J."
+  },
+  {
+    "id": "physics-work-80-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "160 J",
+      "240 J",
+      "80 J",
+      "82 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "A = Fs = 80 × 2 = 160 J."
+  },
+  {
+    "id": "physics-work-80-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "240 J",
+      "84 J",
+      "320 J",
+      "400 J"
+    ],
+    "correctAnswer": "320 J",
+    "explanation": "A = Fs = 80 × 4 = 320 J."
+  },
+  {
+    "id": "physics-work-80-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "480 J",
+      "560 J",
+      "400 J",
+      "86 J"
+    ],
+    "correctAnswer": "480 J",
+    "explanation": "A = Fs = 80 × 6 = 480 J."
+  },
+  {
+    "id": "physics-work-80-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "560 J",
+      "88 J",
+      "640 J",
+      "720 J"
+    ],
+    "correctAnswer": "640 J",
+    "explanation": "A = Fs = 80 × 8 = 640 J."
+  },
+  {
+    "id": "physics-work-80-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "90 J",
+      "800 J",
+      "880 J",
+      "720 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "A = Fs = 80 × 10 = 800 J."
+  },
+  {
+    "id": "physics-work-80-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1040 J",
+      "880 J",
+      "92 J",
+      "960 J"
+    ],
+    "correctAnswer": "960 J",
+    "explanation": "A = Fs = 80 × 12 = 960 J."
+  },
+  {
+    "id": "physics-work-80-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "94 J",
+      "1120 J",
+      "1200 J",
+      "1040 J"
+    ],
+    "correctAnswer": "1120 J",
+    "explanation": "A = Fs = 80 × 14 = 1120 J."
+  },
+  {
+    "id": "physics-work-80-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1360 J",
+      "1200 J",
+      "96 J",
+      "1280 J"
+    ],
+    "correctAnswer": "1280 J",
+    "explanation": "A = Fs = 80 × 16 = 1280 J."
+  },
+  {
+    "id": "physics-work-80-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "98 J",
+      "1440 J",
+      "1520 J",
+      "1360 J"
+    ],
+    "correctAnswer": "1440 J",
+    "explanation": "A = Fs = 80 × 18 = 1440 J."
+  },
+  {
+    "id": "physics-work-80-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 80 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1600 J",
+      "1680 J",
+      "1520 J",
+      "100 J"
+    ],
+    "correctAnswer": "1600 J",
+    "explanation": "A = Fs = 80 × 20 = 1600 J."
+  },
+  {
+    "id": "physics-work-90-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "270 J",
+      "90 J",
+      "92 J",
+      "180 J"
+    ],
+    "correctAnswer": "180 J",
+    "explanation": "A = Fs = 90 × 2 = 180 J."
+  },
+  {
+    "id": "physics-work-90-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "94 J",
+      "360 J",
+      "450 J",
+      "270 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "A = Fs = 90 × 4 = 360 J."
+  },
+  {
+    "id": "physics-work-90-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "630 J",
+      "450 J",
+      "96 J",
+      "540 J"
+    ],
+    "correctAnswer": "540 J",
+    "explanation": "A = Fs = 90 × 6 = 540 J."
+  },
+  {
+    "id": "physics-work-90-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "98 J",
+      "720 J",
+      "810 J",
+      "630 J"
+    ],
+    "correctAnswer": "720 J",
+    "explanation": "A = Fs = 90 × 8 = 720 J."
+  },
+  {
+    "id": "physics-work-90-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "900 J",
+      "990 J",
+      "810 J",
+      "100 J"
+    ],
+    "correctAnswer": "900 J",
+    "explanation": "A = Fs = 90 × 10 = 900 J."
+  },
+  {
+    "id": "physics-work-90-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "990 J",
+      "102 J",
+      "1080 J",
+      "1170 J"
+    ],
+    "correctAnswer": "1080 J",
+    "explanation": "A = Fs = 90 × 12 = 1080 J."
+  },
+  {
+    "id": "physics-work-90-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1260 J",
+      "1350 J",
+      "1170 J",
+      "104 J"
+    ],
+    "correctAnswer": "1260 J",
+    "explanation": "A = Fs = 90 × 14 = 1260 J."
+  },
+  {
+    "id": "physics-work-90-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1350 J",
+      "106 J",
+      "1440 J",
+      "1530 J"
+    ],
+    "correctAnswer": "1440 J",
+    "explanation": "A = Fs = 90 × 16 = 1440 J."
+  },
+  {
+    "id": "physics-work-90-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1620 J",
+      "1710 J",
+      "1530 J",
+      "108 J"
+    ],
+    "correctAnswer": "1620 J",
+    "explanation": "A = Fs = 90 × 18 = 1620 J."
+  },
+  {
+    "id": "physics-work-90-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 90 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "110 J",
+      "1800 J",
+      "1890 J",
+      "1710 J"
+    ],
+    "correctAnswer": "1800 J",
+    "explanation": "A = Fs = 90 × 20 = 1800 J."
+  },
+  {
+    "id": "physics-work-100-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 2 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "300 J",
+      "100 J",
+      "102 J",
+      "200 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "A = Fs = 100 × 2 = 200 J."
+  },
+  {
+    "id": "physics-work-100-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 4 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "104 J",
+      "400 J",
+      "500 J",
+      "300 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "A = Fs = 100 × 4 = 400 J."
+  },
+  {
+    "id": "physics-work-100-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 6 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "700 J",
+      "500 J",
+      "106 J",
+      "600 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "A = Fs = 100 × 6 = 600 J."
+  },
+  {
+    "id": "physics-work-100-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 8 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "108 J",
+      "800 J",
+      "900 J",
+      "700 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "A = Fs = 100 × 8 = 800 J."
+  },
+  {
+    "id": "physics-work-100-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 10 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1000 J",
+      "1100 J",
+      "900 J",
+      "110 J"
+    ],
+    "correctAnswer": "1000 J",
+    "explanation": "A = Fs = 100 × 10 = 1000 J."
+  },
+  {
+    "id": "physics-work-100-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 12 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1100 J",
+      "112 J",
+      "1200 J",
+      "1300 J"
+    ],
+    "correctAnswer": "1200 J",
+    "explanation": "A = Fs = 100 × 12 = 1200 J."
+  },
+  {
+    "id": "physics-work-100-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 14 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1400 J",
+      "1500 J",
+      "1300 J",
+      "114 J"
+    ],
+    "correctAnswer": "1400 J",
+    "explanation": "A = Fs = 100 × 14 = 1400 J."
+  },
+  {
+    "id": "physics-work-100-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 16 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1500 J",
+      "116 J",
+      "1600 J",
+      "1700 J"
+    ],
+    "correctAnswer": "1600 J",
+    "explanation": "A = Fs = 100 × 16 = 1600 J."
+  },
+  {
+    "id": "physics-work-100-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 18 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "1800 J",
+      "1900 J",
+      "1700 J",
+      "118 J"
+    ],
+    "correctAnswer": "1800 J",
+    "explanation": "A = Fs = 100 × 18 = 1800 J."
+  },
+  {
+    "id": "physics-work-100-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-work-calculate",
+    "question": "Một lực 100 N cùng hướng chuyển động làm vật dịch chuyển 20 m. Công của lực bằng bao nhiêu?",
+    "answers": [
+      "120 J",
+      "2000 J",
+      "2100 J",
+      "1900 J"
+    ],
+    "correctAnswer": "2000 J",
+    "explanation": "A = Fs = 100 × 20 = 2000 J."
+  },
+  {
+    "id": "physics-power-50-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 100 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "51W",
+      "50 W",
+      "100 W",
+      "1 W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 100/2 = 50 W."
+  },
+  {
+    "id": "physics-power-50-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 200 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "100 W",
+      "1 W",
+      "51W",
+      "50 W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 200/4 = 50 W."
+  },
+  {
+    "id": "physics-power-50-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 300 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "51W",
+      "50 W",
+      "100 W",
+      "1 W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 300/6 = 50 W."
+  },
+  {
+    "id": "physics-power-50-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 400 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "100 W",
+      "1 W",
+      "51W",
+      "50 W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 400/8 = 50 W."
+  },
+  {
+    "id": "physics-power-50-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 500 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "1 W",
+      "51W",
+      "50 W",
+      "100 W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 500/10 = 50 W."
+  },
+  {
+    "id": "physics-power-50-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 600 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "50 W",
+      "100 W",
+      "1 W",
+      "51W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 600/12 = 50 W."
+  },
+  {
+    "id": "physics-power-50-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 700 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "1 W",
+      "51W",
+      "50 W",
+      "100 W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 700/14 = 50 W."
+  },
+  {
+    "id": "physics-power-50-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 800 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "50 W",
+      "100 W",
+      "1 W",
+      "51W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 800/16 = 50 W."
+  },
+  {
+    "id": "physics-power-50-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 900 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "1 W",
+      "51W",
+      "50 W",
+      "100 W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 900/18 = 50 W."
+  },
+  {
+    "id": "physics-power-50-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "100 W",
+      "1 W",
+      "51W",
+      "50 W"
+    ],
+    "correctAnswer": "50 W",
+    "explanation": "P = A/t = 1000/20 = 50 W."
+  },
+  {
+    "id": "physics-power-100-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 200 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "100 W",
+      "150 W",
+      "50 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 200/2 = 100 W."
+  },
+  {
+    "id": "physics-power-100-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 400 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "150 W",
+      "50 W",
+      "200 W",
+      "100 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 400/4 = 100 W."
+  },
+  {
+    "id": "physics-power-100-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 600 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "100 W",
+      "150 W",
+      "50 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 600/6 = 100 W."
+  },
+  {
+    "id": "physics-power-100-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 800 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "150 W",
+      "50 W",
+      "200 W",
+      "100 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 800/8 = 100 W."
+  },
+  {
+    "id": "physics-power-100-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1000 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "50 W",
+      "200 W",
+      "100 W",
+      "150 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 1000/10 = 100 W."
+  },
+  {
+    "id": "physics-power-100-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1200 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "100 W",
+      "150 W",
+      "50 W",
+      "200 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 1200/12 = 100 W."
+  },
+  {
+    "id": "physics-power-100-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1400 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "50 W",
+      "200 W",
+      "100 W",
+      "150 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 1400/14 = 100 W."
+  },
+  {
+    "id": "physics-power-100-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1600 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "100 W",
+      "150 W",
+      "50 W",
+      "200 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 1600/16 = 100 W."
+  },
+  {
+    "id": "physics-power-100-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1800 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "50 W",
+      "200 W",
+      "100 W",
+      "150 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 1800/18 = 100 W."
+  },
+  {
+    "id": "physics-power-100-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "150 W",
+      "50 W",
+      "200 W",
+      "100 W"
+    ],
+    "correctAnswer": "100 W",
+    "explanation": "P = A/t = 2000/20 = 100 W."
+  },
+  {
+    "id": "physics-power-150-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 300 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "100 W",
+      "300 W",
+      "150 W",
+      "200 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 300/2 = 150 W."
+  },
+  {
+    "id": "physics-power-150-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 600 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "150 W",
+      "200 W",
+      "100 W",
+      "300 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 600/4 = 150 W."
+  },
+  {
+    "id": "physics-power-150-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 900 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "100 W",
+      "300 W",
+      "150 W",
+      "200 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 900/6 = 150 W."
+  },
+  {
+    "id": "physics-power-150-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1200 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "150 W",
+      "200 W",
+      "100 W",
+      "300 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 1200/8 = 150 W."
+  },
+  {
+    "id": "physics-power-150-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1500 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "100 W",
+      "300 W",
+      "150 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 1500/10 = 150 W."
+  },
+  {
+    "id": "physics-power-150-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1800 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "150 W",
+      "200 W",
+      "100 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 1800/12 = 150 W."
+  },
+  {
+    "id": "physics-power-150-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2100 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "100 W",
+      "300 W",
+      "150 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 2100/14 = 150 W."
+  },
+  {
+    "id": "physics-power-150-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2400 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "150 W",
+      "200 W",
+      "100 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 2400/16 = 150 W."
+  },
+  {
+    "id": "physics-power-150-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2700 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "100 W",
+      "300 W",
+      "150 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 2700/18 = 150 W."
+  },
+  {
+    "id": "physics-power-150-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "100 W",
+      "300 W",
+      "150 W",
+      "200 W"
+    ],
+    "correctAnswer": "150 W",
+    "explanation": "P = A/t = 3000/20 = 150 W."
+  },
+  {
+    "id": "physics-power-200-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 400 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "150 W",
+      "400 W",
+      "200 W",
+      "250 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 400/2 = 200 W."
+  },
+  {
+    "id": "physics-power-200-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 800 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "250 W",
+      "150 W",
+      "400 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 800/4 = 200 W."
+  },
+  {
+    "id": "physics-power-200-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1200 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "150 W",
+      "400 W",
+      "200 W",
+      "250 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 1200/6 = 200 W."
+  },
+  {
+    "id": "physics-power-200-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1600 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "250 W",
+      "150 W",
+      "400 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 1600/8 = 200 W."
+  },
+  {
+    "id": "physics-power-200-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2000 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "250 W",
+      "150 W",
+      "400 W",
+      "200 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 2000/10 = 200 W."
+  },
+  {
+    "id": "physics-power-200-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2400 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "200 W",
+      "250 W",
+      "150 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 2400/12 = 200 W."
+  },
+  {
+    "id": "physics-power-200-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2800 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "250 W",
+      "150 W",
+      "400 W",
+      "200 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 2800/14 = 200 W."
+  },
+  {
+    "id": "physics-power-200-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3200 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "200 W",
+      "250 W",
+      "150 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 3200/16 = 200 W."
+  },
+  {
+    "id": "physics-power-200-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3600 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "250 W",
+      "150 W",
+      "400 W",
+      "200 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 3600/18 = 200 W."
+  },
+  {
+    "id": "physics-power-200-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "150 W",
+      "400 W",
+      "200 W",
+      "250 W"
+    ],
+    "correctAnswer": "200 W",
+    "explanation": "P = A/t = 4000/20 = 200 W."
+  },
+  {
+    "id": "physics-power-250-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 500 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "500 W",
+      "250 W",
+      "300 W",
+      "200 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 500/2 = 250 W."
+  },
+  {
+    "id": "physics-power-250-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1000 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "200 W",
+      "500 W",
+      "250 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 1000/4 = 250 W."
+  },
+  {
+    "id": "physics-power-250-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1500 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "500 W",
+      "250 W",
+      "300 W",
+      "200 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 1500/6 = 250 W."
+  },
+  {
+    "id": "physics-power-250-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2000 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "200 W",
+      "500 W",
+      "250 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 2000/8 = 250 W."
+  },
+  {
+    "id": "physics-power-250-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2500 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "500 W",
+      "250 W",
+      "300 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 2500/10 = 250 W."
+  },
+  {
+    "id": "physics-power-250-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3000 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "250 W",
+      "300 W",
+      "200 W",
+      "500 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 3000/12 = 250 W."
+  },
+  {
+    "id": "physics-power-250-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3500 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "500 W",
+      "250 W",
+      "300 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 3500/14 = 250 W."
+  },
+  {
+    "id": "physics-power-250-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4000 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "250 W",
+      "300 W",
+      "200 W",
+      "500 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 4000/16 = 250 W."
+  },
+  {
+    "id": "physics-power-250-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4500 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "200 W",
+      "500 W",
+      "250 W",
+      "300 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 4500/18 = 250 W."
+  },
+  {
+    "id": "physics-power-250-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 5000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "200 W",
+      "500 W",
+      "250 W"
+    ],
+    "correctAnswer": "250 W",
+    "explanation": "P = A/t = 5000/20 = 250 W."
+  },
+  {
+    "id": "physics-power-300-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 600 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "350 W",
+      "250 W",
+      "600 W",
+      "300 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 600/2 = 300 W."
+  },
+  {
+    "id": "physics-power-300-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1200 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "600 W",
+      "300 W",
+      "350 W",
+      "250 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 1200/4 = 300 W."
+  },
+  {
+    "id": "physics-power-300-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1800 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "350 W",
+      "250 W",
+      "600 W",
+      "300 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 1800/6 = 300 W."
+  },
+  {
+    "id": "physics-power-300-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2400 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "600 W",
+      "300 W",
+      "350 W",
+      "250 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 2400/8 = 300 W."
+  },
+  {
+    "id": "physics-power-300-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3000 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "350 W",
+      "250 W",
+      "600 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 3000/10 = 300 W."
+  },
+  {
+    "id": "physics-power-300-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3600 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "250 W",
+      "600 W",
+      "300 W",
+      "350 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 3600/12 = 300 W."
+  },
+  {
+    "id": "physics-power-300-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4200 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "350 W",
+      "250 W",
+      "600 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 4200/14 = 300 W."
+  },
+  {
+    "id": "physics-power-300-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4800 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "250 W",
+      "600 W",
+      "300 W",
+      "350 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 4800/16 = 300 W."
+  },
+  {
+    "id": "physics-power-300-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 5400 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "350 W",
+      "250 W",
+      "600 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 5400/18 = 300 W."
+  },
+  {
+    "id": "physics-power-300-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 6000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "600 W",
+      "300 W",
+      "350 W",
+      "250 W"
+    ],
+    "correctAnswer": "300 W",
+    "explanation": "P = A/t = 6000/20 = 300 W."
+  },
+  {
+    "id": "physics-power-350-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 700 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "350 W",
+      "400 W",
+      "300 W",
+      "700 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 700/2 = 350 W."
+  },
+  {
+    "id": "physics-power-350-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1400 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "700 W",
+      "350 W",
+      "400 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 1400/4 = 350 W."
+  },
+  {
+    "id": "physics-power-350-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2100 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "350 W",
+      "400 W",
+      "300 W",
+      "700 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 2100/6 = 350 W."
+  },
+  {
+    "id": "physics-power-350-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2800 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "300 W",
+      "700 W",
+      "350 W",
+      "400 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 2800/8 = 350 W."
+  },
+  {
+    "id": "physics-power-350-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3500 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "700 W",
+      "350 W",
+      "400 W",
+      "300 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 3500/10 = 350 W."
+  },
+  {
+    "id": "physics-power-350-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4200 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "300 W",
+      "700 W",
+      "350 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 4200/12 = 350 W."
+  },
+  {
+    "id": "physics-power-350-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4900 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "700 W",
+      "350 W",
+      "400 W",
+      "300 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 4900/14 = 350 W."
+  },
+  {
+    "id": "physics-power-350-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 5600 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "300 W",
+      "700 W",
+      "350 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 5600/16 = 350 W."
+  },
+  {
+    "id": "physics-power-350-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 6300 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "700 W",
+      "350 W",
+      "400 W",
+      "300 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 6300/18 = 350 W."
+  },
+  {
+    "id": "physics-power-350-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 7000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "350 W",
+      "400 W",
+      "300 W",
+      "700 W"
+    ],
+    "correctAnswer": "350 W",
+    "explanation": "P = A/t = 7000/20 = 350 W."
+  },
+  {
+    "id": "physics-power-400-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 800 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "450 W",
+      "350 W",
+      "800 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 800/2 = 400 W."
+  },
+  {
+    "id": "physics-power-400-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1600 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "350 W",
+      "800 W",
+      "400 W",
+      "450 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 1600/4 = 400 W."
+  },
+  {
+    "id": "physics-power-400-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2400 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "450 W",
+      "350 W",
+      "800 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 2400/6 = 400 W."
+  },
+  {
+    "id": "physics-power-400-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3200 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "350 W",
+      "800 W",
+      "400 W",
+      "450 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 3200/8 = 400 W."
+  },
+  {
+    "id": "physics-power-400-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4000 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "800 W",
+      "400 W",
+      "450 W",
+      "350 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 4000/10 = 400 W."
+  },
+  {
+    "id": "physics-power-400-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4800 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "450 W",
+      "350 W",
+      "800 W",
+      "400 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 4800/12 = 400 W."
+  },
+  {
+    "id": "physics-power-400-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 5600 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "800 W",
+      "400 W",
+      "450 W",
+      "350 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 5600/14 = 400 W."
+  },
+  {
+    "id": "physics-power-400-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 6400 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "450 W",
+      "350 W",
+      "800 W",
+      "400 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 6400/16 = 400 W."
+  },
+  {
+    "id": "physics-power-400-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 7200 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "800 W",
+      "400 W",
+      "450 W",
+      "350 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 7200/18 = 400 W."
+  },
+  {
+    "id": "physics-power-400-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 8000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "450 W",
+      "350 W",
+      "800 W"
+    ],
+    "correctAnswer": "400 W",
+    "explanation": "P = A/t = 8000/20 = 400 W."
+  },
+  {
+    "id": "physics-power-450-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 900 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "500 W",
+      "400 W",
+      "900 W",
+      "450 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 900/2 = 450 W."
+  },
+  {
+    "id": "physics-power-450-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1800 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "900 W",
+      "450 W",
+      "500 W",
+      "400 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 1800/4 = 450 W."
+  },
+  {
+    "id": "physics-power-450-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2700 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "500 W",
+      "400 W",
+      "900 W",
+      "450 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 2700/6 = 450 W."
+  },
+  {
+    "id": "physics-power-450-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3600 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "900 W",
+      "450 W",
+      "500 W",
+      "400 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 3600/8 = 450 W."
+  },
+  {
+    "id": "physics-power-450-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4500 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "450 W",
+      "500 W",
+      "400 W",
+      "900 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 4500/10 = 450 W."
+  },
+  {
+    "id": "physics-power-450-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 5400 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "900 W",
+      "450 W",
+      "500 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 5400/12 = 450 W."
+  },
+  {
+    "id": "physics-power-450-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 6300 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "450 W",
+      "500 W",
+      "400 W",
+      "900 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 6300/14 = 450 W."
+  },
+  {
+    "id": "physics-power-450-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 7200 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "400 W",
+      "900 W",
+      "450 W",
+      "500 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 7200/16 = 450 W."
+  },
+  {
+    "id": "physics-power-450-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 8100 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "450 W",
+      "500 W",
+      "400 W",
+      "900 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 8100/18 = 450 W."
+  },
+  {
+    "id": "physics-power-450-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 9000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "900 W",
+      "450 W",
+      "500 W",
+      "400 W"
+    ],
+    "correctAnswer": "450 W",
+    "explanation": "P = A/t = 9000/20 = 450 W."
+  },
+  {
+    "id": "physics-power-500-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 1000 J trong 2 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "1000 W",
+      "500 W",
+      "550 W",
+      "450 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 1000/2 = 500 W."
+  },
+  {
+    "id": "physics-power-500-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 2000 J trong 4 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "550 W",
+      "450 W",
+      "1000 W",
+      "500 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 2000/4 = 500 W."
+  },
+  {
+    "id": "physics-power-500-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 3000 J trong 6 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "1000 W",
+      "500 W",
+      "550 W",
+      "450 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 3000/6 = 500 W."
+  },
+  {
+    "id": "physics-power-500-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 4000 J trong 8 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "550 W",
+      "450 W",
+      "1000 W",
+      "500 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 4000/8 = 500 W."
+  },
+  {
+    "id": "physics-power-500-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 5000 J trong 10 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "450 W",
+      "1000 W",
+      "500 W",
+      "550 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 5000/10 = 500 W."
+  },
+  {
+    "id": "physics-power-500-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 6000 J trong 12 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "500 W",
+      "550 W",
+      "450 W",
+      "1000 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 6000/12 = 500 W."
+  },
+  {
+    "id": "physics-power-500-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 7000 J trong 14 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "450 W",
+      "1000 W",
+      "500 W",
+      "550 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 7000/14 = 500 W."
+  },
+  {
+    "id": "physics-power-500-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 8000 J trong 16 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "500 W",
+      "550 W",
+      "450 W",
+      "1000 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 8000/16 = 500 W."
+  },
+  {
+    "id": "physics-power-500-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 9000 J trong 18 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "450 W",
+      "1000 W",
+      "500 W",
+      "550 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 9000/18 = 500 W."
+  },
+  {
+    "id": "physics-power-500-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-power-calculate",
+    "question": "Một máy thực hiện công 10000 J trong 20 s. Công suất của máy bằng bao nhiêu?",
+    "answers": [
+      "550 W",
+      "450 W",
+      "1000 W",
+      "500 W"
+    ],
+    "correctAnswer": "500 W",
+    "explanation": "P = A/t = 10000/20 = 500 W."
+  },
+  {
+    "id": "physics-kinetic-2-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 2 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "4 J",
+      "6 J",
+      "5J",
+      "3J"
+    ],
+    "correctAnswer": "4 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 2 × 2² = 4 J."
+  },
+  {
+    "id": "physics-kinetic-2-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 2 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "20 J",
+      "8 J",
+      "16 J",
+      "18 J"
+    ],
+    "correctAnswer": "16 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 2 × 4² = 16 J."
+  },
+  {
+    "id": "physics-kinetic-2-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 2 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "36 J",
+      "38 J",
+      "42 J",
+      "12 J"
+    ],
+    "correctAnswer": "36 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 2 × 6² = 36 J."
+  },
+  {
+    "id": "physics-kinetic-2-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 2 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "72 J",
+      "16 J",
+      "64 J",
+      "66 J"
+    ],
+    "correctAnswer": "64 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 2 × 8² = 64 J."
+  },
+  {
+    "id": "physics-kinetic-2-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 2 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "20 J",
+      "100 J",
+      "102 J",
+      "110 J"
+    ],
+    "correctAnswer": "100 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 2 × 10² = 100 J."
+  },
+  {
+    "id": "physics-kinetic-4-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 4 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "10 J",
+      "9J",
+      "8 J",
+      "12 J"
+    ],
+    "correctAnswer": "8 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 4 × 2² = 8 J."
+  },
+  {
+    "id": "physics-kinetic-4-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 4 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "32 J",
+      "36 J",
+      "16 J",
+      "33J"
+    ],
+    "correctAnswer": "32 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 4 × 4² = 32 J."
+  },
+  {
+    "id": "physics-kinetic-4-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 4 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "78 J",
+      "24 J",
+      "72 J",
+      "76 J"
+    ],
+    "correctAnswer": "72 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 4 × 6² = 72 J."
+  },
+  {
+    "id": "physics-kinetic-4-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 4 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "128 J",
+      "132 J",
+      "136 J",
+      "32 J"
+    ],
+    "correctAnswer": "128 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 4 × 8² = 128 J."
+  },
+  {
+    "id": "physics-kinetic-4-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 4 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "204 J",
+      "210 J",
+      "40 J",
+      "200 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 4 × 10² = 200 J."
+  },
+  {
+    "id": "physics-kinetic-6-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 6 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "12 J",
+      "18 J",
+      "14 J",
+      "13J"
+    ],
+    "correctAnswer": "12 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 6 × 2² = 12 J."
+  },
+  {
+    "id": "physics-kinetic-6-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 6 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "52 J",
+      "24 J",
+      "48 J",
+      "54 J"
+    ],
+    "correctAnswer": "48 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 6 × 4² = 48 J."
+  },
+  {
+    "id": "physics-kinetic-6-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 6 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "108 J",
+      "114 J",
+      "36 J",
+      "109J"
+    ],
+    "correctAnswer": "108 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 6 × 6² = 108 J."
+  },
+  {
+    "id": "physics-kinetic-6-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 6 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "200 J",
+      "48 J",
+      "192 J",
+      "198 J"
+    ],
+    "correctAnswer": "192 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 6 × 8² = 192 J."
+  },
+  {
+    "id": "physics-kinetic-6-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 6 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "60 J",
+      "300 J",
+      "306 J",
+      "310 J"
+    ],
+    "correctAnswer": "300 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 6 × 10² = 300 J."
+  },
+  {
+    "id": "physics-kinetic-8-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 8 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "18 J",
+      "17J",
+      "16 J",
+      "24 J"
+    ],
+    "correctAnswer": "16 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 8 × 2² = 16 J."
+  },
+  {
+    "id": "physics-kinetic-8-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 8 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "64 J",
+      "72 J",
+      "68 J",
+      "32 J"
+    ],
+    "correctAnswer": "64 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 8 × 4² = 64 J."
+  },
+  {
+    "id": "physics-kinetic-8-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 8 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "150 J",
+      "48 J",
+      "144 J",
+      "152 J"
+    ],
+    "correctAnswer": "144 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 8 × 6² = 144 J."
+  },
+  {
+    "id": "physics-kinetic-8-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 8 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "256 J",
+      "264 J",
+      "64 J",
+      "257J"
+    ],
+    "correctAnswer": "256 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 8 × 8² = 256 J."
+  },
+  {
+    "id": "physics-kinetic-8-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 8 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "408 J",
+      "410 J",
+      "80 J",
+      "400 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 8 × 10² = 400 J."
+  },
+  {
+    "id": "physics-kinetic-10-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 10 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "30 J",
+      "22 J",
+      "21J",
+      "20 J"
+    ],
+    "correctAnswer": "20 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 10 × 2² = 20 J."
+  },
+  {
+    "id": "physics-kinetic-10-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 10 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "40 J",
+      "80 J",
+      "90 J",
+      "84 J"
+    ],
+    "correctAnswer": "80 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 10 × 4² = 80 J."
+  },
+  {
+    "id": "physics-kinetic-10-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 10 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "190 J",
+      "186 J",
+      "60 J",
+      "180 J"
+    ],
+    "correctAnswer": "180 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 10 × 6² = 180 J."
+  },
+  {
+    "id": "physics-kinetic-10-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 10 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "80 J",
+      "320 J",
+      "330 J",
+      "328 J"
+    ],
+    "correctAnswer": "320 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 10 × 8² = 320 J."
+  },
+  {
+    "id": "physics-kinetic-10-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 10 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "500 J",
+      "510 J",
+      "100 J",
+      "501J"
+    ],
+    "correctAnswer": "500 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 10 × 10² = 500 J."
+  },
+  {
+    "id": "physics-kinetic-12-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 12 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "25J",
+      "24 J",
+      "36 J",
+      "26 J"
+    ],
+    "correctAnswer": "24 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 12 × 2² = 24 J."
+  },
+  {
+    "id": "physics-kinetic-12-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 12 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "108 J",
+      "100 J",
+      "48 J",
+      "96 J"
+    ],
+    "correctAnswer": "96 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 12 × 4² = 96 J."
+  },
+  {
+    "id": "physics-kinetic-12-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 12 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "72 J",
+      "216 J",
+      "228 J",
+      "222 J"
+    ],
+    "correctAnswer": "216 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 12 × 6² = 216 J."
+  },
+  {
+    "id": "physics-kinetic-12-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 12 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "396 J",
+      "392 J",
+      "96 J",
+      "384 J"
+    ],
+    "correctAnswer": "384 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 12 × 8² = 384 J."
+  },
+  {
+    "id": "physics-kinetic-12-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 12 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "610 J",
+      "120 J",
+      "600 J",
+      "612 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 12 × 10² = 600 J."
+  },
+  {
+    "id": "physics-kinetic-14-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 14 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "42 J",
+      "30 J",
+      "29J",
+      "28 J"
+    ],
+    "correctAnswer": "28 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 14 × 2² = 28 J."
+  },
+  {
+    "id": "physics-kinetic-14-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 14 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "56 J",
+      "112 J",
+      "126 J",
+      "116 J"
+    ],
+    "correctAnswer": "112 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 14 × 4² = 112 J."
+  },
+  {
+    "id": "physics-kinetic-14-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 14 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "266 J",
+      "258 J",
+      "84 J",
+      "252 J"
+    ],
+    "correctAnswer": "252 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 14 × 6² = 252 J."
+  },
+  {
+    "id": "physics-kinetic-14-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 14 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "112 J",
+      "448 J",
+      "462 J",
+      "456 J"
+    ],
+    "correctAnswer": "448 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 14 × 8² = 448 J."
+  },
+  {
+    "id": "physics-kinetic-14-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 14 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "700 J",
+      "714 J",
+      "710 J",
+      "140 J"
+    ],
+    "correctAnswer": "700 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 14 × 10² = 700 J."
+  },
+  {
+    "id": "physics-kinetic-16-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 16 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "33J",
+      "32 J",
+      "48 J",
+      "34 J"
+    ],
+    "correctAnswer": "32 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 16 × 2² = 32 J."
+  },
+  {
+    "id": "physics-kinetic-16-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 16 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "144 J",
+      "132 J",
+      "64 J",
+      "128 J"
+    ],
+    "correctAnswer": "128 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 16 × 4² = 128 J."
+  },
+  {
+    "id": "physics-kinetic-16-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 16 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "96 J",
+      "288 J",
+      "304 J",
+      "294 J"
+    ],
+    "correctAnswer": "288 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 16 × 6² = 288 J."
+  },
+  {
+    "id": "physics-kinetic-16-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 16 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "528 J",
+      "520 J",
+      "128 J",
+      "512 J"
+    ],
+    "correctAnswer": "512 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 16 × 8² = 512 J."
+  },
+  {
+    "id": "physics-kinetic-16-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 16 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "810 J",
+      "160 J",
+      "800 J",
+      "816 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 16 × 10² = 800 J."
+  },
+  {
+    "id": "physics-kinetic-18-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 18 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "54 J",
+      "38 J",
+      "37J",
+      "36 J"
+    ],
+    "correctAnswer": "36 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 18 × 2² = 36 J."
+  },
+  {
+    "id": "physics-kinetic-18-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 18 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "72 J",
+      "144 J",
+      "162 J",
+      "148 J"
+    ],
+    "correctAnswer": "144 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 18 × 4² = 144 J."
+  },
+  {
+    "id": "physics-kinetic-18-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 18 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "342 J",
+      "330 J",
+      "108 J",
+      "324 J"
+    ],
+    "correctAnswer": "324 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 18 × 6² = 324 J."
+  },
+  {
+    "id": "physics-kinetic-18-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 18 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "144 J",
+      "576 J",
+      "594 J",
+      "584 J"
+    ],
+    "correctAnswer": "576 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 18 × 8² = 576 J."
+  },
+  {
+    "id": "physics-kinetic-18-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 18 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "900 J",
+      "918 J",
+      "910 J",
+      "180 J"
+    ],
+    "correctAnswer": "900 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 18 × 10² = 900 J."
+  },
+  {
+    "id": "physics-kinetic-20-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 20 kg chuyển động với tốc độ 2 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "42 J",
+      "41J",
+      "40 J",
+      "60 J"
+    ],
+    "correctAnswer": "40 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 20 × 2² = 40 J."
+  },
+  {
+    "id": "physics-kinetic-20-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 20 kg chuyển động với tốc độ 4 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "160 J",
+      "180 J",
+      "164 J",
+      "80 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 20 × 4² = 160 J."
+  },
+  {
+    "id": "physics-kinetic-20-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 20 kg chuyển động với tốc độ 6 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "366 J",
+      "120 J",
+      "360 J",
+      "380 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 20 × 6² = 360 J."
+  },
+  {
+    "id": "physics-kinetic-20-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 20 kg chuyển động với tốc độ 8 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "640 J",
+      "660 J",
+      "648 J",
+      "160 J"
+    ],
+    "correctAnswer": "640 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 20 × 8² = 640 J."
+  },
+  {
+    "id": "physics-kinetic-20-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-kinetic-calculate",
+    "question": "Một vật 20 kg chuyển động với tốc độ 10 m/s. Động năng bằng bao nhiêu?",
+    "answers": [
+      "1020 J",
+      "1010 J",
+      "200 J",
+      "1000 J"
+    ],
+    "correctAnswer": "1000 J",
+    "explanation": "Wđ = 1/2 mv² = 1/2 × 20 × 10² = 1000 J."
+  },
+  {
+    "id": "physics-potential-1-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "20 J",
+      "2 J",
+      "30 J",
+      "10 J"
+    ],
+    "correctAnswer": "20 J",
+    "explanation": "Wt = mgh = 1 × 10 × 2 = 20 J."
+  },
+  {
+    "id": "physics-potential-1-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "50 J",
+      "30 J",
+      "40 J",
+      "4 J"
+    ],
+    "correctAnswer": "40 J",
+    "explanation": "Wt = mgh = 1 × 10 × 4 = 40 J."
+  },
+  {
+    "id": "physics-potential-1-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "60 J",
+      "6 J",
+      "70 J",
+      "50 J"
+    ],
+    "correctAnswer": "60 J",
+    "explanation": "Wt = mgh = 1 × 10 × 6 = 60 J."
+  },
+  {
+    "id": "physics-potential-1-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "90 J",
+      "70 J",
+      "80 J",
+      "8 J"
+    ],
+    "correctAnswer": "80 J",
+    "explanation": "Wt = mgh = 1 × 10 × 8 = 80 J."
+  },
+  {
+    "id": "physics-potential-1-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "90 J",
+      "100 J",
+      "10 J",
+      "110 J"
+    ],
+    "correctAnswer": "100 J",
+    "explanation": "Wt = mgh = 1 × 10 × 10 = 100 J."
+  },
+  {
+    "id": "physics-potential-1-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "12 J",
+      "130 J",
+      "110 J",
+      "120 J"
+    ],
+    "correctAnswer": "120 J",
+    "explanation": "Wt = mgh = 1 × 10 × 12 = 120 J."
+  },
+  {
+    "id": "physics-potential-1-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "130 J",
+      "140 J",
+      "14 J",
+      "150 J"
+    ],
+    "correctAnswer": "140 J",
+    "explanation": "Wt = mgh = 1 × 10 × 14 = 140 J."
+  },
+  {
+    "id": "physics-potential-1-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "16 J",
+      "170 J",
+      "150 J",
+      "160 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "Wt = mgh = 1 × 10 × 16 = 160 J."
+  },
+  {
+    "id": "physics-potential-1-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "170 J",
+      "180 J",
+      "18 J",
+      "190 J"
+    ],
+    "correctAnswer": "180 J",
+    "explanation": "Wt = mgh = 1 × 10 × 18 = 180 J."
+  },
+  {
+    "id": "physics-potential-1-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 1 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "200 J",
+      "20 J",
+      "210 J",
+      "190 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "Wt = mgh = 1 × 10 × 20 = 200 J."
+  },
+  {
+    "id": "physics-potential-2-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "4 J",
+      "50 J",
+      "30 J",
+      "40 J"
+    ],
+    "correctAnswer": "40 J",
+    "explanation": "Wt = mgh = 2 × 10 × 2 = 40 J."
+  },
+  {
+    "id": "physics-potential-2-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "70 J",
+      "80 J",
+      "8 J",
+      "90 J"
+    ],
+    "correctAnswer": "80 J",
+    "explanation": "Wt = mgh = 2 × 10 × 4 = 80 J."
+  },
+  {
+    "id": "physics-potential-2-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "12 J",
+      "130 J",
+      "110 J",
+      "120 J"
+    ],
+    "correctAnswer": "120 J",
+    "explanation": "Wt = mgh = 2 × 10 × 6 = 120 J."
+  },
+  {
+    "id": "physics-potential-2-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "150 J",
+      "160 J",
+      "16 J",
+      "170 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "Wt = mgh = 2 × 10 × 8 = 160 J."
+  },
+  {
+    "id": "physics-potential-2-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "200 J",
+      "20 J",
+      "210 J",
+      "190 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "Wt = mgh = 2 × 10 × 10 = 200 J."
+  },
+  {
+    "id": "physics-potential-2-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "250 J",
+      "230 J",
+      "240 J",
+      "24 J"
+    ],
+    "correctAnswer": "240 J",
+    "explanation": "Wt = mgh = 2 × 10 × 12 = 240 J."
+  },
+  {
+    "id": "physics-potential-2-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "280 J",
+      "28 J",
+      "290 J",
+      "270 J"
+    ],
+    "correctAnswer": "280 J",
+    "explanation": "Wt = mgh = 2 × 10 × 14 = 280 J."
+  },
+  {
+    "id": "physics-potential-2-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "330 J",
+      "310 J",
+      "320 J",
+      "32 J"
+    ],
+    "correctAnswer": "320 J",
+    "explanation": "Wt = mgh = 2 × 10 × 16 = 320 J."
+  },
+  {
+    "id": "physics-potential-2-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "360 J",
+      "36 J",
+      "370 J",
+      "350 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "Wt = mgh = 2 × 10 × 18 = 360 J."
+  },
+  {
+    "id": "physics-potential-2-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 2 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "390 J",
+      "400 J",
+      "40 J",
+      "410 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "Wt = mgh = 2 × 10 × 20 = 400 J."
+  },
+  {
+    "id": "physics-potential-3-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "70 J",
+      "50 J",
+      "60 J",
+      "6 J"
+    ],
+    "correctAnswer": "60 J",
+    "explanation": "Wt = mgh = 3 × 10 × 2 = 60 J."
+  },
+  {
+    "id": "physics-potential-3-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "120 J",
+      "12 J",
+      "130 J",
+      "110 J"
+    ],
+    "correctAnswer": "120 J",
+    "explanation": "Wt = mgh = 3 × 10 × 4 = 120 J."
+  },
+  {
+    "id": "physics-potential-3-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "190 J",
+      "170 J",
+      "180 J",
+      "18 J"
+    ],
+    "correctAnswer": "180 J",
+    "explanation": "Wt = mgh = 3 × 10 × 6 = 180 J."
+  },
+  {
+    "id": "physics-potential-3-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "240 J",
+      "24 J",
+      "250 J",
+      "230 J"
+    ],
+    "correctAnswer": "240 J",
+    "explanation": "Wt = mgh = 3 × 10 × 8 = 240 J."
+  },
+  {
+    "id": "physics-potential-3-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "30 J",
+      "310 J",
+      "290 J",
+      "300 J"
+    ],
+    "correctAnswer": "300 J",
+    "explanation": "Wt = mgh = 3 × 10 × 10 = 300 J."
+  },
+  {
+    "id": "physics-potential-3-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "350 J",
+      "360 J",
+      "36 J",
+      "370 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "Wt = mgh = 3 × 10 × 12 = 360 J."
+  },
+  {
+    "id": "physics-potential-3-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "42 J",
+      "430 J",
+      "410 J",
+      "420 J"
+    ],
+    "correctAnswer": "420 J",
+    "explanation": "Wt = mgh = 3 × 10 × 14 = 420 J."
+  },
+  {
+    "id": "physics-potential-3-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "470 J",
+      "480 J",
+      "48 J",
+      "490 J"
+    ],
+    "correctAnswer": "480 J",
+    "explanation": "Wt = mgh = 3 × 10 × 16 = 480 J."
+  },
+  {
+    "id": "physics-potential-3-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "54 J",
+      "550 J",
+      "530 J",
+      "540 J"
+    ],
+    "correctAnswer": "540 J",
+    "explanation": "Wt = mgh = 3 × 10 × 18 = 540 J."
+  },
+  {
+    "id": "physics-potential-3-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 3 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "610 J",
+      "590 J",
+      "600 J",
+      "60 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "Wt = mgh = 3 × 10 × 20 = 600 J."
+  },
+  {
+    "id": "physics-potential-4-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "70 J",
+      "80 J",
+      "8 J",
+      "90 J"
+    ],
+    "correctAnswer": "80 J",
+    "explanation": "Wt = mgh = 4 × 10 × 2 = 80 J."
+  },
+  {
+    "id": "physics-potential-4-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "16 J",
+      "170 J",
+      "150 J",
+      "160 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "Wt = mgh = 4 × 10 × 4 = 160 J."
+  },
+  {
+    "id": "physics-potential-4-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "230 J",
+      "240 J",
+      "24 J",
+      "250 J"
+    ],
+    "correctAnswer": "240 J",
+    "explanation": "Wt = mgh = 4 × 10 × 6 = 240 J."
+  },
+  {
+    "id": "physics-potential-4-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "32 J",
+      "330 J",
+      "310 J",
+      "320 J"
+    ],
+    "correctAnswer": "320 J",
+    "explanation": "Wt = mgh = 4 × 10 × 8 = 320 J."
+  },
+  {
+    "id": "physics-potential-4-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "410 J",
+      "390 J",
+      "400 J",
+      "40 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "Wt = mgh = 4 × 10 × 10 = 400 J."
+  },
+  {
+    "id": "physics-potential-4-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "480 J",
+      "48 J",
+      "490 J",
+      "470 J"
+    ],
+    "correctAnswer": "480 J",
+    "explanation": "Wt = mgh = 4 × 10 × 12 = 480 J."
+  },
+  {
+    "id": "physics-potential-4-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "570 J",
+      "550 J",
+      "560 J",
+      "56 J"
+    ],
+    "correctAnswer": "560 J",
+    "explanation": "Wt = mgh = 4 × 10 × 14 = 560 J."
+  },
+  {
+    "id": "physics-potential-4-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "640 J",
+      "64 J",
+      "650 J",
+      "630 J"
+    ],
+    "correctAnswer": "640 J",
+    "explanation": "Wt = mgh = 4 × 10 × 16 = 640 J."
+  },
+  {
+    "id": "physics-potential-4-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "730 J",
+      "710 J",
+      "720 J",
+      "72 J"
+    ],
+    "correctAnswer": "720 J",
+    "explanation": "Wt = mgh = 4 × 10 × 18 = 720 J."
+  },
+  {
+    "id": "physics-potential-4-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 4 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "80 J",
+      "810 J",
+      "790 J",
+      "800 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "Wt = mgh = 4 × 10 × 20 = 800 J."
+  },
+  {
+    "id": "physics-potential-5-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "100 J",
+      "10 J",
+      "110 J",
+      "90 J"
+    ],
+    "correctAnswer": "100 J",
+    "explanation": "Wt = mgh = 5 × 10 × 2 = 100 J."
+  },
+  {
+    "id": "physics-potential-5-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "210 J",
+      "190 J",
+      "200 J",
+      "20 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "Wt = mgh = 5 × 10 × 4 = 200 J."
+  },
+  {
+    "id": "physics-potential-5-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "300 J",
+      "30 J",
+      "310 J",
+      "290 J"
+    ],
+    "correctAnswer": "300 J",
+    "explanation": "Wt = mgh = 5 × 10 × 6 = 300 J."
+  },
+  {
+    "id": "physics-potential-5-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "410 J",
+      "390 J",
+      "400 J",
+      "40 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "Wt = mgh = 5 × 10 × 8 = 400 J."
+  },
+  {
+    "id": "physics-potential-5-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "490 J",
+      "500 J",
+      "50 J",
+      "510 J"
+    ],
+    "correctAnswer": "500 J",
+    "explanation": "Wt = mgh = 5 × 10 × 10 = 500 J."
+  },
+  {
+    "id": "physics-potential-5-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "60 J",
+      "610 J",
+      "590 J",
+      "600 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "Wt = mgh = 5 × 10 × 12 = 600 J."
+  },
+  {
+    "id": "physics-potential-5-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "690 J",
+      "700 J",
+      "70 J",
+      "710 J"
+    ],
+    "correctAnswer": "700 J",
+    "explanation": "Wt = mgh = 5 × 10 × 14 = 700 J."
+  },
+  {
+    "id": "physics-potential-5-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "80 J",
+      "810 J",
+      "790 J",
+      "800 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "Wt = mgh = 5 × 10 × 16 = 800 J."
+  },
+  {
+    "id": "physics-potential-5-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "890 J",
+      "900 J",
+      "90 J",
+      "910 J"
+    ],
+    "correctAnswer": "900 J",
+    "explanation": "Wt = mgh = 5 × 10 × 18 = 900 J."
+  },
+  {
+    "id": "physics-potential-5-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 5 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1000 J",
+      "100 J",
+      "1010 J",
+      "990 J"
+    ],
+    "correctAnswer": "1000 J",
+    "explanation": "Wt = mgh = 5 × 10 × 20 = 1000 J."
+  },
+  {
+    "id": "physics-potential-6-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "12 J",
+      "130 J",
+      "110 J",
+      "120 J"
+    ],
+    "correctAnswer": "120 J",
+    "explanation": "Wt = mgh = 6 × 10 × 2 = 120 J."
+  },
+  {
+    "id": "physics-potential-6-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "230 J",
+      "240 J",
+      "24 J",
+      "250 J"
+    ],
+    "correctAnswer": "240 J",
+    "explanation": "Wt = mgh = 6 × 10 × 4 = 240 J."
+  },
+  {
+    "id": "physics-potential-6-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "36 J",
+      "370 J",
+      "350 J",
+      "360 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "Wt = mgh = 6 × 10 × 6 = 360 J."
+  },
+  {
+    "id": "physics-potential-6-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "470 J",
+      "480 J",
+      "48 J",
+      "490 J"
+    ],
+    "correctAnswer": "480 J",
+    "explanation": "Wt = mgh = 6 × 10 × 8 = 480 J."
+  },
+  {
+    "id": "physics-potential-6-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "600 J",
+      "60 J",
+      "610 J",
+      "590 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "Wt = mgh = 6 × 10 × 10 = 600 J."
+  },
+  {
+    "id": "physics-potential-6-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "730 J",
+      "710 J",
+      "720 J",
+      "72 J"
+    ],
+    "correctAnswer": "720 J",
+    "explanation": "Wt = mgh = 6 × 10 × 12 = 720 J."
+  },
+  {
+    "id": "physics-potential-6-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "840 J",
+      "84 J",
+      "850 J",
+      "830 J"
+    ],
+    "correctAnswer": "840 J",
+    "explanation": "Wt = mgh = 6 × 10 × 14 = 840 J."
+  },
+  {
+    "id": "physics-potential-6-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "970 J",
+      "950 J",
+      "960 J",
+      "96 J"
+    ],
+    "correctAnswer": "960 J",
+    "explanation": "Wt = mgh = 6 × 10 × 16 = 960 J."
+  },
+  {
+    "id": "physics-potential-6-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1080 J",
+      "108 J",
+      "1090 J",
+      "1070 J"
+    ],
+    "correctAnswer": "1080 J",
+    "explanation": "Wt = mgh = 6 × 10 × 18 = 1080 J."
+  },
+  {
+    "id": "physics-potential-6-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 6 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1190 J",
+      "1200 J",
+      "120 J",
+      "1210 J"
+    ],
+    "correctAnswer": "1200 J",
+    "explanation": "Wt = mgh = 6 × 10 × 20 = 1200 J."
+  },
+  {
+    "id": "physics-potential-7-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "150 J",
+      "130 J",
+      "140 J",
+      "14 J"
+    ],
+    "correctAnswer": "140 J",
+    "explanation": "Wt = mgh = 7 × 10 × 2 = 140 J."
+  },
+  {
+    "id": "physics-potential-7-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "280 J",
+      "28 J",
+      "290 J",
+      "270 J"
+    ],
+    "correctAnswer": "280 J",
+    "explanation": "Wt = mgh = 7 × 10 × 4 = 280 J."
+  },
+  {
+    "id": "physics-potential-7-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "430 J",
+      "410 J",
+      "420 J",
+      "42 J"
+    ],
+    "correctAnswer": "420 J",
+    "explanation": "Wt = mgh = 7 × 10 × 6 = 420 J."
+  },
+  {
+    "id": "physics-potential-7-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "560 J",
+      "56 J",
+      "570 J",
+      "550 J"
+    ],
+    "correctAnswer": "560 J",
+    "explanation": "Wt = mgh = 7 × 10 × 8 = 560 J."
+  },
+  {
+    "id": "physics-potential-7-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "70 J",
+      "710 J",
+      "690 J",
+      "700 J"
+    ],
+    "correctAnswer": "700 J",
+    "explanation": "Wt = mgh = 7 × 10 × 10 = 700 J."
+  },
+  {
+    "id": "physics-potential-7-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "830 J",
+      "840 J",
+      "84 J",
+      "850 J"
+    ],
+    "correctAnswer": "840 J",
+    "explanation": "Wt = mgh = 7 × 10 × 12 = 840 J."
+  },
+  {
+    "id": "physics-potential-7-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "98 J",
+      "990 J",
+      "970 J",
+      "980 J"
+    ],
+    "correctAnswer": "980 J",
+    "explanation": "Wt = mgh = 7 × 10 × 14 = 980 J."
+  },
+  {
+    "id": "physics-potential-7-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1110 J",
+      "1120 J",
+      "112 J",
+      "1130 J"
+    ],
+    "correctAnswer": "1120 J",
+    "explanation": "Wt = mgh = 7 × 10 × 16 = 1120 J."
+  },
+  {
+    "id": "physics-potential-7-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "126 J",
+      "1270 J",
+      "1250 J",
+      "1260 J"
+    ],
+    "correctAnswer": "1260 J",
+    "explanation": "Wt = mgh = 7 × 10 × 18 = 1260 J."
+  },
+  {
+    "id": "physics-potential-7-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 7 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1410 J",
+      "1390 J",
+      "1400 J",
+      "140 J"
+    ],
+    "correctAnswer": "1400 J",
+    "explanation": "Wt = mgh = 7 × 10 × 20 = 1400 J."
+  },
+  {
+    "id": "physics-potential-8-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "150 J",
+      "160 J",
+      "16 J",
+      "170 J"
+    ],
+    "correctAnswer": "160 J",
+    "explanation": "Wt = mgh = 8 × 10 × 2 = 160 J."
+  },
+  {
+    "id": "physics-potential-8-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "32 J",
+      "330 J",
+      "310 J",
+      "320 J"
+    ],
+    "correctAnswer": "320 J",
+    "explanation": "Wt = mgh = 8 × 10 × 4 = 320 J."
+  },
+  {
+    "id": "physics-potential-8-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "470 J",
+      "480 J",
+      "48 J",
+      "490 J"
+    ],
+    "correctAnswer": "480 J",
+    "explanation": "Wt = mgh = 8 × 10 × 6 = 480 J."
+  },
+  {
+    "id": "physics-potential-8-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "64 J",
+      "650 J",
+      "630 J",
+      "640 J"
+    ],
+    "correctAnswer": "640 J",
+    "explanation": "Wt = mgh = 8 × 10 × 8 = 640 J."
+  },
+  {
+    "id": "physics-potential-8-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "810 J",
+      "790 J",
+      "800 J",
+      "80 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "Wt = mgh = 8 × 10 × 10 = 800 J."
+  },
+  {
+    "id": "physics-potential-8-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "960 J",
+      "96 J",
+      "970 J",
+      "950 J"
+    ],
+    "correctAnswer": "960 J",
+    "explanation": "Wt = mgh = 8 × 10 × 12 = 960 J."
+  },
+  {
+    "id": "physics-potential-8-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1130 J",
+      "1110 J",
+      "1120 J",
+      "112 J"
+    ],
+    "correctAnswer": "1120 J",
+    "explanation": "Wt = mgh = 8 × 10 × 14 = 1120 J."
+  },
+  {
+    "id": "physics-potential-8-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1280 J",
+      "128 J",
+      "1290 J",
+      "1270 J"
+    ],
+    "correctAnswer": "1280 J",
+    "explanation": "Wt = mgh = 8 × 10 × 16 = 1280 J."
+  },
+  {
+    "id": "physics-potential-8-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1450 J",
+      "1430 J",
+      "1440 J",
+      "144 J"
+    ],
+    "correctAnswer": "1440 J",
+    "explanation": "Wt = mgh = 8 × 10 × 18 = 1440 J."
+  },
+  {
+    "id": "physics-potential-8-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 8 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "160 J",
+      "1610 J",
+      "1590 J",
+      "1600 J"
+    ],
+    "correctAnswer": "1600 J",
+    "explanation": "Wt = mgh = 8 × 10 × 20 = 1600 J."
+  },
+  {
+    "id": "physics-potential-9-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "180 J",
+      "18 J",
+      "190 J",
+      "170 J"
+    ],
+    "correctAnswer": "180 J",
+    "explanation": "Wt = mgh = 9 × 10 × 2 = 180 J."
+  },
+  {
+    "id": "physics-potential-9-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "370 J",
+      "350 J",
+      "360 J",
+      "36 J"
+    ],
+    "correctAnswer": "360 J",
+    "explanation": "Wt = mgh = 9 × 10 × 4 = 360 J."
+  },
+  {
+    "id": "physics-potential-9-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "540 J",
+      "54 J",
+      "550 J",
+      "530 J"
+    ],
+    "correctAnswer": "540 J",
+    "explanation": "Wt = mgh = 9 × 10 × 6 = 540 J."
+  },
+  {
+    "id": "physics-potential-9-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "730 J",
+      "710 J",
+      "720 J",
+      "72 J"
+    ],
+    "correctAnswer": "720 J",
+    "explanation": "Wt = mgh = 9 × 10 × 8 = 720 J."
+  },
+  {
+    "id": "physics-potential-9-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "890 J",
+      "900 J",
+      "90 J",
+      "910 J"
+    ],
+    "correctAnswer": "900 J",
+    "explanation": "Wt = mgh = 9 × 10 × 10 = 900 J."
+  },
+  {
+    "id": "physics-potential-9-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "108 J",
+      "1090 J",
+      "1070 J",
+      "1080 J"
+    ],
+    "correctAnswer": "1080 J",
+    "explanation": "Wt = mgh = 9 × 10 × 12 = 1080 J."
+  },
+  {
+    "id": "physics-potential-9-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1250 J",
+      "1260 J",
+      "126 J",
+      "1270 J"
+    ],
+    "correctAnswer": "1260 J",
+    "explanation": "Wt = mgh = 9 × 10 × 14 = 1260 J."
+  },
+  {
+    "id": "physics-potential-9-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "144 J",
+      "1450 J",
+      "1430 J",
+      "1440 J"
+    ],
+    "correctAnswer": "1440 J",
+    "explanation": "Wt = mgh = 9 × 10 × 16 = 1440 J."
+  },
+  {
+    "id": "physics-potential-9-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1610 J",
+      "1620 J",
+      "162 J",
+      "1630 J"
+    ],
+    "correctAnswer": "1620 J",
+    "explanation": "Wt = mgh = 9 × 10 × 18 = 1620 J."
+  },
+  {
+    "id": "physics-potential-9-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 9 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1800 J",
+      "180 J",
+      "1810 J",
+      "1790 J"
+    ],
+    "correctAnswer": "1800 J",
+    "explanation": "Wt = mgh = 9 × 10 × 20 = 1800 J."
+  },
+  {
+    "id": "physics-potential-10-2",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 2 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "210 J",
+      "190 J",
+      "200 J",
+      "20 J"
+    ],
+    "correctAnswer": "200 J",
+    "explanation": "Wt = mgh = 10 × 10 × 2 = 200 J."
+  },
+  {
+    "id": "physics-potential-10-4",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 4 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "400 J",
+      "40 J",
+      "410 J",
+      "390 J"
+    ],
+    "correctAnswer": "400 J",
+    "explanation": "Wt = mgh = 10 × 10 × 4 = 400 J."
+  },
+  {
+    "id": "physics-potential-10-6",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 6 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "610 J",
+      "590 J",
+      "600 J",
+      "60 J"
+    ],
+    "correctAnswer": "600 J",
+    "explanation": "Wt = mgh = 10 × 10 × 6 = 600 J."
+  },
+  {
+    "id": "physics-potential-10-8",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 8 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "800 J",
+      "80 J",
+      "810 J",
+      "790 J"
+    ],
+    "correctAnswer": "800 J",
+    "explanation": "Wt = mgh = 10 × 10 × 8 = 800 J."
+  },
+  {
+    "id": "physics-potential-10-10",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 10 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "100 J",
+      "1010 J",
+      "990 J",
+      "1000 J"
+    ],
+    "correctAnswer": "1000 J",
+    "explanation": "Wt = mgh = 10 × 10 × 10 = 1000 J."
+  },
+  {
+    "id": "physics-potential-10-12",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "hard",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 12 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1190 J",
+      "1200 J",
+      "120 J",
+      "1210 J"
+    ],
+    "correctAnswer": "1200 J",
+    "explanation": "Wt = mgh = 10 × 10 × 12 = 1200 J."
+  },
+  {
+    "id": "physics-potential-10-14",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 14 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "140 J",
+      "1410 J",
+      "1390 J",
+      "1400 J"
+    ],
+    "correctAnswer": "1400 J",
+    "explanation": "Wt = mgh = 10 × 10 × 14 = 1400 J."
+  },
+  {
+    "id": "physics-potential-10-16",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 16 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "1590 J",
+      "1600 J",
+      "160 J",
+      "1610 J"
+    ],
+    "correctAnswer": "1600 J",
+    "explanation": "Wt = mgh = 10 × 10 × 16 = 1600 J."
+  },
+  {
+    "id": "physics-potential-10-18",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "medium",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 18 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "180 J",
+      "1810 J",
+      "1790 J",
+      "1800 J"
+    ],
+    "correctAnswer": "1800 J",
+    "explanation": "Wt = mgh = 10 × 10 × 18 = 1800 J."
+  },
+  {
+    "id": "physics-potential-10-20",
+    "category": "physics",
+    "topic": "energy",
+    "difficulty": "easy",
+    "questionType": "energy-potential-calculate",
+    "question": "Lấy g = 10 m/s². Một vật 10 kg ở độ cao 20 m so với mốc thế năng. Thế năng trọng trường bằng bao nhiêu?",
+    "answers": [
+      "2010 J",
+      "1990 J",
+      "2000 J",
+      "200 J"
+    ],
+    "correctAnswer": "2000 J",
+    "explanation": "Wt = mgh = 10 × 10 × 20 = 2000 J."
+  }
+]

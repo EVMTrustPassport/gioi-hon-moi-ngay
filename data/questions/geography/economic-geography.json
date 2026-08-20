@@ -1,0 +1,5087 @@
+[
+  {
+    "id": "geo-economic-agriculture-rice",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Cây lúa nước phát triển thuận lợi ở loại địa hình nào?",
+    "answers": [
+      "Sa mạc cực khô",
+      "Sông băng",
+      "Đồng bằng có nguồn nước phù hợp",
+      "Đỉnh núi băng giá"
+    ],
+    "correctAnswer": "Đồng bằng có nguồn nước phù hợp",
+    "explanation": "Lúa nước cần điều kiện nhiệt, nước và đất phù hợp; nhiều vùng đồng bằng đáp ứng tốt các điều kiện này."
+  },
+  {
+    "id": "geo-economic-port",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Cảng biển có vai trò trực tiếp quan trọng đối với loại hình vận tải nào?",
+    "answers": [
+      "Vận tải biển",
+      "Vận tải đường ống duy nhất",
+      "Vận tải vũ trụ",
+      "Vận tải bằng động vật"
+    ],
+    "correctAnswer": "Vận tải biển",
+    "explanation": "Cảng biển là đầu mối phục vụ tàu biển, hàng hóa và hành khách đường biển."
+  },
+  {
+    "id": "geo-economic-mineral",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Khoáng sản thuộc nhóm tài nguyên nào?",
+    "answers": [
+      "Tài nguyên văn phạm",
+      "Tài nguyên thiên nhiên",
+      "Tài nguyên ngôn ngữ",
+      "Tài nguyên toán học"
+    ],
+    "correctAnswer": "Tài nguyên thiên nhiên",
+    "explanation": "Khoáng sản là một dạng tài nguyên thiên nhiên được khai thác từ vỏ Trái Đất."
+  },
+  {
+    "id": "geo-economic-hydropower",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Nhà máy thủy điện khai thác trực tiếp năng lượng chủ yếu từ yếu tố nào?",
+    "answers": [
+      "Dòng nước",
+      "Cát sa mạc",
+      "Ánh sáng từ Mặt Trăng",
+      "Muối ăn"
+    ],
+    "correctAnswer": "Dòng nước",
+    "explanation": "Thủy điện chuyển năng lượng của dòng nước thành điện năng."
+  },
+  {
+    "id": "geo-economic-solar",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Điện mặt trời phụ thuộc trực tiếp vào nguồn năng lượng nào?",
+    "answers": [
+      "Bức xạ Mặt Trời",
+      "Than đá",
+      "Dòng sông",
+      "Khí nitơ"
+    ],
+    "correctAnswer": "Bức xạ Mặt Trời",
+    "explanation": "Pin quang điện chuyển năng lượng bức xạ Mặt Trời thành điện năng."
+  },
+  {
+    "id": "geo-economic-wind",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Điện gió khai thác năng lượng từ yếu tố tự nhiên nào?",
+    "answers": [
+      "Đá vôi",
+      "Nước ngầm",
+      "Đất sét",
+      "Gió"
+    ],
+    "correctAnswer": "Gió",
+    "explanation": "Tuabin gió chuyển động năng của không khí thành năng lượng cơ học rồi điện năng."
+  },
+  {
+    "id": "geo-economic-yield-100-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 100 ha cây trồng, thu được 200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 200 / 100 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-100-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 100 ha cây trồng, thu được 300 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 300 / 100 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-100-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 100 ha cây trồng, thu được 400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 400 / 100 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-100-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 100 ha cây trồng, thu được 500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 500 / 100 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-100-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 100 ha cây trồng, thu được 600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 600 / 100 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-100-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 100 ha cây trồng, thu được 700 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 700 / 100 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-100-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 100 ha cây trồng, thu được 800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 800 / 100 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-150-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 150 ha cây trồng, thu được 300 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 300 / 150 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-150-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 150 ha cây trồng, thu được 450 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 450 / 150 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-150-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 150 ha cây trồng, thu được 600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 600 / 150 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-150-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 150 ha cây trồng, thu được 750 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 750 / 150 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-150-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 150 ha cây trồng, thu được 900 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 900 / 150 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-150-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 150 ha cây trồng, thu được 1050 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1050 / 150 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-150-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 150 ha cây trồng, thu được 1200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1200 / 150 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-200-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 200 ha cây trồng, thu được 400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 400 / 200 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-200-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 200 ha cây trồng, thu được 600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 600 / 200 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-200-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 200 ha cây trồng, thu được 800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 800 / 200 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-200-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 200 ha cây trồng, thu được 1000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1000 / 200 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-200-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 200 ha cây trồng, thu được 1200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1200 / 200 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-200-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 200 ha cây trồng, thu được 1400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1400 / 200 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-200-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 200 ha cây trồng, thu được 1600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1600 / 200 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-250-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 250 ha cây trồng, thu được 500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 500 / 250 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-250-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 250 ha cây trồng, thu được 750 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 750 / 250 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-250-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 250 ha cây trồng, thu được 1000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1000 / 250 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-250-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 250 ha cây trồng, thu được 1250 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1250 / 250 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-250-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 250 ha cây trồng, thu được 1500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1500 / 250 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-250-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 250 ha cây trồng, thu được 1750 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1750 / 250 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-250-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 250 ha cây trồng, thu được 2000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2000 / 250 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-300-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 300 ha cây trồng, thu được 600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 600 / 300 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-300-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 300 ha cây trồng, thu được 900 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 900 / 300 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-300-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 300 ha cây trồng, thu được 1200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1200 / 300 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-300-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 300 ha cây trồng, thu được 1500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1500 / 300 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-300-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 300 ha cây trồng, thu được 1800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "12 tấn/ha",
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1800 / 300 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-300-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 300 ha cây trồng, thu được 2100 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha",
+      "14 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2100 / 300 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-300-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 300 ha cây trồng, thu được 2400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "9 tấn/ha",
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2400 / 300 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-350-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 350 ha cây trồng, thu được 700 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 700 / 350 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-350-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 350 ha cây trồng, thu được 1050 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1050 / 350 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-350-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 350 ha cây trồng, thu được 1400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1400 / 350 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-350-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 350 ha cây trồng, thu được 1750 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "10 tấn/ha",
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1750 / 350 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-350-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 350 ha cây trồng, thu được 2100 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2100 / 350 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-350-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 350 ha cây trồng, thu được 2450 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2450 / 350 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-350-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 350 ha cây trồng, thu được 2800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha",
+      "16 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2800 / 350 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-400-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 400 ha cây trồng, thu được 800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 800 / 400 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-400-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 400 ha cây trồng, thu được 1200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1200 / 400 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-400-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 400 ha cây trồng, thu được 1600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1600 / 400 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-400-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 400 ha cây trồng, thu được 2000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "10 tấn/ha",
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2000 / 400 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-400-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 400 ha cây trồng, thu được 2400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2400 / 400 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-400-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 400 ha cây trồng, thu được 2800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2800 / 400 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-400-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 400 ha cây trồng, thu được 3200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha",
+      "16 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3200 / 400 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-450-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 450 ha cây trồng, thu được 900 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 900 / 450 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-450-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 450 ha cây trồng, thu được 1350 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1350 / 450 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-450-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 450 ha cây trồng, thu được 1800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1800 / 450 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-450-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 450 ha cây trồng, thu được 2250 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2250 / 450 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-450-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 450 ha cây trồng, thu được 2700 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "12 tấn/ha",
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2700 / 450 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-450-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 450 ha cây trồng, thu được 3150 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha",
+      "14 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3150 / 450 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-450-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 450 ha cây trồng, thu được 3600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "9 tấn/ha",
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3600 / 450 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-500-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 500 ha cây trồng, thu được 1000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1000 / 500 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-500-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 500 ha cây trồng, thu được 1500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1500 / 500 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-500-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 500 ha cây trồng, thu được 2000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2000 / 500 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-500-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 500 ha cây trồng, thu được 2500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2500 / 500 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-500-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 500 ha cây trồng, thu được 3000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3000 / 500 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-500-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 500 ha cây trồng, thu được 3500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3500 / 500 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-500-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 500 ha cây trồng, thu được 4000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4000 / 500 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-550-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 550 ha cây trồng, thu được 1100 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1100 / 550 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-550-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 550 ha cây trồng, thu được 1650 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1650 / 550 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-550-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 550 ha cây trồng, thu được 2200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2200 / 550 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-550-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 550 ha cây trồng, thu được 2750 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2750 / 550 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-550-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 550 ha cây trồng, thu được 3300 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3300 / 550 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-550-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 550 ha cây trồng, thu được 3850 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3850 / 550 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-550-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 550 ha cây trồng, thu được 4400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4400 / 550 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-600-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 600 ha cây trồng, thu được 1200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1200 / 600 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-600-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 600 ha cây trồng, thu được 1800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1800 / 600 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-600-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 600 ha cây trồng, thu được 2400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2400 / 600 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-600-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 600 ha cây trồng, thu được 3000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3000 / 600 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-600-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 600 ha cây trồng, thu được 3600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3600 / 600 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-600-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 600 ha cây trồng, thu được 4200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4200 / 600 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-600-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 600 ha cây trồng, thu được 4800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4800 / 600 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-650-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 650 ha cây trồng, thu được 1300 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1300 / 650 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-650-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 650 ha cây trồng, thu được 1950 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1950 / 650 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-650-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 650 ha cây trồng, thu được 2600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2600 / 650 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-650-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 650 ha cây trồng, thu được 3250 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3250 / 650 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-650-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 650 ha cây trồng, thu được 3900 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3900 / 650 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-650-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 650 ha cây trồng, thu được 4550 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4550 / 650 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-650-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 650 ha cây trồng, thu được 5200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5200 / 650 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-700-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 700 ha cây trồng, thu được 1400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1400 / 700 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-700-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 700 ha cây trồng, thu được 2100 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2100 / 700 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-700-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 700 ha cây trồng, thu được 2800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2800 / 700 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-700-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 700 ha cây trồng, thu được 3500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3500 / 700 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-700-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 700 ha cây trồng, thu được 4200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "12 tấn/ha",
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4200 / 700 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-700-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 700 ha cây trồng, thu được 4900 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha",
+      "14 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4900 / 700 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-700-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 700 ha cây trồng, thu được 5600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "9 tấn/ha",
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5600 / 700 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-750-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 750 ha cây trồng, thu được 1500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1500 / 750 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-750-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 750 ha cây trồng, thu được 2250 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2250 / 750 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-750-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 750 ha cây trồng, thu được 3000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3000 / 750 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-750-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 750 ha cây trồng, thu được 3750 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "10 tấn/ha",
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3750 / 750 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-750-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 750 ha cây trồng, thu được 4500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4500 / 750 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-750-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 750 ha cây trồng, thu được 5250 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5250 / 750 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-750-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 750 ha cây trồng, thu được 6000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha",
+      "16 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 6000 / 750 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-800-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 800 ha cây trồng, thu được 1600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1600 / 800 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-800-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 800 ha cây trồng, thu được 2400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2400 / 800 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-800-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 800 ha cây trồng, thu được 3200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3200 / 800 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-800-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 800 ha cây trồng, thu được 4000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "10 tấn/ha",
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4000 / 800 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-800-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 800 ha cây trồng, thu được 4800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4800 / 800 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-800-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 800 ha cây trồng, thu được 5600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5600 / 800 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-800-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 800 ha cây trồng, thu được 6400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha",
+      "16 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 6400 / 800 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-850-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 850 ha cây trồng, thu được 1700 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1700 / 850 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-850-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 850 ha cây trồng, thu được 2550 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2550 / 850 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-850-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 850 ha cây trồng, thu được 3400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3400 / 850 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-850-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 850 ha cây trồng, thu được 4250 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4250 / 850 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-850-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 850 ha cây trồng, thu được 5100 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "12 tấn/ha",
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5100 / 850 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-850-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 850 ha cây trồng, thu được 5950 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha",
+      "14 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5950 / 850 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-850-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 850 ha cây trồng, thu được 6800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "9 tấn/ha",
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 6800 / 850 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-900-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 900 ha cây trồng, thu được 1800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1800 / 900 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-900-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 900 ha cây trồng, thu được 2700 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2700 / 900 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-900-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 900 ha cây trồng, thu được 3600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3600 / 900 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-900-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 900 ha cây trồng, thu được 4500 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4500 / 900 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-900-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 900 ha cây trồng, thu được 5400 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5400 / 900 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-900-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 900 ha cây trồng, thu được 6300 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 6300 / 900 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-900-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 900 ha cây trồng, thu được 7200 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 7200 / 900 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-950-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 950 ha cây trồng, thu được 1900 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 1900 / 950 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-950-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 950 ha cây trồng, thu được 2850 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2850 / 950 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-950-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 950 ha cây trồng, thu được 3800 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3800 / 950 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-950-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 950 ha cây trồng, thu được 4750 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha",
+      "5 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4750 / 950 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-950-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 950 ha cây trồng, thu được 5700 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5700 / 950 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-950-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 950 ha cây trồng, thu được 6650 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 6650 / 950 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-950-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 950 ha cây trồng, thu được 7600 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 7600 / 950 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-1000-2",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 1000 ha cây trồng, thu được 2000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "3 tấn/ha",
+      "1 tấn/ha",
+      "4 tấn/ha",
+      "2 tấn/ha"
+    ],
+    "correctAnswer": "2 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 2000 / 1000 = 2 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-1000-3",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 1000 ha cây trồng, thu được 3000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "2 tấn/ha",
+      "6 tấn/ha",
+      "3 tấn/ha",
+      "4 tấn/ha"
+    ],
+    "correctAnswer": "3 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 3000 / 1000 = 3 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-1000-4",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 1000 ha cây trồng, thu được 4000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "8 tấn/ha",
+      "4 tấn/ha",
+      "5 tấn/ha",
+      "3 tấn/ha"
+    ],
+    "correctAnswer": "4 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 4000 / 1000 = 4 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-1000-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Một vùng có 1000 ha cây trồng, thu được 5000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "5 tấn/ha",
+      "6 tấn/ha",
+      "4 tấn/ha",
+      "10 tấn/ha"
+    ],
+    "correctAnswer": "5 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 5000 / 1000 = 5 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-1000-6",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 1000 ha cây trồng, thu được 6000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "7 tấn/ha",
+      "5 tấn/ha",
+      "12 tấn/ha",
+      "6 tấn/ha"
+    ],
+    "correctAnswer": "6 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 6000 / 1000 = 6 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-1000-7",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Một vùng có 1000 ha cây trồng, thu được 7000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "6 tấn/ha",
+      "14 tấn/ha",
+      "7 tấn/ha",
+      "8 tấn/ha"
+    ],
+    "correctAnswer": "7 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 7000 / 1000 = 7 tấn/ha."
+  },
+  {
+    "id": "geo-economic-yield-1000-8",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Một vùng có 1000 ha cây trồng, thu được 8000 tấn sản phẩm. Năng suất trung bình là bao nhiêu tấn/ha?",
+    "answers": [
+      "16 tấn/ha",
+      "8 tấn/ha",
+      "9 tấn/ha",
+      "7 tấn/ha"
+    ],
+    "correctAnswer": "8 tấn/ha",
+    "explanation": "Năng suất = sản lượng / diện tích = 8000 / 1000 = 8 tấn/ha."
+  },
+  {
+    "id": "geo-economic-freight-10-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "450 tấn.km",
+      "60 tấn.km",
+      "500 tấn.km",
+      "550 tấn.km"
+    ],
+    "correctAnswer": "500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 50 = 500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "900 tấn.km",
+      "110 tấn.km",
+      "1000 tấn.km",
+      "1100 tấn.km"
+    ],
+    "correctAnswer": "1000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 100 = 1000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "160 tấn.km",
+      "1500 tấn.km",
+      "1650 tấn.km",
+      "1350 tấn.km"
+    ],
+    "correctAnswer": "1500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 150 = 1500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "210 tấn.km",
+      "2000 tấn.km",
+      "2200 tấn.km",
+      "1800 tấn.km"
+    ],
+    "correctAnswer": "2000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 200 = 2000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "2250 tấn.km",
+      "260 tấn.km",
+      "2500 tấn.km",
+      "2750 tấn.km"
+    ],
+    "correctAnswer": "2500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 250 = 2500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "3000 tấn.km",
+      "3300 tấn.km",
+      "2700 tấn.km",
+      "310 tấn.km"
+    ],
+    "correctAnswer": "3000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 300 = 3000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "3850 tấn.km",
+      "3150 tấn.km",
+      "360 tấn.km",
+      "3500 tấn.km"
+    ],
+    "correctAnswer": "3500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 350 = 3500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4400 tấn.km",
+      "3600 tấn.km",
+      "410 tấn.km",
+      "4000 tấn.km"
+    ],
+    "correctAnswer": "4000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 400 = 4000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4500 tấn.km",
+      "4950 tấn.km",
+      "4050 tấn.km",
+      "460 tấn.km"
+    ],
+    "correctAnswer": "4500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 450 = 4500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-10-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 10 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4500 tấn.km",
+      "510 tấn.km",
+      "5000 tấn.km",
+      "5500 tấn.km"
+    ],
+    "correctAnswer": "5000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 10 × 500 = 5000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "70 tấn.km",
+      "1000 tấn.km",
+      "1050 tấn.km",
+      "950 tấn.km"
+    ],
+    "correctAnswer": "1000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 50 = 1000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "2100 tấn.km",
+      "1900 tấn.km",
+      "120 tấn.km",
+      "2000 tấn.km"
+    ],
+    "correctAnswer": "2000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 100 = 2000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "3000 tấn.km",
+      "3150 tấn.km",
+      "2850 tấn.km",
+      "170 tấn.km"
+    ],
+    "correctAnswer": "3000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 150 = 3000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4000 tấn.km",
+      "4200 tấn.km",
+      "3800 tấn.km",
+      "220 tấn.km"
+    ],
+    "correctAnswer": "4000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 200 = 4000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "5250 tấn.km",
+      "4750 tấn.km",
+      "270 tấn.km",
+      "5000 tấn.km"
+    ],
+    "correctAnswer": "5000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 250 = 5000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "320 tấn.km",
+      "6000 tấn.km",
+      "6300 tấn.km",
+      "5700 tấn.km"
+    ],
+    "correctAnswer": "6000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 300 = 6000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "6650 tấn.km",
+      "370 tấn.km",
+      "7000 tấn.km",
+      "7350 tấn.km"
+    ],
+    "correctAnswer": "7000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 350 = 7000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "7600 tấn.km",
+      "420 tấn.km",
+      "8000 tấn.km",
+      "8400 tấn.km"
+    ],
+    "correctAnswer": "8000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 400 = 8000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "470 tấn.km",
+      "9000 tấn.km",
+      "9450 tấn.km",
+      "8550 tấn.km"
+    ],
+    "correctAnswer": "9000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 450 = 9000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-20-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 20 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "10500 tấn.km",
+      "9500 tấn.km",
+      "520 tấn.km",
+      "10000 tấn.km"
+    ],
+    "correctAnswer": "10000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 20 × 500 = 10000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "1500 tấn.km",
+      "1550 tấn.km",
+      "1450 tấn.km",
+      "80 tấn.km"
+    ],
+    "correctAnswer": "1500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 50 = 1500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "3000 tấn.km",
+      "3100 tấn.km",
+      "2900 tấn.km",
+      "130 tấn.km"
+    ],
+    "correctAnswer": "3000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 100 = 3000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4650 tấn.km",
+      "4350 tấn.km",
+      "180 tấn.km",
+      "4500 tấn.km"
+    ],
+    "correctAnswer": "4500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 150 = 4500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "6200 tấn.km",
+      "5800 tấn.km",
+      "230 tấn.km",
+      "6000 tấn.km"
+    ],
+    "correctAnswer": "6000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 200 = 6000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "7500 tấn.km",
+      "7750 tấn.km",
+      "7250 tấn.km",
+      "280 tấn.km"
+    ],
+    "correctAnswer": "7500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 250 = 7500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "8700 tấn.km",
+      "330 tấn.km",
+      "9000 tấn.km",
+      "9300 tấn.km"
+    ],
+    "correctAnswer": "9000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 300 = 9000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "380 tấn.km",
+      "10500 tấn.km",
+      "10850 tấn.km",
+      "10150 tấn.km"
+    ],
+    "correctAnswer": "10500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 350 = 10500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "430 tấn.km",
+      "12000 tấn.km",
+      "12400 tấn.km",
+      "11600 tấn.km"
+    ],
+    "correctAnswer": "12000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 400 = 12000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "13050 tấn.km",
+      "480 tấn.km",
+      "13500 tấn.km",
+      "13950 tấn.km"
+    ],
+    "correctAnswer": "13500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 450 = 13500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-30-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 30 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "15000 tấn.km",
+      "15500 tấn.km",
+      "14500 tấn.km",
+      "530 tấn.km"
+    ],
+    "correctAnswer": "15000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 30 × 500 = 15000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "2050 tấn.km",
+      "1950 tấn.km",
+      "90 tấn.km",
+      "2000 tấn.km"
+    ],
+    "correctAnswer": "2000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 50 = 2000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "140 tấn.km",
+      "4000 tấn.km",
+      "4100 tấn.km",
+      "3900 tấn.km"
+    ],
+    "correctAnswer": "4000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 100 = 4000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "5850 tấn.km",
+      "190 tấn.km",
+      "6000 tấn.km",
+      "6150 tấn.km"
+    ],
+    "correctAnswer": "6000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 150 = 6000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "7800 tấn.km",
+      "240 tấn.km",
+      "8000 tấn.km",
+      "8200 tấn.km"
+    ],
+    "correctAnswer": "8000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 200 = 8000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "290 tấn.km",
+      "10000 tấn.km",
+      "10250 tấn.km",
+      "9750 tấn.km"
+    ],
+    "correctAnswer": "10000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 250 = 10000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "12300 tấn.km",
+      "11700 tấn.km",
+      "340 tấn.km",
+      "12000 tấn.km"
+    ],
+    "correctAnswer": "12000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 300 = 12000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "14000 tấn.km",
+      "14350 tấn.km",
+      "13650 tấn.km",
+      "390 tấn.km"
+    ],
+    "correctAnswer": "14000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 350 = 14000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "16000 tấn.km",
+      "16400 tấn.km",
+      "15600 tấn.km",
+      "440 tấn.km"
+    ],
+    "correctAnswer": "16000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 400 = 16000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "18450 tấn.km",
+      "17550 tấn.km",
+      "490 tấn.km",
+      "18000 tấn.km"
+    ],
+    "correctAnswer": "18000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 450 = 18000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-40-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 40 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "540 tấn.km",
+      "20000 tấn.km",
+      "20500 tấn.km",
+      "19500 tấn.km"
+    ],
+    "correctAnswer": "20000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 40 × 500 = 20000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "2450 tấn.km",
+      "100 tấn.km",
+      "2500 tấn.km",
+      "2550 tấn.km"
+    ],
+    "correctAnswer": "2500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 50 = 2500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4900 tấn.km",
+      "150 tấn.km",
+      "5000 tấn.km",
+      "5100 tấn.km"
+    ],
+    "correctAnswer": "5000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 100 = 5000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "200 tấn.km",
+      "7500 tấn.km",
+      "7650 tấn.km",
+      "7350 tấn.km"
+    ],
+    "correctAnswer": "7500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 150 = 7500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "250 tấn.km",
+      "10000 tấn.km",
+      "10200 tấn.km",
+      "9800 tấn.km"
+    ],
+    "correctAnswer": "10000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 200 = 10000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "12250 tấn.km",
+      "300 tấn.km",
+      "12500 tấn.km",
+      "12750 tấn.km"
+    ],
+    "correctAnswer": "12500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 250 = 12500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "15000 tấn.km",
+      "15300 tấn.km",
+      "14700 tấn.km",
+      "350 tấn.km"
+    ],
+    "correctAnswer": "15000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 300 = 15000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "17850 tấn.km",
+      "17150 tấn.km",
+      "400 tấn.km",
+      "17500 tấn.km"
+    ],
+    "correctAnswer": "17500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 350 = 17500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "20400 tấn.km",
+      "19600 tấn.km",
+      "450 tấn.km",
+      "20000 tấn.km"
+    ],
+    "correctAnswer": "20000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 400 = 20000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "22500 tấn.km",
+      "22950 tấn.km",
+      "22050 tấn.km",
+      "500 tấn.km"
+    ],
+    "correctAnswer": "22500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 450 = 22500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-50-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 50 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "24500 tấn.km",
+      "550 tấn.km",
+      "25000 tấn.km",
+      "25500 tấn.km"
+    ],
+    "correctAnswer": "25000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 50 × 500 = 25000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "110 tấn.km",
+      "3000 tấn.km",
+      "3050 tấn.km",
+      "2950 tấn.km"
+    ],
+    "correctAnswer": "3000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 50 = 3000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "6100 tấn.km",
+      "5900 tấn.km",
+      "160 tấn.km",
+      "6000 tấn.km"
+    ],
+    "correctAnswer": "6000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 100 = 6000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "9000 tấn.km",
+      "9150 tấn.km",
+      "8850 tấn.km",
+      "210 tấn.km"
+    ],
+    "correctAnswer": "9000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 150 = 9000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "12000 tấn.km",
+      "12200 tấn.km",
+      "11800 tấn.km",
+      "260 tấn.km"
+    ],
+    "correctAnswer": "12000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 200 = 12000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "15250 tấn.km",
+      "14750 tấn.km",
+      "310 tấn.km",
+      "15000 tấn.km"
+    ],
+    "correctAnswer": "15000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 250 = 15000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "360 tấn.km",
+      "18000 tấn.km",
+      "18300 tấn.km",
+      "17700 tấn.km"
+    ],
+    "correctAnswer": "18000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 300 = 18000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "20650 tấn.km",
+      "410 tấn.km",
+      "21000 tấn.km",
+      "21350 tấn.km"
+    ],
+    "correctAnswer": "21000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 350 = 21000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "23600 tấn.km",
+      "460 tấn.km",
+      "24000 tấn.km",
+      "24400 tấn.km"
+    ],
+    "correctAnswer": "24000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 400 = 24000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "510 tấn.km",
+      "27000 tấn.km",
+      "27450 tấn.km",
+      "26550 tấn.km"
+    ],
+    "correctAnswer": "27000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 450 = 27000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-60-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 60 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "30500 tấn.km",
+      "29500 tấn.km",
+      "560 tấn.km",
+      "30000 tấn.km"
+    ],
+    "correctAnswer": "30000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 60 × 500 = 30000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "3500 tấn.km",
+      "3550 tấn.km",
+      "3450 tấn.km",
+      "120 tấn.km"
+    ],
+    "correctAnswer": "3500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 50 = 3500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "7000 tấn.km",
+      "7100 tấn.km",
+      "6900 tấn.km",
+      "170 tấn.km"
+    ],
+    "correctAnswer": "7000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 100 = 7000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "10650 tấn.km",
+      "10350 tấn.km",
+      "220 tấn.km",
+      "10500 tấn.km"
+    ],
+    "correctAnswer": "10500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 150 = 10500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "14200 tấn.km",
+      "13800 tấn.km",
+      "270 tấn.km",
+      "14000 tấn.km"
+    ],
+    "correctAnswer": "14000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 200 = 14000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "17500 tấn.km",
+      "17750 tấn.km",
+      "17250 tấn.km",
+      "320 tấn.km"
+    ],
+    "correctAnswer": "17500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 250 = 17500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "20700 tấn.km",
+      "370 tấn.km",
+      "21000 tấn.km",
+      "21300 tấn.km"
+    ],
+    "correctAnswer": "21000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 300 = 21000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "420 tấn.km",
+      "24500 tấn.km",
+      "24850 tấn.km",
+      "24150 tấn.km"
+    ],
+    "correctAnswer": "24500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 350 = 24500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "470 tấn.km",
+      "28000 tấn.km",
+      "28400 tấn.km",
+      "27600 tấn.km"
+    ],
+    "correctAnswer": "28000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 400 = 28000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "31050 tấn.km",
+      "520 tấn.km",
+      "31500 tấn.km",
+      "31950 tấn.km"
+    ],
+    "correctAnswer": "31500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 450 = 31500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-70-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 70 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "35000 tấn.km",
+      "35500 tấn.km",
+      "34500 tấn.km",
+      "570 tấn.km"
+    ],
+    "correctAnswer": "35000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 70 × 500 = 35000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4050 tấn.km",
+      "3950 tấn.km",
+      "130 tấn.km",
+      "4000 tấn.km"
+    ],
+    "correctAnswer": "4000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 50 = 4000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "180 tấn.km",
+      "8000 tấn.km",
+      "8100 tấn.km",
+      "7900 tấn.km"
+    ],
+    "correctAnswer": "8000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 100 = 8000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "11850 tấn.km",
+      "230 tấn.km",
+      "12000 tấn.km",
+      "12150 tấn.km"
+    ],
+    "correctAnswer": "12000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 150 = 12000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "15800 tấn.km",
+      "280 tấn.km",
+      "16000 tấn.km",
+      "16200 tấn.km"
+    ],
+    "correctAnswer": "16000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 200 = 16000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "330 tấn.km",
+      "20000 tấn.km",
+      "20250 tấn.km",
+      "19750 tấn.km"
+    ],
+    "correctAnswer": "20000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 250 = 20000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "24300 tấn.km",
+      "23700 tấn.km",
+      "380 tấn.km",
+      "24000 tấn.km"
+    ],
+    "correctAnswer": "24000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 300 = 24000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "28000 tấn.km",
+      "28350 tấn.km",
+      "27650 tấn.km",
+      "430 tấn.km"
+    ],
+    "correctAnswer": "28000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 350 = 28000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "32000 tấn.km",
+      "32400 tấn.km",
+      "31600 tấn.km",
+      "480 tấn.km"
+    ],
+    "correctAnswer": "32000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 400 = 32000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "36450 tấn.km",
+      "35550 tấn.km",
+      "530 tấn.km",
+      "36000 tấn.km"
+    ],
+    "correctAnswer": "36000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 450 = 36000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-80-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 80 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "580 tấn.km",
+      "40000 tấn.km",
+      "40500 tấn.km",
+      "39500 tấn.km"
+    ],
+    "correctAnswer": "40000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 80 × 500 = 40000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4450 tấn.km",
+      "140 tấn.km",
+      "4500 tấn.km",
+      "4550 tấn.km"
+    ],
+    "correctAnswer": "4500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 50 = 4500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "8900 tấn.km",
+      "190 tấn.km",
+      "9000 tấn.km",
+      "9100 tấn.km"
+    ],
+    "correctAnswer": "9000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 100 = 9000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "240 tấn.km",
+      "13500 tấn.km",
+      "13650 tấn.km",
+      "13350 tấn.km"
+    ],
+    "correctAnswer": "13500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 150 = 13500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "290 tấn.km",
+      "18000 tấn.km",
+      "18200 tấn.km",
+      "17800 tấn.km"
+    ],
+    "correctAnswer": "18000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 200 = 18000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "22250 tấn.km",
+      "340 tấn.km",
+      "22500 tấn.km",
+      "22750 tấn.km"
+    ],
+    "correctAnswer": "22500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 250 = 22500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "27000 tấn.km",
+      "27300 tấn.km",
+      "26700 tấn.km",
+      "390 tấn.km"
+    ],
+    "correctAnswer": "27000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 300 = 27000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "31850 tấn.km",
+      "31150 tấn.km",
+      "440 tấn.km",
+      "31500 tấn.km"
+    ],
+    "correctAnswer": "31500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 350 = 31500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "36400 tấn.km",
+      "35600 tấn.km",
+      "490 tấn.km",
+      "36000 tấn.km"
+    ],
+    "correctAnswer": "36000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 400 = 36000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "40500 tấn.km",
+      "40950 tấn.km",
+      "40050 tấn.km",
+      "540 tấn.km"
+    ],
+    "correctAnswer": "40500 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 450 = 40500 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-90-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 90 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "44500 tấn.km",
+      "590 tấn.km",
+      "45000 tấn.km",
+      "45500 tấn.km"
+    ],
+    "correctAnswer": "45000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 90 × 500 = 45000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 50 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "4950 tấn.km",
+      "150 tấn.km",
+      "5000 tấn.km",
+      "5050 tấn.km"
+    ],
+    "correctAnswer": "5000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 50 = 5000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-100",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 100 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "9900 tấn.km",
+      "200 tấn.km",
+      "10000 tấn.km",
+      "10100 tấn.km"
+    ],
+    "correctAnswer": "10000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 100 = 10000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-150",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 150 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "250 tấn.km",
+      "15000 tấn.km",
+      "15150 tấn.km",
+      "14850 tấn.km"
+    ],
+    "correctAnswer": "15000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 150 = 15000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-200",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 200 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "300 tấn.km",
+      "20000 tấn.km",
+      "20200 tấn.km",
+      "19800 tấn.km"
+    ],
+    "correctAnswer": "20000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 200 = 20000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-250",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 250 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "24750 tấn.km",
+      "350 tấn.km",
+      "25000 tấn.km",
+      "25250 tấn.km"
+    ],
+    "correctAnswer": "25000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 250 = 25000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-300",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 300 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "30000 tấn.km",
+      "30300 tấn.km",
+      "29700 tấn.km",
+      "400 tấn.km"
+    ],
+    "correctAnswer": "30000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 300 = 30000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-350",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 350 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "35350 tấn.km",
+      "34650 tấn.km",
+      "450 tấn.km",
+      "35000 tấn.km"
+    ],
+    "correctAnswer": "35000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 350 = 35000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-400",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 400 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "40400 tấn.km",
+      "39600 tấn.km",
+      "500 tấn.km",
+      "40000 tấn.km"
+    ],
+    "correctAnswer": "40000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 400 = 40000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-450",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 450 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "45000 tấn.km",
+      "45450 tấn.km",
+      "44550 tấn.km",
+      "550 tấn.km"
+    ],
+    "correctAnswer": "45000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 450 = 45000 tấn.km."
+  },
+  {
+    "id": "geo-economic-freight-100-500",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Vận chuyển 100 tấn hàng trên quãng đường 500 km. Khối lượng luân chuyển là bao nhiêu tấn.km?",
+    "answers": [
+      "49500 tấn.km",
+      "600 tấn.km",
+      "50000 tấn.km",
+      "50500 tấn.km"
+    ],
+    "correctAnswer": "50000 tấn.km",
+    "explanation": "Khối lượng luân chuyển = khối lượng hàng × quãng đường = 100 × 500 = 50000 tấn.km."
+  },
+  {
+    "id": "geo-economic-growth-100-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "105 nghìn tấn",
+      "110 nghìn tấn",
+      "95 nghìn tấn",
+      "210 nghìn tấn"
+    ],
+    "correctAnswer": "105 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 5/100 = 5. Sản lượng mới = 100 + 5 = 105 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "110 nghìn tấn",
+      "120 nghìn tấn",
+      "90 nghìn tấn",
+      "220 nghìn tấn"
+    ],
+    "correctAnswer": "110 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 10/100 = 10. Sản lượng mới = 100 + 10 = 110 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "230 nghìn tấn",
+      "115 nghìn tấn",
+      "130 nghìn tấn",
+      "85 nghìn tấn"
+    ],
+    "correctAnswer": "115 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 15/100 = 15. Sản lượng mới = 100 + 15 = 115 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "240 nghìn tấn",
+      "120 nghìn tấn",
+      "140 nghìn tấn",
+      "80 nghìn tấn"
+    ],
+    "correctAnswer": "120 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 20/100 = 20. Sản lượng mới = 100 + 20 = 120 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "125 nghìn tấn",
+      "150 nghìn tấn",
+      "75 nghìn tấn",
+      "250 nghìn tấn"
+    ],
+    "correctAnswer": "125 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 25/100 = 25. Sản lượng mới = 100 + 25 = 125 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "70 nghìn tấn",
+      "260 nghìn tấn",
+      "130 nghìn tấn",
+      "160 nghìn tấn"
+    ],
+    "correctAnswer": "130 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 30/100 = 30. Sản lượng mới = 100 + 30 = 130 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "170 nghìn tấn",
+      "65 nghìn tấn",
+      "270 nghìn tấn",
+      "135 nghìn tấn"
+    ],
+    "correctAnswer": "135 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 35/100 = 35. Sản lượng mới = 100 + 35 = 135 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "180 nghìn tấn",
+      "60 nghìn tấn",
+      "280 nghìn tấn",
+      "140 nghìn tấn"
+    ],
+    "correctAnswer": "140 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 40/100 = 40. Sản lượng mới = 100 + 40 = 140 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "55 nghìn tấn",
+      "290 nghìn tấn",
+      "145 nghìn tấn",
+      "190 nghìn tấn"
+    ],
+    "correctAnswer": "145 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 45/100 = 45. Sản lượng mới = 100 + 45 = 145 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-100-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 100 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "150 nghìn tấn",
+      "200 nghìn tấn",
+      "50 nghìn tấn",
+      "300 nghìn tấn"
+    ],
+    "correctAnswer": "150 nghìn tấn",
+    "explanation": "Mức tăng = 100 × 50/100 = 50. Sản lượng mới = 100 + 50 = 150 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "205 nghìn tấn",
+      "220 nghìn tấn",
+      "190 nghìn tấn",
+      "210 nghìn tấn"
+    ],
+    "correctAnswer": "210 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 5/100 = 10. Sản lượng mới = 200 + 10 = 210 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "180 nghìn tấn",
+      "220 nghìn tấn",
+      "210 nghìn tấn",
+      "240 nghìn tấn"
+    ],
+    "correctAnswer": "220 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 10/100 = 20. Sản lượng mới = 200 + 20 = 220 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "230 nghìn tấn",
+      "215 nghìn tấn",
+      "260 nghìn tấn",
+      "170 nghìn tấn"
+    ],
+    "correctAnswer": "230 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 15/100 = 30. Sản lượng mới = 200 + 30 = 230 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "240 nghìn tấn",
+      "220 nghìn tấn",
+      "280 nghìn tấn",
+      "160 nghìn tấn"
+    ],
+    "correctAnswer": "240 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 20/100 = 40. Sản lượng mới = 200 + 40 = 240 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "150 nghìn tấn",
+      "250 nghìn tấn",
+      "225 nghìn tấn",
+      "300 nghìn tấn"
+    ],
+    "correctAnswer": "250 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 25/100 = 50. Sản lượng mới = 200 + 50 = 250 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "230 nghìn tấn",
+      "320 nghìn tấn",
+      "140 nghìn tấn",
+      "260 nghìn tấn"
+    ],
+    "correctAnswer": "260 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 30/100 = 60. Sản lượng mới = 200 + 60 = 260 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "340 nghìn tấn",
+      "130 nghìn tấn",
+      "270 nghìn tấn",
+      "235 nghìn tấn"
+    ],
+    "correctAnswer": "270 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 35/100 = 70. Sản lượng mới = 200 + 70 = 270 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "360 nghìn tấn",
+      "120 nghìn tấn",
+      "280 nghìn tấn",
+      "240 nghìn tấn"
+    ],
+    "correctAnswer": "280 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 40/100 = 80. Sản lượng mới = 200 + 80 = 280 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "245 nghìn tấn",
+      "380 nghìn tấn",
+      "110 nghìn tấn",
+      "290 nghìn tấn"
+    ],
+    "correctAnswer": "290 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 45/100 = 90. Sản lượng mới = 200 + 90 = 290 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-200-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 200 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "100 nghìn tấn",
+      "300 nghìn tấn",
+      "250 nghìn tấn",
+      "400 nghìn tấn"
+    ],
+    "correctAnswer": "300 nghìn tấn",
+    "explanation": "Mức tăng = 200 × 50/100 = 100. Sản lượng mới = 200 + 100 = 300 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "330 nghìn tấn",
+      "285 nghìn tấn",
+      "315 nghìn tấn",
+      "305 nghìn tấn"
+    ],
+    "correctAnswer": "315 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 5/100 = 15. Sản lượng mới = 300 + 15 = 315 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "360 nghìn tấn",
+      "270 nghìn tấn",
+      "330 nghìn tấn",
+      "310 nghìn tấn"
+    ],
+    "correctAnswer": "330 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 10/100 = 30. Sản lượng mới = 300 + 30 = 330 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "315 nghìn tấn",
+      "390 nghìn tấn",
+      "255 nghìn tấn",
+      "345 nghìn tấn"
+    ],
+    "correctAnswer": "345 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 15/100 = 45. Sản lượng mới = 300 + 45 = 345 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "320 nghìn tấn",
+      "420 nghìn tấn",
+      "240 nghìn tấn",
+      "360 nghìn tấn"
+    ],
+    "correctAnswer": "360 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 20/100 = 60. Sản lượng mới = 300 + 60 = 360 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "450 nghìn tấn",
+      "225 nghìn tấn",
+      "375 nghìn tấn",
+      "325 nghìn tấn"
+    ],
+    "correctAnswer": "375 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 25/100 = 75. Sản lượng mới = 300 + 75 = 375 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "390 nghìn tấn",
+      "330 nghìn tấn",
+      "480 nghìn tấn",
+      "210 nghìn tấn"
+    ],
+    "correctAnswer": "390 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 30/100 = 90. Sản lượng mới = 300 + 90 = 390 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "195 nghìn tấn",
+      "405 nghìn tấn",
+      "335 nghìn tấn",
+      "510 nghìn tấn"
+    ],
+    "correctAnswer": "405 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 35/100 = 105. Sản lượng mới = 300 + 105 = 405 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "180 nghìn tấn",
+      "420 nghìn tấn",
+      "340 nghìn tấn",
+      "540 nghìn tấn"
+    ],
+    "correctAnswer": "420 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 40/100 = 120. Sản lượng mới = 300 + 120 = 420 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "435 nghìn tấn",
+      "345 nghìn tấn",
+      "570 nghìn tấn",
+      "165 nghìn tấn"
+    ],
+    "correctAnswer": "435 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 45/100 = 135. Sản lượng mới = 300 + 135 = 435 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-300-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 300 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "600 nghìn tấn",
+      "150 nghìn tấn",
+      "450 nghìn tấn",
+      "350 nghìn tấn"
+    ],
+    "correctAnswer": "450 nghìn tấn",
+    "explanation": "Mức tăng = 300 × 50/100 = 150. Sản lượng mới = 300 + 150 = 450 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "380 nghìn tấn",
+      "420 nghìn tấn",
+      "405 nghìn tấn",
+      "440 nghìn tấn"
+    ],
+    "correctAnswer": "420 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 5/100 = 20. Sản lượng mới = 400 + 20 = 420 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "410 nghìn tấn",
+      "480 nghìn tấn",
+      "360 nghìn tấn",
+      "440 nghìn tấn"
+    ],
+    "correctAnswer": "440 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 10/100 = 40. Sản lượng mới = 400 + 40 = 440 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "520 nghìn tấn",
+      "340 nghìn tấn",
+      "460 nghìn tấn",
+      "415 nghìn tấn"
+    ],
+    "correctAnswer": "460 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 15/100 = 60. Sản lượng mới = 400 + 60 = 460 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "560 nghìn tấn",
+      "320 nghìn tấn",
+      "480 nghìn tấn",
+      "420 nghìn tấn"
+    ],
+    "correctAnswer": "480 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 20/100 = 80. Sản lượng mới = 400 + 80 = 480 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "425 nghìn tấn",
+      "600 nghìn tấn",
+      "300 nghìn tấn",
+      "500 nghìn tấn"
+    ],
+    "correctAnswer": "500 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 25/100 = 100. Sản lượng mới = 400 + 100 = 500 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "280 nghìn tấn",
+      "520 nghìn tấn",
+      "430 nghìn tấn",
+      "640 nghìn tấn"
+    ],
+    "correctAnswer": "520 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 30/100 = 120. Sản lượng mới = 400 + 120 = 520 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "540 nghìn tấn",
+      "435 nghìn tấn",
+      "680 nghìn tấn",
+      "260 nghìn tấn"
+    ],
+    "correctAnswer": "540 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 35/100 = 140. Sản lượng mới = 400 + 140 = 540 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "560 nghìn tấn",
+      "440 nghìn tấn",
+      "720 nghìn tấn",
+      "240 nghìn tấn"
+    ],
+    "correctAnswer": "560 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 40/100 = 160. Sản lượng mới = 400 + 160 = 560 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "220 nghìn tấn",
+      "580 nghìn tấn",
+      "445 nghìn tấn",
+      "760 nghìn tấn"
+    ],
+    "correctAnswer": "580 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 45/100 = 180. Sản lượng mới = 400 + 180 = 580 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-400-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 400 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "450 nghìn tấn",
+      "800 nghìn tấn",
+      "200 nghìn tấn",
+      "600 nghìn tấn"
+    ],
+    "correctAnswer": "600 nghìn tấn",
+    "explanation": "Mức tăng = 400 × 50/100 = 200. Sản lượng mới = 400 + 200 = 600 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "525 nghìn tấn",
+      "505 nghìn tấn",
+      "550 nghìn tấn",
+      "475 nghìn tấn"
+    ],
+    "correctAnswer": "525 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 5/100 = 25. Sản lượng mới = 500 + 25 = 525 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "550 nghìn tấn",
+      "510 nghìn tấn",
+      "600 nghìn tấn",
+      "450 nghìn tấn"
+    ],
+    "correctAnswer": "550 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 10/100 = 50. Sản lượng mới = 500 + 50 = 550 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "425 nghìn tấn",
+      "575 nghìn tấn",
+      "515 nghìn tấn",
+      "650 nghìn tấn"
+    ],
+    "correctAnswer": "575 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 15/100 = 75. Sản lượng mới = 500 + 75 = 575 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "400 nghìn tấn",
+      "600 nghìn tấn",
+      "520 nghìn tấn",
+      "700 nghìn tấn"
+    ],
+    "correctAnswer": "600 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 20/100 = 100. Sản lượng mới = 500 + 100 = 600 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "625 nghìn tấn",
+      "525 nghìn tấn",
+      "750 nghìn tấn",
+      "375 nghìn tấn"
+    ],
+    "correctAnswer": "625 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 25/100 = 125. Sản lượng mới = 500 + 125 = 625 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "800 nghìn tấn",
+      "350 nghìn tấn",
+      "650 nghìn tấn",
+      "530 nghìn tấn"
+    ],
+    "correctAnswer": "650 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 30/100 = 150. Sản lượng mới = 500 + 150 = 650 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "535 nghìn tấn",
+      "850 nghìn tấn",
+      "325 nghìn tấn",
+      "675 nghìn tấn"
+    ],
+    "correctAnswer": "675 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 35/100 = 175. Sản lượng mới = 500 + 175 = 675 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "540 nghìn tấn",
+      "900 nghìn tấn",
+      "300 nghìn tấn",
+      "700 nghìn tấn"
+    ],
+    "correctAnswer": "700 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 40/100 = 200. Sản lượng mới = 500 + 200 = 700 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "950 nghìn tấn",
+      "275 nghìn tấn",
+      "725 nghìn tấn",
+      "545 nghìn tấn"
+    ],
+    "correctAnswer": "725 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 45/100 = 225. Sản lượng mới = 500 + 225 = 725 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-500-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 500 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "750 nghìn tấn",
+      "550 nghìn tấn",
+      "1000 nghìn tấn",
+      "250 nghìn tấn"
+    ],
+    "correctAnswer": "750 nghìn tấn",
+    "explanation": "Mức tăng = 500 × 50/100 = 250. Sản lượng mới = 500 + 250 = 750 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "605 nghìn tấn",
+      "660 nghìn tấn",
+      "570 nghìn tấn",
+      "630 nghìn tấn"
+    ],
+    "correctAnswer": "630 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 5/100 = 30. Sản lượng mới = 600 + 30 = 630 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "540 nghìn tấn",
+      "660 nghìn tấn",
+      "610 nghìn tấn",
+      "720 nghìn tấn"
+    ],
+    "correctAnswer": "660 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 10/100 = 60. Sản lượng mới = 600 + 60 = 660 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "690 nghìn tấn",
+      "615 nghìn tấn",
+      "780 nghìn tấn",
+      "510 nghìn tấn"
+    ],
+    "correctAnswer": "690 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 15/100 = 90. Sản lượng mới = 600 + 90 = 690 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "720 nghìn tấn",
+      "620 nghìn tấn",
+      "840 nghìn tấn",
+      "480 nghìn tấn"
+    ],
+    "correctAnswer": "720 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 20/100 = 120. Sản lượng mới = 600 + 120 = 720 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "450 nghìn tấn",
+      "750 nghìn tấn",
+      "625 nghìn tấn",
+      "900 nghìn tấn"
+    ],
+    "correctAnswer": "750 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 25/100 = 150. Sản lượng mới = 600 + 150 = 750 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "630 nghìn tấn",
+      "960 nghìn tấn",
+      "420 nghìn tấn",
+      "780 nghìn tấn"
+    ],
+    "correctAnswer": "780 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 30/100 = 180. Sản lượng mới = 600 + 180 = 780 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1020 nghìn tấn",
+      "390 nghìn tấn",
+      "810 nghìn tấn",
+      "635 nghìn tấn"
+    ],
+    "correctAnswer": "810 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 35/100 = 210. Sản lượng mới = 600 + 210 = 810 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1080 nghìn tấn",
+      "360 nghìn tấn",
+      "840 nghìn tấn",
+      "640 nghìn tấn"
+    ],
+    "correctAnswer": "840 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 40/100 = 240. Sản lượng mới = 600 + 240 = 840 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "645 nghìn tấn",
+      "1140 nghìn tấn",
+      "330 nghìn tấn",
+      "870 nghìn tấn"
+    ],
+    "correctAnswer": "870 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 45/100 = 270. Sản lượng mới = 600 + 270 = 870 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-600-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 600 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "300 nghìn tấn",
+      "900 nghìn tấn",
+      "650 nghìn tấn",
+      "1200 nghìn tấn"
+    ],
+    "correctAnswer": "900 nghìn tấn",
+    "explanation": "Mức tăng = 600 × 50/100 = 300. Sản lượng mới = 600 + 300 = 900 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "770 nghìn tấn",
+      "665 nghìn tấn",
+      "735 nghìn tấn",
+      "705 nghìn tấn"
+    ],
+    "correctAnswer": "735 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 5/100 = 35. Sản lượng mới = 700 + 35 = 735 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "840 nghìn tấn",
+      "630 nghìn tấn",
+      "770 nghìn tấn",
+      "710 nghìn tấn"
+    ],
+    "correctAnswer": "770 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 10/100 = 70. Sản lượng mới = 700 + 70 = 770 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "715 nghìn tấn",
+      "910 nghìn tấn",
+      "595 nghìn tấn",
+      "805 nghìn tấn"
+    ],
+    "correctAnswer": "805 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 15/100 = 105. Sản lượng mới = 700 + 105 = 805 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "720 nghìn tấn",
+      "980 nghìn tấn",
+      "560 nghìn tấn",
+      "840 nghìn tấn"
+    ],
+    "correctAnswer": "840 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 20/100 = 140. Sản lượng mới = 700 + 140 = 840 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1050 nghìn tấn",
+      "525 nghìn tấn",
+      "875 nghìn tấn",
+      "725 nghìn tấn"
+    ],
+    "correctAnswer": "875 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 25/100 = 175. Sản lượng mới = 700 + 175 = 875 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "910 nghìn tấn",
+      "730 nghìn tấn",
+      "1120 nghìn tấn",
+      "490 nghìn tấn"
+    ],
+    "correctAnswer": "910 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 30/100 = 210. Sản lượng mới = 700 + 210 = 910 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "455 nghìn tấn",
+      "945 nghìn tấn",
+      "735 nghìn tấn",
+      "1190 nghìn tấn"
+    ],
+    "correctAnswer": "945 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 35/100 = 245. Sản lượng mới = 700 + 245 = 945 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "420 nghìn tấn",
+      "980 nghìn tấn",
+      "740 nghìn tấn",
+      "1260 nghìn tấn"
+    ],
+    "correctAnswer": "980 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 40/100 = 280. Sản lượng mới = 700 + 280 = 980 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1015 nghìn tấn",
+      "745 nghìn tấn",
+      "1330 nghìn tấn",
+      "385 nghìn tấn"
+    ],
+    "correctAnswer": "1015 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 45/100 = 315. Sản lượng mới = 700 + 315 = 1015 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-700-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 700 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1400 nghìn tấn",
+      "350 nghìn tấn",
+      "1050 nghìn tấn",
+      "750 nghìn tấn"
+    ],
+    "correctAnswer": "1050 nghìn tấn",
+    "explanation": "Mức tăng = 700 × 50/100 = 350. Sản lượng mới = 700 + 350 = 1050 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "760 nghìn tấn",
+      "840 nghìn tấn",
+      "805 nghìn tấn",
+      "880 nghìn tấn"
+    ],
+    "correctAnswer": "840 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 5/100 = 40. Sản lượng mới = 800 + 40 = 840 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "810 nghìn tấn",
+      "960 nghìn tấn",
+      "720 nghìn tấn",
+      "880 nghìn tấn"
+    ],
+    "correctAnswer": "880 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 10/100 = 80. Sản lượng mới = 800 + 80 = 880 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1040 nghìn tấn",
+      "680 nghìn tấn",
+      "920 nghìn tấn",
+      "815 nghìn tấn"
+    ],
+    "correctAnswer": "920 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 15/100 = 120. Sản lượng mới = 800 + 120 = 920 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1120 nghìn tấn",
+      "640 nghìn tấn",
+      "960 nghìn tấn",
+      "820 nghìn tấn"
+    ],
+    "correctAnswer": "960 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 20/100 = 160. Sản lượng mới = 800 + 160 = 960 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "825 nghìn tấn",
+      "1200 nghìn tấn",
+      "600 nghìn tấn",
+      "1000 nghìn tấn"
+    ],
+    "correctAnswer": "1000 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 25/100 = 200. Sản lượng mới = 800 + 200 = 1000 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "560 nghìn tấn",
+      "1040 nghìn tấn",
+      "830 nghìn tấn",
+      "1280 nghìn tấn"
+    ],
+    "correctAnswer": "1040 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 30/100 = 240. Sản lượng mới = 800 + 240 = 1040 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1080 nghìn tấn",
+      "835 nghìn tấn",
+      "1360 nghìn tấn",
+      "520 nghìn tấn"
+    ],
+    "correctAnswer": "1080 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 35/100 = 280. Sản lượng mới = 800 + 280 = 1080 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1120 nghìn tấn",
+      "840 nghìn tấn",
+      "1440 nghìn tấn",
+      "480 nghìn tấn"
+    ],
+    "correctAnswer": "1120 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 40/100 = 320. Sản lượng mới = 800 + 320 = 1120 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "440 nghìn tấn",
+      "1160 nghìn tấn",
+      "845 nghìn tấn",
+      "1520 nghìn tấn"
+    ],
+    "correctAnswer": "1160 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 45/100 = 360. Sản lượng mới = 800 + 360 = 1160 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-800-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 800 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "850 nghìn tấn",
+      "1600 nghìn tấn",
+      "400 nghìn tấn",
+      "1200 nghìn tấn"
+    ],
+    "correctAnswer": "1200 nghìn tấn",
+    "explanation": "Mức tăng = 800 × 50/100 = 400. Sản lượng mới = 800 + 400 = 1200 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "945 nghìn tấn",
+      "905 nghìn tấn",
+      "990 nghìn tấn",
+      "855 nghìn tấn"
+    ],
+    "correctAnswer": "945 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 5/100 = 45. Sản lượng mới = 900 + 45 = 945 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "990 nghìn tấn",
+      "910 nghìn tấn",
+      "1080 nghìn tấn",
+      "810 nghìn tấn"
+    ],
+    "correctAnswer": "990 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 10/100 = 90. Sản lượng mới = 900 + 90 = 990 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "765 nghìn tấn",
+      "1035 nghìn tấn",
+      "915 nghìn tấn",
+      "1170 nghìn tấn"
+    ],
+    "correctAnswer": "1035 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 15/100 = 135. Sản lượng mới = 900 + 135 = 1035 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "720 nghìn tấn",
+      "1080 nghìn tấn",
+      "920 nghìn tấn",
+      "1260 nghìn tấn"
+    ],
+    "correctAnswer": "1080 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 20/100 = 180. Sản lượng mới = 900 + 180 = 1080 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1125 nghìn tấn",
+      "925 nghìn tấn",
+      "1350 nghìn tấn",
+      "675 nghìn tấn"
+    ],
+    "correctAnswer": "1125 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 25/100 = 225. Sản lượng mới = 900 + 225 = 1125 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1440 nghìn tấn",
+      "630 nghìn tấn",
+      "1170 nghìn tấn",
+      "930 nghìn tấn"
+    ],
+    "correctAnswer": "1170 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 30/100 = 270. Sản lượng mới = 900 + 270 = 1170 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "935 nghìn tấn",
+      "1530 nghìn tấn",
+      "585 nghìn tấn",
+      "1215 nghìn tấn"
+    ],
+    "correctAnswer": "1215 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 35/100 = 315. Sản lượng mới = 900 + 315 = 1215 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "940 nghìn tấn",
+      "1620 nghìn tấn",
+      "540 nghìn tấn",
+      "1260 nghìn tấn"
+    ],
+    "correctAnswer": "1260 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 40/100 = 360. Sản lượng mới = 900 + 360 = 1260 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1710 nghìn tấn",
+      "495 nghìn tấn",
+      "1305 nghìn tấn",
+      "945 nghìn tấn"
+    ],
+    "correctAnswer": "1305 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 45/100 = 405. Sản lượng mới = 900 + 405 = 1305 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-900-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 900 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1350 nghìn tấn",
+      "950 nghìn tấn",
+      "1800 nghìn tấn",
+      "450 nghìn tấn"
+    ],
+    "correctAnswer": "1350 nghìn tấn",
+    "explanation": "Mức tăng = 900 × 50/100 = 450. Sản lượng mới = 900 + 450 = 1350 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-5",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 5%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1050 nghìn tấn",
+      "1005 nghìn tấn",
+      "1100 nghìn tấn",
+      "950 nghìn tấn"
+    ],
+    "correctAnswer": "1050 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 5/100 = 50. Sản lượng mới = 1000 + 50 = 1050 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-10",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 10%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1100 nghìn tấn",
+      "1010 nghìn tấn",
+      "1200 nghìn tấn",
+      "900 nghìn tấn"
+    ],
+    "correctAnswer": "1100 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 10/100 = 100. Sản lượng mới = 1000 + 100 = 1100 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-15",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 15%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "850 nghìn tấn",
+      "1150 nghìn tấn",
+      "1015 nghìn tấn",
+      "1300 nghìn tấn"
+    ],
+    "correctAnswer": "1150 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 15/100 = 150. Sản lượng mới = 1000 + 150 = 1150 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-20",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 20%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "800 nghìn tấn",
+      "1200 nghìn tấn",
+      "1020 nghìn tấn",
+      "1400 nghìn tấn"
+    ],
+    "correctAnswer": "1200 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 20/100 = 200. Sản lượng mới = 1000 + 200 = 1200 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-25",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 25%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1250 nghìn tấn",
+      "1025 nghìn tấn",
+      "1500 nghìn tấn",
+      "750 nghìn tấn"
+    ],
+    "correctAnswer": "1250 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 25/100 = 250. Sản lượng mới = 1000 + 250 = 1250 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-30",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 30%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1600 nghìn tấn",
+      "700 nghìn tấn",
+      "1300 nghìn tấn",
+      "1030 nghìn tấn"
+    ],
+    "correctAnswer": "1300 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 30/100 = 300. Sản lượng mới = 1000 + 300 = 1300 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-35",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "hard",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 35%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1035 nghìn tấn",
+      "1700 nghìn tấn",
+      "650 nghìn tấn",
+      "1350 nghìn tấn"
+    ],
+    "correctAnswer": "1350 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 35/100 = 350. Sản lượng mới = 1000 + 350 = 1350 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-40",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 40%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1040 nghìn tấn",
+      "1800 nghìn tấn",
+      "600 nghìn tấn",
+      "1400 nghìn tấn"
+    ],
+    "correctAnswer": "1400 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 40/100 = 400. Sản lượng mới = 1000 + 400 = 1400 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-45",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "easy",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 45%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1900 nghìn tấn",
+      "550 nghìn tấn",
+      "1450 nghìn tấn",
+      "1045 nghìn tấn"
+    ],
+    "correctAnswer": "1450 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 45/100 = 450. Sản lượng mới = 1000 + 450 = 1450 nghìn tấn."
+  },
+  {
+    "id": "geo-economic-growth-1000-50",
+    "category": "geography",
+    "topic": "economic-geography",
+    "difficulty": "medium",
+    "question": "Sản lượng ban đầu là 1000 nghìn tấn. Nếu tăng 50%, sản lượng mới là bao nhiêu?",
+    "answers": [
+      "1500 nghìn tấn",
+      "1050 nghìn tấn",
+      "2000 nghìn tấn",
+      "500 nghìn tấn"
+    ],
+    "correctAnswer": "1500 nghìn tấn",
+    "explanation": "Mức tăng = 1000 × 50/100 = 500. Sản lượng mới = 1000 + 500 = 1500 nghìn tấn."
+  }
+]

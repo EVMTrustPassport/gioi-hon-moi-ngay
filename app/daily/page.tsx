@@ -2,17 +2,16 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { countries, Country } from "@/data/countries";
+import type { QuizQuestion } from "@/data/questions";
+import geographyQuestions from "@/data/questions/geography/countries-capitals.json";
+import arithmeticQuestions from "@/data/questions/math/arithmetic.json";
 import {
   recordGameResult,
 } from "@/data/playerProfile";
-const TOTAL_QUESTIONS = 10;
-const QUESTION_TIME = 10;
 
-type Question = {
-  correct: Country;
-  answers: Country[];
-};
+const TOTAL_QUESTIONS = 20;
+const QUESTION_TIME = 15;
+
 
 type PlayerStats = {
   xp: number;
@@ -127,55 +126,75 @@ function seededShuffle<T>(
 
   return result;
 }
-
+function shuffleAnswers(
+  question: QuizQuestion,
+  seed: number
+): QuizQuestion {
+  return {
+    ...question,
+    answers: seededShuffle(
+      question.answers,
+      seed
+    ),
+  };
+}
 function createDailyQuestions() {
-  const today =
-    getDateString();
+  const today = getDateString();
+  const baseSeed = createSeed(today);
 
-  const baseSeed =
-    createSeed(today);
+  const geographyPool = (
+    geographyQuestions as QuizQuestion[]
+  ).filter(
+    (question) =>
+      question.difficulty === "easy" &&
+      (
+        question.questionType === "country-from-flag" ||
+        question.questionType === "country-from-capital"
+      )
+  );
 
-  /*
-    Daily Challenge lấy từ tất cả
-    easy + medium + hard.
-  */
+const mathPool = (
+  arithmeticQuestions as QuizQuestion[]
+).filter(
+  (question) => {
+    const text =
+      `${question.question} ${question.correctAnswer}`;
 
-  const dailyCountries =
-    seededShuffle(
-      countries,
-      baseSeed
-    ).slice(
-      0,
-      TOTAL_QUESTIONS
+    const hasMultiplyOrDivide =
+      text.includes("×") ||
+      text.includes("*") ||
+      text.includes("x") ||
+      text.includes("X") ||
+      text.includes("÷") ||
+      text.includes("/");
+
+    return (
+      question.difficulty === "easy" &&
+      !hasMultiplyOrDivide
     );
+  }
+);
 
-  return dailyCountries.map(
-    (correct, index) => {
-      const wrongAnswers =
-        seededShuffle(
-          countries.filter(
-            (country) =>
-              country.code !==
-              correct.code
-          ),
-          baseSeed +
-            index * 1234
-        ).slice(0, 3);
+  const selectedQuestions = [
+    ...seededShuffle(
+      geographyPool,
+      baseSeed
+    ).slice(0, 10),
 
-      return {
-        correct,
+    ...seededShuffle(
+      mathPool,
+      baseSeed + 1000
+    ).slice(0, 10),
+  ];
 
-        answers:
-          seededShuffle(
-            [
-              correct,
-              ...wrongAnswers,
-            ],
-            baseSeed +
-              index * 5678
-          ),
-      };
-    }
+  return seededShuffle(
+    selectedQuestions,
+    baseSeed + 2000
+  ).map((question, index) =>
+    shuffleAnswers(
+      question,
+      baseSeed + index * 5678
+    )
   );
 }
 
@@ -196,10 +215,7 @@ export default function DailyPage() {
   const [questionNumber, setQuestionNumber] =
     useState(0);
 
-  const question: Question =
-    dailyQuestions[
-      questionNumber
-    ];
+const question = dailyQuestions[questionNumber];
 
   const [score, setScore] =
     useState(0);
@@ -364,9 +380,8 @@ export default function DailyPage() {
       answerName
     );
 
-    const isCorrect =
-      answerName ===
-      question.correct.name;
+const isCorrect =
+  answerName === question.correctAnswer;
 
     if (isCorrect) {
       const newStreak =
@@ -587,15 +602,13 @@ export default function DailyPage() {
           newStats
         )
       );
-        recordGameResult({
+      recordGameResult({
         category: "geography",
-        topic: "countries-capitals",
+        topic: undefined,
         score,
-        totalQuestions:
-            dailyQuestions.length,
-        correctAnswers:
-            correctCount,
-        });
+        totalQuestions: dailyQuestions.length,
+        correctAnswers: correctCount,
+      });
       setEarnedXp(
         xpGained
       );
@@ -654,7 +667,7 @@ export default function DailyPage() {
           <div className="mt-7 grid grid-cols-3 gap-3">
             <div className="rounded-2xl bg-slate-800 p-4">
               <div className="text-2xl font-black">
-                10
+                20
               </div>
 
               <div className="text-xs text-slate-400">
@@ -664,7 +677,7 @@ export default function DailyPage() {
 
             <div className="rounded-2xl bg-slate-800 p-4">
               <div className="text-2xl font-black">
-                10s
+                15s
               </div>
 
               <div className="text-xs text-slate-400">
@@ -913,19 +926,19 @@ export default function DailyPage() {
         </div>
 
         <div className="mt-10 text-center">
-        <div className="flex justify-center">
-            <img
-            src={
-                `https://flagcdn.com/w320/` +
-                `${question.correct.code.toLowerCase()}.png`
-            }
-            alt="Quốc kỳ cần nhận diện"
-            className="max-h-48 max-w-full rounded-xl border border-slate-700 object-contain shadow-lg"
-            />
-        </div>
 
-        <h1 className="mt-7 text-xl font-black leading-snug sm:text-2xl">
-            Đây là quốc kỳ của nước nào?
+        {question.image && (
+          <div className="mt-7 flex justify-center">
+            <img
+              src={question.image}
+              alt="Hình minh họa câu hỏi"
+              className="max-h-30 max-w-full rounded-xl border border-slate-700 object-contain shadow-lg"
+            />
+          </div>
+        )}
+
+        <h1 className="mt-7 text-xl font-black leading-snug sm:text-xl">
+          {question.question}
         </h1>
         </div>
 
@@ -933,12 +946,10 @@ export default function DailyPage() {
           {question.answers.map(
             (answer) => {
               const isCorrect =
-                answer.name ===
-                question.correct.name;
+                answer === question.correctAnswer;
 
               const isSelected =
-                selectedAnswer ===
-                answer.name;
+                selectedAnswer === answer;
 
               let style =
                 "bg-slate-800 hover:bg-slate-700";
@@ -961,20 +972,16 @@ export default function DailyPage() {
 
               return (
                 <button
-                  key={
-                    answer.code
-                  }
+                  key={answer}
                   disabled={
                     !!selectedAnswer
                   }
                   onClick={() =>
-                    handleAnswer(
-                      answer.name
-                    )
+                    handleAnswer(answer)
                   }
                   className={`rounded-2xl p-5 text-lg font-bold transition ${style}`}
                 >
-                  {answer.name}
+                  {answer}
                 </button>
               );
             }
@@ -987,8 +994,7 @@ export default function DailyPage() {
       <div className="text-lg font-black text-yellow-400">
         ⏰ Hết giờ!
       </div>
-    ) : selectedAnswer ===
-      question.correct.name ? (
+    ) : selectedAnswer === question.correctAnswer ? (
       <div className="text-lg font-black text-green-400">
         ✅ Chính xác!
       </div>
@@ -1001,19 +1007,21 @@ export default function DailyPage() {
     <div className="mt-3 text-base text-white">
       Đáp án đúng:{" "}
       <strong>
-        {question.correct.name}
+        {question.correctAnswer}
       </strong>
     </div>
 
-    <div className="mt-4 rounded-xl border border-yellow-900/40 bg-yellow-950/20 p-4 text-left">
+    {question.explanation && (
+  <div className="mt-4 rounded-xl border border-yellow-900/40 bg-yellow-950/20 p-4 text-left">
     <div className="font-black text-yellow-300">
-        💡 Ý nghĩa quốc kỳ
+      💡 Giải thích
     </div>
 
     <p className="mt-2 text-sm font-normal leading-relaxed text-slate-300">
-        {question.correct.flagMeaning}
+      {question.explanation}
     </p>
-    </div>
+  </div>
+)}
   </div>
 )}
 

@@ -50,7 +50,16 @@ export function loadPlayerProfile(): PlayerProfile {
       return createDefaultProfile();
     }
 
-    return JSON.parse(saved) as PlayerProfile;
+    const parsed = JSON.parse(saved) as Partial<PlayerProfile>;
+
+    return {
+      totalScore: parsed.totalScore ?? 0,
+      gamesPlayed: parsed.gamesPlayed ?? 0,
+      questionsAnswered: parsed.questionsAnswered ?? 0,
+      correctAnswers: parsed.correctAnswers ?? 0,
+      wrongAnswers: parsed.wrongAnswers ?? 0,
+      categories: parsed.categories ?? {},
+    };
   } catch {
     return createDefaultProfile();
   }
