@@ -9,6 +9,44 @@ export type CategoryInfo = {
 };
 
 export const categories: CategoryInfo[] = [
+
+  /* =====================================================
+     lớp 1
+  ===================================================== */
+
+{
+  id: "grade1",
+  name: "Lớp 1",
+  icon: "🌱",
+  description:
+    "Kiến thức đơn giản cho học sinh lớp 1: toán, tiếng Việt, tự nhiên, đời sống và quốc kỳ.",
+  topics: [
+    "math",
+    "vietnamese",
+    "flag",
+    "nature",
+    "life",
+  ],
+},
+  /* =====================================================
+     lớp 5
+  ===================================================== */
+{
+  id: "grade5",
+  name: "Lớp 5",
+  icon: "🎒",
+  description:
+    "Ôn tập kiến thức cơ bản lớp 5: toán, tiếng Việt, khoa học, lịch sử và địa lý.",
+  topics: [
+    "Toán lớp 5",
+    "Tiếng Việt",
+    "Khoa học",
+    "Lịch sử",
+    "Địa lý",
+  ],
+},
+
+
   /* =====================================================
      ĐỊA LÝ
   ===================================================== */

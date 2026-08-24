@@ -7,6 +7,8 @@ import { biologyQuestions } from "./biology";
 import { scienceQuestions } from "./science";
 import { englishQuestions } from "./english";
 import type { QuizQuestion } from "./types";
+import { grade1Questions } from "./grade1";
+import { grade5Questions } from "./grade5";
 
 export const questionBank: QuizQuestion[] = [
   ...geographyQuestions,
@@ -17,4 +19,6 @@ export const questionBank: QuizQuestion[] = [
   ...biologyQuestions,
   ...scienceQuestions,
   ...englishQuestions,
+  ...grade1Questions,
+  ...grade5Questions,
 ];

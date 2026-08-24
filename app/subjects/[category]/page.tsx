@@ -46,17 +46,30 @@ export default function SubjectPage() {
       question.category === categoryId
   );
 
-  const topics = Array.from(
-    new Set(
-      categoryQuestions.map(
-        (question) => question.topic
-      )
-    )
-  );
+  const topics =
+    categoryId === "grade1"
+      ? category.topics
+      : Array.from(
+          new Set(
+            categoryQuestions.map(
+              (question) => question.topic
+            )
+          )
+        );
 console.log("CATEGORY:", categoryId);
 console.log("TOPICS:", topics);
 function getTopicName(topic: string) {
   const names: Record<string, string> = {
+
+    math: "Toán",
+    vietnamese: "Tiếng Việt",
+    nature: "Tự nhiên",
+    life: "Đời sống",
+    science: "Khoa học",
+    history: "Lịch sử",
+    geography: "Địa lý",
+    flag: "Địa lý Quốc kỳ",
+
     // =========================
     // TOÁN HỌC
     // =========================
@@ -145,6 +158,16 @@ function getTopicName(topic: string) {
 
 function getTopicIcon(topic: string) {
   const icons: Record<string, string> = {
+
+    math: "➕",
+    vietnamese: "🔤",
+    nature: "🌿",
+    life: "🏠",
+    science: "🔬",
+    history: "📜",
+    geography: "🌍",
+    flag: "🏳️",
+
     // Địa lý
     "vietnam-geography": "🇻🇳",
     "countries-capitals": "🏙️",
@@ -320,7 +343,9 @@ function getTopicIcon(topic: string) {
                     </h3>
 
                     <p className="mt-2 text-sm text-slate-400">
-                      {count} câu hỏi hiện có
+                      {categoryId === "grade1" && topic === "math"
+                        ? "Câu hỏi được sinh tự động theo năng lực"
+                        : `${count} câu hỏi hiện có`}
                     </p>
 
                     <div className="mt-5 font-bold text-blue-400">

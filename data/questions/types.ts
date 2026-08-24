@@ -11,7 +11,10 @@ export type QuestionCategory =
   | "physics"
   | "biology"
   | "science"
-  | "english";
+  | "english"
+  | "grade1"
+  | "grade5"
+  | "vietnamese";
 
 export type QuizQuestion = {
   id: string;

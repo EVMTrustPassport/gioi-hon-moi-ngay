@@ -9,3 +9,6 @@ export * from "./physics";
 export * from "./biology";
 export * from "./science";
 export * from "./english";
+
+export * from "./grade1";
+export * from "./grade5";

@@ -9,32 +9,121 @@ import {
   useState,
 } from "react";
 import {
+  createVietnameseSession,
+  answerVietnameseQuestion,
+  type VietnameseSession,
+} from "@/data/questions/grade1-vietnamese-session";
+import {
   categories,
   questionBank,
   QuestionCategory,
   QuestionDifficulty,
   QuizQuestion,
 } from "@/data/questions";
+
 import {
   recordGameResult,
 } from "@/data/playerProfile";
+
+import {
+  createDefaultMathProfile,
+  loadMathProfile,
+  saveMathProfile,
+  recordMathAnswer,
+  generateAdaptiveMathQuestion,
+  type MathLearningProfile,
+} from "@/data/questions/grade1-math-adaptive";
+
+import type {
+  MathSkill,
+} from "@/data/questions/grade1-math-generator";
+
+import {
+  createDefaultVietnameseProfile,
+  recordVietnameseAnswer,
+  generateAdaptiveVietnameseQuestion,
+  type VietnameseLearningProfile,
+} from "@/data/questions/grade1-vietnamese-adaptive";
+
+import type {
+  VietnameseSkill,
+} from "@/data/questions/grade1-vietnamese-generator";
+
 const TOTAL_QUESTIONS = 15;
-const QUESTION_TIME = 15;
+const QUESTION_TIME = 25;
 const ANSWER_REVIEW_TIME = 3500;
+
+const VIETNAMESE_PROFILE_KEY =
+  "grade1-vietnamese-learning-profile";
 
 type Difficulty =
   | QuestionDifficulty
   | "all";
 
-function shuffle<T>(items: T[]) {
+/* ============================================================
+   VIETNAMESE PROFILE STORAGE
+   ============================================================ */
+
+function loadLocalVietnameseProfile(): VietnameseLearningProfile {
+  if (typeof window === "undefined") {
+    return createDefaultVietnameseProfile();
+  }
+
+  try {
+    const raw = window.localStorage.getItem(
+      VIETNAMESE_PROFILE_KEY
+    );
+
+    if (!raw) {
+      return createDefaultVietnameseProfile();
+    }
+
+    const parsed =
+      JSON.parse(raw) as VietnameseLearningProfile;
+
+    if (!parsed) {
+      return createDefaultVietnameseProfile();
+    }
+
+    return parsed;
+  } catch {
+    return createDefaultVietnameseProfile();
+  }
+}
+
+function saveLocalVietnameseProfile(
+  profile: VietnameseLearningProfile
+) {
+  if (typeof window === "undefined") {
+    return;
+  }
+
+  try {
+    window.localStorage.setItem(
+      VIETNAMESE_PROFILE_KEY,
+      JSON.stringify(profile)
+    );
+  } catch {
+    // Không làm crash game nếu localStorage lỗi.
+  }
+}
+
+/* ============================================================
+   SHUFFLE
+   ============================================================ */
+
+function shuffle<T>(items: T[]): T[] {
   const result = [...items];
 
   for (let i = result.length - 1; i > 0; i--) {
     const j = Math.floor(
-      Math.random() * (i + 1),
+      Math.random() * (i + 1)
     );
 
-    [result[i], result[j]] = [
+    [
+      result[i],
+      result[j],
+    ] = [
       result[j],
       result[i],
     ];
@@ -43,16 +132,18 @@ function shuffle<T>(items: T[]) {
   return result;
 }
 
+/* ============================================================
+   DIVERSE QUESTIONS
+   ============================================================ */
+
 function selectDiverseQuestions(
   questions: QuizQuestion[],
-  amount: number,
-) {
+  amount: number
+): QuizQuestion[] {
   const shuffled = shuffle(questions);
 
-  const byType = new Map<
-    string,
-    QuizQuestion[]
-  >();
+  const byType =
+    new Map<string, QuizQuestion[]>();
 
   for (const question of shuffled) {
     const type =
@@ -66,16 +157,17 @@ function selectDiverseQuestions(
     byType.get(type)!.push(question);
   }
 
-  const typeNames = shuffle(
-    [...byType.keys()],
-  );
+  const typeNames =
+    shuffle([...byType.keys()]);
 
   const selected: QuizQuestion[] = [];
-  const selectedIds = new Set<string>();
+
+  const selectedIds =
+    new Set<string>();
 
   /*
-   * Vòng 1:
-   * mỗi questionType lấy tối đa 1 câu.
+   * Lấy trước mỗi loại 1 câu
+   * để game đa dạng hơn.
    */
   for (const type of typeNames) {
     const pool = byType.get(type);
@@ -84,7 +176,12 @@ function selectDiverseQuestions(
       continue;
     }
 
-    const question = pool[0];
+    const question =
+      pool[
+        Math.floor(
+          Math.random() * pool.length
+        )
+      ];
 
     selected.push(question);
     selectedIds.add(question.id);
@@ -95,14 +192,14 @@ function selectDiverseQuestions(
   }
 
   /*
-   * Nếu chưa đủ 15 vì topic có ít type,
-   * lấy thêm nhưng vẫn random.
+   * Nếu chưa đủ thì lấy ngẫu nhiên
+   * từ phần còn lại.
    */
   const remaining = shuffle(
     questions.filter(
       question =>
-        !selectedIds.has(question.id),
-    ),
+        !selectedIds.has(question.id)
+    )
   );
 
   for (const question of remaining) {
@@ -116,28 +213,49 @@ function selectDiverseQuestions(
   return selected;
 }
 
+/* ============================================================
+   PAGE
+   ============================================================ */
+
 export default function QuizPage() {
-    const params = useParams<{
-    category: string;
-    topic: string;
+  const params =
+    useParams<{
+      category: string;
+      topic: string;
     }>();
 
-    const categoryId =
+  const categoryId =
     (params?.category ?? "") as QuestionCategory;
 
-    const topic = params?.topic ?? "";
+  const topic =
+    params?.topic ?? "";
 
-  const category = categories.find(
-    (item) =>
-      item.id === categoryId
-  );
+  const category =
+    categories.find(
+      item =>
+        item.id === categoryId
+    );
+
+  /* ==========================================================
+     ADAPTIVE FLAGS
+     ========================================================== */
+
+  const isAdaptiveMath =
+    categoryId === "grade1" &&
+    topic === "math";
+
+  const isAdaptiveVietnamese =
+    categoryId === "grade1" &&
+    topic === "vietnamese";
+
+  /* ==========================================================
+     GAME STATE
+     ========================================================== */
 
   const [
     difficulty,
     setDifficulty,
-  ] = useState<Difficulty | null>(
-    null
-  );
+  ] = useState<Difficulty | null>(null);
 
   const [
     questions,
@@ -145,20 +263,51 @@ export default function QuizPage() {
   ] = useState<QuizQuestion[]>([]);
 
   const [
+    questionSkills,
+    setQuestionSkills,
+  ] = useState<
+    (
+      | MathSkill
+      | VietnameseSkill
+      | null
+    )[]
+  >([]);
+
+  const [
+    mathProfile,
+    setMathProfile,
+  ] = useState<MathLearningProfile>(
+    () => createDefaultMathProfile()
+  );
+
+  const [
+    vietnameseProfile,
+    setVietnameseProfile,
+  ] =
+    useState<VietnameseLearningProfile>(
+      () =>
+        createDefaultVietnameseProfile()
+    );
+
+  const [
     questionIndex,
     setQuestionIndex,
   ] = useState(0);
 
-  const [score, setScore] =
-    useState(0);
+  const [
+    score,
+    setScore,
+  ] = useState(0);
 
   const [
     correctCount,
     setCorrectCount,
   ] = useState(0);
 
-  const [streak, setStreak] =
-    useState(0);
+  const [
+    streak,
+    setStreak,
+  ] = useState(0);
 
   const [
     bestStreak,
@@ -168,36 +317,69 @@ export default function QuizPage() {
   const [
     timeLeft,
     setTimeLeft,
-  ] = useState(
-    QUESTION_TIME
-  );
+  ] = useState(QUESTION_TIME);
 
   const [
     selectedAnswer,
     setSelectedAnswer,
-  ] = useState<
-    string | null
-  >(null);
+  ] = useState<string | null>(null);
 
   const [
     gameFinished,
     setGameFinished,
   ] = useState(false);
 
-    const feedbackRef =
-    useRef<HTMLDivElement | null>(
-        null
-    );
-    const resultSavedRef = useRef(false);
+  const feedbackRef =
+    useRef<HTMLDivElement | null>(null);
+
+  const resultSavedRef =
+    useRef(false);
 
   const currentQuestion =
     questions[questionIndex];
+
+  const currentSkill =
+    questionSkills[questionIndex];
+
+  /* ==========================================================
+     LOAD MATH PROFILE
+     ========================================================== */
+
+  useEffect(() => {
+    if (!isAdaptiveMath) {
+      return;
+    }
+
+    const profile =
+      loadMathProfile();
+
+    setMathProfile(profile);
+  }, [isAdaptiveMath]);
+
+  /* ==========================================================
+     LOAD VIETNAMESE PROFILE
+     ========================================================== */
+
+  useEffect(() => {
+    if (!isAdaptiveVietnamese) {
+      return;
+    }
+
+    const profile =
+      loadLocalVietnameseProfile();
+
+    setVietnameseProfile(profile);
+  }, [isAdaptiveVietnamese]);
+
+  /* ==========================================================
+     AVAILABLE QUESTIONS
+     ========================================================== */
 
   const availableQuestions =
     useMemo(() => {
       let result =
         questionBank.filter(
-          (question) =>
+          question =>
             question.category ===
             categoryId
         );
@@ -205,83 +387,243 @@ export default function QuizPage() {
       if (topic !== "all") {
         result =
           result.filter(
-            (question) =>
-              question.topic ===
-              topic
+            question =>
+              question.topic === topic
           );
       }
 
       return result;
-    }, [categoryId, topic]);
+    }, [
+      categoryId,
+      topic,
+    ]);
 
- function startGame(
-  level: Difficulty
-) {
+  /* ==========================================================
+     START GAME
+     ========================================================== */
+
+  function startGame(
+    level: Difficulty
+  ) {
     resultSavedRef.current = false;
-  let pool =
-    availableQuestions;
 
-  /*
-   * Lọc theo độ khó.
-   */
-  if (level !== "all") {
-    const filtered =
-      availableQuestions.filter(
-        (question) =>
-          question.difficulty ===
-          level
-      );
+    /* ========================================================
+       ADAPTIVE MATH
+       ======================================================== */
 
-    if (filtered.length > 0) {
-      pool = filtered;
+    if (isAdaptiveMath) {
+      const profile =
+        mathProfile ??
+        createDefaultMathProfile();
+
+      const generated =
+        generateAdaptiveMathQuestion(
+          profile,
+          1
+        );
+
+      setDifficulty(level);
+
+      setQuestions([
+        generated.question,
+      ]);
+
+      setQuestionSkills([
+        generated.skill,
+      ]);
+
+      setQuestionIndex(0);
+      setScore(0);
+      setCorrectCount(0);
+      setStreak(0);
+      setBestStreak(0);
+      setTimeLeft(QUESTION_TIME);
+      setSelectedAnswer(null);
+      setGameFinished(false);
+
+      return;
     }
-  }
 
-  /*
-   * QUAN TRỌNG:
-   * Không dùng:
-   *
-   * shuffle(pool).slice(0, 15)
-   *
-   * nữa.
-   *
-   * Phải lấy câu hỏi theo
-   * questionType để tránh 15 câu
-   * cùng một dạng.
-   */
+    /* ========================================================
+       ADAPTIVE VIETNAMESE
+       ======================================================== */
+
+    if (isAdaptiveVietnamese) {
+      const profile =
+        vietnameseProfile ??
+        createDefaultVietnameseProfile();
+
+      const generated =
+        generateAdaptiveVietnameseQuestion(
+          profile,
+          1
+        );
+
+      setDifficulty(level);
+
+      setQuestions([
+        generated.question,
+      ]);
+
+      setQuestionSkills([
+        generated.skill,
+      ]);
+
+      setQuestionIndex(0);
+      setScore(0);
+      setCorrectCount(0);
+      setStreak(0);
+      setBestStreak(0);
+      setTimeLeft(QUESTION_TIME);
+      setSelectedAnswer(null);
+      setGameFinished(false);
+
+      return;
+    }
+
+    /* ========================================================
+       NORMAL QUIZ
+       ======================================================== */
+
+    let pool =
+      availableQuestions;
+
+    if (level !== "all") {
+      const filtered =
+        availableQuestions.filter(
+          question =>
+            question.difficulty === level
+        );
+
+      /*
+       * Nếu level đó không có câu,
+       * fallback về toàn bộ pool.
+       */
+      if (filtered.length > 0) {
+        pool = filtered;
+      }
+    }
+
     const selected =
-    selectDiverseQuestions(
+      selectDiverseQuestions(
         pool,
         Math.min(
-        TOTAL_QUESTIONS,
-        pool.length
+          TOTAL_QUESTIONS,
+          pool.length
         )
-    );
+      );
 
-  setDifficulty(level);
+    setDifficulty(level);
+    setQuestions(selected);
+    setQuestionSkills([]);
+    setQuestionIndex(0);
+    setScore(0);
+    setCorrectCount(0);
+    setStreak(0);
+    setBestStreak(0);
+    setTimeLeft(QUESTION_TIME);
+    setSelectedAnswer(null);
+    setGameFinished(false);
+  }
 
-  setQuestions(selected);
+  /* ==========================================================
+     NEXT QUESTION
+     ========================================================== */
 
-  setQuestionIndex(0);
+  function nextQuestion(
+    nextMathProfile?: MathLearningProfile,
+    nextVietnameseProfile?: VietnameseLearningProfile
+  ) {
+    /* ========================================================
+       ADAPTIVE MATH
+       ======================================================== */
 
-  setScore(0);
+    if (isAdaptiveMath) {
+      if (
+        questionIndex >=
+        TOTAL_QUESTIONS - 1
+      ) {
+        setGameFinished(true);
+        return;
+      }
 
-  setCorrectCount(0);
+      const profile =
+        nextMathProfile ??
+        mathProfile;
 
-  setStreak(0);
+      const generated =
+        generateAdaptiveMathQuestion(
+          profile,
+          questionIndex + 2
+        );
 
-  setBestStreak(0);
+      setQuestions(prev => [
+        ...prev,
+        generated.question,
+      ]);
 
-  setTimeLeft(
-    QUESTION_TIME
-  );
+      setQuestionSkills(prev => [
+        ...prev,
+        generated.skill,
+      ]);
 
-  setSelectedAnswer(null);
+      setQuestionIndex(
+        prev => prev + 1
+      );
 
-  setGameFinished(false);
-}
+      setSelectedAnswer(null);
+      setTimeLeft(QUESTION_TIME);
 
-  function nextQuestion() {
+      return;
+    }
+
+    /* ========================================================
+       ADAPTIVE VIETNAMESE
+       ======================================================== */
+
+    if (isAdaptiveVietnamese) {
+      if (
+        questionIndex >=
+        TOTAL_QUESTIONS - 1
+      ) {
+        setGameFinished(true);
+        return;
+      }
+
+      const profile =
+        nextVietnameseProfile ??
+        vietnameseProfile;
+
+      const generated =
+        generateAdaptiveVietnameseQuestion(
+          profile,
+          questionIndex + 2
+        );
+
+      setQuestions(prev => [
+        ...prev,
+        generated.question,
+      ]);
+
+      setQuestionSkills(prev => [
+        ...prev,
+        generated.skill,
+      ]);
+
+      setQuestionIndex(
+        prev => prev + 1
+      );
+
+      setSelectedAnswer(null);
+      setTimeLeft(QUESTION_TIME);
+
+      return;
+    }
+
+    /* ========================================================
+       NORMAL QUIZ
+       ======================================================== */
+
     if (
       questionIndex >=
       questions.length - 1
@@ -291,15 +633,16 @@ export default function QuizPage() {
     }
 
     setQuestionIndex(
-      (prev) => prev + 1
+      prev => prev + 1
     );
 
     setSelectedAnswer(null);
-
-    setTimeLeft(
-      QUESTION_TIME
-    );
+    setTimeLeft(QUESTION_TIME);
   }
+
+  /* ==========================================================
+     HANDLE ANSWER
+     ========================================================== */
 
   function handleAnswer(
     answer: string
@@ -311,13 +654,75 @@ export default function QuizPage() {
       return;
     }
 
-    setSelectedAnswer(
-      answer
-    );
+    setSelectedAnswer(answer);
 
     const isCorrect =
       answer ===
       currentQuestion.correctAnswer;
+
+    /* ========================================================
+       UPDATED PROFILES
+       ======================================================== */
+
+    let updatedMathProfile:
+      | MathLearningProfile
+      | undefined;
+
+    let updatedVietnameseProfile:
+      | VietnameseLearningProfile
+      | undefined;
+
+    /* ========================================================
+       ADAPTIVE MATH
+       ======================================================== */
+
+    if (
+      isAdaptiveMath &&
+      currentSkill
+    ) {
+      updatedMathProfile =
+        recordMathAnswer(
+          mathProfile,
+          currentSkill as MathSkill,
+          isCorrect
+        );
+
+      setMathProfile(
+        updatedMathProfile
+      );
+
+      saveMathProfile(
+        updatedMathProfile
+      );
+    }
+
+    /* ========================================================
+       ADAPTIVE VIETNAMESE
+       ======================================================== */
+
+    if (
+      isAdaptiveVietnamese &&
+      currentSkill
+    ) {
+      updatedVietnameseProfile =
+        recordVietnameseAnswer(
+          vietnameseProfile,
+          currentSkill as VietnameseSkill,
+          isCorrect
+        );
+
+      setVietnameseProfile(
+        updatedVietnameseProfile
+      );
+
+      saveLocalVietnameseProfile(
+        updatedVietnameseProfile
+      );
+    }
+
+    /* ========================================================
+       SCORE
+       ======================================================== */
 
     if (isCorrect) {
       const newStreak =
@@ -329,38 +734,44 @@ export default function QuizPage() {
       const comboBonus =
         streak * 20;
 
-      setScore(
-        (prev) =>
-          prev +
-          100 +
-          speedBonus +
-          comboBonus
+      setScore(prev =>
+        prev +
+        100 +
+        speedBonus +
+        comboBonus
       );
 
       setCorrectCount(
-        (prev) => prev + 1
+        prev => prev + 1
       );
 
-      setStreak(
-        newStreak
-      );
+      setStreak(newStreak);
 
-      setBestStreak(
-        (prev) =>
-          Math.max(
-            prev,
-            newStreak
-          )
+      setBestStreak(prev =>
+        Math.max(
+          prev,
+          newStreak
+        )
       );
     } else {
       setStreak(0);
     }
 
-    setTimeout(
-    nextQuestion,
-    ANSWER_REVIEW_TIME
-    );
+    /* ========================================================
+       NEXT QUESTION
+       ======================================================== */
+
+    setTimeout(() => {
+      nextQuestion(
+        updatedMathProfile,
+        updatedVietnameseProfile
+      );
+    }, ANSWER_REVIEW_TIME);
   }
+
+  /* ==========================================================
+     TIMER
+     ========================================================== */
 
   useEffect(() => {
     if (
@@ -372,6 +783,10 @@ export default function QuizPage() {
       return;
     }
 
+    /* ========================================================
+       TIMEOUT
+       ======================================================== */
+
     if (timeLeft <= 0) {
       setSelectedAnswer(
         "__timeout__"
@@ -379,23 +794,80 @@ export default function QuizPage() {
 
       setStreak(0);
 
-        const timeout =
-        setTimeout(
-            nextQuestion,
-            ANSWER_REVIEW_TIME
+      let nextMathProfile =
+        mathProfile;
+
+      let nextVietnameseProfile =
+        vietnameseProfile;
+
+      /* ======================================================
+         TIMEOUT - MATH
+         ====================================================== */
+
+      if (
+        isAdaptiveMath &&
+        currentSkill
+      ) {
+        nextMathProfile =
+          recordMathAnswer(
+            mathProfile,
+            currentSkill as MathSkill,
+            false
+          );
+
+        setMathProfile(
+          nextMathProfile
         );
 
-      return () =>
-        clearTimeout(
-          timeout
+        saveMathProfile(
+          nextMathProfile
         );
+      }
+
+      /* ======================================================
+         TIMEOUT - VIETNAMESE
+         ====================================================== */
+
+      if (
+        isAdaptiveVietnamese &&
+        currentSkill
+      ) {
+        nextVietnameseProfile =
+          recordVietnameseAnswer(
+            vietnameseProfile,
+            currentSkill as VietnameseSkill,
+            false
+          );
+
+        setVietnameseProfile(
+          nextVietnameseProfile
+        );
+
+        saveLocalVietnameseProfile(
+          nextVietnameseProfile
+        );
+      }
+
+      const timeout =
+        setTimeout(() => {
+          nextQuestion(
+            nextMathProfile,
+            nextVietnameseProfile
+          );
+        }, ANSWER_REVIEW_TIME);
+
+      return () =>
+        clearTimeout(timeout);
     }
+
+    /* ========================================================
+       COUNTDOWN
+       ======================================================== */
 
     const timer =
       setTimeout(() => {
-        setTimeLeft(
-          (prev) =>
-            prev - 1
+        setTimeLeft(prev =>
+          prev - 1
         );
       }, 1000);
 
@@ -407,50 +879,83 @@ export default function QuizPage() {
     gameFinished,
     selectedAnswer,
     timeLeft,
+    isAdaptiveMath,
+    isAdaptiveVietnamese,
+    currentSkill,
+    mathProfile,
+    vietnameseProfile,
   ]);
-    useEffect(() => {
-    if (!gameFinished) return;
-    if (resultSavedRef.current) return;
-    if (questions.length === 0) return;
+
+  /* ==========================================================
+     SAVE GAME RESULT
+     ========================================================== */
+
+  useEffect(() => {
+    if (!gameFinished) {
+      return;
+    }
+
+    if (resultSavedRef.current) {
+      return;
+    }
+
+    if (questions.length === 0) {
+      return;
+    }
 
     resultSavedRef.current = true;
 
     recordGameResult({
-        category: categoryId,
+      category: categoryId,
 
-        // Một lượt "Tổng hợp" không thuộc riêng topic nào.
-        topic:
+      topic:
         topic === "all"
-            ? undefined
-            : topic,
+          ? undefined
+          : topic,
 
-        score,
-        totalQuestions: questions.length,
-        correctAnswers: correctCount,
+      score,
+
+      totalQuestions:
+        questions.length,
+
+      correctAnswers:
+        correctCount,
     });
-    }, [
+  }, [
     gameFinished,
     categoryId,
     topic,
     score,
     questions.length,
     correctCount,
-    ]);
-    useEffect(() => {
-  if (!selectedAnswer) return;
+  ]);
 
-  const frame =
-    requestAnimationFrame(() => {
-      feedbackRef.current?.scrollIntoView({
-        behavior: "smooth",
-        block: "center",
+  /* ==========================================================
+     SCROLL FEEDBACK
+     ========================================================== */
+
+  useEffect(() => {
+    if (!selectedAnswer) {
+      return;
+    }
+
+    const frame =
+      requestAnimationFrame(() => {
+        feedbackRef.current?.scrollIntoView(
+          {
+            behavior: "smooth",
+            block: "center",
+          }
+        );
       });
-    });
 
-  return () => {
-    cancelAnimationFrame(frame);
-  };
-}, [selectedAnswer]);
+    return () =>
+      cancelAnimationFrame(frame);
+  }, [selectedAnswer]);
+
+  /* ==========================================================
+     CATEGORY NOT FOUND
+     ========================================================== */
 
   if (!category) {
     return (
@@ -460,10 +965,15 @@ export default function QuizPage() {
     );
   }
 
+  /* ==========================================================
+     CHOOSE DIFFICULTY
+     ========================================================== */
+
   if (!difficulty) {
     return (
       <main className="flex min-h-screen items-center justify-center bg-slate-950 px-4 py-8 text-white">
         <div className="w-full max-w-xl rounded-3xl border border-slate-800 bg-slate-900 p-8 text-center">
+
           <div className="text-6xl">
             {category.icon}
           </div>
@@ -472,80 +982,47 @@ export default function QuizPage() {
             {category.name}
           </h1>
 
-          <p className="mt-2 text-slate-400">
-            Có{" "}
-            {
-              availableQuestions.length
-            }{" "}
-            câu hỏi trong chủ đề này.
-          </p>
+          {/* ==================================================
+              ADAPTIVE MATH
+              ================================================== */}
 
-          {availableQuestions.length ===
-          0 ? (
-            <div className="mt-8">
-              <p className="text-red-400">
-                Chưa có câu hỏi cho chủ đề
-                này.
+          {isAdaptiveMath ? (
+            <>
+              <p className="mt-3 text-slate-400">
+                Toán lớp 1 đang sử dụng
+                hệ thống học thích ứng.
               </p>
 
-              <Link
-                href={`/subjects/${categoryId}`}
-                className="mt-5 inline-block rounded-2xl bg-white px-6 py-3 font-black text-slate-950"
-              >
-                ← Quay lại
-              </Link>
-            </div>
-          ) : (
-            <>
-              <h2 className="mt-8 font-black">
-                Chọn độ khó
-              </h2>
+              <div className="mt-5 rounded-2xl bg-slate-800 p-5">
+                <div className="text-sm text-slate-400">
+                  Level hiện tại
+                </div>
 
-              <div className="mt-4 grid gap-3">
-                <button
-                  onClick={() =>
-                    startGame(
-                      "easy"
-                    )
-                  }
-                  className="rounded-2xl bg-green-600 p-4 font-black"
-                >
-                  🟢 DỄ
-                </button>
+                <div className="mt-1 text-4xl font-black text-yellow-400">
+                  {mathProfile.level}
+                </div>
 
-                <button
-                  onClick={() =>
-                    startGame(
-                      "medium"
-                    )
-                  }
-                  className="rounded-2xl bg-yellow-600 p-4 font-black"
-                >
-                  🟡 TRUNG BÌNH
-                </button>
-
-                <button
-                  onClick={() =>
-                    startGame(
-                      "hard"
-                    )
-                  }
-                  className="rounded-2xl bg-red-600 p-4 font-black"
-                >
-                  🔴 KHÓ
-                </button>
-
-                <button
-                  onClick={() =>
-                    startGame(
-                      "all"
-                    )
-                  }
-                  className="rounded-2xl bg-blue-600 p-4 font-black"
-                >
-                  🧠 TẤT CẢ
-                </button>
+                <div className="mt-2 text-sm text-slate-400">
+                  Hệ thống tự điều chỉnh
+                  theo kết quả của bé.
+                </div>
               </div>
+
+              <div className="mt-4 rounded-2xl border border-blue-900/40 bg-blue-950/20 p-4 text-left text-sm text-slate-300">
+                🧠 Cộng và trừ không bị
+                giới hạn ở 100, 1.000 hay
+                1 tỷ. Generator có thể sinh
+                số rất lớn bằng BigInt.
+              </div>
+
+              <button
+                onClick={() =>
+                  startGame("all")
+                }
+                className="mt-6 w-full rounded-2xl bg-blue-600 p-4 font-black transition hover:bg-blue-500"
+              >
+                🧠 BẮT ĐẦU ADAPTIVE
+              </button>
 
               <Link
                 href={`/subjects/${categoryId}`}
@@ -554,15 +1031,136 @@ export default function QuizPage() {
                 ← Quay lại môn học
               </Link>
             </>
+          ) : isAdaptiveVietnamese ? (
+            /* ==================================================
+               ADAPTIVE VIETNAMESE
+               ================================================== */
+            <>
+              <p className="mt-3 text-slate-400">
+                Tiếng Việt lớp 1 đang sử dụng
+                hệ thống học thích ứng.
+              </p>
+
+              <div className="mt-5 rounded-2xl bg-slate-800 p-5">
+                <div className="text-sm text-slate-400">
+                  Học thích ứng
+                </div>
+
+                <div className="mt-1 text-3xl font-black text-yellow-400">
+                  🧠 ADAPTIVE
+                </div>
+
+                <div className="mt-2 text-sm text-slate-400">
+                  Hệ thống tự điều chỉnh câu hỏi
+                  theo kết quả của bé.
+                </div>
+              </div>
+
+              <button
+                onClick={() =>
+                  startGame("all")
+                }
+                className="mt-6 w-full rounded-2xl bg-blue-600 p-4 font-black transition hover:bg-blue-500"
+              >
+                🧠 BẮT ĐẦU ADAPTIVE
+              </button>
+
+              <Link
+                href={`/subjects/${categoryId}`}
+                className="mt-6 inline-block text-sm text-slate-500 hover:text-white"
+              >
+                ← Quay lại môn học
+              </Link>
+            </>
+          ) : (
+            /* ==================================================
+               NORMAL SUBJECT
+               ================================================== */
+            <>
+              <p className="mt-2 text-slate-400">
+                Có{" "}
+                {availableQuestions.length}{" "}
+                câu hỏi trong chủ đề này.
+              </p>
+
+              {availableQuestions.length === 0 ? (
+                <div className="mt-8">
+                  <p className="text-red-400">
+                    Chưa có câu hỏi cho chủ đề
+                    này.
+                  </p>
+
+                  <Link
+                    href={`/subjects/${categoryId}`}
+                    className="mt-5 inline-block rounded-2xl bg-white px-6 py-3 font-black text-slate-950"
+                  >
+                    ← Quay lại
+                  </Link>
+                </div>
+              ) : (
+                <>
+                  <h2 className="mt-8 font-black">
+                    Chọn độ khó
+                  </h2>
+
+                  <div className="mt-4 grid gap-3">
+                    <button
+                      onClick={() =>
+                        startGame("easy")
+                      }
+                      className="rounded-2xl bg-green-600 p-4 font-black"
+                    >
+                      🟢 DỄ
+                    </button>
+
+                    <button
+                      onClick={() =>
+                        startGame("medium")
+                      }
+                      className="rounded-2xl bg-yellow-600 p-4 font-black"
+                    >
+                      🟡 TRUNG BÌNH
+                    </button>
+
+                    <button
+                      onClick={() =>
+                        startGame("hard")
+                      }
+                      className="rounded-2xl bg-red-600 p-4 font-black"
+                    >
+                      🔴 KHÓ
+                    </button>
+
+                    <button
+                      onClick={() =>
+                        startGame("all")
+                      }
+                      className="rounded-2xl bg-blue-600 p-4 font-black"
+                    >
+                      🧠 TẤT CẢ
+                    </button>
+                  </div>
+
+                  <Link
+                    href={`/subjects/${categoryId}`}
+                    className="mt-6 inline-block text-sm text-slate-500 hover:text-white"
+                  >
+                    ← Quay lại môn học
+                  </Link>
+                </>
+              )}
+            </>
           )}
         </div>
       </main>
     );
   }
 
-  if (
-    questions.length === 0
-  ) {
+  /* ==========================================================
+     NO QUESTIONS
+     ========================================================== */
+
+  if (questions.length === 0) {
     return (
       <main className="flex min-h-screen items-center justify-center bg-slate-950 px-4 text-white">
         <div className="text-center">
@@ -583,17 +1181,24 @@ export default function QuizPage() {
     );
   }
 
+  /* ==========================================================
+     RESULT
+     ========================================================== */
+
   if (gameFinished) {
     const accuracy =
-      Math.round(
-        (correctCount /
-          questions.length) *
-          100
-      );
+      questions.length > 0
+        ? Math.round(
+            (correctCount /
+              questions.length) *
+              100
+          )
+        : 0;
 
     return (
       <main className="flex min-h-screen items-center justify-center bg-slate-950 px-4 py-8 text-white">
         <div className="w-full max-w-xl rounded-3xl border border-slate-800 bg-slate-900 p-8 text-center">
+
           <div className="text-6xl">
             🎉
           </div>
@@ -609,6 +1214,18 @@ export default function QuizPage() {
           <p className="text-slate-400">
             điểm
           </p>
+
+          {isAdaptiveMath && (
+            <div className="mt-5 rounded-2xl bg-slate-800 p-4">
+              <div className="text-sm text-slate-400">
+                Level hiện tại
+              </div>
+
+              <div className="text-3xl font-black text-blue-400">
+                {mathProfile.level}
+              </div>
+            </div>
+          )}
 
           <div className="mt-7 grid grid-cols-3 gap-3">
             <div className="rounded-2xl bg-slate-800 p-4">
@@ -672,32 +1289,39 @@ export default function QuizPage() {
     );
   }
 
+  /* ==========================================================
+     QUIZ
+     ========================================================== */
+
   return (
     <main className="flex min-h-screen items-center justify-center bg-slate-950 px-4 py-8 text-white">
       <div className="w-full max-w-2xl rounded-3xl border border-slate-800 bg-slate-900 p-6 sm:p-8">
 
         <div className="mb-5">
-        <Link
+          <Link
             href="/"
             className="inline-flex items-center gap-2 text-sm font-bold text-slate-400 transition hover:text-white"
-        >
+          >
             ← 🏠 Về trang chủ
-        </Link>
+          </Link>
         </div>
-
 
         <div className="flex justify-between text-sm text-slate-400">
           <span>
             {category.icon}{" "}
             {category.name} • Câu{" "}
             {questionIndex + 1}/
-            {questions.length}
+            {TOTAL_QUESTIONS}
           </span>
 
           <span>
             ⭐ {score}
           </span>
         </div>
+
+        {/* ======================================================
+            TIMER BAR
+            ====================================================== */}
 
         <div className="mt-5 h-2 overflow-hidden rounded-full bg-slate-800">
           <div
@@ -718,25 +1342,37 @@ export default function QuizPage() {
           />
         </div>
 
-        <div className="mt-10 text-center">
-            {currentQuestion.image && (
-            <div className="mb-7 flex justify-center">
-                <img
-                src={currentQuestion.image}
-                alt="Quốc kỳ cần nhận diện"
-                className="max-h-48 max-w-full rounded-xl border border-slate-700 object-contain shadow-lg"
-                />
-            </div>
-            )}
+        {/* ======================================================
+            QUESTION
+            ====================================================== */}
 
-            <h1 className="whitespace-pre-line text-xl font-black leading-relaxed sm:text-2xl">
-            {currentQuestion.question}
-            </h1>
+        <div className="mt-10 text-center">
+          {currentQuestion.image && (
+            <div className="mb-7 flex justify-center">
+              <img
+                src={
+                  currentQuestion.image
+                }
+                alt="Hình minh họa"
+                className="max-h-48 max-w-full rounded-xl border border-slate-700 object-contain shadow-lg"
+              />
+            </div>
+          )}
+
+          <h1 className="whitespace-pre-line text-xl font-black leading-relaxed sm:text-2xl">
+            {
+              currentQuestion.question
+            }
+          </h1>
         </div>
+
+        {/* ======================================================
+            ANSWERS
+            ====================================================== */}
 
         <div className="mt-8 grid gap-4 sm:grid-cols-2">
           {currentQuestion.answers.map(
-            (answer) => {
+            answer => {
               const isCorrect =
                 answer ===
                 currentQuestion.correctAnswer;
@@ -748,9 +1384,7 @@ export default function QuizPage() {
               let style =
                 "bg-slate-800 hover:bg-slate-700";
 
-              if (
-                selectedAnswer
-              ) {
+              if (selectedAnswer) {
                 if (isCorrect) {
                   style =
                     "bg-green-600";
@@ -785,11 +1419,15 @@ export default function QuizPage() {
           )}
         </div>
 
-            {selectedAnswer && (
-            <div
-                ref={feedbackRef}
-                className="mt-6 scroll-mt-6 rounded-2xl bg-slate-950/60 p-5"
-            >
+        {/* ======================================================
+            FEEDBACK
+            ====================================================== */}
+
+        {selectedAnswer && (
+          <div
+            ref={feedbackRef}
+            className="mt-6 scroll-mt-6 rounded-2xl bg-slate-950/60 p-5"
+          >
             <div className="text-center text-lg font-black">
               {selectedAnswer ===
               "__timeout__" ? (
@@ -817,20 +1455,22 @@ export default function QuizPage() {
               </strong>
             </div>
 
-{currentQuestion.explanation && (
-  <div className="mt-4 rounded-xl border border-yellow-900/40 bg-yellow-950/20 p-4">
-    <div className="font-black text-yellow-300">
-      {currentQuestion.questionType ===
-      "country-from-flag"
-        ? "💡 Ý nghĩa quốc kỳ"
-        : "💡 Giải thích"}
-    </div>
+            {currentQuestion.explanation && (
+              <div className="mt-4 rounded-xl border border-yellow-900/40 bg-yellow-950/20 p-4">
+                <div className="font-black text-yellow-300">
+                  {currentQuestion.questionType ===
+                  "country-from-flag"
+                    ? "💡 Ý nghĩa quốc kỳ"
+                    : "💡 Giải thích"}
+                </div>
 
-    <p className="mt-2 text-sm leading-relaxed text-slate-300">
-      {currentQuestion.explanation}
-    </p>
-  </div>
-)}
+                <p className="mt-2 text-sm leading-relaxed text-slate-300">
+                  {
+                    currentQuestion.explanation
+                  }
+                </p>
+              </div>
+            )}
 
             {currentQuestion.fact && (
               <p className="mt-2 text-sm leading-relaxed text-blue-300">
@@ -843,10 +1483,13 @@ export default function QuizPage() {
           </div>
         )}
 
+        {/* ======================================================
+            STATUS
+            ====================================================== */}
+
         <div className="mt-7 flex justify-between">
           <span>
-            🔥 Combo:{" "}
-            {streak}
+            🔥 Combo: {streak}
           </span>
 
           <span
