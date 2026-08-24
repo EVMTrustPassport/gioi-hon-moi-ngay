@@ -8,11 +8,7 @@ import {
   useRef,
   useState,
 } from "react";
-import {
-  createVietnameseSession,
-  answerVietnameseQuestion,
-  type VietnameseSession,
-} from "@/data/questions/grade1-vietnamese-session";
+
 import {
   categories,
   questionBank,
