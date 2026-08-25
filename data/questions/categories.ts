@@ -24,7 +24,7 @@ export const categories: CategoryInfo[] = [
     "math",
     "vietnamese",
     "flag",
-    "nature",
+    "science",
     "life",
   ],
 },

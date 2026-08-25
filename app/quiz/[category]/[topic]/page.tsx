@@ -45,12 +45,28 @@ import type {
   VietnameseSkill,
 } from "@/data/questions/grade1-vietnamese-generator";
 
+import {
+  createDefaultScienceProfile,
+  loadScienceProfile,
+  saveScienceProfile,
+  recordScienceAnswer,
+  generateAdaptiveScienceQuestion,
+  type ScienceLearningProfile,
+} from "@/data/questions/grade1-science-adaptive";
+
+import type {
+  ScienceSkill,
+} from "@/data/questions/grade1-science-generator";
+
+
 const TOTAL_QUESTIONS = 15;
 const QUESTION_TIME = 25;
 const ANSWER_REVIEW_TIME = 3500;
 
 const VIETNAMESE_PROFILE_KEY =
   "grade1-vietnamese-learning-profile";
+
+
 
 type Difficulty =
   | QuestionDifficulty
@@ -244,6 +260,10 @@ export default function QuizPage() {
     categoryId === "grade1" &&
     topic === "vietnamese";
 
+    const isAdaptiveScience =
+  categoryId === "grade1" &&
+  topic === "science";
+
   /* ==========================================================
      GAME STATE
      ========================================================== */
@@ -265,6 +285,7 @@ export default function QuizPage() {
     (
       | MathSkill
       | VietnameseSkill
+      | ScienceSkill
       | null
     )[]
   >([]);
@@ -284,6 +305,14 @@ export default function QuizPage() {
       () =>
         createDefaultVietnameseProfile()
     );
+
+
+  const [
+    scienceProfile,
+    setScienceProfile,
+  ] = useState<ScienceLearningProfile>(
+    () => createDefaultScienceProfile()
+  );
 
   const [
     questionIndex,
@@ -367,6 +396,15 @@ export default function QuizPage() {
     setVietnameseProfile(profile);
   }, [isAdaptiveVietnamese]);
 
+
+    useEffect(() => {
+    if (!isAdaptiveScience) return;
+
+    const profile =
+      loadScienceProfile();
+
+    setScienceProfile(profile);
+  }, [isAdaptiveScience]);
   /* ==========================================================
      AVAILABLE QUESTIONS
      ========================================================== */
@@ -476,7 +514,42 @@ export default function QuizPage() {
 
       return;
     }
+    /* ========================================================
+       khoa hoc
+       ======================================================== */
 
+    if (isAdaptiveScience) {
+      const profile =
+        scienceProfile ??
+        createDefaultScienceProfile();
+
+      const generated =
+        generateAdaptiveScienceQuestion(
+          profile,
+          1
+        );
+
+      setDifficulty(level);
+
+      setQuestions([
+        generated.question,
+      ]);
+
+      setQuestionSkills([
+        generated.skill,
+      ]);
+
+      setQuestionIndex(0);
+      setScore(0);
+      setCorrectCount(0);
+      setStreak(0);
+      setBestStreak(0);
+      setTimeLeft(QUESTION_TIME);
+      setSelectedAnswer(null);
+      setGameFinished(false);
+
+      return;
+    }
     /* ========================================================
        NORMAL QUIZ
        ======================================================== */
@@ -528,7 +601,8 @@ export default function QuizPage() {
 
   function nextQuestion(
     nextMathProfile?: MathLearningProfile,
-    nextVietnameseProfile?: VietnameseLearningProfile
+    nextVietnameseProfile?: VietnameseLearningProfile,
+    nextScienceProfile?: ScienceLearningProfile
   ) {
     /* ========================================================
        ADAPTIVE MATH
@@ -615,7 +689,46 @@ export default function QuizPage() {
 
       return;
     }
+if (isAdaptiveScience) {
+  if (
+    questionIndex >=
+    TOTAL_QUESTIONS - 1
+  ) {
+    setGameFinished(true);
+    return;
+  }
+    /* ========================================================
+       khoa hoc
+       ======================================================== */
+  const profile =
+    nextScienceProfile ??
+    scienceProfile;
 
+  const generated =
+    generateAdaptiveScienceQuestion(
+      profile,
+      questionIndex + 2
+    );
+
+  setQuestions(prev => [
+    ...prev,
+    generated.question,
+  ]);
+
+  setQuestionSkills(prev => [
+    ...prev,
+    generated.skill,
+  ]);
+
+  setQuestionIndex(
+    prev => prev + 1
+  );
+
+  setSelectedAnswer(null);
+  setTimeLeft(QUESTION_TIME);
+
+  return;
+}
     /* ========================================================
        NORMAL QUIZ
        ======================================================== */
@@ -668,6 +781,9 @@ export default function QuizPage() {
       | VietnameseLearningProfile
       | undefined;
 
+    let updatedScienceProfile:
+      | ScienceLearningProfile
+      | undefined;
     /* ========================================================
        ADAPTIVE MATH
        ======================================================== */
@@ -717,6 +833,29 @@ export default function QuizPage() {
     }
 
     /* ========================================================
+       khoa hoc
+       ======================================================== */
+
+    if (
+      isAdaptiveScience &&
+      currentSkill
+    ) {
+      updatedScienceProfile =
+        recordScienceAnswer(
+          scienceProfile,
+          currentSkill as ScienceSkill,
+          isCorrect
+        );
+
+      setScienceProfile(
+        updatedScienceProfile
+      );
+
+      saveScienceProfile(
+        updatedScienceProfile
+      );
+    }
+    /* ========================================================
        SCORE
        ======================================================== */
 
@@ -760,7 +899,8 @@ export default function QuizPage() {
     setTimeout(() => {
       nextQuestion(
         updatedMathProfile,
-        updatedVietnameseProfile
+        updatedVietnameseProfile,
+        updatedScienceProfile
       );
     }, ANSWER_REVIEW_TIME);
   }
@@ -795,7 +935,8 @@ export default function QuizPage() {
 
       let nextVietnameseProfile =
         vietnameseProfile;
-
+      let nextScienceProfile =
+        scienceProfile;
       /* ======================================================
          TIMEOUT - MATH
          ====================================================== */
@@ -844,18 +985,44 @@ export default function QuizPage() {
         );
       }
 
+         /* ======================================================
+         TIMEOUT - khoa hoc
+         ====================================================== */
+    if (
+      isAdaptiveScience &&
+      currentSkill
+    ) {
+      nextScienceProfile =
+        recordScienceAnswer(
+          scienceProfile,
+          currentSkill as ScienceSkill,
+          false
+        );
+
+      setScienceProfile(
+        nextScienceProfile
+      );
+
+      saveScienceProfile(
+        nextScienceProfile
+      );
+    }
+
+
+
       const timeout =
         setTimeout(() => {
           nextQuestion(
             nextMathProfile,
-            nextVietnameseProfile
+            nextVietnameseProfile,
+            nextScienceProfile
           );
         }, ANSWER_REVIEW_TIME);
 
       return () =>
         clearTimeout(timeout);
     }
-
+ 
     /* ========================================================
        COUNTDOWN
        ======================================================== */
@@ -880,6 +1047,8 @@ export default function QuizPage() {
     currentSkill,
     mathProfile,
     vietnameseProfile,
+      isAdaptiveScience,
+    scienceProfile,
   ]);
 
   /* ==========================================================
@@ -1006,9 +1175,7 @@ export default function QuizPage() {
 
               <div className="mt-4 rounded-2xl border border-blue-900/40 bg-blue-950/20 p-4 text-left text-sm text-slate-300">
                 🧠 Cộng và trừ không bị
-                giới hạn ở 100, 1.000 hay
-                1 tỷ. Generator có thể sinh
-                số rất lớn bằng BigInt.
+                giới hạn ở 100, 1.000 hay 1 tỷ.
               </div>
 
               <button
@@ -1068,7 +1235,50 @@ export default function QuizPage() {
                 ← Quay lại môn học
               </Link>
             </>
-          ) : (
+
+
+            ) : isAdaptiveScience ? (
+              /* ==================================================
+               khoa hoc
+               ================================================== */
+              <>
+                <p className="mt-3 text-slate-400">
+                  Khoa học lớp 1 đang sử dụng
+                  hệ thống học thích ứng.
+                </p>
+
+                <div className="mt-5 rounded-2xl bg-slate-800 p-5">
+                  <div className="text-sm text-slate-400">
+                    Level hiện tại
+                  </div>
+
+                  <div className="mt-1 text-4xl font-black text-green-400">
+                    {scienceProfile.level}
+                  </div>
+
+                  <div className="mt-2 text-sm text-slate-400">
+                    Hệ thống sẽ tự sinh câu hỏi
+                    theo năng lực của bé.
+                  </div>
+                </div>
+
+                <button
+                  onClick={() =>
+                    startGame("all")
+                  }
+                  className="mt-6 w-full rounded-2xl bg-green-600 p-4 font-black"
+                >
+                  🌿 BẮT ĐẦU ADAPTIVE
+                </button>
+
+                <Link
+                  href={`/subjects/${categoryId}`}
+                  className="mt-6 inline-block text-sm text-slate-500"
+                >
+                  ← Quay lại môn học
+                </Link>
+              </>
+            ) : (
             /* ==================================================
                NORMAL SUBJECT
                ================================================== */

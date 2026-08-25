@@ -65,7 +65,7 @@ function getTopicName(topic: string) {
     vietnamese: "Tiếng Việt",
     nature: "Tự nhiên",
     life: "Đời sống",
-    science: "Khoa học",
+    science: "Tự nhiên",
     history: "Lịch sử",
     geography: "Địa lý",
     flag: "Địa lý Quốc kỳ",
@@ -163,7 +163,7 @@ function getTopicIcon(topic: string) {
     vietnamese: "🔤",
     nature: "🌿",
     life: "🏠",
-    science: "🔬",
+    science: "🌿",
     history: "📜",
     geography: "🌍",
     flag: "🏳️",
@@ -342,11 +342,12 @@ function getTopicIcon(topic: string) {
                       {getTopicName(topic)}
                     </h3>
 
-                    <p className="mt-2 text-sm text-slate-400">
-                      {categoryId === "grade1" && topic === "math"
-                        ? "Câu hỏi được sinh tự động theo năng lực"
-                        : `${count} câu hỏi hiện có`}
-                    </p>
+<p className="mt-2 text-sm text-slate-400">
+  {categoryId === "grade1" &&
+  ["math", "vietnamese", "science"].includes(topic)
+    ? "Câu hỏi được sinh tự động theo năng lực"
+    : `${count} câu hỏi hiện có`}
+</p>
 
                     <div className="mt-5 font-bold text-blue-400">
                       Luyện tập →
