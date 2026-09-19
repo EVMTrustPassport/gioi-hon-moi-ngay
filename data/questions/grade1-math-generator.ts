@@ -23,17 +23,32 @@ export type MathGeneratorOptions = {
  * 1. Chỉ phép cộng và trừ.
  * 2. Không có chữ trong câu hỏi.
  * 3. Số có thể rất lớn.
- * 4. Nhưng số luôn TRÒN:
+ * 4. Số luôn TRÒN.
+ *
+ * 5. KHÔNG THU GỌN SỐ.
  *
  *    1.000
- *    5.000
- *    10.000
- *    500.000
  *    1.000.000
- *    1.500.000.000
- *    500.000.000.000
+ *    1.000.000.000
+ *    1.000.000.000.000
+ *    1.000.000.000.000.000
  *
- * 5. Không sinh số lẻ kiểu:
+ * 6. GIỚI HẠN TỐI ĐA 16 CHỮ SỐ.
+ *
+ *    1.000.000.000.000.000
+ *
+ *    = 1 triệu tỷ
+ *
+ *    Đây là mức lớn nhất được phép hiển thị.
+ *
+ * 7. Nếu adaptive truyền maxNumber lớn hơn giới hạn,
+ *    generator tự giới hạn lại.
+ *
+ * 8. Không cắt số.
+ *    Không đổi số thành "1 triệu tỷ".
+ *    Nếu vượt giới hạn thì phải sinh số khác.
+ *
+ * 9. Không sinh số lẻ kiểu:
  *
  *    6.431.075
  *    660.123.456
@@ -43,13 +58,40 @@ export type MathGeneratorOptions = {
 
 /**
  * ============================================================
+ * GIỚI HẠN HIỂN THỊ
+ * ============================================================
+ *
+ * 16 chữ số:
+ *
+ * 1.000.000.000.000.000
+ *
+ * Đây là:
+ *
+ * 1 triệu tỷ
+ *
+ * Nhưng vẫn hiển thị đầy đủ bằng số.
+ */
+
+const MAX_DISPLAY_DIGITS = 16;
+
+const MAX_DISPLAY_NUMBER =
+  9999999999999999n;
+
+/**
+ * ============================================================
  * RANDOM INT
  * ============================================================
  */
 
-function randomInt(min: number, max: number): number {
+function randomInt(
+  min: number,
+  max: number
+): number {
   return (
-    Math.floor(Math.random() * (max - min + 1)) + min
+    Math.floor(
+      Math.random() *
+        (max - min + 1)
+    ) + min
   );
 }
 
@@ -59,13 +101,24 @@ function randomInt(min: number, max: number): number {
  * ============================================================
  */
 
-function shuffle<T>(array: T[]): T[] {
+function shuffle<T>(
+  array: T[]
+): T[] {
   const result = [...array];
 
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
+  for (
+    let i = result.length - 1;
+    i > 0;
+    i--
+  ) {
+    const j = Math.floor(
+      Math.random() * (i + 1)
+    );
 
-    [result[i], result[j]] = [
+    [
+      result[i],
+      result[j],
+    ] = [
       result[j],
       result[i],
     ];
@@ -79,13 +132,71 @@ function shuffle<T>(array: T[]): T[] {
  * FORMAT NUMBER
  * ============================================================
  *
- * 1000 -> 1.000
- * 1500000 -> 1.500.000
- * 1500000000 -> 1.500.000.000
+ * BigInt vẫn được giữ nguyên giá trị.
+ *
+ * 1000
+ *   -> 1.000
+ *
+ * 1000000
+ *   -> 1.000.000
+ *
+ * 1000000000000000
+ *   -> 1.000.000.000.000.000
+ *
+ * Không thu gọn thành chữ.
  */
 
-function formatNumber(value: bigint): string {
+function formatNumber(
+  value: bigint
+): string {
   return value.toLocaleString("vi-VN");
+}
+
+/**
+ * ============================================================
+ * LIMIT MAX NUMBER
+ * ============================================================
+ *
+ * Adaptive có thể truyền maxNumber rất lớn.
+ *
+ * Nhưng giao diện lớp 1 chỉ cho phép tối đa
+ * 16 chữ số.
+ */
+
+function getSafeMaxNumber(
+  maxNumber?: bigint
+): bigint {
+  if (
+    maxNumber === undefined
+  ) {
+    return MAX_DISPLAY_NUMBER;
+  }
+
+  if (
+    maxNumber < 0n
+  ) {
+    return 0n;
+  }
+
+  return maxNumber >
+    MAX_DISPLAY_NUMBER
+    ? MAX_DISPLAY_NUMBER
+    : maxNumber;
+}
+
+/**
+ * ============================================================
+ * KIỂM TRA SỐ CÓ NẰM TRONG GIỚI HẠN
+ * ============================================================
+ */
+
+function isDisplayableNumber(
+  value: bigint
+): boolean {
+  return (
+    value >= 0n &&
+    value <= MAX_DISPLAY_NUMBER
+  );
 }
 
 /**
@@ -95,89 +206,114 @@ function formatNumber(value: bigint): string {
  *
  * place:
  *
- * 0 -> 1
- * 1 -> 10
- * 2 -> 100
- * 3 -> 1.000
- * 6 -> 1.000.000
- * 9 -> 1.000.000.000
+ * 0  -> 1
+ * 1  -> 10
+ * 2  -> 100
+ * 3  -> 1.000
+ * 6  -> 1.000.000
+ * 9  -> 1.000.000.000
  * 12 -> 1.000.000.000.000
+ * 15 -> 1.000.000.000.000.000
  *
- * coefficient từ 1 -> 9
- *
- * Ví dụ:
- *
- * 5 × 1.000 = 5.000
- * 2 × 1.000.000 = 2.000.000
- * 5 × 1.000.000.000 = 5.000.000.000
+ * coefficient từ 1 -> 9.
  */
 
 function randomRoundNumber(
   maxNumber: bigint
 ): bigint {
-  if (maxNumber <= 10n) {
-    return BigInt(randomInt(0, Number(maxNumber)));
+  if (
+    maxNumber <= 10n
+  ) {
+    return BigInt(
+      randomInt(
+        0,
+        Number(maxNumber)
+      )
+    );
   }
 
   /**
    * Tìm bậc lớn nhất.
    */
+
   let place = 1n;
 
-  while (place * 10n <= maxNumber) {
+  while (
+    place * 10n <=
+    maxNumber
+  ) {
     place *= 10n;
   }
 
   /**
-   * Chọn một bậc tròn.
+   * Tạo các bậc:
    *
-   * Ví dụ max = 1.000.000.000
-   *
-   * có thể chọn:
-   *
+   * 1
    * 10
    * 100
    * 1.000
-   * 10.000
    * ...
-   * 1.000.000.000
    */
+
   const places: bigint[] = [];
 
   let current = 1n;
 
-  while (current <= place) {
+  while (
+    current <= place
+  ) {
     places.push(current);
     current *= 10n;
   }
 
   /**
-   * Không chọn quá lớn một cách liên tục.
-   * Có xu hướng chọn số tròn vừa phải.
+   * Không chọn số 0.
+   *
+   * Bắt đầu từ 10 để ưu tiên
+   * số có ý nghĩa về hàng.
    */
+
+  const minIndex =
+    places.length > 1
+      ? 1
+      : 0;
+
   const selectedPlace =
-    places[randomInt(1, places.length - 1)];
+    places[
+      randomInt(
+        minIndex,
+        places.length - 1
+      )
+    ];
 
   /**
    * Hệ số 1 -> 9.
    */
-  let coefficient = BigInt(
-    randomInt(1, 9)
-  );
+
+  let coefficient =
+    BigInt(
+      randomInt(1, 9)
+    );
 
   let result =
-    coefficient * selectedPlace;
+    coefficient *
+    selectedPlace;
 
   /**
    * Không vượt maxNumber.
    */
-  while (result > maxNumber) {
-    coefficient = BigInt(
-      randomInt(1, 5)
-    );
+
+  while (
+    result > maxNumber
+  ) {
+    coefficient =
+      BigInt(
+        randomInt(1, 9)
+      );
 
     result =
-      coefficient * selectedPlace;
+      coefficient *
+      selectedPlace;
   }
 
   return result;
@@ -188,31 +324,42 @@ function randomRoundNumber(
  * TẠO ĐÁP ÁN
  * ============================================================
  *
- * Đáp án cũng phải TRÒN.
+ * Đáp án cũng phải nằm trong giới hạn 16 chữ số.
  */
 
 function createNumberAnswers(
   correct: bigint
 ): string[] {
-  const answers = new Set<bigint>();
+  const answers =
+    new Set<bigint>();
 
   answers.add(correct);
 
   /**
-   * Xác định độ lớn của số.
+   * Xác định bước.
    *
    * Ví dụ:
    *
-   * 5.000 -> 1.000
-   * 500.000 -> 100.000
-   * 2.000.000.000 -> 100.000.000
+   * 5.000
+   * -> step = 1.000
+   *
+   * 500.000
+   * -> step = 100.000
+   *
+   * 2.000.000.000
+   * -> step = 100.000.000
    */
+
   let step = 1n;
 
-  if (correct >= 100n) {
+  if (
+    correct >= 100n
+  ) {
     let temp = correct;
 
-    while (temp >= 100n) {
+    while (
+      temp >= 100n
+    ) {
       temp /= 10n;
       step *= 10n;
     }
@@ -221,11 +368,12 @@ function createNumberAnswers(
   /**
    * Tạo các đáp án gần nhau.
    */
+
   let attempts = 0;
 
   while (
     answers.size < 4 &&
-    attempts < 100
+    attempts < 200
   ) {
     attempts++;
 
@@ -239,26 +387,85 @@ function createNumberAnswers(
         ? correct - offset
         : correct + offset;
 
-    if (candidate >= 0n) {
-      answers.add(candidate);
+    /**
+     * Không âm.
+     *
+     * Không vượt 16 chữ số.
+     */
+
+    if (
+      isDisplayableNumber(
+        candidate
+      )
+    ) {
+      answers.add(
+        candidate
+      );
     }
   }
 
   /**
    * Fallback.
+   *
+   * Vẫn đảm bảo không vượt
+   * giới hạn hiển thị.
    */
+
   let fallback = step;
 
-  while (answers.size < 4) {
-    if (!answers.has(fallback)) {
-      answers.add(fallback);
+  while (
+    answers.size < 4
+  ) {
+    if (
+      isDisplayableNumber(
+        fallback
+      ) &&
+      !answers.has(
+        fallback
+      )
+    ) {
+      answers.add(
+        fallback
+      );
     }
 
     fallback += step;
+
+    /**
+     * Không để vòng lặp chạy
+     * vô hạn khi step quá lớn.
+     */
+
+    if (
+      fallback >
+      MAX_DISPLAY_NUMBER
+    ) {
+      fallback = 1n;
+
+      while (
+        answers.size < 4
+      ) {
+        if (
+          !answers.has(
+            fallback
+          )
+        ) {
+          answers.add(
+            fallback
+          );
+        }
+
+        fallback++;
+      }
+
+      break;
+    }
   }
 
   return shuffle(
-    [...answers].map(formatNumber)
+    [...answers].map(
+      formatNumber
+    )
   );
 }
 
@@ -270,40 +477,156 @@ function createNumberAnswers(
 
 export function generateAdditionQuestion(
   id: string,
-  difficulty: QuestionDifficulty = "easy",
+  difficulty: QuestionDifficulty =
+    "easy",
   maxNumber?: bigint
 ): QuizQuestion {
   /**
-   * Nếu adaptive truyền maxNumber,
-   * dùng nó.
+   * Giới hạn adaptive.
    *
-   * Nếu không:
-   * vẫn cho phép số lớn.
+   * Không bao giờ vượt 16 chữ số.
    */
-  const max =
-    maxNumber ?? 1000000000000n;
 
-  let a = randomRoundNumber(max);
-  let b = randomRoundNumber(max);
+  const max =
+    getSafeMaxNumber(
+      maxNumber
+    );
+
+  let a = randomRoundNumber(
+    max
+  );
+
+  let b = randomRoundNumber(
+    max
+  );
 
   /**
    * Tránh trường hợp cả hai số quá nhỏ
    * khi max rất lớn.
    */
-  if (max >= 1000n) {
+
+  if (
+    max >= 1000n
+  ) {
+    let attempts = 0;
+
     while (
       a < 1000n &&
-      b < 1000n
+      b < 1000n &&
+      attempts < 100
     ) {
-      a = randomRoundNumber(max);
-      b = randomRoundNumber(max);
+      attempts++;
+
+      a =
+        randomRoundNumber(
+          max
+        );
+
+      b =
+        randomRoundNumber(
+          max
+        );
     }
   }
 
-  const correct = a + b;
+  /**
+   * QUAN TRỌNG:
+   *
+   * Phép cộng không được tạo ra
+   * kết quả vượt 16 chữ số.
+   *
+   * Ví dụ không cho:
+   *
+   * 9.000.000.000.000.000
+   * +
+   * 9.000.000.000.000.000
+   *
+   * vì kết quả sẽ vượt giới hạn.
+   */
+
+  let correct =
+    a + b;
+
+  let attempts = 0;
+
+  while (
+    !isDisplayableNumber(
+      correct
+    ) &&
+    attempts < 200
+  ) {
+    attempts++;
+
+    a =
+      randomRoundNumber(
+        max
+      );
+
+    b =
+      randomRoundNumber(
+        max
+      );
+
+    correct =
+      a + b;
+  }
+
+  /**
+   * Fallback cực kỳ an toàn.
+   *
+   * Nếu vẫn vượt giới hạn,
+   * giảm b về một số phù hợp.
+   */
+
+  if (
+    !isDisplayableNumber(
+      correct
+    )
+  ) {
+    a =
+      randomRoundNumber(
+        max
+      );
+
+    if (
+      a >
+      MAX_DISPLAY_NUMBER
+    ) {
+      a =
+        MAX_DISPLAY_NUMBER;
+    }
+
+    const remaining =
+      MAX_DISPLAY_NUMBER -
+      a;
+
+    b =
+      remaining >= 1000n
+        ? randomRoundNumber(
+            remaining
+          )
+        : remaining;
+
+    correct =
+      a + b;
+
+    if (
+      correct >
+      MAX_DISPLAY_NUMBER
+    ) {
+      b =
+        MAX_DISPLAY_NUMBER -
+        a;
+
+      correct =
+        a + b;
+    }
+  }
 
   const answers =
-    createNumberAnswers(correct);
+    createNumberAnswers(
+      correct
+    );
 
   return {
     id,
@@ -311,9 +634,6 @@ export function generateAdditionQuestion(
     topic: "math",
     difficulty,
 
-    /**
-     * CHỈ PHÉP TÍNH.
-     */
     question:
       `${formatNumber(a)} + ${formatNumber(b)} = ?`,
 
@@ -322,7 +642,8 @@ export function generateAdditionQuestion(
     correctAnswer:
       formatNumber(correct),
 
-    questionType: "addition",
+    questionType:
+      "addition",
 
     explanation:
       `${formatNumber(a)} + ${formatNumber(b)} = ${formatNumber(correct)}`
@@ -337,33 +658,54 @@ export function generateAdditionQuestion(
 
 export function generateSubtractionQuestion(
   id: string,
-  difficulty: QuestionDifficulty = "easy",
+  difficulty: QuestionDifficulty =
+    "easy",
   maxNumber?: bigint
 ): QuizQuestion {
   const max =
-    maxNumber ?? 1000000000000n;
+    getSafeMaxNumber(
+      maxNumber
+    );
 
-  let a = randomRoundNumber(max);
-  let b = randomRoundNumber(max);
+  let a =
+    randomRoundNumber(
+      max
+    );
+
+  let b =
+    randomRoundNumber(
+      max
+    );
 
   /**
    * Không cho kết quả âm.
    */
-  if (b > a) {
+
+  if (
+    b > a
+  ) {
     [a, b] = [b, a];
   }
 
   /**
-   * Tránh những câu 0 - 0.
+   * Tránh câu:
+   *
+   * 0 - 0
    */
-  if (a === b) {
+
+  if (
+    a === b
+  ) {
     b = 0n;
   }
 
-  const correct = a - b;
+  const correct =
+    a - b;
 
   const answers =
-    createNumberAnswers(correct);
+    createNumberAnswers(
+      correct
+    );
 
   return {
     id,
@@ -371,9 +713,6 @@ export function generateSubtractionQuestion(
     topic: "math",
     difficulty,
 
-    /**
-     * CHỈ PHÉP TÍNH.
-     */
     question:
       `${formatNumber(a)} - ${formatNumber(b)} = ?`,
 
@@ -382,7 +721,8 @@ export function generateSubtractionQuestion(
     correctAnswer:
       formatNumber(correct),
 
-    questionType: "subtraction",
+    questionType:
+      "subtraction",
 
     explanation:
       `${formatNumber(a)} - ${formatNumber(b)} = ${formatNumber(correct)}`
@@ -398,7 +738,8 @@ export function generateSubtractionQuestion(
 export function generateMathQuestion(
   id: string,
   skill: MathSkill,
-  difficulty: QuestionDifficulty = "easy",
+  difficulty: QuestionDifficulty =
+    "easy",
   maxNumber?: bigint
 ): QuizQuestion {
   switch (skill) {
@@ -433,7 +774,8 @@ export function generateMathQuestion(
 
 export function generateRandomMathQuestion(
   id: string,
-  difficulty: QuestionDifficulty = "easy",
+  difficulty: QuestionDifficulty =
+    "easy",
   maxNumber?: bigint
 ): QuizQuestion {
   const skills: MathSkill[] = [
@@ -465,12 +807,17 @@ export function generateRandomMathQuestion(
 
 export function generateMathQuestions(
   count: number,
-  difficulty: QuestionDifficulty = "easy",
+  difficulty: QuestionDifficulty =
+    "easy",
   maxNumber?: bigint
 ): QuizQuestion[] {
   const questions: QuizQuestion[] = [];
 
-  for (let i = 0; i < count; i++) {
+  for (
+    let i = 0;
+    i < count;
+    i++
+  ) {
     questions.push(
       generateRandomMathQuestion(
         `grade1-math-generated-${Date.now()}-${i}`,
