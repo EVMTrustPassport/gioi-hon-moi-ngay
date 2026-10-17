@@ -289,40 +289,23 @@ export function recordMathAnswer(
 export function calculateAdaptiveLevel(
   profile: MathLearningProfile
 ): number {
-  /**
-   * 5 câu đầu chưa tăng level.
-   */
-  if (
-    profile.totalAnswered < 5
-  ) {
-    return profile.level;
+  const level = Math.min(
+    4,
+    Math.max(1, profile.level)
+  );
+
+  if (profile.currentStreak === 3) {
+    return Math.min(4, level + 1);
   }
 
-  const accuracy =
-    getOverallAccuracy(profile);
-
-  /**
-   * Sai nhiều -> giảm.
-   */
   if (
-    accuracy < 0.45 &&
-    profile.level > 1
+    profile.currentStreak === 0 &&
+    profile.totalWrong > 0
   ) {
-    return profile.level - 1;
+    return Math.max(1, level - 1);
   }
 
-  /**
-   * 90%+ và streak 5
-   * -> tăng.
-   */
-  if (
-    accuracy >= 0.9 &&
-    profile.currentStreak >= 5
-  ) {
-    return profile.level + 1;
-  }
-
-  return profile.level;
+  return level;
 }
 
 /**
@@ -344,50 +327,17 @@ export function getMaxNumberForLevel(
 ): bigint {
   const levels: bigint[] = [
     10n,
+    20n,
     100n,
-    1000n,
-    10000n,
-    100000n,
-    1000000n,
-    10000000n,
-    100000000n,
-    1000000000n,
-    10000000000n,
-    100000000000n,
-    1000000000000n,
-    10000000000000n,
-    100000000000000n,
-    1000000000000000n,
-    10000000000000000n,
-    100000000000000000n,
-    1000000000000000000n,
-    10000000000000000000n,
-    100000000000000000000n,
-    1000000000000000000000n,
+    100n
   ];
 
-  if (level <= 0) {
-    return levels[0];
-  }
+  const safeLevel = Math.min(
+    4,
+    Math.max(1, Math.floor(level) || 1)
+  );
 
-  if (
-    level <= levels.length
-  ) {
-    return levels[level - 1];
-  }
-
-  let result =
-    levels[levels.length - 1];
-
-  for (
-    let i = levels.length + 1;
-    i <= level;
-    i++
-  ) {
-    result *= 10n;
-  }
-
-  return result;
+  return levels[safeLevel - 1];
 }
 
 /**
@@ -585,3 +535,4 @@ export function getMathProgress(
       getWeakestSkill(profile),
   };
 }
+

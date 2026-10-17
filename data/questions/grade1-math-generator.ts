@@ -166,21 +166,16 @@ function formatNumber(
 function getSafeMaxNumber(
   maxNumber?: bigint
 ): bigint {
-  if (
-    maxNumber === undefined
-  ) {
-    return MAX_DISPLAY_NUMBER;
+  if (maxNumber === undefined) {
+    return 100n;
   }
 
-  if (
-    maxNumber < 0n
-  ) {
-    return 0n;
+  if (maxNumber < 1n) {
+    return 1n;
   }
 
-  return maxNumber >
-    MAX_DISPLAY_NUMBER
-    ? MAX_DISPLAY_NUMBER
+  return maxNumber > 100n
+    ? 100n
     : maxNumber;
 }
 
@@ -475,178 +470,93 @@ function createNumberAnswers(
  * ============================================================
  */
 
+function randomIntegerWithParity(
+  maxNumber: bigint,
+  parity: 0 | 1,
+  minNumber: bigint = 1n
+): bigint {
+  const max = maxNumber < 1n ? 1n : maxNumber;
+  let first = Number(minNumber < 1n ? 1n : minNumber);
+  const upper = Number(max);
+
+  if (first % 2 !== parity) {
+    first++;
+  }
+
+  if (first > upper) {
+    return max;
+  }
+
+  const count = Math.floor((upper - first) / 2) + 1;
+  return BigInt(
+    first + 2 * Math.floor(Math.random() * count)
+  );
+}
+
+function randomPositiveRound(maxNumber: bigint): bigint {
+  const max = maxNumber < 1n ? 1n : maxNumber;
+  const value = randomRoundNumber(max);
+
+  if (value < 1n) return 1n;
+  return value > max ? max : value;
+}
 export function generateAdditionQuestion(
   id: string,
-  difficulty: QuestionDifficulty =
-    "easy",
+  difficulty: QuestionDifficulty = "easy",
   maxNumber?: bigint
 ): QuizQuestion {
-  /**
-   * Giới hạn adaptive.
-   *
-   * Không bao giờ vượt 16 chữ số.
-   */
+  const requestedMax = getSafeMaxNumber(maxNumber);
+  const limit = requestedMax < 2n ? 2n : requestedMax;
 
-  const max =
-    getSafeMaxNumber(
-      maxNumber
-    );
+  let a: bigint;
+  let b: bigint;
+  const mode = Math.floor(Math.random() * 4);
 
-  let a = randomRoundNumber(
-    max
-  );
+  if (mode === 0) {
+    // So le + so le
+    a = randomIntegerWithParity(limit - 1n, 1, 1n);
+    b = randomIntegerWithParity(limit - a, 1, 1n);
+  } else if (mode === 1) {
+    // So le + so chan, hoac so chan + so le
+    const firstParity: 0 | 1 = Math.random() < 0.5 ? 1 : 0;
+    const secondParity: 0 | 1 = firstParity === 1 ? 0 : 1;
+    const minA = firstParity === 1 ? 1n : 2n;
+    const minB = secondParity === 1 ? 1n : 2n;
+    const maxA = limit - minB;
 
-  let b = randomRoundNumber(
-    max
-  );
-
-  /**
-   * Tránh trường hợp cả hai số quá nhỏ
-   * khi max rất lớn.
-   */
-
-  if (
-    max >= 1000n
-  ) {
-    let attempts = 0;
-
-    while (
-      a < 1000n &&
-      b < 1000n &&
-      attempts < 100
-    ) {
-      attempts++;
-
-      a =
-        randomRoundNumber(
-          max
-        );
-
-      b =
-        randomRoundNumber(
-          max
-        );
+    if (maxA >= minA) {
+      a = randomIntegerWithParity(maxA, firstParity, minA);
+      b = randomIntegerWithParity(limit - a, secondParity, minB);
+    } else {
+      a = randomIntegerWithParity(limit - 1n, 1, 1n);
+      b = randomIntegerWithParity(limit - a, 1, 1n);
     }
+  } else if (mode === 2 && limit >= 4n) {
+    // So chan + so chan
+    a = randomIntegerWithParity(limit - 2n, 0, 2n);
+    b = randomIntegerWithParity(limit - a, 0, 2n);
+  } else if (mode === 3) {
+    // Giu dang so tron quen thuoc
+    a = randomPositiveRound(limit / 2n);
+    b = randomPositiveRound(limit - a);
+  } else {
+    a = randomIntegerWithParity(limit - 1n, 1, 1n);
+    b = randomIntegerWithParity(limit - a, 1, 1n);
   }
 
-  /**
-   * QUAN TRỌNG:
-   *
-   * Phép cộng không được tạo ra
-   * kết quả vượt 16 chữ số.
-   *
-   * Ví dụ không cho:
-   *
-   * 9.000.000.000.000.000
-   * +
-   * 9.000.000.000.000.000
-   *
-   * vì kết quả sẽ vượt giới hạn.
-   */
-
-  let correct =
-    a + b;
-
-  let attempts = 0;
-
-  while (
-    !isDisplayableNumber(
-      correct
-    ) &&
-    attempts < 200
-  ) {
-    attempts++;
-
-    a =
-      randomRoundNumber(
-        max
-      );
-
-    b =
-      randomRoundNumber(
-        max
-      );
-
-    correct =
-      a + b;
-  }
-
-  /**
-   * Fallback cực kỳ an toàn.
-   *
-   * Nếu vẫn vượt giới hạn,
-   * giảm b về một số phù hợp.
-   */
-
-  if (
-    !isDisplayableNumber(
-      correct
-    )
-  ) {
-    a =
-      randomRoundNumber(
-        max
-      );
-
-    if (
-      a >
-      MAX_DISPLAY_NUMBER
-    ) {
-      a =
-        MAX_DISPLAY_NUMBER;
-    }
-
-    const remaining =
-      MAX_DISPLAY_NUMBER -
-      a;
-
-    b =
-      remaining >= 1000n
-        ? randomRoundNumber(
-            remaining
-          )
-        : remaining;
-
-    correct =
-      a + b;
-
-    if (
-      correct >
-      MAX_DISPLAY_NUMBER
-    ) {
-      b =
-        MAX_DISPLAY_NUMBER -
-        a;
-
-      correct =
-        a + b;
-    }
-  }
-
-  const answers =
-    createNumberAnswers(
-      correct
-    );
+  const correct = a + b;
+  const answers = createNumberAnswers(correct);
 
   return {
     id,
     category: "grade1",
     topic: "math",
     difficulty,
-
-    question:
-      `${formatNumber(a)} + ${formatNumber(b)} = ?`,
-
+    question: `${formatNumber(a)} + ${formatNumber(b)} = ?`,
     answers,
-
-    correctAnswer:
-      formatNumber(correct),
-
-    questionType:
-      "addition",
-
-    explanation:
-      `${formatNumber(a)} + ${formatNumber(b)} = ${formatNumber(correct)}`
+    correctAnswer: formatNumber(correct),
+    questionType: "addition",
+    explanation: `${formatNumber(a)} + ${formatNumber(b)} = ${formatNumber(correct)}`
   };
 }
 
@@ -658,74 +568,63 @@ export function generateAdditionQuestion(
 
 export function generateSubtractionQuestion(
   id: string,
-  difficulty: QuestionDifficulty =
-    "easy",
+  difficulty: QuestionDifficulty = "easy",
   maxNumber?: bigint
 ): QuizQuestion {
-  const max =
-    getSafeMaxNumber(
-      maxNumber
-    );
+  const max = getSafeMaxNumber(maxNumber);
 
-  let a =
-    randomRoundNumber(
-      max
-    );
+  let a: bigint;
+  let b: bigint;
+  const mode = Math.floor(Math.random() * 5);
 
-  let b =
-    randomRoundNumber(
-      max
-    );
+  if (mode === 4) {
+    // Giu dang so tron
+    a = randomPositiveRound(max);
+    b = randomPositiveRound(a);
+  } else {
+    const parityA: 0 | 1 =
+      mode === 0 || mode === 1 ? 1 : 0;
 
-  /**
-   * Không cho kết quả âm.
-   */
+    const parityB: 0 | 1 =
+      mode === 0 || mode === 2 ? 1 : 0;
 
-  if (
-    b > a
-  ) {
+    const minA =
+      parityA === 1
+        ? (parityB === 0 ? 3n : 1n)
+        : 2n;
+
+    const minB = parityB === 1 ? 1n : 2n;
+
+    if (max >= minA) {
+      a = randomIntegerWithParity(max, parityA, minA);
+      b = randomIntegerWithParity(a, parityB, minB);
+    } else {
+      a = BigInt(
+        Math.floor(Math.random() * Number(max)) + 1
+      );
+      b = BigInt(
+        Math.floor(Math.random() * Number(a + 1n))
+      );
+    }
+  }
+
+  if (b > a) {
     [a, b] = [b, a];
   }
 
-  /**
-   * Tránh câu:
-   *
-   * 0 - 0
-   */
-
-  if (
-    a === b
-  ) {
-    b = 0n;
-  }
-
-  const correct =
-    a - b;
-
-  const answers =
-    createNumberAnswers(
-      correct
-    );
+  const correct = a - b;
+  const answers = createNumberAnswers(correct);
 
   return {
     id,
     category: "grade1",
     topic: "math",
     difficulty,
-
-    question:
-      `${formatNumber(a)} - ${formatNumber(b)} = ?`,
-
+    question: `${formatNumber(a)} - ${formatNumber(b)} = ?`,
     answers,
-
-    correctAnswer:
-      formatNumber(correct),
-
-    questionType:
-      "subtraction",
-
-    explanation:
-      `${formatNumber(a)} - ${formatNumber(b)} = ${formatNumber(correct)}`
+    correctAnswer: formatNumber(correct),
+    questionType: "subtraction",
+    explanation: `${formatNumber(a)} - ${formatNumber(b)} = ${formatNumber(correct)}`
   };
 }
 
@@ -829,3 +728,4 @@ export function generateMathQuestions(
 
   return questions;
 }
+
